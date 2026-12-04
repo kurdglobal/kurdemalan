@@ -9,8 +9,8 @@ import html, json, math, pathlib, sys, datetime
 HERE = pathlib.Path(__file__).resolve().parent
 FONTS = HERE / "fonts"
 PAGE = "کوردەماڵان"
-MONTHS = ["کانوونی دووەم", "شوبات", "ئازار", "نیسان", "ئایار", "حوزەیران",
-          "تەممووز", "ئاب", "ئەیلوول", "تشرینی یەکەم", "تشرینی دووەم", "کانوونی یەکەم"]
+MONTHS = ["جانیوەری", "فێبروەری", "مارچ", "ئەیپریڵ", "مەی", "جوون",
+          "جوولای", "ئۆگەست", "سێپتەمبەر", "ئۆکتۆبەر", "نۆڤەمبەر", "دیسەمبەر"]  # owner's rule: English month names in Kurdish letters
 COLORS = {"kurdistan": "#138a43", "canada": "#c8102e", "world": "#1f5fa8", "community": "#b8860b",
           "money": "#6a3fb5", "travel": "#0e7c86", "events": "#e2662b", "jobs": "#2b7a0b",
           "food": "#c2410c", "health": "#d6336c", "housing": "#1d4ed8", "culture": "#9d174d",
@@ -19,7 +19,8 @@ COLORS = {"kurdistan": "#138a43", "canada": "#c8102e", "world": "#1f5fa8", "comm
 
 def kurdish_date(iso):
     d = datetime.date.fromisoformat(iso)
-    return f"{d.day}ی {MONTHS[d.month - 1]}ی {d.year}"
+    m = MONTHS[d.month - 1]
+    return f"{d.day}ی {m}{'' if m.endswith('ی') else 'ی'} {d.year}"
 
 
 def fu(n):

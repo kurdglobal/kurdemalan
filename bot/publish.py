@@ -50,7 +50,7 @@ def api(method, path, **params):
 def rtl_fix(caption):
     """Instagram mis-aligns Kurdish lines that start with an emoji/symbol. House style:
     put the emoji and a dot on their own line, then the text on the next line:
-        "🇨🇦 لە 1ی کانوونی..."  ->  "🇨🇦." + newline + "لە 1ی کانوونی..."
+        "🇨🇦 لە 1ی دیسەمبەر..."  ->  "🇨🇦." + newline + "لە 1ی دیسەمبەر..."
     Link lines (🔗 https://...) and hashtag lines are left alone."""
     out = []
     for line in caption.split("\n"):

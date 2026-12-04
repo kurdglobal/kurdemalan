@@ -93,7 +93,9 @@ Card text limits (big bold text — keep it SHORT):
 - title: max ~45 characters (2 lines)
 - points: 3–4 items, each max ~38 characters, no full stop needed
 - table: max 4 rows, label max ~28 characters, value short (numbers, $)
-- Sorani in Arabic script, Western digits (2026, 250.50$), Kurdish month names (کانوونی یەکەم ...).
+- Sorani in Arabic script, Western digits (2026, 250.50$), month names = ENGLISH months in Kurdish letters (the owner's rule), never کانوونی/تشرین/شوبات...:
+  جانیوەری، فێبروەری، مارچ، ئەیپریڵ، مەی، جوون، جوولای، ئۆگەست، سێپتەمبەر، ئۆکتۆبەر، نۆڤەمبەر، دیسەمبەر
+  (e.g. «4ی دیسەمبەری 2026»، «لە 1ی جوون»).
 - Photo cards have less room: title max ~40 characters, max 3 points (or 3 table rows).
 - On the card, avoid Latin abbreviations right before «:» or a number (e.g. «CPP و OAS: 22ی») — right-to-left display mixes up the order.
   Write it in Kurdish on the card and put the abbreviations in the caption.
@@ -157,7 +159,7 @@ So a line may only start with a Kurdish word. If a paragraph opens with an emoji
 their own line, then the text on the next line:
 ```
 🇨🇦.
-لە 1ی کانوونی یەکەمی 2026ەوە، IRCC کرێی چەند داواکارییەکی کۆچی بەرز کردەوە.
+لە 1ی دیسەمبەری 2026ەوە، IRCC کرێی چەند داواکارییەکی کۆچی بەرز کردەوە.
 ```
 (publish.py also applies this automatically to any line that starts with an emoji, but write it correctly yourself.)
 Do not start a line with a Latin word or number either (write «ڕێکخراوی IRCC ...», not «IRCC ...»).
