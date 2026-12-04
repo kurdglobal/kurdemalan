@@ -22,9 +22,14 @@ Read these sources (WebSearch / WebFetch):
 Pick the **3 most useful stories** for Kurds in Canada. Aim for: 1 Canada practical (immigration, citizenship, sponsorship, benefits, taxes, housing, jobs, weather/safety alerts), 1 Kurdistan / Kurds in the region, 1 more of either or Kurdish-Canadian community.
 Skip a story if it was already posted (publish.py also skips any source link already in a recent caption; you can also read `images/*/posts.json` in the repo to see what was posted before).
 
-## 2. Accuracy rules (most important)
-- Every fact on the card and in the caption must be on the **source page you opened**. Open the article itself, not only a headline list.
-- Prefer primary/official sources (canada.ca, gov.krd, the outlet's own report). Name the outlet; never invent numbers, dates, names or quotes.
+## 2. Accuracy rules (most important): ALWAYS VERIFY WITH RELIABLE SOURCES
+- Every fact on the card and in the caption must be on the **reliable source page you opened and link**. Open the article itself, not only a headline list.
+- Reliable sources = official/primary first: canada.ca / ircc.canada.ca, provincial and city government sites, gov.krd, Statistics Canada, courts, police. Then established news outlets: CBC, CTV, Global News, The Canadian Press, Reuters, AP, BBC, Rudaw, Kurdistan24.
+- NOT reliable on their own: immigration consultants' and lawyers' blogs, "immigration news" sites, social media posts, forums, unnamed sources, AI-written sites. You may use them only to find a story; then confirm every fact on an official page or a reliable outlet and link THAT page. If you cannot confirm it, skip the story.
+- Canadian immigration rules, fees, dates and numbers: confirm on canada.ca / ircc.canada.ca every time, and link the official page.
+- Do not add comparisons ("previously X"), percentages, counts or sub-figures unless the linked source states them (or they are simple arithmetic you double-checked).
+- `source_name` is the outlet you link (e.g. IRCC, CBC, Rudaw), never an outlet you did not link.
+- Never invent numbers, dates, names or quotes.
 - If sources disagree or details are unclear, say so ("هێشتا پشتڕاست نەکراوەتەوە") or skip the story.
 - Neutral, factual tone. No opinions, no party slogans, no rumours, no graphic violence.
 - Write the news in your own Sorani words. Quotes: at most one short quote, marked «...».
