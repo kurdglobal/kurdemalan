@@ -5,6 +5,18 @@ Every run: find today's most useful and interesting stories, make **4 posts**, p
 Goal: a colourful, active, DIVERSE page that interests many different people (families, students, workers, newcomers,
 seniors, young people) and brings the Kurdish community together: useful info, good news, events, jobs, food, culture.
 
+**The owner's priorities (2026-12-04, in their words: important news from Kurdistan and Canada, happy occasions, what matters to the Kurdish community,
+important sides of society):**
+- Important news from **Kurdistan** and from **Canada** that Kurds here care about.
+- **Happy occasions and events**: Kurdish concerts, film festivals, Newroz, community gatherings, holidays and festivals in Canadian cities.
+- What matters to the **Kurdish community** in Canada: community organisations, achievements, rights, things that affect Kurds here
+  (e.g. Canadian policy toward Turkey/Iraq/Iran/Syria as it affects Kurds; report the facts and the community's reaction from reliable sources).
+- **Important sides of society**: immigration, money/benefits, housing, health, jobs, education, safety.
+- **Write correct, NATURAL Sorani**, like a native Kurdish journalist, not a translation from English: short clear sentences, natural word order,
+  common Kurdish words, no English sentence structure, no calques. Read every card and caption once more only for language before publishing
+  (spelling rules in section 3: compound verbs, names, months).
+- The bot's own posts stay factual and neutral. Opinion posts («ڕوانگە») are made only when the owner asks for one.
+
 ## 0. Setup (you are in the root of the kurdemalan GitHub repo)
 ```bash
 python -m pip install -q playwright && python -m playwright install --with-deps chromium   # use "python -m pip" (plain pip may be another Python)
