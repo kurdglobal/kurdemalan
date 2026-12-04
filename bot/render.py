@@ -65,33 +65,47 @@ li:before{{content:counter(n);position:absolute;right:0;top:14px;width:64px;heig
 .foot{{flex-shrink:0;display:flex;justify-content:space-between;align-items:center;margin:0 72px;padding:24px 0 40px;border-top:2px solid #ddd5c6;font-size:36px;color:#5b6676}}
 .foot b{{font-family:Head;font-weight:normal;color:#15202e}}
 .foot .h{{font-family:Slab;font-size:26px;letter-spacing:1px;direction:ltr;color:#8a94a3}}
-/* photo layout */
-.bar{{flex-shrink:0;background:#0f1f36;color:#fff;padding:26px 60px;display:flex;justify-content:space-between;align-items:center}}
-.bar .logo svg{{width:58px;height:58px}}
-.bar .logo .nm{{font-size:52px}}
-.bar .logo .en{{font-size:17px;letter-spacing:3px}}
-.bar .date{{margin-top:0;font-size:30px}}
-.ph{{flex-shrink:0;position:relative;height:660px;background:#0f1f36 center/cover no-repeat;display:flex;flex-direction:column;justify-content:flex-end;padding:0 60px 40px}}
-.ph:before{{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,31,54,0) 25%,rgba(15,31,54,.55) 55%,rgba(15,31,54,.95) 100%)}}
-.ph .tag{{position:absolute;top:34px;right:60px;margin:0;box-shadow:0 4px 14px rgba(0,0,0,.3)}}
-.ph h1{{color:#fff;font-size:84px;line-height:1.3;text-shadow:0 3px 14px rgba(0,0,0,.55)}}
-.ph .cr{{position:absolute;left:18px;top:16px;font-family:Slab;font-size:17px;color:rgba(255,255,255,.9);direction:ltr;background:rgba(0,0,0,.45);padding:4px 10px;border-radius:4px;max-width:640px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
-.stripe{{flex-shrink:0;height:12px;background:linear-gradient(90deg,#c8102e 0 33.3%,#fff 33.3% 66.6%,#138a43 66.6%)}}
-body.photo .main{{padding:44px 64px 0}}
-body.photo ol{{gap:24px}}
-body.photo li{{font-size:52px;padding-right:84px}}
-body.photo li:before{{width:58px;height:58px;top:12px}}
-body.photo .row .lb{{font-size:42px}}
-body.photo .note{{font-size:36px}}
-/* high-contrast lower half (user: text must stand out on phone screens): white on deep navy */
+/* ---- high contrast for phone screens (user 2026-12-04): white on deep navy, gold footer band ---- */
 body{{background:#07101f;color:#fff}}
 .row{{background:#14264a;box-shadow:none}}
 .row .new{{color:#f2b705}}
 .row .old{{color:#9fb0c8}}
 .note{{color:#e3e9f2}}
-.foot{{border-top-color:#22365a;color:#d5deea}}
-.foot b{{color:#fff}}
-.foot .h{{color:#f2b705}}
+.stripe{{flex-shrink:0;height:12px;background:linear-gradient(90deg,#c8102e 0 33.3%,#fff 33.3% 66.6%,#138a43 66.6%)}}
+.foot{{margin:0;padding:22px 60px 28px;border:0;background:#f2b705;color:#07101f;font-size:34px}}
+.foot b{{color:#07101f}}
+.foot .h{{color:#07101f;font-size:28px;font-weight:bold}}
+/* shared photo bits */
+.ph{{position:relative;background:#0f1f36 center/cover no-repeat;flex-shrink:0}}
+.badge{{position:absolute;top:26px;right:30px;display:flex;align-items:center;gap:18px;background:rgba(7,16,31,.9);padding:12px 24px 12px 20px;border-radius:14px;z-index:2}}
+.badge .logo svg{{width:50px;height:50px}}
+.badge .logo .nm{{font-size:42px}}
+.badge .logo .en{{font-size:14px;letter-spacing:2px}}
+.badge .date{{margin:0;font-size:24px;color:#c9d3e0;border-right:2px solid #2c3f5c;padding-right:16px}}
+.ph .tag,.poster .tag{{position:absolute;top:140px;right:30px;margin:0;box-shadow:0 4px 14px rgba(0,0,0,.35);z-index:2}}
+.cr{{position:absolute;left:16px;top:14px;font-family:Slab;font-size:16px;color:rgba(255,255,255,.92);direction:ltr;background:rgba(0,0,0,.55);padding:4px 10px;border-radius:4px;max-width:600px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;z-index:2}}
+/* layout "panel": photo on top, headline in a solid black box over the photo's edge */
+.panel .ph{{height:700px}}
+.panel .main{{background:#000;margin:-90px 26px 0;border-radius:22px 22px 0 0;padding:34px 44px 0;position:relative;z-index:3}}
+.panel h1{{color:#fff;font-size:78px;line-height:1.3}}
+.panel ol{{margin-top:24px;gap:16px}}
+.panel li{{font-size:46px;line-height:1.4;padding-right:66px}}
+.panel li:before{{width:46px;height:46px;top:10px;font-size:22px;background:#f2b705;color:#07101f}}
+/* layout "poster": full-bleed photo, huge headline on a dark fade */
+body.poster{{background:#000 center/cover no-repeat}}
+.poster .main{{flex:1;justify-content:flex-end;padding:0 54px 34px;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.75) 58%,#000 92%)}}
+.poster h1{{color:#fff;font-size:104px;line-height:1.22;text-shadow:0 4px 18px rgba(0,0,0,.6)}}
+.poster h1 .hi{{color:#f2b705}}
+.poster ol{{margin-top:26px;gap:12px}}
+.poster li{{font-size:46px;line-height:1.4;padding-right:0;color:#f2b705}}
+.poster li:before{{display:none}}
+/* layout "split": solid colour top with big centred headline, photo below */
+.split .main{{flex:1;justify-content:center;align-items:center;text-align:center;padding:150px 60px 40px;background:var(--sb,#0f1f36);color:var(--sf,#fff);position:relative}}
+.split .badge{{right:50%;transform:translateX(50%)}}
+.split h1{{font-size:92px;line-height:1.3}}
+.split .ph{{height:560px}}
+.split .ph .tag{{top:24px}}
+.split .sub{{position:absolute;bottom:24px;right:40px;background:#07101f;color:#fff;font-size:34px;padding:6px 22px 10px;border-radius:6px;-webkit-text-stroke:1.2px currentColor}}
 """
 
 
@@ -106,33 +120,52 @@ def sun(color="#f2b705", rays=21):
 
 
 def card_html(p, date_label, photo_uri=None):
+    """Layouts (p["layout"]): photo cards -> "panel" (default), "poster", "split"; no photo -> "classic".
+    Vary layouts across a day's posts; all keep white-on-dark (or dark-on-light) high contrast."""
     e = html.escape
     color = COLORS.get(p.get("category", "canada"), "#c8102e")
+    lay = p.get("layout") or ("panel" if photo_uri else "classic")
+    if not photo_uri:
+        lay = "classic"
     logo = (f'<div class="logo">{sun()}<div><div class="nm">{e(PAGE)}</div>'
             f'<div class="en">KURDEMAŁAN CANADA</div></div></div>')
     tag = f'<div class="tag" style="background:{color}">{e(p["tag"])}</div>'
-    if photo_uri:
-        credit = (p.get("photo") or {}).get("credit", "")
-        b = (f'<div class="bar">{logo}<div class="date">{e(date_label)}</div></div>'
-             f'<div class="ph" style="background-image:url(&quot;{photo_uri}&quot;)">{tag}'
-             f'<div class="cr">{e(credit)}</div><h1>{e(p["title"])}</h1></div><div class="stripe"></div><div class="main">')
-    else:
-        big = sun("#ffffff").replace("<svg ", '<svg class="sunbg" ')
-        b = (f'<div class="hero">{big}<div class="top">{logo}<div class="date">{e(date_label)}</div></div>'
-             f'{tag}<h1>{e(p["title"])}</h1></div><div class="main">')
-    if p.get("points"):
-        b += "<ol>" + "".join(f"<li>{e(x)}</li>" for x in p["points"]) + "</ol>"
+    pts = ("<ol>" + "".join(f"<li>{e(x)}</li>" for x in p["points"]) + "</ol>") if p.get("points") else ""
+    extra = ""
     if p.get("table"):
-        b += '<div class="rows">' + "".join(
+        extra += '<div class="rows">' + "".join(
             f'<div class="row"><div class="lb">{e(r[0])}</div>'
             + (f'<div class="old">{e(r[1])}</div>' if r[1] else "")
             + f'<div class="new">{e(r[2])}</div></div>' for r in p["table"]) + "</div>"
     if p.get("note"):
-        b += f'<div class="note">{e(p["note"])}</div>'
-    b += (f'<div class="spacer"></div></div><div class="foot"><span>سەرچاوە: <b>{e(p["source_name"])}</b></span>'
+        extra += f'<div class="note">{e(p["note"])}</div>'
+    credit = e((p.get("photo") or {}).get("credit", ""))
+    badge = f'<div class="badge">{logo}<div class="date">{e(date_label)}</div></div>'
+    title = e(p["title"])
+    if lay == "poster" and p.get("highlight") and e(p["highlight"]) in title:
+        title = title.replace(e(p["highlight"]), f'<span class="hi">{e(p["highlight"])}</span>', 1)
+    style = f"--c:{color}"
+    if lay == "panel":
+        b = (f'<div class="ph" style="background-image:url(&quot;{photo_uri}&quot;)">{badge}{tag}<div class="cr">{credit}</div></div>'
+             f'<div class="main"><h1>{title}</h1>{pts}{extra}<div class="spacer"></div></div>')
+    elif lay == "poster":
+        style += f';background-image:url(&quot;{photo_uri}&quot;)'
+        b = (f'{badge}{tag}<div class="cr">{credit}</div>'
+             f'<div class="main"><h1>{title}</h1>{pts}</div>')
+    elif lay == "split":
+        light = p.get("split_bg") == "light"
+        sb, sf = ("#e9edf2", "#07101f") if light else ("#0f1f36", "#fff")
+        sub = f'<div class="sub">{e(p["sub"])}</div>' if p.get("sub") else ""
+        b = (f'<div class="main" style="--sb:{sb};--sf:{sf}">{badge}<h1>{title}</h1></div>'
+             f'<div class="ph" style="background-image:url(&quot;{photo_uri}&quot;)">{tag}<div class="cr">{credit}</div>{sub}</div>')
+    else:
+        big = sun("#ffffff").replace("<svg ", '<svg class="sunbg" ')
+        b = (f'<div class="hero">{big}<div class="top">{logo}<div class="date">{e(date_label)}</div></div>'
+             f'{tag}<h1>{title}</h1></div><div class="main">{pts}{extra}<div class="spacer"></div></div>')
+    b += (f'<div class="stripe"></div><div class="foot"><span>سەرچاوە: <b>{e(p["source_name"])}</b></span>'
           f'<span class="h">@kurdemalan.ca</span></div>')
     return (f'<!DOCTYPE html><html lang="ckb" dir="rtl"><head><meta charset="utf-8"><style>{CSS}</style></head>'
-            f'<body class="{"photo" if photo_uri else ""}" style="--c:{color}">{b}</body></html>')
+            f'<body class="{lay}" style="{style}">{b}</body></html>')
 
 
 def main():
