@@ -7,7 +7,7 @@ seniors, young people) and brings the Kurdish community together: useful info, g
 
 ## 0. Setup (you are in the root of the kurdemalan GitHub repo)
 ```bash
-pip install -q playwright && python -m playwright install --with-deps chromium
+python -m pip install -q playwright && python -m playwright install --with-deps chromium   # use "python -m pip" (plain pip may be another Python)
 python bot/publish.py --check        # stops here if Instagram auth fails (token is a network secret for graph.facebook.com)
 TODAY=$(TZ=America/Toronto date +%F); WORK=/tmp/kurdemalan/$TODAY; mkdir -p $WORK
 ```
@@ -19,7 +19,7 @@ Never print, log or commit the value of IG_ACCESS_TOKEN.
 ```bash
 python bot/discover.py > $WORK/ideas.txt; cat $WORK/ideas.txt
 ```
-These are IDEAS ONLY. Never copy their text or photos, never cite them as the source: find the original
+(Until Meta approves the app for Instagram Public Content Access this prints "not available": then use web search only.) These are IDEAS ONLY. Never copy their text or photos, never cite them as the source: find the original
 official page / reliable outlet for every fact (section 2) and link that. If discover.py says "not available", go on.
 
 **b) Read these sources** (WebSearch / WebFetch):
