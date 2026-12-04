@@ -24,6 +24,12 @@ python bot/publish.py --check        # stops here if Instagram auth fails (token
 TODAY=$(TZ=America/Toronto date +%F); WORK=/tmp/kurdemalan/$TODAY; mkdir -p $WORK
 ```
 If `--check` fails, stop and report the error. Do not try other ways of posting.
+The owner's Kurdish dictionary (private repo kurdglobal/kurdemalan-private, checked out next to this repo) is the writing guide:
+```bash
+python bot/dict.py en "sumac"     # if it says "Dictionary not found":
+#   export KM_DICT=$(find / -name kurdish_dictionary.json -path "*kurdemalan-private*" 2>/dev/null | head -1)
+```
+Never copy the dictionary into this public repo or print large parts of it.
 Never print, log or commit the value of IG_ACCESS_TOKEN.
 
 ## 1. Find stories (news from the last 36 hours; events/info for the coming days and weeks)
@@ -63,7 +69,7 @@ tax-filing deadline 30 April; benefit payment days (canada.ca calendar).
 **Businesses:** introducing a Kurdish-owned business or restaurant is welcome, but only from its own official website/Google listing or a news
 story about it; facts only (name, city, what they offer), no invented reviews, no "best", no prices you did not see. Never present it as an ad.
 
-Skip a story if it was already posted (publish.py also skips any source link already in a recent caption; you can also read `images/*/posts.json` in the repo to see what was posted before).
+Skip a story if it was already posted (publish.py also skips a source that is in a live post: a link in a recent caption, or a source in `images/*/publish-log.json` whose post still exists; you can also read `images/*/posts.json` in the repo to see what was posted before).
 
 ## 2. Accuracy rules (most important): ALWAYS VERIFY WITH RELIABLE SOURCES
 - Every fact on the card and in the caption must be on the **reliable source page you opened and link**. Open the article itself, not only a headline list.
@@ -71,7 +77,12 @@ Skip a story if it was already posted (publish.py also skips any source link alr
 - NOT reliable on their own: immigration consultants' and lawyers' blogs, "immigration news" sites, social media posts, forums, unnamed sources, AI-written sites. You may use them only to find a story; then confirm every fact on an official page or a reliable outlet and link THAT page. If you cannot confirm it, skip the story.
 - Canadian immigration rules, fees, dates and numbers: confirm on canada.ca / ircc.canada.ca every time, and link the official page.
 - Do not add comparisons ("previously X"), percentages, counts or sub-figures unless the linked source states them (or they are simple arithmetic you double-checked).
-- `source_name` is the outlet you link (e.g. IRCC, CBC, Rudaw), never an outlet you did not link.
+- `source_name` is the outlet you used (e.g. IRCC, CBC, کوردستان24، ڕووداو), never an outlet you did not open. `source_url` is always the exact page.
+- **Kurdish news outlets are credited by NAME ONLY, with no link and no details** (the owner's rule): «سەرچاوە: کوردستان24», «سەرچاوە: ڕووداو».
+  publish.py removes their links (domains in config.json `name_only_domains`). Official and other non-news sites (gov.krd, canada.ca, a festival's
+  own site, CBC, Reuters) keep the 🔗 link.
+- Times: Kurdish outlets give Kurdistan time. Always convert to Canadian time (Erbil = UTC+3; Vancouver = UTC-8 and Toronto = UTC-5 in winter,
+  UTC-7 / UTC-4 in summer) and write both: «کاتژمێر 7:30ی ئێوارە بە کاتی ڤانکووڤەر و 10:30ی شەو بە کاتی تۆرۆنتۆ». Check the day too.
 - Never invent numbers, dates, names or quotes.
 - If sources disagree or details are unclear, say so ("هێشتا پشتڕاست نەکراوەتەوە") or skip the story.
 - Neutral, factual tone. No opinions, no party slogans, no rumours, no graphic violence.
@@ -162,7 +173,7 @@ Caption format (max 2,200 characters):
 <a list is fine: one item per line, each line STARTS WITH A KURDISH WORD, no emoji or symbol in front>
 
 سەرچاوە: <outlet name>
-🔗 <source_url>
+🔗 <source_url>          ← ONLY for non-Kurdish-news sources; for Rudaw, Kurdistan24, NRT, Kurdsat... write the name only
 
 #کوردەماڵان #کوردانی_کەنەدا <3–5 relevant hashtags, Kurdish + English>
 ```
@@ -174,7 +185,21 @@ their own line, then the text on the next line:
 لە 1ی دیسەمبەری 2026ەوە، IRCC کرێی چەند داواکارییەکی کۆچی بەرز کردەوە.
 ```
 (publish.py also applies this automatically to any line that starts with an emoji, but write it correctly yourself.)
-Do not start a line with a Latin word or number either (write «ڕێکخراوی IRCC ...», not «IRCC ...»).
+Do not start a line with a Latin word or number either (write «بەپێی IRCC ...», not «IRCC ...»).
+
+### 3d. Language check (the owner reads every word; spelling mistakes in names and common words are NOT acceptable)
+- Kurdish names and terms: take the spelling from the SORANI pages of Kurdish outlets (rudaw.net/sorani, kurdistan24.net/ckb), not from
+  their English pages. Names of people: as the person/their Kurdish media write them (e.g. «نامۆ فازیڵ», not «نامۆ فەزڵ»).
+- Choose words with the dictionary (`python bot/dict.py en "<english word>"`). Before rendering run
+  `python bot/dict.py check $WORK/posts.json` and look at EVERY word it lists: names, new words and loanwords are fine,
+  but fix real misspellings. (The dictionary is old: بازاڕ، ڕاستەوخۆ are correct even if it has بازار، راستەخۆ.)
+- Words the owner corrected: سماق (not سومەق)، ڕینگ (not ڕنگ)، کاتژمێر (not سەعات)، حکوومەت (not حکومەت)، یاریزان (a sports player)،
+  جووتیار (not جوتیار)، ئاتاتورک.
+- No garbled or half-translated sentences ("هەڵیت و پەڵیت"). If a sentence does not read naturally, rewrite it shorter.
+  If you are not sure what the source means, leave that detail out.
+- Never write that something is the "main event", "first", "biggest", "record" etc. unless the source says exactly that.
+- No disclaimers about other people's figures («ئەو ژمارانەی ... پشتڕاستکراو نین»): either the source states it (then attribute it:
+  «بەپێی کوردستان24») or leave it out.
 
 ## 4. Render and check
 ```bash
@@ -182,6 +207,8 @@ python bot/render.py $WORK/posts.json $WORK
 ```
 - Exit code 2 = text too long on a card: shorten that post's title/points and run again.
 - Open every `$WORK/*.jpg` with the Read tool and look at it: text readable, nothing cut off, right-to-left correct, numbers right. Fix and re-render if not.
+- Then read every title, point and caption ONE MORE TIME only for spelling and natural Sorani (section 3d). A card image cannot be fixed
+  after publishing.
 
 ## 5. Publish
 ```bash
