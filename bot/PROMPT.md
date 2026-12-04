@@ -199,6 +199,12 @@ Do not start a line with a Latin word or number either (write «بەپێی IRCC 
   but fix real misspellings. (The dictionary is old: بازاڕ، ڕاستەوخۆ are correct even if it has بازار، راستەخۆ.)
 - Words the owner corrected: سماق (not سومەق)، ڕینگ (not ڕنگ)، کاتژمێر (not سەعات)، حکوومەت (not حکومەت)، یاریزان (a sports player)،
   جووتیار (not جوتیار)، ئاتاتورک.
+- **Original Kurdish, not translated Kurdish** (the owner's rule): write with Kurdish syntax, words and structures, never the
+  "translated" Kurdish that copies English/Arabic grammar. Short sentences, verb at the end, Kurdish connectors (بۆیە، کە دەکاتە).
+  Avoid: opening sentences with «بەپێی X،» or stacked openers («بەهۆی ...،»); English appositives between commas («جان سیمۆن، شەڕکەری
+  ئەمریکی،» → «جان سیمۆنی ئەمریکی»); long «کە...» relative clauses; calques («سەرکەوتن بۆ نامۆ!» → «بە هیوای سەرکەوتنی نامۆ»).
+  Demand: «داواکاری بۆ شتێک زۆر بووە», NOT «داواکاری لەسەر ... زیاد بووە». Reported speech: «... بە کوردستان24ی گوتووە ...».
+  After drafting, read each sentence and ask: would a Kurdish journalist say it like this? If not, rebuild the sentence.
 - No garbled or half-translated sentences ("هەڵیت و پەڵیت"). If a sentence does not read naturally, rewrite it shorter.
   If you are not sure what the source means, leave that detail out.
 - Never write that something is the "main event", "first", "biggest", "record" etc. unless the source says exactly that.
