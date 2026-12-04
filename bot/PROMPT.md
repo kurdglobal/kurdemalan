@@ -58,15 +58,26 @@ Card text limits (big bold text — keep it SHORT):
 
 Caption format (max 2,200 characters):
 ```
-<emoji> <one-line headline>
+<emoji>.
+<one-line headline>
 
-<2–4 short paragraphs or 📌 bullets with the key facts: who, what, when, numbers, what it means for Kurds in Canada>
+<2–4 short paragraphs with the key facts: who, what, when, numbers, what it means for Kurds in Canada>
+<a list is fine: one item per line, each line STARTS WITH A KURDISH WORD, no emoji or symbol in front>
 
 سەرچاوە: <outlet name>
 🔗 <source_url>
 
 #کوردەماڵان #کوردانی_کەنەدا <3–5 relevant hashtags, Kurdish + English>
 ```
+**Alignment rule (always):** Instagram mis-aligns a Kurdish line that starts with an emoji, symbol or Latin text.
+So a line may only start with a Kurdish word. If a paragraph opens with an emoji, write the emoji and a dot on
+their own line, then the text on the next line:
+```
+🇨🇦.
+لە 1ی کانوونی یەکەمی 2026ەوە، IRCC کرێی چەند داواکارییەکی کۆچی بەرز کردەوە.
+```
+(publish.py also applies this automatically to any line that starts with an emoji, but write it correctly yourself.)
+Do not start a line with a Latin word or number either (write «ڕێکخراوی IRCC ...», not «IRCC ...»).
 
 ## 4. Render and check
 ```bash

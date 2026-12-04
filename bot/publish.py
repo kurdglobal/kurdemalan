@@ -47,6 +47,25 @@ def api(method, path, **params):
         raise SystemExit(f"Instagram API error {e.code} on {path}: {body}")
 
 
+def rtl_fix(caption):
+    """Instagram mis-aligns Kurdish lines that start with an emoji/symbol. House style:
+    put the emoji and a dot on their own line, then the text on the next line:
+        "🇨🇦 لە 1ی کانوونی..."  ->  "🇨🇦." + newline + "لە 1ی کانوونی..."
+    Link lines (🔗 https://...) and hashtag lines are left alone."""
+    out = []
+    for line in caption.split("\n"):
+        i = 0
+        while i < len(line) and not line[i].isspace() and not line[i].isalnum():
+            i += 1
+        lead, rest = line[:i], line[i:].strip()
+        if lead and rest and not lead.startswith("#") and not rest.startswith(("http", "#")):
+            out.append(lead.rstrip(".") + ".")
+            out.append(rest)
+        else:
+            out.append(line)
+    return "\n".join(out)
+
+
 def _curl(args):
     out = subprocess.run(["curl", "-sS", "--max-time", "90"] + args, capture_output=True, text=True, timeout=120)
     return out.stdout.strip()
@@ -168,6 +187,7 @@ def main():
         caption = p["caption"].strip()
         if src not in caption:
             caption += f"\n\nسەرچاوە: {p['source_name']}\n🔗 {src}"
+        caption = rtl_fix(caption)
         if len(caption) > 2200:
             raise SystemExit(f"{slug}: caption is {len(caption)} chars (Instagram max 2200).")
         jpg = img_dir / f"{slug}.jpg"
