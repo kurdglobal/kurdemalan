@@ -98,6 +98,9 @@ Card text limits (big bold text — keep it SHORT):
 - On the card, avoid Latin abbreviations right before «:» or a number (e.g. «CPP و OAS: 22ی») — right-to-left display mixes up the order.
   Write it in Kurdish on the card and put the abbreviations in the caption.
 
+**Place names:** spell cities, provinces, states and countries as on Sorani Wikipedia (https://ckb.wikipedia.org), e.g. نیویۆرک، نیوجێرزی،
+ئێدمنتن، شاری کێبێک، وینیپێگ، دێنڤەر. If a place is not well known (e.g. Newark, Louisville), say where it is: «نیوارک (لە نیوجێرزی، تەنیشت شاری نیویۆرک)».
+
 **Sorani spelling rule (always): compound verbs are written as SEPARATE words.** Written together they become a noun.
 - Verb (separate): ڕێک کەوتن، ڕێک دەکەون، یەک دەگرن، واز دەهێنن، واز هێنا، کۆ دەبنەوە، کۆ بوونەوە، کۆ کرانەوە، لێک جیا کرانەوە،
   دەست پێ دەکات، بەکار دەهێنن، پشتڕاست کردەوە، بەرز بوونەوە، ئامادە دەکرێت، زیاد دەکات
