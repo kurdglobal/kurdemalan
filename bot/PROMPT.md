@@ -99,7 +99,7 @@ Card text limits (big bold text — keep it SHORT):
   Write it in Kurdish on the card and put the abbreviations in the caption.
 
 **Names (places, people, companies):** write them by their ENGLISH PRONUNCIATION in Kurdish letters, unless the name is
-already common and well known in Kurdish (then use that form): کەنەدا، ئەمریکا، نیویۆرک، تۆرۆنتۆ، مۆنتریاڵ، ڤانکووڤەر، ئۆتاوا، واشینگتن، کێبێک.
+already common and well known in Kurdish (then use that form): کەنەدا، ئەمریکا، نیویۆرک، تۆرۆنتۆ، مۆنتریاڵ، ڤانکوڤەر، ئۆتاوا، واشینگتن، کێبێک.
 Examples by pronunciation: Louisville = لووییڤڵ، Edmonton = ئێدمەنتن، Indianapolis = ئیندیانەپۆلیس، Kentucky = کێنتەکی، St. John's = سەینت جۆنز،
 Newfoundland = نیوفەنلەند، Mississauga = میسیساگا. Washington, D.C. = واشینگتن دی سی. You may add the English name in brackets: لووییڤڵ (Louisville).
 For a small airport city next to a big one, name the big city: «نیویۆرک (فڕۆکەخانەی Newark)», not «نیوارک». Say where little-known places are.
@@ -124,6 +124,20 @@ python bot/photos.py get "File:<exact title>.jpg" $WORK/photos/02.jpg   # prints
 - Old photos are fine for places/things (a market, a city, a plane, a dish); never use an old photo as if it shows today's event.
 - Good topics for photos: cities, events, food, planes/travel, nature/weather, Kurdistan places (Erbil citadel, Sulaymaniyah, mountains), sports.
 - Serious/political news, tables of numbers and alerts usually look better without a photo (classic card).
+
+### 3c. Card layouts: VARY them (the owner wants high contrast and posts that don't all look the same)
+Add `"layout"` to a photo post. Use at least 2 different layouts per day. All are 1080x1350 (4:5) with white text on dark.
+- `"clean"` (DEFAULT, the owner's favourite, like the page @hawlatinews): solid navy top with the logo centred and a BIG
+  white headline, with the photo filling the lower part. Title only (points are NOT shown). Optional `"sub"`: a short coloured label
+  under the title (a name or place, ≤20 characters). Best for strong news headlines: write a punchy, complete headline of ≤40 characters.
+- `"panel"`: photo on top, with the headline and up to 3 points in a solid black box (like @hodhod.ca). Best when the points matter
+  (dates, places).
+- `"poster"`: a full-bleed photo with a HUGE headline at the bottom. Optional `"highlight"`: an exact part of the title shown in gold.
+  At most 1 short point. Best for events, food, travel, happy news. Title ≤32 characters.
+- `"split"`: a solid block (navy, or light grey with `"split_bg": "light"`) with a big centred headline, and the photo below.
+  Optional `"sub"` label on the photo. Title only.
+- No photo → classic card (navy top, title + up to 4 points or a table).
+Because "clean", "split" and "poster" show few or no points, put all the facts in the caption.
 
 Caption format (max 2,200 characters):
 ```
