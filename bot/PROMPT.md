@@ -109,6 +109,7 @@ Louisville = لوویڤڵ (not لویزڤێڵ), Mississauga = میسیساگا, 
 - Noun (together): ڕێککەوتن (an agreement)، ڕێککەوتنێک، کۆبوونەوە (a meeting)، دەستپێک (a start)
 - Wrong: «هەولێر و بەغدا ڕێککەوتن» (meaning "they agreed") → right: «هەولێر و بەغدا ڕێک کەوتن».
 - Verbs with prefixes ڕا / دا / هەڵ / وەر / دەر stay one word: ڕاگەیاند، دادەنرێت، هەڵبژێردرا، وەردەگرێت.
+- Mass (uncountable) nouns take a SINGULAR verb: «دۆڵمە ... دەکوڵێنرێت» (not دەکوڵێنرێن)، «برنج دەکوڵێنرێت».
 
 ### 3b. Photos (at least 2 of the 4 posts should have a photo)
 ```bash
