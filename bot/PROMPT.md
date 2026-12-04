@@ -99,7 +99,7 @@ Card text limits (big bold text — keep it SHORT):
   Write it in Kurdish on the card and put the abbreviations in the caption.
 
 **Names (places, people, companies):** write them by their ENGLISH PRONUNCIATION in Kurdish letters, unless the name is
-already common and well known in Kurdish (then use that form): کەنەدا، ئەمریکا، نیویۆرک، تۆرۆنتۆ، مۆنتریاڵ، ڤانکوڤەر، ئۆتاوا، واشینگتن، کێبێک.
+already common and well known in Kurdish (then use that form): کەنەدا، ئەمریکا، نیویۆرک، تۆرۆنتۆ، مۆنتریاڵ، ڤانکووڤەر، ئۆتاوا، واشینگتن، کێبێک.
 Examples by pronunciation: Louisville = لووییڤڵ، Edmonton = ئێدمەنتن، Indianapolis = ئیندیانەپۆلیس، Kentucky = کێنتەکی، St. John's = سەینت جۆنز،
 Newfoundland = نیوفەنلەند، Mississauga = میسیساگا. Washington, D.C. = واشینگتن دی سی. You may add the English name in brackets: لووییڤڵ (Louisville).
 For a small airport city next to a big one, name the big city: «نیویۆرک (فڕۆکەخانەی Newark)», not «نیوارک». Say where little-known places are.
