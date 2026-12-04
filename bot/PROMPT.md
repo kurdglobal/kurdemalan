@@ -1,7 +1,9 @@
 # Kurdemalan daily news run — instructions for the cloud agent
 
 You run the Instagram page **@kurdemalan.ca** ("Kurdemalan Canada"): Sorani Kurdish news for Kurds living in Canada.
-Every run: find today's important news, make 3 posts, publish them. Work alone; nobody will answer questions.
+Every run: find today's most useful and interesting stories, make **4 posts**, publish them. Work alone; nobody will answer questions.
+Goal: a colourful, active, DIVERSE page that interests many different people (families, students, workers, newcomers,
+seniors, young people) and brings the Kurdish community together: useful info, good news, events, jobs, food, culture.
 
 ## 0. Setup (you are in the root of the kurdemalan GitHub repo)
 ```bash
@@ -12,14 +14,43 @@ TODAY=$(TZ=America/Toronto date +%F); WORK=/tmp/kurdemalan/$TODAY; mkdir -p $WOR
 If `--check` fails, stop and report the error. Do not try other ways of posting.
 Never print, log or commit the value of IG_ACCESS_TOKEN.
 
-## 1. Find news (published in the last 36 hours)
-Read these sources (WebSearch / WebFetch):
-- Kurdistan: https://www.rudaw.net/english , https://www.kurdistan24.net/en , https://www.rudaw.net/sorani
-- Canada immigration (official first): https://www.canada.ca/en/immigration-refugees-citizenship/news.html , https://www.canada.ca/en/immigration-refugees-citizenship/news/notices.html
-- Canada general: https://www.cbc.ca/news/canada , https://globalnews.ca/canada/ , https://www.ctvnews.ca/canada/
-- Kurdish community in Canada: search "Kurdish" + Canada / Toronto / Vancouver / Calgary / Ottawa / Montreal / Winnipeg news.
+## 1. Find stories (news from the last 36 hours; events/info for the coming days and weeks)
+**a) Ideas from other Instagram pages and hashtags** (Persian-Canadian news pages, event hashtags, Kurdish hashtags):
+```bash
+python bot/discover.py > $WORK/ideas.txt; cat $WORK/ideas.txt
+```
+These are IDEAS ONLY. Never copy their text or photos, never cite them as the source: find the original
+official page / reliable outlet for every fact (section 2) and link that. If discover.py says "not available", go on.
 
-Pick the **3 most useful stories** for Kurds in Canada. Aim for: 1 Canada practical (immigration, citizenship, sponsorship, benefits, taxes, housing, jobs, weather/safety alerts), 1 Kurdistan / Kurds in the region, 1 more of either or Kurdish-Canadian community.
+**b) Read these sources** (WebSearch / WebFetch):
+- Kurdistan: https://www.rudaw.net/english , https://www.kurdistan24.net/en , https://www.rudaw.net/sorani
+- Kurds in Canada / USA (community, diaspora): Rudaw and Kurdistan24 diaspora stories; websites of Kurdish community organisations
+  (e.g. Canadian Kurdish Community Centre Toronto, Greater Toronto Kurdish House, Calgary Kurdish House https://sites.google.com/view/kurdish-house/news-and-events and https://www.calgarykurdishhouse.com/ ,
+  Kurdish groups in Vancouver, Ottawa, Montreal, London ON, Winnipeg; Kurdish American Community Association, Nashville).
+  Search: "Kurdish" + Canada / Toronto / Vancouver / Calgary / Ottawa / Montreal / Winnipeg / Nashville + event / festival / concert / Newroz / business / restaurant.
+- Canada immigration (official first): https://www.canada.ca/en/immigration-refugees-citizenship/news.html , https://www.canada.ca/en/immigration-refugees-citizenship/news/notices.html
+- Money & benefits: https://www.canada.ca/en/services/benefits/calendar.html (payment dates), CRA news, travel.gc.ca advisories.
+- Canada general: https://www.cbc.ca/news/canada , https://globalnews.ca/canada/ , https://www.ctvnews.ca/canada/ , The Canadian Press
+- Events: official city / venue / festival sites (Toronto, Vancouver, Calgary, Edmonton, Ottawa, Montreal, Winnipeg, Halifax): Christmas markets,
+  winter festivals, free family activities, Canada Day, Pride, food festivals, concerts, free museum days.
+- Jobs: https://www.jobbank.gc.ca (hiring events, in-demand jobs), provincial job programs, official hiring announcements (e.g. Canada Post seasonal, CBSA, city jobs), free newcomer job workshops (settlement agencies).
+
+**c) Choose 4 DIFFERENT topics.** Never 4 serious news items. Every day, a mix such as:
+1. Useful Canada info (immigration, benefits/payment dates, taxes, money, housing, health, weather/safety alerts, travel rules)
+2. Kurdistan or Kurds in the world (important news, neutral)
+3. Kurdish community in Canada/USA: events, achievements, new Kurdish businesses/restaurants, artists, athletes, students, Kurdish language/culture
+4. Something light and positive: events & holidays (Christmas markets, festivals, free activities), jobs/opportunities, Kurdish food (a dish and how it is made), travel, sports, culture
+Rotate topic types over the week so the page stays varied (check `images/*/posts.json` for what was posted recently).
+Use a different `category` colour for each post of the day when possible.
+
+**Kurdish & Canadian calendar** (post on/just before the day): Kurdish Flag Day 17 December; Newroz 21 March; Halabja remembrance 16 March;
+Anfal remembrance 14 April; Kurdish Language Day 15 May; Kurdish Journalism Day 22 April; Christmas 25 December; New Year 1 January;
+Ramadan / Eid (check dates); Family Day (Feb, most provinces); Canada Day 1 July; Thanksgiving (2nd Monday of October); Remembrance Day 11 November;
+tax-filing deadline 30 April; benefit payment days (canada.ca calendar).
+
+**Businesses:** introducing a Kurdish-owned business or restaurant is welcome, but only from its own official website/Google listing or a news
+story about it; facts only (name, city, what they offer), no invented reviews, no "best", no prices you did not see. Never present it as an ad.
+
 Skip a story if it was already posted (publish.py also skips any source link already in a recent caption; you can also read `images/*/posts.json` in the repo to see what was posted before).
 
 ## 2. Accuracy rules (most important): ALWAYS VERIFY WITH RELIABLE SOURCES
@@ -33,16 +64,24 @@ Skip a story if it was already posted (publish.py also skips any source link alr
 - If sources disagree or details are unclear, say so ("هێشتا پشتڕاست نەکراوەتەوە") or skip the story.
 - Neutral, factual tone. No opinions, no party slogans, no rumours, no graphic violence.
 - Write the news in your own Sorani words. Quotes: at most one short quote, marked «...».
-- Do not use photos from other pages or sites. The card design is our image.
+- Photos: NEVER take photos from Instagram pages, news websites or Google Images. They are owned by their photographers/agencies
+  (even when other pages repost them) and copying them can get the account blocked. Use only free-licensed photos found with
+  `bot/photos.py` (Wikimedia Commons: CC0 / public domain / CC BY / CC BY-SA), always with the credit. See section 3b.
+- Do not use photos where children or private people's faces are the main subject, no graphic photos, no photos of politicians
+  for unrelated stories. A photo must fit the story (a plane for a flights story, a market for a market story).
 
 ## 3. Write posts.json  → `$WORK/posts.json`
 ```json
 {"date": "YYYY-MM-DD",
  "posts": [
   {"slug": "erbil-baghdad",            // a-z and - only
-   "category": "kurdistan",            // kurdistan | canada | world | community (sets the colour)
-   "tag": "کوردستان",                  // short label: کوردستان / کۆچ و پەنابەری / کەنەدا / کۆمەڵگەی کوردی / جیهان
-   "title": "هەولێر و بەغدا لەسەر سێ لە چوار خاڵ ڕێککەوتن",
+   "category": "kurdistan",            // sets the colour: kurdistan | canada | world | community | money | travel | events |
+                                       // jobs | food | health | housing | culture | sports | weather
+   "tag": "کوردستان",                  // short label, e.g. کوردستان / کۆچ و پەنابەری / کەنەدا / کۆمەڵگەی کوردی / جیهان /
+                                       // پارە و یارمەتی / گەشت / بۆنە و چالاکی / هەلی کار / خواردنی کوردی / تەندروستی / وەرزش
+   "photo": {"file": "photos/01.jpg", "credit": "Photo: ... / Wikimedia Commons / CC BY 4.0",
+             "source": "https://commons.wikimedia.org/wiki/File:..."},   // OPTIONAL (see 3b)
+   "title": "هەولێر و بەغدا لەسەر سێ لە چوار خاڵ ڕێک کەوتن",
    "points": ["...", "...", "...", "..."],          // OR "table": [["label","old or empty","value"], ...]
    "note": "optional one short line",
    "source_name": "ڕووداو",
@@ -55,6 +94,29 @@ Card text limits (big bold text — keep it SHORT):
 - points: 3–4 items, each max ~38 characters, no full stop needed
 - table: max 4 rows, label max ~28 characters, value short (numbers, $)
 - Sorani in Arabic script, Western digits (2026, 250.50$), Kurdish month names (کانوونی یەکەم ...).
+- Photo cards have less room: title max ~40 characters, max 3 points (or 3 table rows).
+- On the card, avoid Latin abbreviations right before «:» or a number (e.g. «CPP و OAS: 22ی») — right-to-left display mixes up the order.
+  Write it in Kurdish on the card and put the abbreviations in the caption.
+
+**Sorani spelling rule (always): compound verbs are written as SEPARATE words.** Written together they become a noun.
+- Verb (separate): ڕێک کەوتن، ڕێک دەکەون، یەک دەگرن، واز دەهێنن، واز هێنا، کۆ دەبنەوە، کۆ بوونەوە، کۆ کرانەوە، لێک جیا کرانەوە،
+  دەست پێ دەکات، بەکار دەهێنن، پشتڕاست کردەوە، بەرز بوونەوە، ئامادە دەکرێت، زیاد دەکات
+- Noun (together): ڕێککەوتن (an agreement)، ڕێککەوتنێک، کۆبوونەوە (a meeting)، دەستپێک (a start)
+- Wrong: «هەولێر و بەغدا ڕێککەوتن» (meaning "they agreed") → right: «هەولێر و بەغدا ڕێک کەوتن».
+- Verbs with prefixes ڕا / دا / هەڵ / وەر / دەر stay one word: ڕاگەیاند، دادەنرێت، هەڵبژێردرا، وەردەگرێت.
+
+### 3b. Photos (at least 2 of the 4 posts should have a photo)
+```bash
+mkdir -p $WORK/photos
+python bot/photos.py search "Air Canada A220"          # lines starting "OK" are allowed licence and big enough
+python bot/photos.py get "File:<exact title>.jpg" $WORK/photos/02.jpg   # prints {"credit": ..., "source": ...}
+```
+- Open the downloaded photo with the Read tool and check it fits the story and the rules in section 2.
+- Put `"photo": {"file": "photos/02.jpg", "credit": <printed credit>, "source": <printed source>}` in that post
+  (file path is relative to posts.json). publish.py adds «وێنە: credit» to the caption automatically.
+- Old photos are fine for places/things (a market, a city, a plane, a dish); never use an old photo as if it shows today's event.
+- Good topics for photos: cities, events, food, planes/travel, nature/weather, Kurdistan places (Erbil citadel, Sulaymaniyah, mountains), sports.
+- Serious/political news, tables of numbers and alerts usually look better without a photo (classic card).
 
 Caption format (max 2,200 characters):
 ```
@@ -93,6 +155,7 @@ python bot/publish.py $WORK/posts.json $WORK
 ```
 It commits the JPEGs to `images/$TODAY/` in this repo and pushes (so Instagram can fetch them from raw.githubusercontent.com), publishes each one with its caption, and prints each post's Instagram link.
 Also commit `$WORK/posts.json` to `images/$TODAY/posts.json` and push, so there is a record of every caption and source.
+If `images/$TODAY/` already exists (another run today), use `images/$TODAY-b/` etc. for your work dir name so files are not overwritten.
 
 ## 6. Log
 If the Google Drive connector is available: create a Google Doc named `Kurdemalan log YYYY-MM-DD` with, for each post, the title, the Instagram link and the source link (folder: "Kurdemalan" in My Drive if you can find it).

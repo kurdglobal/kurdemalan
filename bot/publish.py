@@ -66,6 +66,14 @@ def rtl_fix(caption):
     return "\n".join(out)
 
 
+def add_block(caption, block):
+    """Insert a paragraph before the closing hashtag paragraph (or at the end if there is none)."""
+    parts = caption.rstrip().split("\n\n")
+    if len(parts) > 1 and parts[-1].lstrip().startswith("#"):
+        return "\n\n".join(parts[:-1] + [block, parts[-1]])
+    return caption.rstrip() + "\n\n" + block
+
+
 def _curl(args):
     out = subprocess.run(["curl", "-sS", "--max-time", "90"] + args, capture_output=True, text=True, timeout=120)
     return out.stdout.strip()
@@ -186,7 +194,11 @@ def main():
             continue
         caption = p["caption"].strip()
         if src not in caption:
-            caption += f"\n\nسەرچاوە: {p['source_name']}\n🔗 {src}"
+            caption = add_block(caption, f"سەرچاوە: {p['source_name']}\n🔗 {src}")
+        credit = (p.get("photo") or {}).get("credit")
+        credit = credit.removeprefix("Photo:").strip() if credit else ""
+        if credit and credit not in caption:
+            caption = add_block(caption, f"وێنە: {credit}")
         caption = rtl_fix(caption)
         if len(caption) > 2200:
             raise SystemExit(f"{slug}: caption is {len(caption)} chars (Instagram max 2200).")
