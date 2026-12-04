@@ -5,7 +5,9 @@ Usage:
   python publish.py posts.json IMAGES_DIR --dry-run  # check everything, publish nothing
   python publish.py --check                          # check token + account only
 
-Env: IG_ACCESS_TOKEN (required), IG_USER_ID (optional; looked up if missing),
+Auth: either a cloud "network secret" for graph.facebook.com (Authorization: Bearer <token>, added by
+      the environment's proxy, so the token never appears here), or env IG_ACCESS_TOKEN.
+Env: IG_ACCESS_TOKEN (optional with a network secret), IG_USER_ID (optional; looked up if missing),
      IG_GRAPH_HOST (optional; auto: IGAA... tokens -> graph.instagram.com, others -> graph.facebook.com)
 
 Two token kinds work:
@@ -28,7 +30,8 @@ CONFIG = json.loads((pathlib.Path(__file__).with_name("config.json")).read_text(
 
 
 def api(method, path, **params):
-    params["access_token"] = TOKEN
+    if TOKEN:  # otherwise the environment's network secret adds the Authorization header
+        params["access_token"] = TOKEN
     url = f"{GRAPH}/{path}" if path.startswith(("refresh_access_token", "access_token")) else f"{GRAPH}/{VER}/{path}"
     data = None
     if method == "GET":
@@ -105,9 +108,7 @@ def host_image(path, github_urls=None):
 
 def check():
     """Check the token and return the Instagram account ID to publish to."""
-    if not TOKEN:
-        raise SystemExit("IG_ACCESS_TOKEN is not set.")
-    print("API host:", GRAPH)
+    print("API host:", GRAPH, "| auth:", "IG_ACCESS_TOKEN" if TOKEN else "network secret (proxy)")
     want = CONFIG.get("instagram_username", "kurdemalan.ca")
     if IG_LOGIN:
         me = api("GET", "me", fields="user_id,username,account_type")

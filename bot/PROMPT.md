@@ -6,7 +6,7 @@ Every run: find today's important news, make 3 posts, publish them. Work alone; 
 ## 0. Setup (you are in the root of the kurdemalan GitHub repo)
 ```bash
 pip install -q playwright && python -m playwright install --with-deps chromium
-python bot/publish.py --check        # stops here if the Instagram token is missing/expired
+python bot/publish.py --check        # stops here if Instagram auth fails (token is a network secret for graph.facebook.com)
 TODAY=$(TZ=America/Toronto date +%F); WORK=/tmp/kurdemalan/$TODAY; mkdir -p $WORK
 ```
 If `--check` fails, stop and report the error. Do not try other ways of posting.
