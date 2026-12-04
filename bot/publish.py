@@ -20,7 +20,7 @@ Reference (Meta docs):
   https://developers.facebook.com/documentation/instagram-platform/content-publishing
 Images must be JPEG on a public URL; 100 API posts per 24h; containers expire after 24h.
 """
-import json, os, pathlib, subprocess, sys, time, urllib.parse, urllib.request
+import json, os, pathlib, re, subprocess, sys, time, urllib.parse, urllib.request
 
 VER = os.environ.get("IG_GRAPH_VERSION", "v27.0")
 TOKEN = os.environ.get("IG_ACCESS_TOKEN", "").strip()
@@ -72,6 +72,67 @@ def add_block(caption, block):
     if len(parts) > 1 and parts[-1].lstrip().startswith("#"):
         return "\n\n".join(parts[:-1] + [block, parts[-1]])
     return caption.rstrip() + "\n\n" + block
+
+
+def name_only(url):
+    """Kurdish news outlets (config name_only_domains) are credited by name only, never with a link (owner's rule)."""
+    host = urllib.parse.urlparse(url.strip()).netloc.lower().removeprefix("www.")
+    return bool(host) and any(host == d or host.endswith("." + d) for d in CONFIG.get("name_only_domains", []))
+
+
+def strip_news_links(caption):
+    """Remove 🔗/bare link lines that point to name-only (Kurdish news) sites."""
+    keep = []
+    for line in caption.split("\n"):
+        urls = re.findall(r"https?://\S+", line)
+        if urls and all(name_only(u) for u in urls) and not re.sub(r"https?://\S+|🔗", "", line).strip():
+            continue
+        keep.append(line)
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(keep)).strip()
+
+
+def repo_root():
+    return subprocess.run(["git", "rev-parse", "--show-toplevel"], capture_output=True, text=True).stdout.strip()
+
+
+def already_posted(recent):
+    """source_url values of posts that are still live on Instagram: links in recent captions, plus
+    images/*/publish-log.json entries whose media_id is still among the account's recent media.
+    A post the owner deleted no longer counts, so it can be reposted."""
+    live = {m.get("id") for m in recent}
+    found = set(re.findall(r"https?://\S+", "\n".join(m.get("caption", "") for m in recent)))
+    root = repo_root()
+    if root:
+        for f in pathlib.Path(root).glob("images/*/publish-log.json"):
+            try:
+                for e in json.loads(f.read_text(encoding="utf-8")):
+                    if e.get("media_id") in live and e.get("source_url"):
+                        found.add(e["source_url"])
+            except (ValueError, OSError):
+                pass
+    return found
+
+
+def save_log(img_dir, log):
+    """Write publish-log.json next to the images and into the repo (images/<day>/) and push it, so later
+    runs know which sources are live (captions of Kurdish-news posts carry no link to match)."""
+    body = json.dumps(log, ensure_ascii=False, indent=1)
+    (img_dir / "publish-log.json").write_text(body, encoding="utf-8")
+    root = repo_root()
+    if not root or not any(e.get("media_id") for e in log):
+        return
+    dest = pathlib.Path(root) / "images" / img_dir.name
+    dest.mkdir(parents=True, exist_ok=True)
+    (dest / "publish-log.json").write_text(body, encoding="utf-8")
+    g = lambda *a: subprocess.run(["git", "-C", root, *a], capture_output=True, text=True)
+    g("add", str(dest / "publish-log.json"))
+    g("-c", "user.name=kurdemalan-bot", "-c", "user.email=bot@kurdemalan.ca", "commit", "-m", f"publish log {img_dir.name}")
+    for target in ("main", g("symbolic-ref", "--short", "-q", "HEAD").stdout.strip() or "main"):
+        g("fetch", "-q", "origin", target)
+        g("rebase", "-q", f"origin/{target}")
+        if g("push", "-q", "origin", f"HEAD:refs/heads/{target}").returncode == 0:
+            print("Pushed publish log to", target); return
+    print("Could not push the publish log (it is still saved locally).")
 
 
 def _curl(args):
@@ -179,8 +240,8 @@ def main():
     ig_id = check()
     lim = api("GET", f"{ig_id}/content_publishing_limit", fields="quota_usage,config")
     print("Publishing limit:", lim)
-    recent = api("GET", f"{ig_id}/media", fields="caption,timestamp", limit=30).get("data", [])
-    recent_text = "\n".join(m.get("caption", "") for m in recent)
+    recent = api("GET", f"{ig_id}/media", fields="id,caption,timestamp", limit=50).get("data", [])
+    posted = already_posted(recent)
     gh = github_publish_images(img_dir)
     print("GitHub image hosting:", "on" if gh else "off")
     log = []
@@ -189,11 +250,15 @@ def main():
         src = p.get("source_url", "")
         if not src.startswith("http") or not p.get("source_name"):
             raise SystemExit(f"{slug}: every post needs source_name and source_url.")
-        if src in recent_text:
-            print(f"SKIP {slug}: already posted (source link found in a recent caption).")
+        if src in posted:
+            print(f"SKIP {slug}: already posted (this source is in a live post).")
             continue
         caption = p["caption"].strip()
-        if src not in caption:
+        if name_only(src):  # Kurdish news outlet: name only, no link
+            caption = strip_news_links(caption)
+            if "سەرچاوە" not in caption:
+                caption = add_block(caption, f"سەرچاوە: {p['source_name']}")
+        elif src not in caption:
             caption = add_block(caption, f"سەرچاوە: {p['source_name']}\n🔗 {src}")
         credit = (p.get("photo") or {}).get("credit")
         credit = credit.removeprefix("Photo:").strip() if credit else ""
@@ -221,7 +286,7 @@ def main():
         print(f"PUBLISHED {slug}: {link}")
         log.append({"slug": slug, "media_id": m["id"], "permalink": link, "source_url": src})
         time.sleep(20)
-    (img_dir / "publish-log.json").write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
+    save_log(img_dir, log)
 
 
 if __name__ == "__main__":

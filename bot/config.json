@@ -24,5 +24,32 @@
   "canadaimmigration",
   "newcomerstocanada",
   "canadajobs"
- ]
+ ],
+ "name_only_domains": [
+  "rudaw.net",
+  "kurdistan24.net",
+  "nrttv.com",
+  "kurdsat.tv",
+  "kurdsatnews.com",
+  "basnews.com",
+  "hawlati.co",
+  "awene.com",
+  "esta.krd",
+  "drawmedia.net",
+  "peyamner.com",
+  "xendan.org",
+  "knnc.net",
+  "gksat.tv",
+  "speemedia.net",
+  "channel8.com",
+  "waarmedia.com",
+  "kurdistanchronicle.com",
+  "kurdpress.com",
+  "rojnews.news",
+  "anfkurdi.com",
+  "anfenglish.com",
+  "anfsorani.com",
+  "nrt.krd"
+ ],
+ "_name_only_note": "Kurdish NEWS outlets: the caption names them (سەرچاوە: کوردستان24) with no link. Government/official sites keep the link."
 }
