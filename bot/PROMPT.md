@@ -98,10 +98,11 @@ Card text limits (big bold text — keep it SHORT):
 - On the card, avoid Latin abbreviations right before «:» or a number (e.g. «CPP و OAS: 22ی») — right-to-left display mixes up the order.
   Write it in Kurdish on the card and put the abbreviations in the caption.
 
-**Place names:** spell cities, provinces, states and countries as on Sorani Wikipedia (https://ckb.wikipedia.org), e.g. نیویۆرک، نیوجێرزی، ڤانکۆڤەر، مۆنتریال، ئانتاریۆ،
-ئێدمنتن، شاری کێبێک، وینیپێگ، دێنڤەر. Washington, D.C. = واشینگتن دی سی (Washington State = واشینگتن (ویلایەت)).
-If there is no Sorani Wikipedia page, write the ENGLISH PRONUNCIATION in Kurdish letters (the Kurdish alphabet can show it), not the spelling:
-Louisville = لوویڤڵ (not لویزڤێڵ), Mississauga = میسیساگا, Markham = مارکەم. Same for people's and company names. If a place is not well known (e.g. Newark, Louisville), say where it is: «نیوارک (لە نیوجێرزی، تەنیشت شاری نیویۆرک)».
+**Names (places, people, companies):** write them by their ENGLISH PRONUNCIATION in Kurdish letters, unless the name is
+already common and well known in Kurdish (then use that form): کەنەدا، ئەمریکا، نیویۆرک، تۆرۆنتۆ، مۆنتریاڵ، ڤانکووڤەر، ئۆتاوا، واشینگتن، کێبێک.
+Examples by pronunciation: Louisville = لووییڤڵ، Edmonton = ئێدمەنتن، Indianapolis = ئیندیانەپۆلیس، Kentucky = کێنتەکی، St. John's = سەینت جۆنز،
+Newfoundland = نیوفەنلەند، Mississauga = میسیساگا. Washington, D.C. = واشینگتن دی سی. You may add the English name in brackets: لووییڤڵ (Louisville).
+For a small airport city next to a big one, name the big city: «نیویۆرک (فڕۆکەخانەی Newark)», not «نیوارک». Say where little-known places are.
 
 **Sorani spelling rule (always): compound verbs are written as SEPARATE words.** Written together they become a noun.
 - Verb (separate): ڕێک کەوتن، ڕێک دەکەون، یەک دەگرن، واز دەهێنن، واز هێنا، کۆ دەبنەوە، کۆ بوونەوە، کۆ کرانەوە، لێک جیا کرانەوە،
