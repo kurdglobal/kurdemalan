@@ -5,18 +5,26 @@ Usage:
   python publish.py posts.json IMAGES_DIR --dry-run  # check everything, publish nothing
   python publish.py --check                          # check token + account only
 
-Env: IG_ACCESS_TOKEN (required), IG_USER_ID (optional; looked up if missing)
+Env: IG_ACCESS_TOKEN (required), IG_USER_ID (optional; looked up if missing),
+     IG_GRAPH_HOST (optional; auto: IGAA... tokens -> graph.instagram.com, others -> graph.facebook.com)
+
+Two token kinds work:
+- "Unified login" system-user token from the app dashboard (never expires) -> graph.facebook.com,
+  account ID from GET /me/assigned_instagram_accounts
+- "Instagram login" user token (IGAA..., 60 days, refreshable) -> graph.instagram.com, ID from GET /me
 
 Reference (Meta docs):
-  https://developers.facebook.com/docs/instagram-platform/content-publishing/
-  https://developers.facebook.com/docs/instagram-platform/reference/refresh_access_token/
+  https://developers.facebook.com/documentation/instagram-platform/instagram-api-with-unified-login/authentication
+  https://developers.facebook.com/documentation/instagram-platform/content-publishing
 Images must be JPEG on a public URL; 100 API posts per 24h; containers expire after 24h.
 """
 import json, os, pathlib, subprocess, sys, time, urllib.parse, urllib.request
 
-GRAPH = "https://graph.instagram.com"
 VER = os.environ.get("IG_GRAPH_VERSION", "v27.0")
-TOKEN = os.environ.get("IG_ACCESS_TOKEN", "")
+TOKEN = os.environ.get("IG_ACCESS_TOKEN", "").strip()
+IG_LOGIN = TOKEN.startswith("IG")  # Instagram-login user token
+GRAPH = "https://" + (os.environ.get("IG_GRAPH_HOST") or ("graph.instagram.com" if IG_LOGIN else "graph.facebook.com"))
+CONFIG = json.loads((pathlib.Path(__file__).with_name("config.json")).read_text(encoding="utf-8"))
 
 
 def api(method, path, **params):
@@ -50,8 +58,7 @@ def _is_jpeg_url(url):
 
 def github_publish_images(img_dir):
     """Commit+push the day's JPEGs to this (public) GitHub repo. Returns {filename: raw URL} or {}."""
-    repo = os.environ.get("KM_GITHUB_REPO") or json.loads(
-        (pathlib.Path(__file__).with_name("config.json")).read_text(encoding="utf-8")).get("github_repo", "")
+    repo = os.environ.get("KM_GITHUB_REPO") or CONFIG.get("github_repo", "")
     if not repo:
         return {}
     root = subprocess.run(["git", "rev-parse", "--show-toplevel"], capture_output=True, text=True).stdout.strip()
@@ -97,16 +104,33 @@ def host_image(path, github_urls=None):
 
 
 def check():
+    """Check the token and return the Instagram account ID to publish to."""
     if not TOKEN:
         raise SystemExit("IG_ACCESS_TOKEN is not set.")
-    me = api("GET", "me", fields="user_id,username,account_type")
-    print("Account:", me)
-    r = api("GET", "refresh_access_token", grant_type="ig_refresh_token")
-    days = int(r.get("expires_in", 0)) // 86400
-    print(f"Token refreshed; valid for about {days} more days.")
-    if r.get("access_token") and r["access_token"] != TOKEN:
-        print("WARNING: Instagram returned a NEW token string. Update IG_ACCESS_TOKEN in the cloud environment.")
-    return os.environ.get("IG_USER_ID") or me.get("user_id")
+    print("API host:", GRAPH)
+    want = CONFIG.get("instagram_username", "kurdemalan.ca")
+    if IG_LOGIN:
+        me = api("GET", "me", fields="user_id,username,account_type")
+        print("Account:", me)
+        r = api("GET", "refresh_access_token", grant_type="ig_refresh_token")
+        days = int(r.get("expires_in", 0)) // 86400
+        print(f"Token refreshed; valid for about {days} more days.")
+        if r.get("access_token") and r["access_token"] != TOKEN:
+            print("WARNING: Instagram returned a NEW token string. Update IG_ACCESS_TOKEN in the cloud environment.")
+        ig_id = me.get("user_id")
+    else:
+        # Unified-login system-user token: /me is the system user, not the Instagram account.
+        accts = api("GET", "me/assigned_instagram_accounts", fields="id,username").get("data", [])
+        print("Instagram accounts on this token:", [a.get("username") for a in accts])
+        pick = [a for a in accts if a.get("username") == want] or accts
+        if not pick:
+            raise SystemExit("No Instagram account is assigned to this token.")
+        ig_id = pick[0]["id"]
+        print("Publishing as:", pick[0].get("username"), ig_id)
+    ig_id = os.environ.get("IG_USER_ID") or ig_id or CONFIG.get("ig_user_id")
+    if not ig_id:
+        raise SystemExit("Could not find the Instagram account ID.")
+    return ig_id
 
 
 def main():
