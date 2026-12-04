@@ -83,6 +83,15 @@ body.photo li{{font-size:52px;padding-right:84px}}
 body.photo li:before{{width:58px;height:58px;top:12px}}
 body.photo .row .lb{{font-size:42px}}
 body.photo .note{{font-size:36px}}
+/* high-contrast lower half (user: text must stand out on phone screens): white on deep navy */
+body{{background:#07101f;color:#fff}}
+.row{{background:#14264a;box-shadow:none}}
+.row .new{{color:#f2b705}}
+.row .old{{color:#9fb0c8}}
+.note{{color:#e3e9f2}}
+.foot{{border-top-color:#22365a;color:#d5deea}}
+.foot b{{color:#fff}}
+.foot .h{{color:#f2b705}}
 """
 
 
