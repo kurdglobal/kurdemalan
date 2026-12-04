@@ -98,7 +98,7 @@ def card_html(p, date_label):
 def main():
     from playwright.sync_api import sync_playwright
     data = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8"))
-    out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
+    out = pathlib.Path(sys.argv[2]).resolve(); out.mkdir(parents=True, exist_ok=True)
     date_label = kurdish_date(data["date"])
     bad = []
     with sync_playwright() as pw:
