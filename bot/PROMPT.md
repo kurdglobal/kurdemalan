@@ -99,7 +99,9 @@ Card text limits (big bold text — keep it SHORT):
   Write it in Kurdish on the card and put the abbreviations in the caption.
 
 **Place names:** spell cities, provinces, states and countries as on Sorani Wikipedia (https://ckb.wikipedia.org), e.g. نیویۆرک، نیوجێرزی، ڤانکۆڤەر، مۆنتریال، ئانتاریۆ،
-ئێدمنتن، شاری کێبێک، وینیپێگ، دێنڤەر. If a place is not well known (e.g. Newark, Louisville), say where it is: «نیوارک (لە نیوجێرزی، تەنیشت شاری نیویۆرک)».
+ئێدمنتن، شاری کێبێک، وینیپێگ، دێنڤەر. Washington, D.C. = واشینگتن دی سی (Washington State = واشینگتن (ویلایەت)).
+If there is no Sorani Wikipedia page, write the ENGLISH PRONUNCIATION in Kurdish letters (the Kurdish alphabet can show it), not the spelling:
+Louisville = لوویڤڵ (not لویزڤێڵ), Mississauga = میسیساگا, Markham = مارکەم. Same for people's and company names. If a place is not well known (e.g. Newark, Louisville), say where it is: «نیوارک (لە نیوجێرزی، تەنیشت شاری نیویۆرک)».
 
 **Sorani spelling rule (always): compound verbs are written as SEPARATE words.** Written together they become a noun.
 - Verb (separate): ڕێک کەوتن، ڕێک دەکەون، یەک دەگرن، واز دەهێنن، واز هێنا، کۆ دەبنەوە، کۆ بوونەوە، کۆ کرانەوە، لێک جیا کرانەوە،
