@@ -2,6 +2,45 @@
  "date": "2026-12-04",
  "posts": [
   {
+   "slug": "clean-christmas",
+   "category": "events",
+   "tag": "بۆنە و چالاکی",
+   "title": "بازاڕەکانی کریسمس لە کەنەدا",
+   "points": [
+    "تۆرۆنتۆ: تا 3ی کانوونی دووەمی 2027",
+    "ڤانکۆڤەر: تا 24ی کانوونی یەکەم",
+    "مۆنتریال: زیاتر لە 150 چالاکیی بێبەرامبەر"
+   ],
+   "photo": {
+    "file": "../images/2026-12-04-b/photos/02-christmas.jpg",
+    "credit": "Photo: Jeangagnon / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marche_de_Noel_-_04.jpg"
+   },
+   "source_name": "ماڵپەڕە فەرمییەکان",
+   "source_url": "https://thedistillerywintervillage.com/",
+   "caption": "🎄.\nبازاڕەکانی کریسمس لە شارە گەورەکانی کەنەدا کراونەتەوە؛ دەرفەتێکی خۆش بۆ گەڕان لەگەڵ خێزان و هاوڕێیان.\n\nتۆرۆنتۆ، گوندی زستانەی Distillery (55 Mill Street): لە 12ی تشرینی دووەمی 2026 تا 3ی کانوونی دووەمی 2027. هەموو ڕۆژێک پێش کاتژمێر 4ی پاشنیوەڕۆ چوونەژوورەوە بێبەرامبەرە. لە هەندێک کاتدا بلیت پێویستە (لە 16 دۆلارەوە + باج). منداڵانی 9 ساڵ و کەمتر هەمیشە بێبەرامبەرن.\n\nڤانکۆڤەر، بازاڕی کریسمسی ڤانکۆڤەر (Jack Poole Plaza، 1055 Canada Place): تا 24ی کانوونی یەکەم. بلیتی یەک جار لە 7.99 دۆلارەوە (پێشفرۆشتن). منداڵانی 6 ساڵ و کەمتر بێبەرامبەرن.\n\nمۆنتریال، Grand Marché de Noël (Place des Festivals، 1499 Rue Jeanne-Mance): تا 3ی کانوونی دووەمی 2027، لەگەڵ زیاتر لە 150 چالاکیی بێبەرامبەر. تا 20ی کانوونی یەکەم، دوشەممە و سێشەممە داخراوە.\n\nپێش ڕۆیشتن، کات و نرخەکان لە ماڵپەڕی فەرمیی هەر بازاڕێک ببینە.\n\nسەرچاوەکان (ماڵپەڕە فەرمییەکان):\n🔗 https://thedistillerywintervillage.com/\n🔗 https://vancouverchristmasmarket.com/plan-your-visit/\n🔗 https://noelmontreal.ca/grandmarchedenoel/\n\n#کریسمس #کەنەدا #کوردەماڵان #کوردانی_کەنەدا #ChristmasMarket #Toronto #Vancouver #Montreal",
+   "layout": "clean"
+  },
+  {
+   "slug": "clean-dolma",
+   "category": "food",
+   "tag": "خواردنی کوردی",
+   "title": "دۆڵمە؛ خواردنی دڵخوازی ماڵە کورد",
+   "points": [],
+   "photo": {
+    "file": "../images/2026-12-04-b/photos/03-dolma.jpg",
+    "credit": "Photo: Levi Clancy / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dolma_(stuffed_vegetables)_enjoyed_near_Akre,_in_Duhok_Governorate,_the_Kurdistan_Region_of_Iraq.jpg"
+   },
+   "source_name": "ویکیپیدیا",
+   "source_url": "https://en.wikipedia.org/wiki/Kurdish_cuisine",
+   "caption": "🍇.\nدۆڵمە یان یاپراخ یەکێکە لە ناسراوترین خواردنەکانی کوردی و زۆر جار لە میوانی و بۆنەکاندا ئامادە دەکرێت.\n\nبە شێوەیەکی گشتی، گەڵا و سەوزە (وەک گەڵای مێو، پیاز، باینجان، بیبەر و تەماتە) پڕ دەکرێن لە برنج، گۆشتی هاڕاو (بە ئارەزووی خۆت)، تەماتە و بەهارات، پاشان دۆڵمەکە لە ناو مەنجەڵدا بە هێواشی دەکوڵێنرێت.\n\nلە ناوچە جیاوازەکانی کوردستان ناوی جیاوازی هەیە، وەک پەلپێچ، ئیپراخ و پەل.\n\nئێوە دۆڵمە چۆن دروست دەکەن؟ نهێنیی دۆڵمەی ماڵی خۆتان لە کۆمێنتدا بنووسن 👇\n\nسەرچاوە: ویکیپیدیا (چێشتی کوردی)\n🔗 https://en.wikipedia.org/wiki/Kurdish_cuisine\n\n#دۆڵمە #خواردنی_کوردی #کوردەماڵان #کوردانی_کەنەدا #KurdishFood #Dolma",
+   "note_edit": "caption edited by hand on Instagram 2026-12-04",
+   "layout": "clean",
+   "split_bg": "light",
+   "sub": "خواردنی کوردی"
+  },
+  {
    "slug": "christmas-markets",
    "category": "events",
    "tag": "بۆنە و چالاکی",

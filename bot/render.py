@@ -99,6 +99,20 @@ body.poster{{background:#000 center/cover no-repeat}}
 .poster ol{{margin-top:26px;gap:12px}}
 .poster li{{font-size:46px;line-height:1.4;padding-right:0;color:#f2b705}}
 .poster li:before{{display:none}}
+/* layout "clean" (Hawlati style, user's favourite): full photo, dark fade at top, logo centred, big white headline, no footer band */
+body.clean{{background:#07101f center bottom/cover no-repeat}}
+.clean .main{{flex:1;align-items:center;text-align:center;padding:46px 70px 0;background:linear-gradient(180deg,rgba(7,16,31,.96) 0,rgba(7,16,31,.88) 30%,rgba(7,16,31,.55) 46%,rgba(7,16,31,0) 62%)}}
+.clean .logo{{justify-content:center;margin-bottom:34px}}
+.clean .logo svg{{width:56px;height:56px}}
+.clean .logo .nm{{font-size:48px}}
+.clean .logo .en{{font-size:15px;letter-spacing:3px;text-align:center}}
+.clean h1{{color:#fff;font-size:96px;line-height:1.3;text-shadow:0 3px 16px rgba(0,0,0,.5)}}
+.clean .sub{{display:inline-block;margin-top:26px;background:var(--c);color:#fff;font-size:36px;padding:6px 26px 10px;border-radius:8px;-webkit-text-stroke:1.2px currentColor}}
+.clean .cr{{top:auto;bottom:70px}}
+.clean .stripe{{display:none}}
+.clean .foot{{position:absolute;left:0;right:0;bottom:0;background:rgba(7,16,31,.82);color:#e3e9f2;padding:12px 40px 16px;font-size:26px}}
+.clean .foot b{{color:#fff}}
+.clean .foot .h{{color:#f2b705;font-size:22px}}
 /* layout "split": solid colour top with big centred headline, photo below */
 .split .main{{flex:1;justify-content:center;align-items:center;text-align:center;padding:150px 60px 40px;background:var(--sb,#0f1f36);color:var(--sf,#fff);position:relative}}
 .split .badge{{right:50%;transform:translateX(50%)}}
@@ -120,11 +134,11 @@ def sun(color="#f2b705", rays=21):
 
 
 def card_html(p, date_label, photo_uri=None):
-    """Layouts (p["layout"]): photo cards -> "panel" (default), "poster", "split"; no photo -> "classic".
+    """Layouts (p["layout"]): photo cards -> "clean" (default, Hawlati style), "panel", "poster", "split"; no photo -> "classic".
     Vary layouts across a day's posts; all keep white-on-dark (or dark-on-light) high contrast."""
     e = html.escape
     color = COLORS.get(p.get("category", "canada"), "#c8102e")
-    lay = p.get("layout") or ("panel" if photo_uri else "classic")
+    lay = p.get("layout") or ("clean" if photo_uri else "classic")
     if not photo_uri:
         lay = "classic"
     logo = (f'<div class="logo">{sun()}<div><div class="nm">{e(PAGE)}</div>'
@@ -152,6 +166,10 @@ def card_html(p, date_label, photo_uri=None):
         style += f';background-image:url(&quot;{photo_uri}&quot;)'
         b = (f'{badge}{tag}<div class="cr">{credit}</div>'
              f'<div class="main"><h1>{title}</h1>{pts}</div>')
+    elif lay == "clean":
+        style += f';background-image:url(&quot;{photo_uri}&quot;)'
+        sub = f'<div class="sub">{e(p["sub"])}</div>' if p.get("sub") else ""
+        b = (f'<div class="main">{logo}<h1>{title}</h1>{sub}</div><div class="cr">{credit}</div>')
     elif lay == "split":
         light = p.get("split_bg") == "light"
         sb, sf = ("#e9edf2", "#07101f") if light else ("#0f1f36", "#fff")
