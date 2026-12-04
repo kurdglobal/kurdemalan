@@ -74,11 +74,20 @@ def github_publish_images(img_dir):
     g = lambda *a: subprocess.run(["git", "-C", root, *a], capture_output=True, text=True)
     g("add", str(dest))
     g("-c", "user.name=kurdemalan-bot", "-c", "user.email=bot@kurdemalan.ca", "commit", "-m", f"images {img_dir.name}")
-    push = g("push", "-u", "origin", "HEAD")
-    if push.returncode != 0:
-        print("git push failed:", push.stderr[-500:])
-        return {}
     sha = g("rev-parse", "HEAD").stdout.strip()
+    g("fetch", "-q", "origin")
+    on_remote = bool(g("branch", "-r", "--contains", sha).stdout.strip())
+    if not on_remote:
+        # Cloud checkouts are often a detached HEAD: push to an explicit branch.
+        branch = g("symbolic-ref", "--short", "-q", "HEAD").stdout.strip() or "main"
+        pushed = False
+        for target in (branch, "main", "claude/kurdemalan-images"):
+            push = g("push", "origin", f"HEAD:refs/heads/{target}")
+            if push.returncode == 0:
+                print("Pushed images to branch", target); pushed = True; break
+            print(f"git push to {target} failed:", push.stderr[-300:])
+        if not pushed:
+            return {}
     urls = {j.name: f"https://raw.githubusercontent.com/{repo}/{sha}/images/{img_dir.name}/{j.name}"
             for j in dest.glob("*.jpg")}
     for _ in range(12):  # raw.githubusercontent.com can take a few seconds
