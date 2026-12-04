@@ -51,7 +51,9 @@ body{{font-family:Body,sans-serif;direction:rtl;background:#f5f1e8;color:#15202e
 h1{{font-family:Head;font-weight:normal;font-size:100px;line-height:1.32;position:relative}}
 .main{{flex:1;min-height:0;overflow:hidden;padding:56px 72px 0;display:flex;flex-direction:column}}
 ol{{list-style:none;counter-reset:n;display:flex;flex-direction:column;gap:40px}}
-li{{counter-increment:n;font-size:60px;line-height:1.45;padding-right:92px;position:relative}}
+li,.row .lb,.note,.foot span:first-child,.date,.tag{{-webkit-text-stroke:1.6px currentColor}}
+h1{{-webkit-text-stroke:2.4px currentColor}}
+li{{counter-increment:n;font-weight:normal;font-size:60px;line-height:1.45;padding-right:92px;position:relative}}
 li:before{{content:counter(n);position:absolute;right:0;top:14px;width:64px;height:64px;border-radius:50%;background:var(--c);color:#fff;font-family:Slab;font-size:28px;display:flex;align-items:center;justify-content:center}}
 .rows{{display:flex;flex-direction:column;gap:12px}}
 .row{{display:flex;align-items:center;gap:24px;background:#fff;border-radius:14px;padding:16px 30px;box-shadow:0 2px 0 rgba(15,31,54,.08);border-right:8px solid var(--c)}}
