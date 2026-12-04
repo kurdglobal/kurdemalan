@@ -188,8 +188,12 @@ their own line, then the text on the next line:
 Do not start a line with a Latin word or number either (write «بەپێی IRCC ...», not «IRCC ...»).
 
 ### 3d. Language check (the owner reads every word; spelling mistakes in names and common words are NOT acceptable)
-- Kurdish names and terms: take the spelling from the SORANI pages of Kurdish outlets (rudaw.net/sorani, kurdistan24.net/ckb), not from
-  their English pages. Names of people: as the person/their Kurdish media write them (e.g. «نامۆ فازیڵ», not «نامۆ فەزڵ»).
+- **ALWAYS find the same story in Sorani Kurdish** (the owner's rule, 2026-12-04). Kurdistan24, Rudaw, NRT... publish most stories in
+  Sorani too: open kurdistan24.net/ckb, rudaw.net/sorani (or search the Kurdish keywords) and find the Kurdish version. Use THAT page as
+  `source_url`, and take every name, place and key word from it (e.g. Kurdistan24 Sorani: «جان سیمۆن», «شەڕکەر», «ڕاوەند», «شەتڵ»,
+  «نەمامگە», «دەڤەری زێبار»). Never transliterate a Kurdish story's names back from English. Your own invented spellings are not acceptable.
+  If there is truly no Kurdish version, look the names up in another Sorani source before writing them.
+- People's names: as the person and Kurdish media write them (e.g. «نامۆ فازیڵ», not «نامۆ فەزڵ»).
 - Choose words with the dictionary (`python bot/dict.py en "<english word>"`). Before rendering run
   `python bot/dict.py check $WORK/posts.json` and look at EVERY word it lists: names, new words and loanwords are fine,
   but fix real misspellings. (The dictionary is old: بازاڕ، ڕاستەوخۆ are correct even if it has بازار، راستەخۆ.)
