@@ -219,6 +219,17 @@ def check():
     else:
         # Unified-login system-user token: /me is the system user, not the Instagram account.
         accts = api("GET", "me/assigned_instagram_accounts", fields="id,username").get("data", [])
+        if not accts:
+            # A normal user token (Graph API Explorer, Facebook Login) has no assigned accounts:
+            # check the known account ID directly (works when the token's user can manage it).
+            known = os.environ.get("IG_USER_ID") or CONFIG.get("ig_user_id")
+            if known:
+                try:
+                    a = api("GET", known, fields="id,username")
+                    if a.get("username"):
+                        accts = [a]
+                except SystemExit as e:
+                    print("Direct account check failed:", str(e)[:200])
         print("Instagram accounts on this token:", [a.get("username") for a in accts])
         pick = [a for a in accts if a.get("username") == want] or accts
         if not pick:
