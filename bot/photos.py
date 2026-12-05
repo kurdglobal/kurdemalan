@@ -14,11 +14,25 @@ API = "https://commons.wikimedia.org/w/api.php"
 UA = {"User-Agent": "KurdemalanBot/1.0 (https://github.com/kurdglobal/kurdemalan)"}
 
 
+def _read(url, timeout=60, tries=7):
+    """GET with polite retries: Wikimedia answers 429/503 when we ask too fast (honours Retry-After)."""
+    import time, urllib.error
+    for i in range(tries):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or i == tries - 1:
+                raise
+            wait = e.headers.get("Retry-After", "")
+            wait = int(wait) if wait.isdigit() else min(15 * 2 ** i, 120)
+            print(f"(Wikimedia busy, HTTP {e.code}: waiting {wait}s)", file=sys.stderr)
+            time.sleep(wait)
+
+
 def _get(params):
     params = {"format": "json", **params}
-    req = urllib.request.Request(API + "?" + urllib.parse.urlencode(params), headers=UA)
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.load(r)
+    return json.loads(_read(API + "?" + urllib.parse.urlencode(params)))
 
 
 def _text(v):
@@ -59,9 +73,9 @@ def get(title, out):
     d = info(r["query"]["pages"].values())[0]
     if not d["ok"]:
         raise SystemExit(f"Licence not allowed for {title}: {d['licence']!r}")
-    req = urllib.request.Request(d["url"], headers=UA)
-    with urllib.request.urlopen(req, timeout=120) as r, open(out, "wb") as f:
-        f.write(r.read())
+    data = _read(d["url"], timeout=120)
+    with open(out, "wb") as f:
+        f.write(data)
     credit = f"Photo: {d['artist']} / Wikimedia Commons / {d['licence']}"
     res = {"file": out, "credit": credit, "source": d["page"], "licence": d["licence"], "restrictions": d["restrictions"]}
     print(json.dumps(res, ensure_ascii=False))

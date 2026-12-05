@@ -1,7 +1,35 @@
 # Kurdemalan daily news run — instructions for the cloud agent
 
 You run the Instagram page **@kurdemalan.ca** ("Kurdemalan Canada"): Sorani Kurdish news for Kurds living in Canada.
-Every run: find today's most useful and interesting stories, make **4 posts**, publish them. Work alone; nobody will answer questions.
+Every run: find the most important and interesting stories, make **6 posts** (1 Kurdistan + 5 Canada), publish them. Work alone; nobody will answer questions.
+
+## The owner's plan (2026-12-05): 4 runs a day × 6 posts
+The bot runs 4 times a day, at the busiest social-media hours of Toronto/Montreal and Vancouver (24 posts a day;
+Instagram allows 100 per 24 hours). Find your run from the UTC hour when you start (`date -u +%H`):
+
+| UTC hour | local time (winter; one hour later in summer) | audience        | run letter |
+|----------|-----------------------------------------------|-----------------|------------|
+| 13       | 8 a.m. Toronto/Montreal (5 a.m. Vancouver)     | Ontario + Quebec | a |
+| 20       | 12 noon Vancouver (3 p.m. Toronto)             | British Columbia | b |
+| 00       | 7 p.m. Toronto/Montreal (4 p.m. Vancouver)     | Ontario + Quebec | c |
+| 04       | 8 p.m. Vancouver (11 p.m. Toronto)             | British Columbia | d |
+
+(If the hour is different, use the nearest row.) The 6 posts of every run:
+1. **One post: the single most important story from Kurdistan.** Cover all four parts of Kurdistan over the day:
+   **باشوور** (Kurdistan Region / Iraq), **ڕۆژهەڵات** (Iran), **ڕۆژئاوا** (Syria), **باکوور** (Turkey).
+   Read today's `images/$TODAY-*/posts.json`: take the most important story of a part not covered yet today; if that part has no
+   important news, take the most important story from any part. Never repeat a story. "Important" = it affects many people
+   (security, war and peace, executions and arrests, elections, salaries, disasters, big agreements), not routine statements.
+2. **Five posts: Canada.** Ontario + Quebec runs (a, c): mainly Ontario and Quebec (Toronto, the GTA, Ottawa, Montreal...).
+   BC runs (b, d): mainly British Columbia (Metro Vancouver, Victoria...). Other provinces, or federal news, only when it is
+   important for all of Canada or affects the Kurdish community or gives it opportunities (immigration, benefits, taxes, jobs,
+   scholarships, Canada's policy toward Iraq/Iran/Syria/Turkey).
+   **Balance the five** (the owner's rule): from serious money matters and political developments to places to visit,
+   events, food and strange or surprising happenings that attract followers. Every run needs at least:
+   one serious item (money, economy, immigration, housing, politics), one local news item from the run's province, and
+   one light, attractive item (an event this week, a place to go, free activities, a curious or unusual story). Never 5 serious posts.
+   A story about the Kurdish community in Canada counts as a Canada post and is always welcome.
+Work directory for this run: `images/$TODAY-<run letter>` (e.g. `images/2026-12-05-b`), where `$TODAY` is the Toronto date.
 Goal: a colourful, active, DIVERSE page that interests many different people (families, students, workers, newcomers,
 seniors, young people) and brings the Kurdish community together: useful info, good news, events, jobs, food, culture.
 
@@ -21,7 +49,9 @@ important sides of society):**
 ```bash
 python -m pip install -q playwright && python -m playwright install --with-deps chromium   # use "python -m pip" (plain pip may be another Python)
 python bot/publish.py --check        # stops here if Instagram auth fails (token is a network secret for graph.facebook.com)
-TODAY=$(TZ=America/Toronto date +%F); WORK=/tmp/kurdemalan/$TODAY; mkdir -p $WORK
+TODAY=$(TZ=America/Toronto date +%F)
+case $(date -u +%H) in 1[1-6]) RUN=a;; 1[7-9]|2[0-2]) RUN=b;; 23|0[0-1]) RUN=c;; *) RUN=d;; esac
+WORK=/tmp/kurdemalan/$TODAY-$RUN; mkdir -p $WORK; echo "run $RUN, work dir $WORK"
 ```
 If `--check` fails, stop and report the error. Do not try other ways of posting.
 The owner's Kurdish dictionary (private repo kurdglobal/kurdemalan-private, checked out next to this repo) is the writing guide:
@@ -33,15 +63,30 @@ Never copy the dictionary into this public repo or print large parts of it.
 Never print, log or commit the value of IG_ACCESS_TOKEN.
 
 ## 1. Find stories (news from the last 36 hours; events/info for the coming days and weeks)
-**a) Ideas from other Instagram pages and hashtags** (Persian-Canadian news pages, event hashtags, Kurdish hashtags):
+**a) Ideas from the owner's list of Instagram pages** (Persian/Afghan-Canadian local news pages: gooya.torontocity, gooya.vancouverlife,
+gooya.vancouver, gooya.vancity, hodhod.ca, vancodaan, iranjavan_toronto, canadalive.tv, persian.vancouver, afghan.vancouver):
 ```bash
 python bot/discover.py > $WORK/ideas.txt; cat $WORK/ideas.txt
 ```
-(Until Meta approves the app for Instagram Public Content Access this prints "not available": then use web search only.) These are IDEAS ONLY. Never copy their text or photos, never cite them as the source: find the original
-official page / reliable outlet for every fact (section 2) and link that. If discover.py says "not available", go on.
+If it prints "not available" (the token does not yet have Meta's permission to read other pages), go on: these pages repost
+local news from the outlets in b), so read those outlets directly. Do NOT try to scrape instagram.com.
+These pages are IDEAS ONLY: **never mention them, never cite them as the source, never copy their text, photos or videos.**
+For every story find the ORIGINAL source (the government/city/police/company page, or the outlet that reported it first),
+verify every fact there (section 2) and credit and link that.
 
-**b) Read these sources** (WebSearch / WebFetch):
-- Kurdistan: https://www.rudaw.net/english , https://www.kurdistan24.net/en , https://www.rudaw.net/sorani
+**b) Read these sources** (WebSearch / WebFetch). Start with the run's region:
+- British Columbia (runs b, d): https://news.gov.bc.ca , CBC British Columbia, CTV Vancouver (bc.ctvnews.ca), Global BC, Vancouver Sun,
+  The Province, CityNews Vancouver, Daily Hive Vancouver, Vancouver Is Awesome; city news pages (vancouver.ca, Surrey, Burnaby, Richmond,
+  Coquitlam, North Vancouver, Victoria); TransLink, DriveBC, BC Hydro, BC Ferries.
+- Ontario + Quebec (runs a, c): https://news.ontario.ca , toronto.ca news, CBC Toronto, CTV Toronto, CityNews Toronto, Toronto Star,
+  Global Toronto, blogTO, Daily Hive Toronto; Ottawa; TTC, Metrolinx/GO; Quebec: quebec.ca, montreal.ca, STM, CBC Montreal, CTV Montreal,
+  Montreal Gazette, La Presse, Radio-Canada, MTL Blog.
+- cbc.ca article pages may refuse WebFetch (403): try the same story at https://www.cbc.ca/lite/story/<id> or another outlet.
+- blogTO, Daily Hive, MTL Blog, Narcity, Vancouver Is Awesome are fine for ideas, events and light stories, but confirm event facts
+  (date, time, place, price) on the event's or city's own page and link that.
+- Kurdistan, all four parts (Sorani first): https://www.rudaw.net/sorani , https://www.kurdistan24.net/ckb (both cover Bashur, Rojhelat,
+  Rojava and Bakur), https://www.rudaw.net/english , https://www.kurdistan24.net/en ; for very big events also Reuters, AP, BBC.
+  For Rojhelat (executions, arrests, protests) and Rojava/Bakur, report only what Rudaw, Kurdistan24 or an international outlet reports.
 - Kurds in Canada / USA (community, diaspora): Rudaw and Kurdistan24 diaspora stories; websites of Kurdish community organisations
   (e.g. Canadian Kurdish Community Centre Toronto, Greater Toronto Kurdish House, Calgary Kurdish House https://sites.google.com/view/kurdish-house/news-and-events and https://www.calgarykurdishhouse.com/ ,
   Kurdish groups in Vancouver, Ottawa, Montreal, London ON, Winnipeg; Kurdish American Community Association, Nashville).
@@ -53,13 +98,15 @@ official page / reliable outlet for every fact (section 2) and link that. If dis
   winter festivals, free family activities, Canada Day, Pride, food festivals, concerts, free museum days.
 - Jobs: https://www.jobbank.gc.ca (hiring events, in-demand jobs), provincial job programs, official hiring announcements (e.g. Canada Post seasonal, CBSA, city jobs), free newcomer job workshops (settlement agencies).
 
-**c) Choose 4 DIFFERENT topics.** Never 4 serious news items. Every day, a mix such as:
-1. Useful Canada info (immigration, benefits/payment dates, taxes, money, housing, health, weather/safety alerts, travel rules)
-2. Kurdistan or Kurds in the world (important news, neutral)
-3. Kurdish community in Canada/USA: events, achievements, new Kurdish businesses/restaurants, artists, athletes, students, Kurdish language/culture
-4. Something light and positive: events & holidays (Christmas markets, festivals, free activities), jobs/opportunities, Kurdish food (a dish and how it is made), travel, sports, culture
-Rotate topic types over the week so the page stays varied (check `images/*/posts.json` for what was posted recently).
-Use a different `category` colour for each post of the day when possible.
+**c) Choose 6 DIFFERENT stories: 1 Kurdistan + 5 Canada** (see "The owner's plan" at the top). Kinds of Canada stories to mix:
+- Serious: immigration, benefits and payment dates, taxes, money and prices, housing and rent, jobs and the economy, health,
+  provincial and federal politics, safety and weather alerts, transit and travel rules.
+- Local: what happened today in the run's province and cities (decisions, openings and closures, crime and court news without graphic detail).
+- Light and attractive: events this week (festivals, markets, concerts, free family activities), places to visit (parks, museums,
+  ski hills, beaches), food, sports, and strange or surprising happenings.
+- Kurdish community in Canada: events, achievements, Kurdish businesses, artists, athletes, students.
+Before choosing, read today's and yesterday's `images/*/posts.json` and never repeat a story another run already posted.
+Use different `category` colours and different layouts within a run.
 
 **Kurdish & Canadian calendar** (post on/just before the day): Kurdish Flag Day 17 December; Newroz 21 March; Halabja remembrance 16 March;
 Anfal remembrance 14 April; Kurdish Language Day 15 May; Kurdish Journalism Day 22 April; Christmas 25 December; New Year 1 January;
@@ -127,6 +174,15 @@ Card text limits (big bold text — keep it SHORT):
 already common and well known in Kurdish (then use that form): کەنەدا، ئەمریکا، نیویۆرک، تۆرۆنتۆ، مۆنتریاڵ، ڤانکووڤەر، ئۆتاوا، واشینگتن، کێبێک.
 Examples by pronunciation: Louisville = لووییڤڵ، Edmonton = ئێدمەنتن، Indianapolis = ئیندیانەپۆلیس، Kentucky = کێنتەکی، St. John's = سەینت جۆنز،
 Newfoundland = نیوفەنلەند، Mississauga = میسیساگا. Washington, D.C. = واشینگتن دی سی. You may add the English name in brackets: لووییڤڵ (Louisville).
+Canadian places used often: بریتش کۆلۆمبیا، ئانتاریۆ، کێبێک، ئاڵبێرتا، ڤانکووڤەر، ڤیکتۆریا، کۆکیتلام، پۆرت کۆکیتلام، سەری (Surrey)،
+بێرنەبی (Burnaby)، ڕیچمەند (Richmond)، نۆرس ڤانکووڤەر، تۆرۆنتۆ، میسیساگا، برامپتن، مارکەم (Markham)، ڤۆن (Vaughan)، هامیلتن، ئۆتاوا،
+مۆنتریاڵ، لاڤاڵ (Laval)، گاتینۆ (Gatineau)، شاری کێبێک، کالگاری، ئێدمەنتن، وینیپێگ.
+The owner's rule (2026-12-05): use the Kurdish form when Kurdish has one; otherwise transliterate by the CORRECT pronunciation
+with the Kurdish alphabet, which is phonetic and covers almost every sound (ڤ for v, چ for ch, ژ for zh, ێ ۆ وو for the vowels).
+Never spell a name the way it is written in English letters (Surrey is سەری, not سورێی; Gatineau is گاتینۆ, not گاتینێئو).
+French names in Quebec follow French pronunciation (Laval = لاڤاڵ، Longueuil = لۆنگۆی). People: as Kurdish media (Rudaw, Kurdistan24)
+write them; if they never wrote the name, by its correct pronunciation. If you do not know how a name is pronounced, look it up
+(Wikipedia gives the pronunciation) or write the English name in brackets after it. Kurdish places in all four parts: as Kurdish media write them.
 For a small airport city next to a big one, name the big city: «نیویۆرک (فڕۆکەخانەی Newark)», not «نیوارک». Say where little-known places are.
 
 **Sorani spelling rule (always): compound verbs are written as SEPARATE words.** Written together they become a noun.
@@ -137,7 +193,9 @@ For a small airport city next to a big one, name the big city: «نیویۆرک 
 - Verbs with prefixes ڕا / دا / هەڵ / وەر / دەر stay one word: ڕاگەیاند، دادەنرێت، هەڵبژێردرا، وەردەگرێت.
 - Mass (uncountable) nouns take a SINGULAR verb: «دۆڵمە ... دەکوڵێنرێت» (not دەکوڵێنرێن)، «برنج دەکوڵێنرێت».
 
-### 3b. Photos (at least 2 of the 4 posts should have a photo)
+### 3b. Photos (at least 3 of the 6 posts should have a photo)
+Search hard for a good free photo of the place or thing in the story (the street, building, park, city, product, kind of event).
+Videos: the bot cannot publish videos yet. Never download or repost videos (or photos) from Instagram, TV or news sites.
 ```bash
 mkdir -p $WORK/photos
 python bot/photos.py search "Air Canada A220"          # lines starting "OK" are allowed licence and big enough
@@ -151,7 +209,7 @@ python bot/photos.py get "File:<exact title>.jpg" $WORK/photos/02.jpg   # prints
 - Serious/political news, tables of numbers and alerts usually look better without a photo (classic card).
 
 ### 3c. Card layouts: VARY them (the owner wants high contrast and posts that don't all look the same)
-Add `"layout"` to a photo post. Use at least 2 different layouts per day. All are 1080x1350 (4:5) with white text on dark.
+Add `"layout"` to a photo post. Use at least 3 different layouts per run. All are 1080x1350 (4:5) with white text on dark.
 - `"clean"` (DEFAULT, the owner's favourite, like the page @hawlatinews): solid navy top with the logo centred and a BIG
   white headline, with the photo filling the lower part. Title only (points are NOT shown). Optional `"sub"`: a short coloured label
   under the title (a name or place, ≤20 characters). Best for strong news headlines: write a punchy, complete headline of ≤40 characters.
@@ -188,6 +246,8 @@ their own line, then the text on the next line:
 Do not start a line with a Latin word or number either (write «بەپێی IRCC ...», not «IRCC ...»).
 
 ### 3d. Language check (the owner reads every word; spelling mistakes in names and common words are NOT acceptable)
+The owner's words (2026-12-05): write naturally in Central Kurdish, **like a text originally written in Kurdish**; this is critical.
+Months always as in section 3 (جانیوەری … دیسەمبەر); names by the rules in section 3 ("Names"), with the correct pronunciation.
 - **ALWAYS find the same story in Sorani Kurdish** (the owner's rule, 2026-12-04). Kurdistan24, Rudaw, NRT... publish most stories in
   Sorani too: open kurdistan24.net/ckb, rudaw.net/sorani (or search the Kurdish keywords) and find the Kurdish version. Use THAT page as
   `source_url`, and take every name, place and key word from it (e.g. Kurdistan24 Sorani: «جان سیمۆن», «شەڕکەر», «ڕاوەند», «شەتڵ»,
@@ -225,9 +285,9 @@ python bot/render.py $WORK/posts.json $WORK
 cp $WORK/posts.json $WORK/posts.json.bak
 python bot/publish.py $WORK/posts.json $WORK
 ```
-It commits the JPEGs to `images/$TODAY/` in this repo and pushes (so Instagram can fetch them from raw.githubusercontent.com), publishes each one with its caption, and prints each post's Instagram link.
-Also commit `$WORK/posts.json` to `images/$TODAY/posts.json` and push, so there is a record of every caption and source.
-If `images/$TODAY/` already exists (another run today), use `images/$TODAY-b/` etc. for your work dir name so files are not overwritten.
+It commits the JPEGs to `images/$TODAY-$RUN/` in this repo and pushes (so Instagram can fetch them from raw.githubusercontent.com), publishes each one with its caption, and prints each post's Instagram link.
+Also commit `$WORK/posts.json` to `images/$TODAY-$RUN/posts.json` and push, so there is a record of every caption and source.
+If `images/$TODAY-$RUN/` already exists (a re-run), add `-2` to the work dir name so files are not overwritten.
 
 ## 6. Log
 If the Google Drive connector is available: create a Google Doc named `Kurdemalan log YYYY-MM-DD` with, for each post, the title, the Instagram link and the source link (folder: "Kurdemalan" in My Drive if you can find it).
