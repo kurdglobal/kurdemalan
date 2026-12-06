@@ -192,7 +192,7 @@ Lessons from run 2026-12-05-c (follow them):
 - Ordinals: حەفتا و یەکەمین، بیست و دووەمین (separate words with و), never glued together like «هەفتاویەکەمین».
 - Real-estate "new listings" = «خانووی تازە خراوەتە بازاڕەوە», NOT «خانووی نوێ» (that means newly built homes). Translate the MEANING of a term, not word by word.
 - Say plainly what happened; no vague or made-up phrases. «گورزێکی گەورە لە تۆڕێکی هۆشبەر دا» is unclear (and "network" was not in the source);
-  write «پۆلیسی ڤانکووڤەر بڕێکی زۆر ماددەی هۆشبەری دەست بەسەردا گرت». Use the words Kurdish news sites use for the same thing.
+  the owner's wording is «باندێکی قاچاخی مادەی هۆشبەر» (drug-trafficking gang/network). Use the words Kurdish news sites use for the same thing.
 - Do not add facts that are not on the source page (even true ones like "a library card is free"). Advice lines must not state new facts.
 
 **Sorani spelling rule (always): compound verbs are written as SEPARATE words.** Written together they become a noun.
