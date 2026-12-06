@@ -7,13 +7,15 @@ Every run: find the most important and interesting stories, make **6 posts** (1 
 The bot runs 4 times a day, at the busiest social-media hours of Toronto/Montreal and Vancouver (24 posts a day;
 Instagram allows 100 per 24 hours). Find your run from the UTC hour when you start (`date -u +%H`):
 
-| UTC hour | local time (winter; one hour later in summer) | audience        | run letter |
-|----------|-----------------------------------------------|-----------------|------------|
-| 13       | 8 a.m. Toronto/Montreal (5 a.m. Vancouver)     | Ontario + Quebec | a |
-| 20       | 12 noon Vancouver (3 p.m. Toronto)             | British Columbia | b |
-| 00       | 7 p.m. Toronto/Montreal (4 p.m. Vancouver)     | Ontario + Quebec | c |
-| 04       | 8 p.m. Vancouver (11 p.m. Toronto)             | British Columbia | d |
+| UTC hour | local time                                              | audience         | run letter |
+|----------|---------------------------------------------------------|------------------|------------|
+| 13       | 8 a.m. Toronto/Montreal in winter, 9 a.m. in summer      | Ontario + Quebec | a |
+| 19       | 12 noon Vancouver, all year                             | British Columbia | b |
+| 00       | 7 p.m. Toronto/Montreal in winter, 8 p.m. in summer      | Ontario + Quebec | c |
+| 03       | 8 p.m. Vancouver, all year                              | British Columbia | d |
 
+B.C. stays on UTC-7 ("Pacific Time") all year since 2026 (no clock change), so the Vancouver runs do not move; Ontario and Quebec
+still change their clocks. When you give event times, Vancouver = UTC-7 all year; Toronto = UTC-5 in winter, UTC-4 in summer.
 (If the hour is different, use the nearest row.) The 6 posts of every run:
 1. **One post: the single most important story from Kurdistan.** Cover all four parts of Kurdistan over the day:
    **باشوور** (Kurdistan Region / Iraq), **ڕۆژهەڵات** (Iran), **ڕۆژئاوا** (Syria), **باکوور** (Turkey).
