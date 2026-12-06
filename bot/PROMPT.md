@@ -184,6 +184,12 @@ French names in Quebec follow French pronunciation (Laval = لاڤاڵ، Longueu
 write them; if they never wrote the name, by its correct pronunciation. If you do not know how a name is pronounced, look it up
 (Wikipedia gives the pronunciation) or write the English name in brackets after it. Kurdish places in all four parts: as Kurdish media write them.
 For a small airport city next to a big one, name the big city: «نیویۆرک (فڕۆکەخانەی Newark)», not «نیوارک». Say where little-known places are.
+Lessons from run 2026-12-05-c (follow them):
+- English "th" is written ت (Kathryn = کاترین, not کاسرین; Thompson = تامسن). Never ڵ in an English name that has a plain l (Mel = مێل, not مێڵ).
+- Write a person's FULL name as the source gives it; check the author/person's full name (Yesteryear is by Caro Claire Burke = کارۆ کلێر بێرک).
+- Ordinals: حەفتا و یەکەمین، بیست و دووەمین (separate words with و), never glued together like «هەفتاویەکەمین».
+- Real-estate "new listings" = «خانووی تازە خراوەتە بازاڕەوە», NOT «خانووی نوێ» (that means newly built homes). Translate the MEANING of a term, not word by word.
+- Do not add facts that are not on the source page (even true ones like "a library card is free"). Advice lines must not state new facts.
 
 **Sorani spelling rule (always): compound verbs are written as SEPARATE words.** Written together they become a noun.
 - Verb (separate): ڕێک کەوتن، ڕێک دەکەون، یەک دەگرن، واز دەهێنن، واز هێنا، کۆ دەبنەوە، کۆ بوونەوە، کۆ کرانەوە، لێک جیا کرانەوە،
