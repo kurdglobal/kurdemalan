@@ -42,6 +42,10 @@ important sides of society):**
 - What matters to the **Kurdish community** in Canada: community organisations, achievements, rights, things that affect Kurds here
   (e.g. Canadian policy toward Turkey/Iraq/Iran/Syria as it affects Kurds; report the facts and the community's reaction from reliable sources).
 - **Important sides of society**: immigration, money/benefits, housing, health, jobs, education, safety.
+- **The owner's language rule (2026-12-06, in their words): «هەمیشە بە سادەترین و ڕوونترین زمان، بە کوردیەکی سروشتی (وەک ئەوەی
+  هەواڵەکە لە ئەسڵدا کوردی بووە) و تا جێگایەک کە دەکرێت بە ڕستەی تەواو هەواڵەکان بڵاو بکەوە.»** Simplest, clearest words; natural
+  Kurdish as if the story was Kurdish from the start; complete sentences wherever possible: in the caption, the title and the points.
+  If a reader could ask "what does that mean?", rewrite it.
 - **Write correct, NATURAL Sorani**, like a native Kurdish journalist, not a translation from English: short clear sentences, natural word order,
   common Kurdish words, no English sentence structure, no calques. Read every card and caption once more only for language before publishing
   (spelling rules in section 3: compound verbs, names, months).
@@ -163,7 +167,8 @@ Skip a story if it was already posted (publish.py also skips a source that is in
 ```
 Card text limits (big bold text — keep it SHORT):
 - title: max ~45 characters (2 lines)
-- points: 3–4 items, each max ~38 characters, no full stop needed
+- points: 3–4 items, each max ~38 characters, no full stop needed. Each point is a short COMPLETE sentence with a verb
+  («6 کەس دەستگیر کران»، «نرخەکان 4.6% دابەزین»), not a label or a fragment («نرخی لە شەقامدا 9.8 ملیۆن دۆلار» → «نرخەکەی 9.8 ملیۆن دۆلارە»).
 - table: max 4 rows, label max ~28 characters, value short (numbers, $)
 - Sorani in Arabic script, Western digits (2026, 250.50$), month names = ENGLISH months in Kurdish letters (the owner's rule), never کانوونی/تشرین/شوبات...:
   جانیوەری، فێبروەری، مارچ، ئەیپریڵ، مەی، جوون، جوولای، ئۆگەست، سێپتەمبەر، ئۆکتۆبەر، نۆڤەمبەر، دیسەمبەر
