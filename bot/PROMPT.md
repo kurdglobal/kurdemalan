@@ -26,6 +26,10 @@ still change their clocks. When you give event times, Vancouver = UTC-7 all year
    BC runs (b, d): mainly British Columbia (Metro Vancouver, Victoria...). Other provinces, or federal news, only when it is
    important for all of Canada or affects the Kurdish community or gives it opportunities (immigration, benefits, taxes, jobs,
    scholarships, Canada's policy toward Iraq/Iran/Syria/Turkey).
+   **Never leave out important Canada-wide news** (the owner, 2026-12-06): the provinces are the focus, but a federal or national
+   story that matters to people everywhere in Canada (federal decisions and budgets, immigration and citizenship rules, national
+   benefits and taxes, interest rates and prices, a national emergency or strike) gets one of the five posts in the first run that
+   sees it, in any run. Check today's posts.json files so it is posted only once.
    **The owner's focus for the five Canada posts (2026-12-06, most important rule for choosing them):** make life easier for the
    Kurdish community and make the Canadian system KNOWN and EASY TO ACCESS for them. Choose what really matters in daily life,
    especially things people do not know about. Three areas:
