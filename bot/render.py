@@ -168,7 +168,7 @@ body{{direction:ltr;font-family:Slab,sans-serif}}
 .tag,h1,.foot b{{font-family:Slab}}
 .sunbg{{left:auto;right:-150px}}
 .logo .nm{{font-family:LogoL;font-weight:700;-webkit-text-stroke:0;font-size:60px}}
-.badge .logo .nm{{font-size:40px}}
+.badge .logo .nm{{font-size:40px;color:#fff}}
 .clean .logo .nm{{font-size:46px}}
 .logo .en{{text-align:left}}
 .clean .logo .en{{text-align:center}}
@@ -189,6 +189,9 @@ li:before{{right:auto;left:0}}
 .date{{-webkit-text-stroke:.4px currentColor;white-space:nowrap}}
 .foot span:first-child{{-webkit-text-stroke:.8px currentColor}}
 .reg.in{{margin:0 0 26px 18px}}
+/* the Latin logo and province names are wider: with a province pill, the logo moves to the left so they never meet */
+body.clean.has-reg .logo{{justify-content:flex-start;align-self:flex-start}}
+body.split.has-reg .badge{{left:30px;transform:none}}
 """
 
 
@@ -200,6 +203,20 @@ def sun(color="#f2b705", rays=21):
         pts.append(f'<polygon points="{50+48*math.cos(a):.2f},{50+48*math.sin(a):.2f} '
                    f'{50+27*math.cos(a1):.2f},{50+27*math.sin(a1):.2f} {50+27*math.cos(a2):.2f},{50+27*math.sin(a2):.2f}"/>')
     return f'<svg viewBox="0 0 100 100" fill="{color}"><circle cx="50" cy="50" r="27"/>{"".join(pts)}</svg>'
+
+
+# Kurmanji only: if the card overflows, shrink headline/points/rows/note step by step (down to 64%) until it fits.
+FIT_JS = """(() => {
+  const over = () => { const f = document.querySelector('.foot').getBoundingClientRect();
+    const m = document.querySelector('.main'); return f.bottom > 1351 || m.scrollHeight > m.clientHeight + 1; };
+  if (!over()) return 1;
+  const els = [...document.querySelectorAll('h1, li, .row .lb, .row .new, .row .old, .note')]
+    .map(e => [e, parseFloat(getComputedStyle(e).fontSize)]);
+  for (let s = 0.96; s >= 0.64; s -= 0.04) {
+    els.forEach(([e, f]) => e.style.fontSize = (f * s) + 'px');
+    if (!over()) return s;
+  }
+  return 0; })()"""
 
 
 def card_html(p, date_label, photo_uri=None, lang="ckb"):
@@ -302,6 +319,8 @@ def main():
                 photo_uri = ph.resolve().as_uri()
             h.write_text(card_html(p, date_label, photo_uri, lang), encoding="utf-8")
             pg.goto(h.as_uri()); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(300)
+            if lang == "kmr":
+                pg.evaluate(FIT_JS)  # Latin-script Kurmanji runs longer than Sorani: shrink text a little until it fits
             # overflow check: footer must end inside the card, spacer must not be negative
             over = pg.evaluate("(() => { const f=document.querySelector('.foot').getBoundingClientRect();"
                                " const m=document.querySelector('.main');"
