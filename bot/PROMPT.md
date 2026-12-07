@@ -193,6 +193,11 @@ Skip a story if it was already posted (publish.py also skips a source that is in
                                        // jobs | food | health | housing | culture | sports | weather
    "tag": "کوردستان",                  // short label, e.g. کوردستان / کۆچ و پەنابەری / کەنەدا / کۆمەڵگەی کوردی / جیهان /
                                        // پارە و یارمەتی / گەشت / بۆنە و چالاکی / هەلی کار / خواردنی کوردی / تەندروستی / وەرزش
+   "region": "on",                     // REQUIRED on every Canada post (the owner, 2026-12-07): where the story is.
+                                       // ca = Canada-wide / federal, bc = British Columbia, on = Ontario, qc = Quebec.
+                                       // Another province: "region": "ab" plus "region_name": "ئاڵبێرتا" (grey label, no flag).
+                                       // The card shows the province's round flag + name top-left, and the footer band
+                                       // (source + @kurdemalan.ca) takes the province colour.
    "photo": {"file": "photos/01.jpg", "credit": "Photo: ... / Wikimedia Commons / CC BY 4.0",
              "source": "https://commons.wikimedia.org/wiki/File:..."},   // OPTIONAL (see 3b)
    "title": "هەولێر و بەغدا لەسەر سێ لە چوار خاڵ ڕێک کەوتن",

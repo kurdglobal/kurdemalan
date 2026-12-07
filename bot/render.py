@@ -4,7 +4,7 @@ Usage: python render.py posts.json OUT_DIR
 Needs: pip install playwright && python -m playwright install chromium
 Exit code 2 if any card's text overflows the image (shorten the text and re-run).
 """
-import html, json, math, pathlib, sys, datetime
+import os, html, json, math, pathlib, sys, datetime
 
 HERE = pathlib.Path(__file__).resolve().parent
 FONTS = HERE / "fonts"
@@ -15,6 +15,14 @@ COLORS = {"kurdistan": "#138a43", "canada": "#c8102e", "world": "#1f5fa8", "comm
           "money": "#6a3fb5", "travel": "#0e7c86", "events": "#e2662b", "jobs": "#2b7a0b",
           "food": "#c2410c", "health": "#d6336c", "housing": "#1d4ed8", "culture": "#9d174d",
           "sports": "#0369a1", "weather": "#475569"}
+# Province label (owner, 2026-12-07): every Canada post shows WHERE it is, by name and colour.
+# posts.json "region": ca (Canada-wide/federal), bc, on, qc; any other province: "region_name" with grey.
+REGIONS = {"ca": ("هەموو کەنەدا", "#c8102e"), "bc": ("بریتش کۆلۆمبیا", "#00796b"),
+           "on": ("ئانتاریۆ", "#e65100"), "qc": ("کێبێک", "#0033a0")}
+# Round flag in the label: bot/flags/<region>.svg (public-domain flags from Wikimedia Commons).
+# REG_STYLE "flag" = flag only, "flag+name" = flag and the province name.
+REG_STYLE = os.environ.get("KM_REG_STYLE", "flag+name")
+FLAG_POS = {"on": "80% 50%"}  # where to centre the round crop on each flag
 
 
 def kurdish_date(iso):
@@ -123,6 +131,21 @@ body.clean{{background:#0f1f36}}
 .split .ph{{height:560px}}
 .split .ph .tag{{top:24px}}
 .split .sub{{position:absolute;bottom:24px;right:40px;background:#07101f;color:#fff;font-size:34px;padding:6px 22px 10px;border-radius:6px;-webkit-text-stroke:1.2px currentColor}}
+/* province label: top-left on photo cards, beside the tag on classic cards */
+.reg{{position:absolute;top:30px;left:44px;z-index:5;display:flex;align-items:center;gap:10px;font-family:Head;font-size:38px;color:#fff;background:var(--r);padding:6px 26px 12px 22px;border-radius:40px;border:4px solid #fff;box-shadow:0 4px 14px rgba(0,0,0,.4);-webkit-text-stroke:1.2px currentColor}}
+.reg svg{{width:34px;height:34px;flex-shrink:0;margin-top:6px}}
+.reg .flag{{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;margin:4px -12px 0 0;box-shadow:0 0 0 2px rgba(255,255,255,.9)}}
+.reg.only{{padding:0;border-radius:50%;background:none}}
+.reg.only .flag{{width:96px;height:96px;margin:0;box-shadow:none}}
+body.has-reg.flagonly .cr{{top:150px}}
+.reg.in.only{{margin-bottom:14px}}
+.reg.in.only .flag{{width:84px;height:84px}}
+.reg.in{{position:static;display:inline-flex;vertical-align:top;margin:0 18px 26px 0;box-shadow:none}}
+body.has-reg .cr{{top:112px}}
+body.clean.has-reg .cr{{top:auto}}
+/* footer band (source + page name) takes the province colour too (owner, 2026-12-07); white text, contrast >= 3.8:1 */
+body.has-reg .foot{{background:var(--r);color:#fff}}
+body.has-reg .foot b,body.has-reg .foot .h{{color:#fff}}
 """
 
 
@@ -147,6 +170,19 @@ def card_html(p, date_label, photo_uri=None):
     logo = (f'<div class="logo">{sun()}<div><div class="nm">{e(PAGE)}</div>'
             f'<div class="en">KURDEMAŁAN CANADA</div></div></div>')
     tag = f'<div class="tag" style="background:{color}">{e(p["tag"])}</div>'
+    reg = ""
+    r = (p.get("region") or "").lower()
+    if r in REGIONS or p.get("region_name"):
+        rname, rcol = REGIONS.get(r, (p.get("region_name"), "#455a64"))
+        if p.get("region_name"):
+            rname = p["region_name"]
+        pin = ('<svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7z'
+               'm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>')
+        fl = HERE / "flags" / f"{r}.svg"
+        if fl.exists():
+            pin = f'<img class="flag" src="{fl.resolve().as_uri()}" style="object-position:{FLAG_POS.get(r, "50% 50%")}">'
+        name = "" if (REG_STYLE == "flag" and fl.exists()) else f"<span>{e(rname)}</span>"
+        reg = f'<div class="reg{{IN}}{" only" if not name else ""}">{pin}{name}</div>'
     pts = ("<ol>" + "".join(f"<li>{e(x)}</li>" for x in p["points"]) + "</ol>") if p.get("points") else ""
     extra = ""
     if p.get("table"):
@@ -161,7 +197,11 @@ def card_html(p, date_label, photo_uri=None):
     title = e(p["title"])
     if lay == "poster" and p.get("highlight") and e(p["highlight"]) in title:
         title = title.replace(e(p["highlight"]), f'<span class="hi">{e(p["highlight"])}</span>', 1)
-    style = f"--c:{color}"
+    style = f"--c:{color}" + (f";--r:{rcol}" if reg else "")
+    if lay == "classic" and reg:
+        tag += reg.replace("{IN}", " in", 1)
+    elif reg:
+        tag += reg.replace("{IN}", "", 1)
     if lay == "panel":
         b = (f'<div class="ph" style="background-image:url(&quot;{photo_uri}&quot;)">{badge}{tag}<div class="cr">{credit}</div></div>'
              f'<div class="main"><h1>{title}</h1>{pts}{extra}<div class="spacer"></div></div>')
@@ -172,7 +212,7 @@ def card_html(p, date_label, photo_uri=None):
     elif lay == "clean":
         sub = f'<div class="sub">{e(p["sub"])}</div>' if p.get("sub") else ""
         b = (f'<div class="bgph" style="background-image:url(&quot;{photo_uri}&quot;)"></div>'
-             f'<div class="main">{logo}<h1>{title}</h1>{sub}</div><div class="cr">{credit}</div>')
+             f'{reg.replace("{IN}", "")}<div class="main">{logo}<h1>{title}</h1>{sub}</div><div class="cr">{credit}</div>')
     elif lay == "split":
         light = p.get("split_bg") == "light"
         sb, sf = ("#e9edf2", "#07101f") if light else ("#0f1f36", "#fff")
@@ -186,7 +226,7 @@ def card_html(p, date_label, photo_uri=None):
     b += (f'<div class="stripe"></div><div class="foot"><span>سەرچاوە: <b>{e(p["source_name"])}</b></span>'
           f'<span class="h">@kurdemalan.ca</span></div>')
     return (f'<!DOCTYPE html><html lang="ckb" dir="rtl"><head><meta charset="utf-8"><style>{CSS}</style></head>'
-            f'<body class="{lay}" style="{style}">{b}</body></html>')
+            f'<body class="{lay}{" has-reg" if reg else ""}{" flagonly" if " only" in reg else ""}" style="{style}">{b}</body></html>')
 
 
 def main():
