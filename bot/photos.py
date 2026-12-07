@@ -10,7 +10,7 @@ Only licences that allow reuse with credit are accepted: CC0 / Public domain / C
 NC (non-commercial) and ND (no-derivatives) licences, "fair use" and unknown licences are rejected.
 Never use photos copied from Instagram pages or news websites: they belong to their photographers.
 """
-import html, json, re, sys, urllib.parse, urllib.request
+import html, json, os, re, sys, urllib.parse, urllib.request
 
 API = "https://commons.wikimedia.org/w/api.php"
 UA = {"User-Agent": "KurdemalanBot/1.0 (https://github.com/kurdglobal/kurdemalan)"}
@@ -99,10 +99,13 @@ def _ov(d):
 
 def ov_search(q, n=12):
     url = OV + "?" + urllib.parse.urlencode({"q": q, "license": ",".join(OV_LIC), "page_size": str(n), "mature": "false"})
-    try:
-        return [_ov(d) for d in json.loads(_read(url, tries=3)).get("results", [])]
+    if os.environ.get("KM_NO_OPENVERSE"):
+        return []
+    try:  # fail FAST: one try, short timeout (some sandboxes cannot reach Openverse at all)
+        with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=8) as r:
+            return [_ov(d) for d in json.loads(r.read()).get("results", [])]
     except Exception as e:  # Openverse down or blocked: Commons still works
-        print(f"(Openverse not reachable: {e})", file=sys.stderr)
+        print(f"(Openverse not reachable: {e}; set KM_NO_OPENVERSE=1 to skip it)", file=sys.stderr)
         return []
 
 
