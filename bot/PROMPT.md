@@ -356,6 +356,45 @@ It commits the JPEGs to `images/$TODAY-$RUN/` in this repo and pushes (so Instag
 Also commit `$WORK/posts.json` to `images/$TODAY-$RUN/posts.json` and push, so there is a record of every caption and source.
 If `images/$TODAY-$RUN/` already exists (a re-run), add `-2` to the work dir name so files are not overwritten.
 
+## 5b. Kurmanji edition → @kurdemalan.ca_k (the owner, 2026-12-07)
+The owner wants every story ALSO on the Kurmanji page @kurdemalan.ca_k, in the same run. Do this after the Sorani posts are
+published (Sorani never waits for Kurmanji; if anything here fails, the Sorani posts still count, report the error).
+```bash
+python bot/publish.py --check --lang kmr     # if this fails: skip 5b and report the error
+mkdir -p $WORK-kmr
+```
+1. Take ONLY the stories that were really published on @kurdemalan.ca in this run (same order, same slug, category, region,
+   layout, sub/highlight, photo and photo credit; copy the photo files: `cp -r $WORK/photos $WORK-kmr/`).
+2. Write `$WORK-kmr/posts.json` with `"lang": "kmr"` at the top: `{"date": "YYYY-MM-DD", "lang": "kmr", "posts": [...]}`.
+   Write the Kurmanji text FROM THE ORIGINAL SOURCE PAGE (English/French), with the same verified facts. Do not translate the Sorani
+   text word by word, and add no fact that is not in the Sorani post and on the source page.
+3. Render and look: `python bot/render.py $WORK-kmr/posts.json $WORK-kmr`, then open every `$WORK-kmr/*.jpg` with the Read tool.
+   The card is left-to-right, with the "Kurdemalan" logo, Kurmanji province names and "Çavkanî:" in the footer (all automatic).
+4. Publish: `python bot/publish.py $WORK-kmr/posts.json $WORK-kmr` (`"lang": "kmr"` sends it to @kurdemalan.ca_k and adds
+   «Çavkanî: …» / «Wêne: …» to the captions). Commit `$WORK-kmr/posts.json` to `images/$TODAY-$RUN-kmr/posts.json` and push.
+
+**Kurmanji language rules (the owner reads every word):**
+- Standard Kurmanji in the Latin (Hawar) alphabet with ç ê î ş û (never c/e/i/s/u instead, never Turkish ı ğ ö ü). Write it the
+  way Rudaw Kurmancî (rudaw.net/kurmanci) and Kurdistan24 Kurmancî (kurdistan24.net/kmr) write: simple, clear, natural Kurmanji,
+  like a text originally written in Kurmanji, never translated Kurmanji. Complete sentences, verb at the end, correct izafe
+  (-ê / -a / -ên / -yê / -ya) and correct ergative past tense (ez hatim / min got; hikûmetê biryar da).
+- Simplest words: Kanada, hikûmet, pere, alîkarî, kar, xwendin, tenduristî, xanî, kirê, koçber, penaber, bac, dolar, belaş,
+  serlêdan (application), mercên beşdariyê (eligibility), dawiya serlêdanê (deadline). Keep official programme names in English in
+  the caption, e.g. «alîkariya kirêyê (Toronto Rent Bank)».
+- Names: Kurmanji uses Latin letters, so places and people keep their OFFICIAL spelling (Toronto, Vancouver, Surrey, Laval, Ottawa,
+  Mark Carney), except names Kurmanji already has (Kanada, Amerîka, Kurdistan, Hewlêr, Silêmanî). Province names on the card come
+  from render.py: Hemû Kanada, Ontario, Quebec, Kolumbiya Brîtanî.
+- Months: Kanûna Paşîn, Sibat, Adar, Nîsan, Gulan, Hezîran, Tîrmeh, Tebax, Îlon, Cotmeh, Mijdar, Kanûna Pêşîn
+  («7ê Kanûna Pêşîn», «heta 15ê Sibatê»). Western digits, $ amounts like the Sorani posts (7,500 dolar).
+- Card limits: title max ~50 characters (photo cards ~45), points 3–4 items of max ~42 characters, each a short complete
+  sentence with a verb («Sînor dibe 7,500 dolar»). `tag` in Kurmanji: Pere û bac, Koç û penaberî, Kar, Xwendin û kar, Tenduristî,
+  Xanî û kirê, Malbat û zarok, Çalakî, Civak, Fêrbûna ziman, Ewlehî, Hatin û çûn, Kurdên Kanadayê.
+- Caption: same structure as the Sorani caption (headline, 2–4 short paragraphs: who it is for, what they get, how to get it,
+  deadline, cost, official link), then «Çavkanî: <name>» + «🔗 <url>» (Kurdish news outlets: name only, no link), then hashtags:
+  `#Kurdemalan #KurdênKanadayê <3–5 relevant hashtags, Kurmanji + English>`. No right-to-left alignment rule is needed.
+- Before publishing, read every Kurmanji title, point and caption once more only for spelling (ç ê î ş û), izafe and natural
+  Kurmanji. If you are not sure of a Kurmanji word, use the word Rudaw/Kurdistan24 Kurmancî use (search their site), or a simpler one.
+
 ## 6. Log
 If the Google Drive connector is available: create a Google Doc named `Kurdemalan log YYYY-MM-DD` with, for each post, the title, the Instagram link and the source link (folder: "Kurdemalan" in My Drive if you can find it).
-Finish with a short summary: posts published (links), stories skipped and why, any warnings (e.g. token expiry).
+Finish with a short summary: posts published (links) on @kurdemalan.ca AND on @kurdemalan.ca_k (Kurmanji), stories skipped and why, any warnings (e.g. token expiry).
