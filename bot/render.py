@@ -32,7 +32,7 @@ LANGS = {
     "kmr": {"page": "Kurdemalan", "en": "KANADA", "src": "Çavkanî:", "handle": "@kurdemalan.ca_k",
             "months": ["Kanûna Paşîn", "Sibat", "Adar", "Nîsan", "Gulan", "Hezîran",
                        "Tîrmeh", "Tebax", "Îlon", "Cotmeh", "Mijdar", "Kanûna Pêşîn"],
-            "regions": {"ca": "Hemû Kanada", "bc": "Kolumbiya Brîtanî", "on": "Ontario", "qc": "Quebec"}},
+            "regions": {"ca": "Hemû Kanada", "bc": "British Columbia", "on": "Ontario", "qc": "Quebec"}},
 }
 
 

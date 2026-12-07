@@ -386,9 +386,13 @@ mkdir -p $WORK-kmr
 - Simplest words: Kanada, hikûmet, pere, alîkarî, kar, xwendin, tenduristî, xanî, kirê, koçber, penaber, bac, dolar, belaş,
   serlêdan (application), mercên beşdariyê (eligibility), dawiya serlêdanê (deadline). Keep official programme names in English in
   the caption, e.g. «alîkariya kirêyê (Toronto Rent Bank)».
-- Names: Kurmanji uses Latin letters, so places and people keep their OFFICIAL spelling (Toronto, Vancouver, Surrey, Laval, Ottawa,
-  Mark Carney), except names Kurmanji already has (Kanada, Amerîka, Kurdistan, Hewlêr, Silêmanî). Province names on the card come
-  from render.py: Hemû Kanada, Ontario, Quebec, Kolumbiya Brîtanî.
+- Names (the owner, 2026-12-07): NEVER translate a proper name. Kurmanji uses Latin letters, so every place, person,
+  organisation, programme, park, building and event keeps its OFFICIAL name exactly as the source writes it: British Columbia
+  (never «Kolumbiya Brîtanî»), Greater Toronto Area, Mount Robson, Parliament Hill, Canada Post, Polytechnique Montréal,
+  Toronto, Vancouver, Surrey, Mark Carney. Kurmanji case endings may be added after the name (li British Columbiayê, li Torontoyê).
+  If a reader may not know what the name is, explain it with ordinary Kurmanji words around it (Posta Kanadayê → «şirketa postê
+  Canada Post»), but the name itself stays as it is. Only names Kurmanji already has stay in Kurmanji: Kanada, Amerîka,
+  Kurdistan, Hewlêr, Silêmanî. Province names on the card come from render.py: Hemû Kanada, Ontario, Quebec, British Columbia.
 - Months: Kanûna Paşîn, Sibat, Adar, Nîsan, Gulan, Hezîran, Tîrmeh, Tebax, Îlon, Cotmeh, Mijdar, Kanûna Pêşîn
   («7ê Kanûna Pêşîn», «heta 15ê Sibatê»). Western digits, $ amounts like the Sorani posts (7,500 dolar).
 - Card limits: title max ~50 characters (photo cards ~45), points 3–4 items of max ~42 characters, each a short complete
