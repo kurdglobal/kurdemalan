@@ -404,6 +404,19 @@ mkdir -p $WORK-kmr
 - Before publishing, read every Kurmanji title, point and caption once more only for spelling (ç ê î ş û), izafe and natural
   Kurmanji. If you are not sure of a Kurmanji word, use the word Rudaw/Kurdistan24 Kurmancî use (search their site), or a simpler one.
 
+## 5c. Telegram channel t.me/kurdemalan_ca (the owner, 2026-12-07): ONE channel, both dialects together
+Run this after 5 and 5b, also when 5b was skipped (then the Sorani card is posted alone):
+```bash
+python bot/telegram.py --check && python bot/telegram.py $WORK $WORK-kmr
+```
+- Each story becomes one album: the Sorani card, then the Kurmanji card, with one short caption under it (the opening of the
+  Sorani caption, the opening of the Kurmanji caption, «سەرچاوە / Çavkanî» + link, «وێنە / Wêne» credit). telegram.py builds it
+  from the posts.json captions you already wrote; do not write separate Telegram text.
+- It skips any story already on the channel (images/*/telegram-log.json), so a re-run never posts twice, and it commits
+  `images/$TODAY-$RUN/telegram-log.json`.
+- If `--check` fails (no TELEGRAM_BOT_TOKEN, the bot is not a channel admin, or api.telegram.org is not reachable), skip 5c and
+  report the error. Never print, echo or log the token, and never try another way of posting.
+
 ## 6. Log
 If the Google Drive connector is available: create a Google Doc named `Kurdemalan log YYYY-MM-DD` with, for each post, the title, the Instagram link and the source link (folder: "Kurdemalan" in My Drive if you can find it).
-Finish with a short summary: posts published (links) on @kurdemalan.ca AND on @kurdemalan.ca_k (Kurmanji), stories skipped and why, any warnings (e.g. token expiry).
+Finish with a short summary: posts published (links) on @kurdemalan.ca AND on @kurdemalan.ca_k (Kurmanji) AND on Telegram t.me/kurdemalan_ca, stories skipped and why, any warnings (e.g. token expiry).
