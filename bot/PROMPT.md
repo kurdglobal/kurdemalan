@@ -237,6 +237,9 @@ Lessons from run 2026-12-05-c (follow them):
 - Say plainly what happened; no vague or made-up phrases. «گورزێکی گەورە لە تۆڕێکی هۆشبەر دا» is unclear (and "network" was not in the source);
   the owner's wording is «باندێکی قاچاخی مادەی هۆشبەر» (drug-trafficking gang/network). Use the words Kurdish news sites use for the same thing.
 - Do not add facts that are not on the source page (even true ones like "a library card is free"). Advice lines must not state new facts.
+- **Quotes (lesson from run 2026-12-07-t):** a quote «...» is allowed ONLY if you copied its English words from the page you opened,
+  and it goes to the person the page says said it. That run invented a quote and gave it to a co-author whose name was only in the
+  author list. If you have no exact quote, write no quote: name the person and their role instead.
 
 **Sorani spelling rule (always): compound verbs are written as SEPARATE words.** Written together they become a noun.
 - Verb (separate): ڕێک کەوتن، ڕێک دەکەون، یەک دەگرن، واز دەهێنن، واز هێنا، کۆ دەبنەوە، کۆ بوونەوە، کۆ کرانەوە، لێک جیا کرانەوە،
