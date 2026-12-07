@@ -132,7 +132,12 @@ def ov_get(title, out):
 if __name__ == "__main__":
     if len(sys.argv) >= 3 and sys.argv[1] == "search":
         q = " ".join(sys.argv[2:])
-        for i, d in enumerate(search(q) + ov_search(q)):
+        try:
+            found = search(q)
+        except (SystemExit, Exception) as e:  # Wikimedia refused or slow: still show Openverse
+            print(f"(Wikimedia search failed: {e})", file=sys.stderr)
+            found = []
+        for i, d in enumerate(found + ov_search(q)):
             flag = "OK " if d["ok"] and (d["width"] or 0) >= 1000 else "-- "  # Openverse photos are often 1024 wide: fine
             print(f"{flag}{d['title']} | {d['width']}x{d['height']} | {d['licence']} | {d['artist']}"
                   + (f" | restrictions: {d['restrictions']}" if d["restrictions"] else ""))
