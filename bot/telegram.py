@@ -3,6 +3,7 @@
     python bot/telegram.py $WORK $WORK-kmr             # post
     python bot/telegram.py $WORK $WORK-kmr --dry-run   # build and print every caption, post nothing
     python bot/telegram.py --check                     # check the bot token and that the bot can post to the channel
+    python bot/telegram.py $WORK $WORK-kmr --recaption # rewrite the captions of albums already posted (editMessageCaption)
 
 Each story becomes one album: the Sorani card, then the Kurmanji card, with one short caption under it
 (the owner chose "two photos + short text"):
@@ -11,9 +12,12 @@ Each story becomes one album: the Sorani card, then the Kurmanji card, with one 
 
     <first paragraph of the Kurmanji caption>
 
-    سەرچاوە / Çavkanî: <source name>
+    سەرچاوە: <Sorani source name>
+    Çavkanî: <Kurmanji source name>
     🔗 <source link>              (no link for Kurdish news outlets: config.json name_only_domains)
-    وێنە / Wêne: <photo credit>   (when the card has a photo)
+
+    📷 <photo credit>             (when the card has a photo)
+(one script per line: Telegram scrambles a line that mixes right-to-left and left-to-right labels)
 
 Stories are paired by slug (the NN- prefix is ignored); the Sorani run decides which stories are posted.
 A story with no Kurmanji twin is posted with the Sorani card only.
@@ -140,15 +144,19 @@ def caption_for(ck, km):
         n = min(nlines(a), nlines(b))
         a, b = lead(ck["caption"], n), lead(km["caption"], n)
     parts = [x for x in (a, b) if x]
-    label = "سەرچاوە / Çavkanî" if ck and km else ("سەرچاوە" if ck else "Çavkanî")
-    srcline = f"{label}: {name}" if km is None or not km.get("source_name") or km["source_name"] == name \
-        else f"{label}: {name} / {km['source_name']}"
+    # One script per line: Telegram lays out each line right-to-left or left-to-right from its first letter, so a line
+    # mixing «سەرچاوە / Çavkanî: …» comes out scrambled. Sorani label line, Kurmanji label line, then link and credit.
+    srclines = []
+    if ck:
+        srclines.append(f"سەرچاوە: {ck.get('source_name') or name}")
+    if km:
+        srclines.append(f"Çavkanî: {km.get('source_name') or name}")
     if src.startswith("http") and not name_only(src):
-        srcline += f"\n🔗 {src}"
-    parts.append(srcline)
+        srclines.append(f"🔗 {src}")
+    parts.append("\n".join(srclines))
     credit = ((p.get("photo") or {}).get("credit") or "").removeprefix("Photo:").strip()
     if credit:
-        parts.append(f"{'وێنە / Wêne' if ck and km else ('وێنە' if ck else 'Wêne')}: {credit}")
+        parts.append(f"📷 {credit}")
     cap = "\n\n".join(parts)
     while tg_len(cap) > 1024 and len(parts[0]) > 60:  # shorten the Sorani lead first, then retry
         parts[0] = parts[0][: int(len(parts[0]) * 0.85)].rsplit(" ", 1)[0] + "…"
@@ -157,12 +165,14 @@ def caption_for(ck, km):
 
 
 def already_posted():
-    found = set()
+    """{source_url: message_id of the album's first photo} for everything already on the channel."""
+    found = {}
     root = repo_root()
     if root:
         for f in pathlib.Path(root).glob("images/*/telegram-log.json"):
             try:
-                found |= {e["source_url"] for e in json.loads(f.read_text(encoding="utf-8")) if e.get("message_id")}
+                found.update({e["source_url"]: e["message_id"] for e in json.loads(f.read_text(encoding="utf-8"))
+                              if e.get("message_id")})
             except (ValueError, OSError, KeyError):
                 pass
     return found
@@ -207,7 +217,23 @@ def main():
     ck, km = load(args[0]), load(args[1]) if len(args) > 1 else {}
     if not dry:
         check()
-    posted = set() if dry else already_posted()
+    posted = {} if dry else already_posted()
+    if "--recaption" in sys.argv:  # rewrite the captions of albums already on the channel (editMessageCaption)
+        for slug in (list(ck) if ck else list(km)):
+            a, b = ck.get(slug), km.get(slug)
+            mid = posted.get((a or b)[0].get("source_url", ""))
+            if not mid:
+                print(f"SKIP {slug}: not on Telegram."); continue
+            cap = caption_for(a[0] if a else None, b[0] if b else None)
+            try:
+                api("editMessageCaption", {"chat_id": CHANNEL, "message_id": mid, "caption": cap})
+                print(f"RECAPTIONED {slug}: https://t.me/{CHANNEL.lstrip('@')}/{mid}")
+            except SystemExit as e:
+                if "not modified" not in str(e):
+                    raise
+                print(f"UNCHANGED {slug}")
+            time.sleep(3)
+        return
     log = []
     try:
         # The Sorani run decides the stories; a Kurmanji folder may hold more (e.g. a day's backfill): only twins are used.
@@ -237,7 +263,7 @@ def main():
             link = f"https://t.me/{CHANNEL.lstrip('@')}/{r[0]['message_id']}"
             print(f"PUBLISHED {slug}: {link}")
             log.append({"slug": slug, "source_url": src, "message_id": r[0]["message_id"], "link": link})
-            posted.add(src)
+            posted[src] = r[0]["message_id"]
             time.sleep(4)
     finally:
         if not dry:
