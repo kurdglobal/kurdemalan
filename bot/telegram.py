@@ -15,7 +15,8 @@ Each story becomes one album: the Sorani card, then the Kurmanji card, with one 
     🔗 <source link>              (no link for Kurdish news outlets: config.json name_only_domains)
     وێنە / Wêne: <photo credit>   (when the card has a photo)
 
-Stories are paired by slug (the NN- prefix is ignored). A story with no Kurmanji twin is posted with the Sorani card only.
+Stories are paired by slug (the NN- prefix is ignored); the Sorani run decides which stories are posted.
+A story with no Kurmanji twin is posted with the Sorani card only.
 A source already in any images/*/telegram-log.json is skipped, so re-running a run never posts twice.
 
 Auth: env TELEGRAM_BOT_TOKEN (set by the owner in the cloud environment; never print it, never commit it).
@@ -209,7 +210,9 @@ def main():
     posted = set() if dry else already_posted()
     log = []
     try:
-        for slug in list(ck) + [s for s in km if s not in ck]:
+        # The Sorani run decides the stories; a Kurmanji folder may hold more (e.g. a day's backfill): only twins are used.
+        # With no Sorani posts.json (only a Kurmanji folder given) the Kurmanji stories are posted alone.
+        for slug in (list(ck) if ck else list(km)):
             a, b = ck.get(slug), km.get(slug)
             p = (a or b)[0]
             src = p.get("source_url", "")
