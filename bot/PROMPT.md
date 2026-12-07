@@ -372,6 +372,11 @@ mkdir -p $WORK-kmr
    The card is left-to-right, with the "Kurdemalan" logo, Kurmanji province names and "Çavkanî:" in the footer (all automatic).
 4. Publish: `python bot/publish.py $WORK-kmr/posts.json $WORK-kmr` (`"lang": "kmr"` sends it to @kurdemalan.ca_k and adds
    «Çavkanî: …» / «Wêne: …» to the captions). Commit `$WORK-kmr/posts.json` to `images/$TODAY-$RUN-kmr/posts.json` and push.
+5. PARALLEL CHECK (the owner, 2026-12-07: the two pages must always carry the same stories):
+   `python bot/parity.py $WORK $WORK-kmr`. Exit 0 = parallel. Exit 1 = a story is on one page only: if it is missing on
+   Kurmanji, run `python bot/publish.py $WORK-kmr/posts.json $WORK-kmr` once more (it skips what is already live and posts
+   only what is missing), then run parity.py again. If a Kurmanji post is there but its Sorani twin failed, report it (never
+   delete anything yourself). Put the parity.py result in the final summary.
 
 **Kurmanji language rules (the owner reads every word):**
 - Standard Kurmanji in the Latin (Hawar) alphabet with ç ê î ş û (never c/e/i/s/u instead, never Turkish ı ğ ö ü). Write it the

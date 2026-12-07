@@ -130,9 +130,21 @@ def already_posted(recent):
 def save_log(img_dir, log):
     """Write publish-log.json next to the images and into the repo (images/<day>/) and push it, so later
     runs know which sources are live (captions of Kurdish-news posts carry no link to match)."""
+    root = repo_root()
+    old = []
+    for f in [img_dir / "publish-log.json"] + ([pathlib.Path(root) / "images" / img_dir.name / "publish-log.json"] if root else []):
+        try:
+            old += [e for e in json.loads(f.read_text(encoding="utf-8")) if e.get("media_id")]
+        except (ValueError, OSError):
+            pass
+    seen, merged = set(), []
+    for e in old + log:  # keep earlier runs' entries; a re-run only adds what it newly published
+        k = e.get("media_id") or ("dry", e.get("slug"))
+        if k not in seen:
+            seen.add(k); merged.append(e)
+    log = sorted(merged, key=lambda e: e.get("slug", ""))
     body = json.dumps(log, ensure_ascii=False, indent=1)
     (img_dir / "publish-log.json").write_text(body, encoding="utf-8")
-    root = repo_root()
     if not root or not any(e.get("media_id") for e in log):
         return
     dest = pathlib.Path(root) / "images" / img_dir.name
@@ -276,6 +288,13 @@ def main():
     gh = github_publish_images(img_dir)
     print("GitHub image hosting:", "on" if gh else "off")
     log = []
+    try:
+        publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log)
+    finally:
+        save_log(img_dir, log)  # also when a post fails half-way, so the posts already live are recorded
+
+
+def publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log):
     for i, p in enumerate(data["posts"], 1):
         slug = f'{i:02d}-{p["slug"]}'
         src = p.get("source_url", "")
@@ -318,7 +337,6 @@ def main():
         print(f"PUBLISHED {slug}: {link}")
         log.append({"slug": slug, "media_id": m["id"], "permalink": link, "source_url": src})
         time.sleep(20)
-    save_log(img_dir, log)
 
 
 if __name__ == "__main__":
