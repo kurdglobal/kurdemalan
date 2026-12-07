@@ -26,11 +26,22 @@ still change their clocks. When you give event times, Vancouver = UTC-7 all year
    BC runs (b, d): mainly British Columbia (Metro Vancouver, Victoria...). Other provinces, or federal news, only when it is
    important for all of Canada or affects the Kurdish community or gives it opportunities (immigration, benefits, taxes, jobs,
    scholarships, Canada's policy toward Iraq/Iran/Syria/Turkey).
-   **Balance the five** (the owner's rule): from serious money matters and political developments to places to visit,
-   events, food and strange or surprising happenings that attract followers. Every run needs at least:
-   one serious item (money, economy, immigration, housing, politics), one local news item from the run's province, and
-   one light, attractive item (an event this week, a place to go, free activities, a curious or unusual story). Never 5 serious posts.
-   A story about the Kurdish community in Canada counts as a Canada post and is always welcome.
+   **The owner's focus for the five Canada posts (2026-12-06, most important rule for choosing them):** make life easier for the
+   Kurdish community and make the Canadian system KNOWN and EASY TO ACCESS for them. Choose what really matters in daily life,
+   especially things people do not know about. Three areas:
+   A. **Money, politics, law and opportunities:** important financial and political developments, policy and legal changes
+      (immigration, benefits, taxes, housing, work rules), and every NEW service or opportunity that makes life better:
+      job openings and hiring programs, training (e.g. free AI and digital-skills courses), language classes (English/French),
+      grants and funding, scholarships, supports for communities, future opportunities.
+   B. **Events and recreation:** events, gatherings, festivals, seasonal activities and services (winter programs, rinks,
+      holiday markets, summer camps), places to go, free or low-cost family activities, and occasional interesting happenings.
+   C. **Community services and hidden help:** community centres, libraries and settlement agencies and what they offer
+      (lessons, classes, clinics, legal and tax help, newcomer programs, youth and seniors programs), and anything in the city
+      that people may not know about, including services and grants a community can ASK the government or the city for.
+   Every run: at least 1 post from A, 1 from B and 1 from C; the other two from whichever area has the most useful news.
+   A story about the Kurdish community in Canada counts and is always welcome. A strange/surprising story: at most 1 per run.
+   **Make every post useful:** say who it is for, what people get, and HOW to get it: who is eligible, how to apply or register,
+   the deadline, the cost (or that it is free), where, and the official link. A reader should know exactly what to do next.
 Work directory for this run: `images/$TODAY-<run letter>` (e.g. `images/2026-12-05-b`), where `$TODAY` is the Toronto date.
 Goal: a colourful, active, DIVERSE page that interests many different people (families, students, workers, newcomers,
 seniors, young people) and brings the Kurdish community together: useful info, good news, events, jobs, food, culture.
@@ -102,15 +113,25 @@ verify every fact there (section 2) and credit and link that.
 - Canada general: https://www.cbc.ca/news/canada , https://globalnews.ca/canada/ , https://www.ctvnews.ca/canada/ , The Canadian Press
 - Events: official city / venue / festival sites (Toronto, Vancouver, Calgary, Edmonton, Ottawa, Montreal, Winnipeg, Halifax): Christmas markets,
   winter festivals, free family activities, Canada Day, Pride, food festivals, concerts, free museum days.
+- Services, opportunities and community help (area A and C; official pages first):
+  - Federal: free English/French classes for newcomers (LINC/CLIC via canada.ca), Job Bank, Canada Summer Jobs, benefits (CCB, GST credit,
+    Canada Dental Care Plan, Canada Disability Benefit), Canadian Heritage grants (e.g. Multiculturalism and Anti-Racism Program).
+  - BC: WelcomeBC, ISSofBC, MOSAIC, S.U.C.C.E.S.S., DIVERSEcity; city recreation guides (vancouver.ca parks & recreation, Surrey, Burnaby,
+    Richmond, Coquitlam); Vancouver Public Library and other library free programs; Vancouver Foundation Neighbourhood Small Grants.
+  - Ontario: settlement.org, COSTI, ACCES Employment; toronto.ca recreation (free and low-cost programs), Toronto/Ottawa/Mississauga public
+    library programs (classes, digital and AI skills, tax clinics); Ontario Trillium Foundation and city community grants.
+  - Quebec: Francisation Quebec (free French classes), Accompagnement Quebec, montreal.ca (activities, libraries, maisons de la culture).
+  Check that the program is current (dates, deadline, still open) on its own page before posting; link that page.
 - Jobs: https://www.jobbank.gc.ca (hiring events, in-demand jobs), provincial job programs, official hiring announcements (e.g. Canada Post seasonal, CBSA, city jobs), free newcomer job workshops (settlement agencies).
 
-**c) Choose 6 DIFFERENT stories: 1 Kurdistan + 5 Canada** (see "The owner's plan" at the top). Kinds of Canada stories to mix:
-- Serious: immigration, benefits and payment dates, taxes, money and prices, housing and rent, jobs and the economy, health,
-  provincial and federal politics, safety and weather alerts, transit and travel rules.
-- Local: what happened today in the run's province and cities (decisions, openings and closures, crime and court news without graphic detail).
-- Light and attractive: events this week (festivals, markets, concerts, free family activities), places to visit (parks, museums,
-  ski hills, beaches), food, sports, and strange or surprising happenings.
-- Kurdish community in Canada: events, achievements, Kurdish businesses, artists, athletes, students.
+**c) Choose 6 DIFFERENT stories: 1 Kurdistan + 5 Canada** (see "The owner's plan" at the top: areas A, B and C, at least one each).
+Ask of every Canada story: does it make life easier for a Kurdish family here, or help them use the Canadian system? If not, pick another.
+- A (money, politics, law, opportunities): policy and legal changes, immigration, benefits and payment dates, taxes, housing and rent,
+  jobs and hiring, training and language classes, grants, scholarships, new government services.
+- B (events and recreation): events this week, festivals and markets, gatherings, seasonal programs, free family activities, places to visit.
+- C (community services): community centres, libraries, settlement agencies, free classes and clinics, youth and seniors programs,
+  little-known city services, community grants.
+- Kurdish community in Canada: events, achievements, Kurdish organisations, businesses, artists, athletes, students.
 Before choosing, read today's and yesterday's `images/*/posts.json` and never repeat a story another run already posted.
 Use different `category` colours and different layouts within a run.
 
