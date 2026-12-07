@@ -24,10 +24,23 @@ REGIONS = {"ca": ("هەموو کەنەدا", "#c8102e"), "bc": ("بریتش کۆ
 REG_STYLE = os.environ.get("KM_REG_STYLE", "flag+name")
 FLAG_POS = {"on": "80% 50%"}  # where to centre the round crop on each flag
 
+# Kurmanji edition (@kurdemalan.ca_k, owner 2026-12-07): posts.json "lang": "kmr" -> Latin script, left-to-right card,
+# "Kurdemalan" logo in Merienda, Kurmanji labels. Everything else (layouts, colours, flags) is the same as Sorani.
+LANGS = {
+    "ckb": {"page": PAGE, "en": "KURDEMAŁAN CANADA", "src": "سەرچاوە:", "handle": "@kurdemalan.ca", "months": MONTHS,
+            "regions": {k: v[0] for k, v in REGIONS.items()}},
+    "kmr": {"page": "Kurdemalan", "en": "KANADA", "src": "Çavkanî:", "handle": "@kurdemalan.ca_k",
+            "months": ["Kanûna Paşîn", "Sibat", "Adar", "Nîsan", "Gulan", "Hezîran",
+                       "Tîrmeh", "Tebax", "Îlon", "Cotmeh", "Mijdar", "Kanûna Pêşîn"],
+            "regions": {"ca": "Hemû Kanada", "bc": "Kolumbiya Brîtanî", "on": "Ontario", "qc": "Quebec"}},
+}
 
-def kurdish_date(iso):
+
+def kurdish_date(iso, lang="ckb"):
     d = datetime.date.fromisoformat(iso)
-    m = MONTHS[d.month - 1]
+    m = LANGS[lang]["months"][d.month - 1]
+    if lang == "kmr":
+        return f"{d.day} {m} {d.year}"
     return f"{d.day}ی {m}{'' if m.endswith('ی') else 'ی'} {d.year}"
 
 
@@ -148,6 +161,36 @@ body.has-reg .foot{{background:var(--r);color:#fff}}
 body.has-reg .foot b,body.has-reg .foot .h{{color:#fff}}
 """
 
+# Kurmanji: left-to-right mirror of the rules above, Latin fonts, Merienda logo
+CSS_KMR = f"""
+@font-face{{font-family:LogoL;src:url('{fu("Merienda.ttf")}')}}
+body{{direction:ltr;font-family:Slab,sans-serif}}
+.tag,h1,.foot b{{font-family:Slab}}
+.sunbg{{left:auto;right:-150px}}
+.logo .nm{{font-family:LogoL;font-weight:700;-webkit-text-stroke:0;font-size:60px}}
+.badge .logo .nm{{font-size:40px}}
+.clean .logo .nm{{font-size:46px}}
+.logo .en{{text-align:left}}
+.clean .logo .en{{text-align:center}}
+li{{padding-right:0;padding-left:92px}}
+li:before{{right:auto;left:0}}
+.panel li{{padding-right:0;padding-left:66px}}
+.poster li{{padding-left:0}}
+.row{{border-right:0;border-left:8px solid var(--c)}}
+.row .new{{text-align:right}}
+.badge{{right:auto;left:30px;padding:12px 20px 12px 24px}}
+.badge .date{{border-right:0;padding-right:0;border-left:2px solid #2c3f5c;padding-left:16px}}
+.ph .tag,.poster .tag{{right:auto;left:30px}}
+.cr{{left:auto;right:16px}}
+.split .badge{{right:auto;left:50%;transform:translateX(-50%)}}
+.split .sub{{right:auto;left:40px}}
+.reg{{left:auto;right:44px;padding:6px 22px 12px 26px;font-family:Slab}}
+.reg .flag{{margin:4px 0 0 -12px}}
+.date{{-webkit-text-stroke:.4px currentColor;white-space:nowrap}}
+.foot span:first-child{{-webkit-text-stroke:.8px currentColor}}
+.reg.in{{margin:0 0 26px 18px}}
+"""
+
 
 def sun(color="#f2b705", rays=21):
     pts = []
@@ -159,21 +202,23 @@ def sun(color="#f2b705", rays=21):
     return f'<svg viewBox="0 0 100 100" fill="{color}"><circle cx="50" cy="50" r="27"/>{"".join(pts)}</svg>'
 
 
-def card_html(p, date_label, photo_uri=None):
+def card_html(p, date_label, photo_uri=None, lang="ckb"):
     """Layouts (p["layout"]): photo cards -> "clean" (default, Hawlati style), "panel", "poster", "split"; no photo -> "classic".
     Vary layouts across a day's posts; all keep white-on-dark (or dark-on-light) high contrast."""
     e = html.escape
+    L = LANGS[lang]
     color = COLORS.get(p.get("category", "canada"), "#c8102e")
     lay = p.get("layout") or ("clean" if photo_uri else "classic")
     if not photo_uri:
         lay = "classic"
-    logo = (f'<div class="logo">{sun()}<div><div class="nm">{e(PAGE)}</div>'
-            f'<div class="en">KURDEMAŁAN CANADA</div></div></div>')
+    logo = (f'<div class="logo">{sun()}<div><div class="nm">{e(L["page"])}</div>'
+            f'<div class="en">{L["en"]}</div></div></div>')
     tag = f'<div class="tag" style="background:{color}">{e(p["tag"])}</div>'
     reg = ""
     r = (p.get("region") or "").lower()
     if r in REGIONS or p.get("region_name"):
         rname, rcol = REGIONS.get(r, (p.get("region_name"), "#455a64"))
+        rname = L["regions"].get(r, rname)
         if p.get("region_name"):
             rname = p["region_name"]
         pin = ('<svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7z'
@@ -223,9 +268,10 @@ def card_html(p, date_label, photo_uri=None):
         big = sun("#ffffff").replace("<svg ", '<svg class="sunbg" ')
         b = (f'<div class="hero">{big}<div class="top">{logo}<div class="date">{e(date_label)}</div></div>'
              f'{tag}<h1>{title}</h1></div><div class="main">{pts}{extra}<div class="spacer"></div></div>')
-    b += (f'<div class="stripe"></div><div class="foot"><span>سەرچاوە: <b>{e(p["source_name"])}</b></span>'
-          f'<span class="h">@kurdemalan.ca</span></div>')
-    return (f'<!DOCTYPE html><html lang="ckb" dir="rtl"><head><meta charset="utf-8"><style>{CSS}</style></head>'
+    b += (f'<div class="stripe"></div><div class="foot"><span>{L["src"]} <b>{e(p["source_name"])}</b></span>'
+          f'<span class="h">{L["handle"]}</span></div>')
+    css, d = (CSS + CSS_KMR, "ltr") if lang == "kmr" else (CSS, "rtl")
+    return (f'<!DOCTYPE html><html lang="{lang}" dir="{d}"><head><meta charset="utf-8"><style>{css}</style></head>'
             f'<body class="{lay}{" has-reg" if reg else ""}{" flagonly" if " only" in reg else ""}" style="{style}">{b}</body></html>')
 
 
@@ -234,7 +280,10 @@ def main():
     posts_file = pathlib.Path(sys.argv[1]).resolve()
     data = json.loads(posts_file.read_text(encoding="utf-8"))
     out = pathlib.Path(sys.argv[2]).resolve(); out.mkdir(parents=True, exist_ok=True)
-    date_label = kurdish_date(data["date"])
+    lang = data.get("lang", "ckb")
+    if lang not in LANGS:
+        raise SystemExit(f'posts.json "lang" must be one of {list(LANGS)}')
+    date_label = kurdish_date(data["date"], lang)
     bad = []
     with sync_playwright() as pw:
         br = pw.chromium.launch()
@@ -251,7 +300,7 @@ def main():
                 if not p["photo"].get("credit"):
                     raise SystemExit(f"{slug}: photo needs a credit (author / licence)")
                 photo_uri = ph.resolve().as_uri()
-            h.write_text(card_html(p, date_label, photo_uri), encoding="utf-8")
+            h.write_text(card_html(p, date_label, photo_uri, lang), encoding="utf-8")
             pg.goto(h.as_uri()); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(300)
             # overflow check: footer must end inside the card, spacer must not be negative
             over = pg.evaluate("(() => { const f=document.querySelector('.foot').getBoundingClientRect();"

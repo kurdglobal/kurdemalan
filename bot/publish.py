@@ -4,6 +4,8 @@ Usage:
   python publish.py posts.json IMAGES_DIR            # publish
   python publish.py posts.json IMAGES_DIR --dry-run  # check everything, publish nothing
   python publish.py --check                          # check token + account only
+  python publish.py --check --lang kmr               # same for the Kurmanji account (@kurdemalan.ca_k)
+posts.json "lang": "kmr" publishes to the Kurmanji account with Kurmanji caption labels; default "ckb" = @kurdemalan.ca.
 
 Auth: either a cloud "network secret" for graph.facebook.com (Authorization: Bearer <token>, added by
       the environment's proxy, so the token never appears here), or env IG_ACCESS_TOKEN.
@@ -27,6 +29,18 @@ TOKEN = os.environ.get("IG_ACCESS_TOKEN", "").strip()
 IG_LOGIN = TOKEN.startswith("IG")  # Instagram-login user token
 GRAPH = "https://" + (os.environ.get("IG_GRAPH_HOST") or ("graph.instagram.com" if IG_LOGIN else "graph.facebook.com"))
 CONFIG = json.loads((pathlib.Path(__file__).with_name("config.json")).read_text(encoding="utf-8"))
+# Per-language caption labels. "kmr" = Kurmanji edition @kurdemalan.ca_k (owner, 2026-12-07).
+LABELS = {"ckb": {"src": "سەرچاوە", "photo": "وێنە"}, "kmr": {"src": "Çavkanî", "photo": "Wêne"}}
+
+
+def account(lang):
+    """(username, known IG user id) for a language edition."""
+    if lang == "ckb":
+        return CONFIG.get("instagram_username", "kurdemalan.ca"), CONFIG.get("ig_user_id")
+    a = CONFIG.get("editions", {}).get(lang)
+    if not a:
+        raise SystemExit(f"No Instagram account for lang {lang!r} in config.json editions.")
+    return a["instagram_username"], a.get("ig_user_id")
 
 
 def api(method, path, **params):
@@ -203,10 +217,10 @@ def host_image(path, github_urls=None):
     raise SystemExit(f"All image hosts failed for {path}: {tries}")
 
 
-def check():
+def check(lang="ckb"):
     """Check the token and return the Instagram account ID to publish to."""
-    print("API host:", GRAPH, "| auth:", "IG_ACCESS_TOKEN" if TOKEN else "network secret (proxy)")
-    want = CONFIG.get("instagram_username", "kurdemalan.ca")
+    print("API host:", GRAPH, "| auth:", "IG_ACCESS_TOKEN" if TOKEN else "network secret (proxy)", "| edition:", lang)
+    want, known_id = account(lang)
     if IG_LOGIN:
         me = api("GET", "me", fields="user_id,username,account_type")
         print("Account:", me)
@@ -222,7 +236,7 @@ def check():
         if not accts:
             # A normal user token (Graph API Explorer, Facebook Login) has no assigned accounts:
             # check the known account ID directly (works when the token's user can manage it).
-            known = os.environ.get("IG_USER_ID") or CONFIG.get("ig_user_id")
+            known = os.environ.get("IG_USER_ID") or known_id
             if known:
                 try:
                     a = api("GET", known, fields="id,username")
@@ -231,12 +245,14 @@ def check():
                 except SystemExit as e:
                     print("Direct account check failed:", str(e)[:200])
         print("Instagram accounts on this token:", [a.get("username") for a in accts])
-        pick = [a for a in accts if a.get("username") == want] or accts
+        pick = [a for a in accts if a.get("username") == want]
+        if not pick and lang == "ckb":
+            pick = accts
         if not pick:
             raise SystemExit("No Instagram account is assigned to this token.")
         ig_id = pick[0]["id"]
         print("Publishing as:", pick[0].get("username"), ig_id)
-    ig_id = os.environ.get("IG_USER_ID") or ig_id or CONFIG.get("ig_user_id")
+    ig_id = os.environ.get("IG_USER_ID") or ig_id or known_id
     if not ig_id:
         raise SystemExit("Could not find the Instagram account ID.")
     return ig_id
@@ -244,11 +260,15 @@ def check():
 
 def main():
     if "--check" in sys.argv:
-        check(); return
+        check(sys.argv[sys.argv.index("--lang") + 1] if "--lang" in sys.argv else "ckb"); return
     posts_file, img_dir = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
     dry = "--dry-run" in sys.argv
     data = json.loads(posts_file.read_text(encoding="utf-8"))
-    ig_id = check()
+    lang = data.get("lang", "ckb")
+    if lang not in LABELS:
+        raise SystemExit(f'posts.json "lang" must be one of {list(LABELS)}')
+    lab = LABELS[lang]
+    ig_id = check(lang)
     lim = api("GET", f"{ig_id}/content_publishing_limit", fields="quota_usage,config")
     print("Publishing limit:", lim)
     recent = api("GET", f"{ig_id}/media", fields="id,caption,timestamp", limit=50).get("data", [])
@@ -267,15 +287,16 @@ def main():
         caption = p["caption"].strip()
         if name_only(src):  # Kurdish news outlet: name only, no link
             caption = strip_news_links(caption)
-            if "سەرچاوە" not in caption:
-                caption = add_block(caption, f"سەرچاوە: {p['source_name']}")
+            if lab["src"] not in caption:
+                caption = add_block(caption, f"{lab['src']}: {p['source_name']}")
         elif src not in caption:
-            caption = add_block(caption, f"سەرچاوە: {p['source_name']}\n🔗 {src}")
+            caption = add_block(caption, f"{lab['src']}: {p['source_name']}\n🔗 {src}")
         credit = (p.get("photo") or {}).get("credit")
         credit = credit.removeprefix("Photo:").strip() if credit else ""
         if credit and credit not in caption:
-            caption = add_block(caption, f"وێنە: {credit}")
-        caption = rtl_fix(caption)
+            caption = add_block(caption, f"{lab['photo']}: {credit}")
+        if lang == "ckb":  # right-to-left alignment fix; Kurmanji (Latin, left-to-right) needs none
+            caption = rtl_fix(caption)
         if len(caption) > 2200:
             raise SystemExit(f"{slug}: caption is {len(caption)} chars (Instagram max 2200).")
         jpg = img_dir / f"{slug}.jpg"
