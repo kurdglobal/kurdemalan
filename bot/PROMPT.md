@@ -46,6 +46,21 @@ still change their clocks. When you give event times, Vancouver = UTC-7 all year
    A story about the Kurdish community in Canada counts and is always welcome. A strange/surprising story: at most 1 per run.
    **Make every post useful:** say who it is for, what people get, and HOW to get it: who is eligible, how to apply or register,
    the deadline, the cost (or that it is free), where, and the official link. A reader should know exactly what to do next.
+   **Cover ALL of life, miss nothing (the owner, 2026-12-06):** the goal is that the Kurdish community does not miss anything and
+   is fully up to date with every side of life in the city and in Canada, so they become fully part of Canadian society and
+   its system. Rotate through this life map so that every topic comes up again and again over a few days:
+     1 work (jobs, hiring, wages, worker rights, credentials)  2 money (benefits, taxes, credits, prices, banking, rent help)
+     3 politics and government (federal, provincial, city decisions; elections and how to vote; how to reach your MP/MLA/MPP)
+     4 immigration and citizenship  5 education (schools, registration, colleges, universities, scholarships, adult learning)
+     6 language (free English/French classes)  7 health (doctors, clinics, MSP/OHIP/RAMQ, mental health, dental, pharmacare)
+     8 housing (rent rules, tenant rights, new housing programs)  9 family and children (child care, child benefit, youth)
+     10 seniors  11 transport (transit, fares, driving rules, licences)  12 safety, weather and emergencies
+     13 social life and recreation (events, sports, parks, culture, festivals, free things to do)
+     14 community services (centres, libraries, settlement agencies, legal and tax clinics, grants for community groups)
+     15 starting a business and digital/AI skills  16 the Kurdish community in Canada
+   Give every Canada post in posts.json a "topic" field with the number from this map (e.g. "topic": 7). Before choosing, read
+   the posts.json files of the last 3 days and prefer topics that have had few or no posts. Over each day, at least 8 different
+   topics should appear. Important news always wins over rotation.
 Work directory for this run: `images/$TODAY-<run letter>` (e.g. `images/2026-12-05-b`), where `$TODAY` is the Toronto date.
 Goal: a colourful, active, DIVERSE page that interests many different people (families, students, workers, newcomers,
 seniors, young people) and brings the Kurdish community together: useful info, good news, events, jobs, food, culture.
