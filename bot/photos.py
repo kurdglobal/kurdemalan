@@ -27,7 +27,10 @@ def _read(url, timeout=60, tries=7):
             if e.code not in (429, 503) or i == tries - 1:
                 raise
             wait = e.headers.get("Retry-After", "")
-            wait = int(wait) if wait.isdigit() else min(15 * 2 ** i, 120)
+            wait = min(int(wait) if wait.isdigit() else 15 * 2 ** i, 60)  # never wait hours: give up instead
+            if e.headers.get("Retry-After", "").isdigit() and int(e.headers["Retry-After"]) > 300:
+                raise SystemExit(f"Wikimedia rate limit (asks to wait {e.headers['Retry-After']}s): search Openverse only, "
+                                 "or use the photo you already have")
             print(f"(Wikimedia busy, HTTP {e.code}: waiting {wait}s)", file=sys.stderr)
             time.sleep(wait)
 
