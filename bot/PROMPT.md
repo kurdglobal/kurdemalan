@@ -180,7 +180,7 @@ Skip a story if it was already posted (publish.py also skips a source that is in
 - Write the news in your own Sorani words. Quotes: at most one short quote, marked «...».
 - Photos: NEVER take photos from Instagram pages, news websites or Google Images. They are owned by their photographers/agencies
   (even when other pages repost them) and copying them can get the account blocked. Use only free-licensed photos found with
-  `bot/photos.py` (Wikimedia Commons: CC0 / public domain / CC BY / CC BY-SA), always with the credit. See section 3b.
+  `bot/photos.py` (Wikimedia Commons + Openverse/Flickr: CC0 / public domain / CC BY / CC BY-SA), always with the credit. See section 3b.
 - Do not use photos where children or private people's faces are the main subject, no graphic photos, no photos of politicians
   for unrelated stories. A photo must fit the story (a plane for a flights story, a market for a market story).
 
@@ -246,20 +246,26 @@ Lessons from run 2026-12-05-c (follow them):
 - Verbs with prefixes ڕا / دا / هەڵ / وەر / دەر stay one word: ڕاگەیاند، دادەنرێت، هەڵبژێردرا، وەردەگرێت.
 - Mass (uncountable) nouns take a SINGULAR verb: «دۆڵمە ... دەکوڵێنرێت» (not دەکوڵێنرێن)، «برنج دەکوڵێنرێت».
 
-### 3b. Photos (at least 3 of the 6 posts should have a photo)
-Search hard for a good free photo of the place or thing in the story (the street, building, park, city, product, kind of event).
+### 3b. Photos: a photo on EVERY post if at all possible (the owner, 2026-12-07; at least 5 of the 6)
+The owner wants as many photos as possible. `bot/photos.py search` searches Wikimedia Commons AND Openverse (millions of
+Creative Commons photos from Flickr and other sites, e.g. many Vancouver/Toronto/Montreal events, markets, buildings, transit).
+Search hard, with several searches per post (English names; the place, the building, the event's name, the kind of thing:
+"Vancouver Christmas Market", "SkyTrain", "Toronto Public Library branch", "ice rink Montreal", "family doctor clinic"...).
+A good general photo of the place or thing is fine when there is no photo of the exact event. Only serious alerts or tables of
+numbers may stay without a photo. We still never copy photos from news sites or Instagram: free-licensed photos only.
 Videos: the bot cannot publish videos yet. Never download or repost videos (or photos) from Instagram, TV or news sites.
 ```bash
 mkdir -p $WORK/photos
 python bot/photos.py search "Air Canada A220"          # lines starting "OK" are allowed licence and big enough
 python bot/photos.py get "File:<exact title>.jpg" $WORK/photos/02.jpg   # prints {"credit": ..., "source": ...}
+python bot/photos.py get "openverse:<id>" $WORK/photos/03.jpg            # same, for an Openverse result
 ```
 - Open the downloaded photo with the Read tool and check it fits the story and the rules in section 2.
 - Put `"photo": {"file": "photos/02.jpg", "credit": <printed credit>, "source": <printed source>}` in that post
   (file path is relative to posts.json). publish.py adds «وێنە: credit» to the caption automatically.
 - Old photos are fine for places/things (a market, a city, a plane, a dish); never use an old photo as if it shows today's event.
 - Good topics for photos: cities, events, food, planes/travel, nature/weather, Kurdistan places (Erbil citadel, Sulaymaniyah, mountains), sports.
-- Serious/political news, tables of numbers and alerts usually look better without a photo (classic card).
+- Even serious news can have a photo of the place (Parliament Hill, the BC Legislature, a city hall, a hospital building).
 
 ### 3c. Card layouts: VARY them (the owner wants high contrast and posts that don't all look the same)
 Add `"layout"` to a photo post. Use at least 3 different layouts per run. All are 1080x1350 (4:5) with white text on dark.

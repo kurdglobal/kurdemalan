@@ -1,8 +1,10 @@
-"""Find and download FREE-LICENSED photos from Wikimedia Commons (with the credit we must show).
+"""Find and download FREE-LICENSED photos (with the credit we must show) from Wikimedia Commons AND Openverse
+(openverse.org: millions of Creative Commons photos from Flickr and other sites).
 
 Usage:
-  python bot/photos.py search "Air Canada A220"            # list candidates with licence + author
-  python bot/photos.py get "File:Some photo.jpg" OUT.jpg   # download (1600px) and print credit JSON
+  python bot/photos.py search "Air Canada A220"            # list candidates from both, with licence + author
+  python bot/photos.py get "File:Some photo.jpg" OUT.jpg   # Commons: download (1600px) and print credit JSON
+  python bot/photos.py get "openverse:<id>" OUT.jpg        # Openverse: download and print credit JSON
 
 Only licences that allow reuse with credit are accepted: CC0 / Public domain / CC BY / CC BY-SA.
 NC (non-commercial) and ND (no-derivatives) licences, "fair use" and unknown licences are rejected.
@@ -82,13 +84,53 @@ def get(title, out):
     return res
 
 
+OV = "https://api.openverse.org/v1/images/"
+OV_LIC = {"by": "CC BY", "by-sa": "CC BY-SA", "cc0": "CC0", "pdm": "Public domain"}
+
+
+def _ov(d):
+    lic = OV_LIC.get(d.get("license", ""), "")
+    lic = (lic + " " + d.get("license_version", "")).strip() if lic.startswith("CC BY") else lic
+    prov = d.get("source") or d.get("provider") or "Openverse"
+    return {"title": "openverse:" + d["id"], "width": d.get("width"), "height": d.get("height"), "licence": lic,
+            "ok": bool(lic), "artist": (d.get("creator") or "Unknown author")[:80], "restrictions": "",
+            "page": d.get("foreign_landing_url") or "", "url": d.get("url"), "site": prov}
+
+
+def ov_search(q, n=12):
+    url = OV + "?" + urllib.parse.urlencode({"q": q, "license": ",".join(OV_LIC), "page_size": str(n), "mature": "false"})
+    try:
+        return [_ov(d) for d in json.loads(_read(url, tries=3)).get("results", [])]
+    except Exception as e:  # Openverse down or blocked: Commons still works
+        print(f"(Openverse not reachable: {e})", file=sys.stderr)
+        return []
+
+
+def ov_get(title, out):
+    d = _ov(json.loads(_read(OV + title.split(":", 1)[1] + "/", tries=3)))
+    if not d["ok"]:
+        raise SystemExit(f"Licence not allowed for {title}: {d['licence']!r}")
+    try:  # Openverse's own image service (some photo sites refuse direct downloads)
+        data = _read(OV + title.split(":", 1)[1] + "/thumb/?full_size=true&compressed=false", timeout=120, tries=3)
+    except Exception:
+        data = _read(d["url"], timeout=120, tries=3)
+    with open(out, "wb") as f:
+        f.write(data)
+    site = {"flickr": "Flickr", "wikimedia": "Wikimedia Commons"}.get(d["site"], d["site"])
+    res = {"file": out, "credit": f"Photo: {d['artist']} / {site} / {d['licence']}", "source": d["page"],
+           "licence": d["licence"], "restrictions": ""}
+    print(json.dumps(res, ensure_ascii=False))
+    return res
+
+
 if __name__ == "__main__":
     if len(sys.argv) >= 3 and sys.argv[1] == "search":
-        for i, d in enumerate(search(" ".join(sys.argv[2:]))):
-            flag = "OK " if d["ok"] and (d["width"] or 0) >= 1000 else "-- "
+        q = " ".join(sys.argv[2:])
+        for i, d in enumerate(search(q) + ov_search(q)):
+            flag = "OK " if d["ok"] and (d["width"] or 0) >= 1000 else "-- "  # Openverse photos are often 1024 wide: fine
             print(f"{flag}{d['title']} | {d['width']}x{d['height']} | {d['licence']} | {d['artist']}"
                   + (f" | restrictions: {d['restrictions']}" if d["restrictions"] else ""))
     elif len(sys.argv) == 4 and sys.argv[1] == "get":
-        get(sys.argv[2], sys.argv[3])
+        (ov_get if sys.argv[2].startswith("openverse:") else get)(sys.argv[2], sys.argv[3])
     else:
         print(__doc__)
