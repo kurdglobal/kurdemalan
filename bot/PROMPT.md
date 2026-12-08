@@ -343,6 +343,12 @@ Months always as in section 3 (جانیوەری … دیسەمبەر); names by 
     never «سانتا»، «بابانوێل»، «Bavê Noelê», «Santa».
     Artificial intelligence (AI): intelligence = «ژیری» / «jîrî», not «زیرەکی» / «zîrekî»: Sorani «ژیریی دەستکرد»
     (#ژیریی_دەستکرد), Kurmanji «jîriya çêkirî». Never «زیرەکیی دەستکرد» / «zîrekiya çêkirî».
+  - **No calques and no vague words (the owner, 2026-12-07):** many common Kurdish words were made by copying Arabic or by literal
+    word-for-word translation, or are used in the wrong sense. Avoid them. Known ones: «پاس» (→ «ئۆتۆبوس»)، «پاسکیل» (→ «بایسیکڵ» /
+    «دووچەرخە»)، «فلیم» (→ «فیلم»)، «چارەسەری سروشتی» for physiotherapy (→ «فیزیۆتراپی»)، «تایبەتمەندی / تایبەتمەندێتی» for privacy
+    (→ «نهێنی پاراستن» / «پرایڤەسی»)، «بێئاگا» for unconscious (→ «ناخودئاگا»). The old dictionary may contain such words: the owner's
+    choices here win. **If you cannot find a clear, exact word, PARAPHRASE: explain the thing in a few plain words.** A short clear
+    phrase is always better than a vague or unclear word. The same in Kurmanji.
   - Older people: use a word for BOTH women and men. Sorani: «پیران»، «کەسانی بەتەمەن»، «ژن و پیاوی پیر» (never «پیرەمێرد»).
     Kurmanji: «kal û pîr», «pîr û kal», «kal û pîran», «kesên pîr», «jin û mêrên pîr» (never «kalemêr» = an old MAN only).
     Same for any group: never a men-only word for a group of women and men.

@@ -4,7 +4,7 @@
     python bot/wordcheck.py $WORK-kmr/posts.json    # Kurmanji
 
 Checks every text field of every post (title, points, sub, highlight, caption ...).
-Exit 0 = clean. Exit 1 = a banned word was found: fix it (the message says what to write instead) and run again.
+Exit 0 = clean (WARN lines do not fail, but read each one and fix it if it is wrong). Exit 1 = a banned word was found: fix it (the message says what to write instead) and run again.
 A card image cannot be fixed after publishing, so never publish with exit 1.
 """
 import json, re, sys
@@ -37,6 +37,18 @@ KMR = [
     (r"(?i)z[iî]rek[iî]\w*\s*(?:ya\s+)?çêkir\w*|z[iî]rekiya\s+destçêkir\w*|zekaya\s+(?:sûnî|çêkirî)",
      "AI = «jîriya çêkirî» (intelligence = «jîrî»), never «zîrekiya çêkirî»"),
 ]
+# Words that are sometimes right: printed as WARN (no failure), but every one must be looked at.
+CKB += [
+    (L + r"پاسکیل[ؠ-ۿ]*", "bicycle = «بایسیکڵ» or «دووچەرخە», never «پاسکیل»"),
+    (L + r"فلیم[ؠ-ۿ]*", "film = «فیلم», never «فلیم»"),
+]
+CKB_WARN = [
+    (r"چارەسەری\s+سروشتی", "physiotherapy = «فیزیۆتراپی», NOT «چارەسەری سروشتی»; keep it only if the source really means natural remedies"),
+    (L + r"تایبەتمەند(?:ێتی|یی|ی)", "privacy = «نهێنی پاراستن» or «پرایڤەسی», NOT «تایبەتمەندی»; keep it only if you mean a feature/characteristic"),
+    (L + r"بێئاگا[ؠ-ۿ]*", "unconscious (medical) = «ناخودئاگا»; «بێئاگا» = unaware. Is that what you mean?"),
+]
+KMR_WARN = []
+
 
 
 def texts(x, path=""):
@@ -65,6 +77,9 @@ def main():
                 for m in re.finditer(rx, t):
                     bad += 1
                     print(f'{p.get("slug")} {where}: «{m.group(0)}» -> {msg}')
+            for rx, msg in (KMR_WARN if data.get("lang") == "kmr" else CKB_WARN):
+                for m in re.finditer(rx, t):
+                    print(f'WARN {p.get("slug")} {where}: «{m.group(0)}» -> {msg}')
     print("OK: no banned words" if not bad else f"{bad} banned word(s): fix them and run again")
     sys.exit(1 if bad else 0)
 
