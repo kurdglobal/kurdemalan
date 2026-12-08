@@ -33,8 +33,8 @@ done = 0
 for it in man:
     slug, mid = it["slug"], it["mid"]
     cap = T.caption_for(post(it, "ck"), post(it, "km"))
-    if T.tg_len(cap) > 1024:
-        sys.exit(f"{slug}: caption is {T.tg_len(cap)} characters (max 1024)")
+    if T.cap_len(cap) > 1024:
+        sys.exit(f"{slug}: caption is {T.cap_len(cap)} characters (max 1024)")
     ck_card = pathlib.Path(it["ck_fix"]) / f"card-{slug}.jpg" if it.get("ck_card") else None
     km_card = pathlib.Path(it["km_fix"]) / f"card-{slug}.jpg" if it.get("km_card") else None
     for c in (ck_card, km_card):
@@ -46,11 +46,11 @@ for it in man:
     try:
         if ck_card:
             T.api("editMessageMedia", {"chat_id": T.CHANNEL, "message_id": mid,
-                  "media": json.dumps({"type": "photo", "media": "attach://p0", "caption": cap}, ensure_ascii=False)},
+                  "media": json.dumps({"type": "photo", "media": "attach://p0", "caption": cap, "parse_mode": "HTML"}, ensure_ascii=False)},
                   {"p0": str(ck_card)})
         else:
             try:
-                T.api("editMessageCaption", {"chat_id": T.CHANNEL, "message_id": mid, "caption": cap})
+                T.api("editMessageCaption", {"chat_id": T.CHANNEL, "message_id": mid, "caption": cap, "parse_mode": "HTML"})
             except SystemExit as e:
                 if "not modified" not in str(e):
                     raise

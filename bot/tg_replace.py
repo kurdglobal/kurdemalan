@@ -27,7 +27,7 @@ if not mid:
     sys.exit(f"{slug} is not on Telegram (no message id in images/*/telegram-log.json)")
 cap = T.caption_for(a[0], b[0] if b else None)
 T.check()
-media = {"type": "photo", "media": "attach://p0", "caption": cap}
+media = {"type": "photo", "media": "attach://p0", "caption": cap, "parse_mode": "HTML"}
 T.api("editMessageMedia", {"chat_id": T.CHANNEL, "message_id": mid, "media": json.dumps(media, ensure_ascii=False)},
       {"p0": card})
 print(f"REPLACED Sorani card of {slug}: https://t.me/{T.CHANNEL.lstrip('@')}/{mid}")

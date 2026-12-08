@@ -12,12 +12,11 @@ Each story becomes one album: the Sorani card, then the Kurmanji card, with one 
 
     <first paragraph of the Kurmanji caption>
 
-    سەرچاوە: <Sorani source name>
-    Çavkanî: <Kurmanji source name>
-    🔗 <source link>              (no link for Kurdish news outlets: config.json name_only_domains)
-
-    📷 <photo credit>             (when the card has a photo)
+    ┃ سەرچاوە: <Sorani source name>      ← quote block in italics (owner, 2026-12-08: this part small; Telegram has
+    ┃ Çavkanî: <Kurmanji source name>      no small type). Each source name IS the link (HTML caption, parse_mode HTML);
+    ┃ 📷 <photo credit>                    no link for Kurdish news outlets (config.json name_only_domains)
 (one script per line: Telegram scrambles a line that mixes right-to-left and left-to-right labels)
+Captions already on the channel are rewritten in this style by bot/tg_recaption_all.py.
 
 Stories are paired by slug (the NN- prefix is ignored); the Sorani run decides which stories are posted.
 A story with no Kurmanji twin is posted with the Sorani card only.
@@ -28,7 +27,7 @@ Channel: config.json "telegram_channel" (default @kurdemalan_ca). The bot must b
 Limits: caption 1024 characters; about 20 posts a minute per channel.
 Reference: https://core.telegram.org/bots/api#sendmediagroup
 """
-import json, os, pathlib, re, sys, time, urllib.error, urllib.request, uuid
+import html, json, os, pathlib, re, sys, time, urllib.error, urllib.request, uuid
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from publish import CONFIG, name_only, repo_root  # shared helpers
@@ -41,6 +40,11 @@ LEAD_MAX = 420  # characters per dialect, so the two leads + source + credit sta
 def tg_len(s):
     """Telegram counts caption length in UTF-16 code units."""
     return len(s.encode("utf-16-le")) // 2
+
+
+def cap_len(cap):
+    """Length Telegram counts for an HTML caption: the visible text only (tags and the link addresses are not counted)."""
+    return tg_len(html.unescape(re.sub(r"<[^>]+>", "", cap)))
 
 
 def clean(msg):
@@ -143,24 +147,28 @@ def caption_for(ck, km):
     if a and b and nlines(a) != nlines(b):  # keep the two dialects parallel: the same number of lines
         n = min(nlines(a), nlines(b))
         a, b = lead(ck["caption"], n), lead(km["caption"], n)
-    parts = [x for x in (a, b) if x]
+    E = lambda t: html.escape(t, quote=False)
+    parts = [E(x) for x in (a, b) if x]
+    # The source and photo lines go small (owner, 2026-12-08): Telegram has no small type, so (owner's choice) they sit in a
+    # quote block in italics, and each source name is the link itself (no separate 🔗 line).
     # One script per line: Telegram lays out each line right-to-left or left-to-right from its first letter, so a line
-    # mixing «سەرچاوە / Çavkanî: …» comes out scrambled. Sorani label line, Kurmanji label line, then link and credit.
+    # mixing «سەرچاوە / Çavkanî: …» comes out scrambled. Sorani label line, Kurmanji label line, then the photo credit.
+    link = src.startswith("http") and not name_only(src)
+    nm = lambda t: f'<a href="{html.escape(src)}">{E(t)}</a>' if link else E(t)
     srclines = []
     if ck:
-        srclines.append(f"سەرچاوە: {ck.get('source_name') or name}")
+        srclines.append(f"سەرچاوە: {nm(ck.get('source_name') or name)}")
     if km:
-        srclines.append(f"Çavkanî: {km.get('source_name') or name}")
-    if src.startswith("http") and not name_only(src):
-        srclines.append(f"🔗 {src}")
-    parts.append("\n".join(srclines))
+        srclines.append(f"Çavkanî: {nm(km.get('source_name') or name)}")
     credit = ((p.get("photo") or {}).get("credit") or "").removeprefix("Photo:").strip()
     if credit:
-        parts.append(f"📷 {credit}")
-    cap = "\n\n".join(parts)
-    while tg_len(cap) > 1024 and len(parts[0]) > 60:  # shorten the Sorani lead first, then retry
+        srclines.append(f"📷 {E(credit)}")
+    foot = "<blockquote><i>" + "\n".join(srclines) + "</i></blockquote>"
+    cap = "\n\n".join(parts + [foot])
+    while cap_len(cap) > 1024 and len(parts[0]) > 60:  # shorten the Sorani lead first, then retry
         parts[0] = parts[0][: int(len(parts[0]) * 0.85)].rsplit(" ", 1)[0] + "…"
-        cap = "\n\n".join(parts)
+        parts[0] = re.sub(r"&[a-z#0-9]*…$", "…", parts[0])  # never cut an HTML entity in half
+        cap = "\n\n".join(parts + [foot])
     return cap
 
 
@@ -226,7 +234,7 @@ def main():
                 print(f"SKIP {slug}: not on Telegram."); continue
             cap = caption_for(a[0] if a else None, b[0] if b else None)
             try:
-                api("editMessageCaption", {"chat_id": CHANNEL, "message_id": mid, "caption": cap})
+                api("editMessageCaption", {"chat_id": CHANNEL, "message_id": mid, "caption": cap, "parse_mode": "HTML"})
                 print(f"RECAPTIONED {slug}: https://t.me/{CHANNEL.lstrip('@')}/{mid}")
             except SystemExit as e:
                 if "not modified" not in str(e):
@@ -248,16 +256,16 @@ def main():
             if not photos:
                 print(f"SKIP {slug}: no rendered card."); continue
             cap = caption_for(a[0] if a else None, b[0] if b else None)
-            if tg_len(cap) > 1024:
-                raise SystemExit(f"{slug}: caption is {tg_len(cap)} characters (Telegram max 1024).")
-            print(f"--- {slug} ({len(photos)} card{'s' if len(photos) > 1 else ''}, {tg_len(cap)} chars)\n{cap}\n")
+            if cap_len(cap) > 1024:
+                raise SystemExit(f"{slug}: caption is {cap_len(cap)} characters (Telegram max 1024).")
+            print(f"--- {slug} ({len(photos)} card{'s' if len(photos) > 1 else ''}, {cap_len(cap)} chars)\n{cap}\n")
             if dry:
                 log.append({"slug": slug, "source_url": src, "published": False}); continue
             if len(photos) == 1:
-                r = [api("sendPhoto", {"chat_id": CHANNEL, "caption": cap}, {"photo": photos[0]})]
+                r = [api("sendPhoto", {"chat_id": CHANNEL, "caption": cap, "parse_mode": "HTML"}, {"photo": photos[0]})]
             else:
                 media = [{"type": "photo", "media": f"attach://p{i}"} for i in range(len(photos))]
-                media[0]["caption"] = cap
+                media[0]["caption"], media[0]["parse_mode"] = cap, "HTML"
                 r = api("sendMediaGroup", {"chat_id": CHANNEL, "media": json.dumps(media, ensure_ascii=False)},
                         {f"p{i}": ph for i, ph in enumerate(photos)})
             link = f"https://t.me/{CHANNEL.lstrip('@')}/{r[0]['message_id']}"
