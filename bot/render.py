@@ -346,7 +346,10 @@ def card_html(p, date_label, photo_uri=None, lang="ckb"):
     b += (f'<div class="stripe"></div><div class="foot"><span>{L["src"]} <b>{e(p["source_name"])}</b></span>'
           f'<span class="h">{L["handle"]}</span></div>')
     css, d = (CSS + CSS_KMR, "ltr") if lang == "kmr" else (CSS, "rtl")
-    return (f'<!DOCTYPE html><html lang="{lang}" dir="{d}"><head><meta charset="utf-8"><style>{css}</style></head>'
+    # No lang="ckb" on Sorani cards: the browser then shapes with the font's 'KUR ' language rules, and in Rudaw Bold those hold 1 of
+    # its 6 joining features, which breaks ێ، ڵا and ە (owner: «شێواوە ... ێ، ڵ، ە»). Without a language the font's full default rules apply.
+    hl = "kmr" if lang == "kmr" else "und"
+    return (f'<!DOCTYPE html><html lang="{hl}" dir="{d}"><head><meta charset="utf-8"><style>{css}</style></head>'
             f'<body class="{lay}{" has-reg" if reg else ""}{" flagonly" if " only" in reg else ""}" style="{style}">{b}</body></html>')
 
 
