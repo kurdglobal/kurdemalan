@@ -36,12 +36,16 @@ LANGS = {
 }
 
 
+KU_DIGITS = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
+
+
 def kurdish_date(iso, lang="ckb"):
     d = datetime.date.fromisoformat(iso)
     m = LANGS[lang]["months"][d.month - 1]
     if lang == "kmr":
         return f"{d.day} {m} {d.year}"
-    return f"{d.day}ی {m}{'' if m.endswith('ی') else 'ی'} {d.year}"
+    # Sorani date in Kurdish digits (owner, 2026-12-08: «بە ژمارەی کوردی بینووسە نەک ژمارەی لاتینی»): ٨ی دیسەمبەری ٢٠٢٦
+    return f"{d.day}ی {m}{'' if m.endswith('ی') else 'ی'} {d.year}".translate(KU_DIGITS)
 
 
 def fu(n):
@@ -91,6 +95,9 @@ h1{{font-family:Head;font-weight:normal;font-size:100px;line-height:1.32;positio
 .main{{flex:1;min-height:0;overflow:hidden;padding:56px 72px 0;display:flex;flex-direction:column}}
 ol{{list-style:none;counter-reset:n;display:flex;flex-direction:column;gap:40px}}
 li,.row .lb,.note,.foot span:first-child,.date,.tag{{-webkit-text-stroke:1.6px currentColor}}
+/* Sorani date at the top: the logo's font, Sarchia Kurdistan (owner, 2026-12-08) */
+.date{{font-family:Logo;-webkit-text-stroke:1.3px currentColor;font-size:42px}}
+.badge .date{{font-size:32px}}
 h1{{-webkit-text-stroke:2.4px currentColor}}
 li{{counter-increment:n;font-weight:normal;font-size:60px;line-height:1.45;padding-right:92px;position:relative}}
 li:before{{content:counter(n);position:absolute;right:0;top:14px;width:64px;height:64px;border-radius:50%;background:var(--c);color:#fff;font-family:Slab;font-size:28px;display:flex;align-items:center;justify-content:center}}
@@ -181,6 +188,10 @@ body.has-reg .foot b,body.has-reg .foot .h{{color:#fff}}
 # Kurmanji: left-to-right mirror of the rules above, Latin fonts, Merienda logo
 CSS_KMR = f"""
 @font-face{{font-family:LogoL;src:url('{fu("Merienda.ttf")}')}}
+@font-face{{font-family:DateK;src:url('{fu("RobotoSlab-Medium.ttf")}');unicode-range:{LAT}}}
+@font-face{{font-family:DateK;src:url('{fu("56_Sarchia_Kurdish_Bold.ttf")}')}}
+.date{{font-family:DateK;font-size:34px}}
+.badge .date{{font-size:24px}}
 body{{direction:ltr;font-family:Slab,sans-serif}}
 .tag,h1,.foot b{{font-family:Slab}}
 .sunbg{{left:auto;right:-150px}}
