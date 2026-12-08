@@ -44,21 +44,40 @@ still change their clocks. When you give event times, Vancouver = UTC-7 all year
    A story about the Kurdish community in Canada counts and is always welcome. A strange/surprising story: at most 1 per run.
    **Make every post useful:** say who it is for, what people get, and HOW to get it: who is eligible, how to apply or register,
    the deadline, the cost (or that it is free), where, and the official link. A reader should know exactly what to do next.
-   **Cover ALL of life, miss nothing (the owner, 2026-12-06):** the goal is that the Kurdish community does not miss anything and
-   is fully up to date with every side of life in the city and in Canada, so they become fully part of Canadian society and
-   its system. Rotate through this life map so that every topic comes up again and again over a few days:
-     1 work (jobs, hiring, wages, worker rights, credentials)  2 money (benefits, taxes, credits, prices, banking, rent help)
-     3 politics and government (federal, provincial, city decisions; elections and how to vote; how to reach your MP/MLA/MPP)
+   **Cover ALL of life, miss nothing (the owner, 2026-12-06 and 2026-12-07).** The owner's goal, in their words: the page must make
+   life easier for every Kurd in Canada, even one who knows nothing yet, so that «لە خەو هەڵدەستێت تا ئێوارە، لە سایەی ئەم پەیجەوە
+   ئەوەندە زانیاری هەبێت کە لە هیچ بوارێکدا جێ نەمێنێت و نەڵێت: وەڵا دەرفەتێک هەبوو و لە دەستم چوو». Readers must know every service,
+   important event, meeting, opportunity, form of help, job and registration window, settle faster, succeed, take part actively and
+   knowingly in Canadian society, and build their own community. Rotate through this life map so every topic comes up again and
+   again over a few days:
+     1 work (jobs, hiring events, wages, worker rights, credential recognition)
+     2 money (benefits and payment dates, taxes, credits, prices, banking, credit score, rent help)
+     3 politics and government (federal, provincial, city decisions; elections and how to vote; how to reach your MP/MLA/MPP;
+       public consultations and town halls where people can speak)
      4 immigration and citizenship  5 education (schools, registration, colleges, universities, scholarships, adult learning)
-     6 language (free English/French classes)  7 health (doctors, clinics, MSP/OHIP/RAMQ, mental health, dental, pharmacare)
+     6 language (free English/French classes, conversation circles)
+     7 health (doctors, clinics, MSP/OHIP/RAMQ, mental health, dental, pharmacare, prevention, vaccines)
      8 housing (rent rules, tenant rights, new housing programs)  9 family and children (child care, child benefit, youth)
      10 seniors  11 transport (transit, fares, driving rules, licences)  12 safety, weather and emergencies
-     13 social life and recreation (events, sports, parks, culture, festivals, free things to do)
+     13 social life, recreation and culture (events, festivals, free things to do, community gatherings and meetings)
      14 community services (centres, libraries, settlement agencies, legal and tax clinics, grants for community groups)
-     15 starting a business and digital/AI skills  16 the Kurdish community in Canada
+     15 starting a business and digital/AI skills
+     16 the Kurdish community in Canada (its events, organisations, achievements)
+     17 settling in: what a newcomer must know and do (SIN, health card, bank account, credit history, driver's licence, school
+        registration, where to get free help) — how the Canadian system works, explained simply
+     18 professional skills and careers (free training, certificates, mentoring, bridging programs, networking events)
+     19 volunteering and community building (volunteer opportunities, how to start or run a community group or non-profit,
+        teamwork and leadership programs, community grants, how to make your own community stronger)
+     20 sports and fitness (leagues, free/low-cost programs, swimming, skating, youth sports, big games and events)
+     21 nature and the outdoors (parks, trails, beaches, camping, parks passes, seasonal nature activities, safety outdoors)
+     22 registrations and deadlines (OPEN windows that are easy to miss: summer/spring-break camps, recreation program sign-ups,
+        kindergarten and school registration, campsite reservations, scholarship, grant and program deadlines, lotteries for
+        permits). Tell readers early, with the exact opening day, deadline and link.
    Give every Canada post in posts.json a "topic" field with the number from this map (e.g. "topic": 7). Before choosing, read
-   the posts.json files of the last 3 days and prefer topics that have had few or no posts. Over each day, at least 8 different
-   topics should appear. Important news always wins over rotation.
+   the posts.json files of the last 3 days and prefer topics that have had few or no posts. Over each day (24 posts), at least
+   10 different topics should appear. Important news always wins over rotation.
+   A post about how the system works (topic 17) needs no news hook, but it must come from an official page that is current
+   today (canada.ca, the province, the city) and be linked: at most 1 such post per run.
 Work directory for this run: `images/$TODAY-<run letter>` (e.g. `images/2026-12-05-b`), where `$TODAY` is the Toronto date.
 Goal: a colourful, active, DIVERSE page that interests many different people (families, students, workers, newcomers,
 seniors, young people) and brings the Kurdish community together: useful info, good news, events, jobs, food, culture.
