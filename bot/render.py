@@ -49,11 +49,23 @@ def fu(n):
 
 
 LAT = "U+0000-024F, U+2000-206F, U+20AC"
+# Sorani card font (owner, 2026-12-08: «Sarchia Taran لە هەمووی باشترە»). Sarchia Kurdish Bold drew the letters too small next to the
+# Kurmanji card in an Instagram grid or a Telegram album; Taran is bold and clear even at thumbnail size.
+CKB_FONT = os.environ.get("KM_CKB_FONT", "91_Sarchia_Taran.ttf")
+# Only the Kurdish letters change (owner, 2026-12-08: «فۆنتە کرمانجیەکە و لاتینیەکانی نێو سۆرانیەکە مەگۆڕە»): Latin letters and
+# digits on a Sorani card (CTV News, 2026, @kurdemalan.ca) stay in the old faces; the Kurmanji card keeps Roboto Slab.
+ARAB = "U+0020, U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFF"
+# Sorani text is drawn this much bigger than the base sizes in CSS (owner chose the +20% samples); FIT_JS shrinks it back if a card overflows.
+CKB_SCALE = float(os.environ.get("KM_CKB_SCALE", "1.2"))
+GROW_JS = """(s => { document.querySelectorAll('h1, li, .sub, .tag, .reg span').forEach(e =>
+  e.style.fontSize = (parseFloat(getComputedStyle(e).fontSize) * s) + 'px'); })"""
 CSS = f"""
 @font-face{{font-family:Head;src:url('{fu("RobotoSlab-Medium.ttf")}');unicode-range:{LAT}}}
 @font-face{{font-family:Head;src:url('{fu("56_Sarchia_Kurdish_Bold.ttf")}')}}
+@font-face{{font-family:Head;src:url('{fu(CKB_FONT)}');unicode-range:{ARAB}}}
 @font-face{{font-family:Body;src:url('{fu("RobotoSlab-Medium.ttf")}');unicode-range:{LAT}}}
 @font-face{{font-family:Body;src:url('{fu("56_Sarchia_Kurdish_Bold.ttf")}')}}
+@font-face{{font-family:Body;src:url('{fu(CKB_FONT)}');unicode-range:{ARAB}}}
 @font-face{{font-family:Logo;src:url('{fu("57_Sarchia_Kurdistan.ttf")}')}}
 @font-face{{font-family:Slab;src:url('{fu("RobotoSlab-Medium.ttf")}')}}
 @font-face{{font-family:SlabL;src:url('{fu("RobotoSlab-Light.ttf")}')}}
@@ -205,7 +217,7 @@ def sun(color="#f2b705", rays=21):
     return f'<svg viewBox="0 0 100 100" fill="{color}"><circle cx="50" cy="50" r="27"/>{"".join(pts)}</svg>'
 
 
-# Kurmanji only: if the card overflows, shrink headline/points/rows/note step by step (down to 64%) until it fits.
+# If the card overflows (Kurmanji runs long; Sorani is drawn bigger), shrink headline/points/rows/note step by step (down to 64%) until it fits.
 FIT_JS = """(() => {
   const over = () => { const f = document.querySelector('.foot').getBoundingClientRect();
     const m = document.querySelector('.main'); return f.bottom > 1351 || m.scrollHeight > m.clientHeight + 1; };
@@ -319,8 +331,9 @@ def main():
                 photo_uri = ph.resolve().as_uri()
             h.write_text(card_html(p, date_label, photo_uri, lang), encoding="utf-8")
             pg.goto(h.as_uri()); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(300)
-            if lang == "kmr":
-                pg.evaluate(FIT_JS)  # Latin-script Kurmanji runs longer than Sorani: shrink text a little until it fits
+            if lang == "ckb" and CKB_SCALE != 1:
+                pg.evaluate(GROW_JS + f"({CKB_SCALE})")  # bigger Sorani text, so it reads as well as the Kurmanji card
+            pg.evaluate(FIT_JS)  # if the text no longer fits, shrink it a little (down to 64%) until it does
             # overflow check: footer must end inside the card, spacer must not be negative
             over = pg.evaluate("(() => { const f=document.querySelector('.foot').getBoundingClientRect();"
                                " const m=document.querySelector('.main');"
