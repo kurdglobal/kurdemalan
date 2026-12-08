@@ -58,7 +58,12 @@ ARAB = "U+0020, U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200F, U+FB50-FDFF,
 # Sorani text is drawn this much bigger than the base sizes in CSS (owner chose the +20% samples); FIT_JS shrinks it back if a card overflows.
 CKB_SCALE = float(os.environ.get("KM_CKB_SCALE", "1.2"))
 GROW_JS = """(s => { document.querySelectorAll('h1, li, .sub, .tag, .reg span').forEach(e =>
-  e.style.fontSize = (parseFloat(getComputedStyle(e).fontSize) * s) + 'px'); })"""
+  e.style.fontSize = (parseFloat(getComputedStyle(e).fontSize) * s) + 'px');
+  // the bigger province label must not cover the photo credit: move the credit down below it
+  const r = document.querySelector('.reg'), c = document.querySelector('.cr');
+  if (r && c) { const a = r.getBoundingClientRect(), b = c.getBoundingClientRect();
+    const d = a.bottom + 6 - b.top;
+    if (d > 0 && b.left < a.right && b.right > a.left) c.style.top = (parseFloat(getComputedStyle(c).top) + d) + 'px'; } })"""
 CSS = f"""
 @font-face{{font-family:Head;src:url('{fu("RobotoSlab-Medium.ttf")}');unicode-range:{LAT}}}
 @font-face{{font-family:Head;src:url('{fu("56_Sarchia_Kurdish_Bold.ttf")}')}}
