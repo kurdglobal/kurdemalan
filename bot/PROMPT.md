@@ -127,6 +127,14 @@ These pages are IDEAS ONLY: **never mention them, never cite them as the source,
 For every story find the ORIGINAL source (the government/city/police/company page, or the outlet that reported it first),
 verify every fact there (section 2) and credit and link that.
 
+**a2) Ideas from the Telegram channel «Canada News & Life» (the owner, 2026-12-07):** WebFetch `https://t.me/s/canada` (its public
+web page; no login, no token) and read the latest posts. Useful there: Canada-wide news (Express Entry draws, jobs numbers,
+immigration programs), "Where to go in <province>" (museums, parks, free hours), "Where to eat", and "Canadian English" words.
+Same rules as a): IDEAS ONLY. Never mention or credit the channel, never copy its text or images. Find the original source
+(canada.ca, the museum's or park's own page, Statistics Canada...), verify every fact there (section 2), credit and link that.
+Its "Canadian English" posts are a good idea for topic 6 (language): explain a Canadian word or phrase newcomers meet (in rental
+listings, at school, at work) in simple Kurdish, checked in a dictionary page (e.g. Merriam-Webster, Cambridge), never copied.
+
 **b) Read these sources** (WebSearch / WebFetch). Start with the run's region:
 - British Columbia (runs b, d): https://news.gov.bc.ca , CBC British Columbia, CTV Vancouver (bc.ctvnews.ca), Global BC, Vancouver Sun,
   The Province, CityNews Vancouver, Daily Hive Vancouver, Vancouver Is Awesome; city news pages (vancouver.ca, Surrey, Burnaby, Richmond,
@@ -299,6 +307,11 @@ python bot/photos.py get "openverse:<id>" $WORK/photos/03.jpg            # same,
 - Old photos are fine for places/things (a market, a city, a plane, a dish); never use an old photo as if it shows today's event.
 - Good topics for photos: cities, events, food, planes/travel, nature/weather, Kurdistan places (Erbil citadel, Sulaymaniyah, mountains), sports.
 - Even serious news can have a photo of the place (Parliament Hill, the BC Legislature, a city hall, a hospital building).
+- **The look the owner likes (the t.me/canada channel, 2026-12-07):** one big, bright, sharp scene photo of the ACTUAL place or
+  subject of the story: the city skyline, the museum building, the park, the concert stage, the bison in the national park,
+  seasonal when possible (snow in winter, a lit-up street at Christmas). Prefer wide, colourful, well-lit landscape shots with one
+  clear subject; skip dark, blurry, tiny or cluttered photos. Find such a photo of the SAME place or subject with photos.py
+  (search the exact place name first, then the landmark or city, then the kind of thing); never take the channel's own images.
 
 ### 3c. Card layouts: VARY them (the owner wants high contrast and posts that don't all look the same)
 Add `"layout"` to a photo post. Use at least 3 different layouts per run. All are 1080x1350 (4:5) with white text on dark.
