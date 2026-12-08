@@ -137,6 +137,14 @@ singers, celebrities and entertainment gossip, and similar light items.
 Same rules as a): IDEAS ONLY. Never mention or credit the channel, never copy its text or images. Find the original source
 (canada.ca, the museum's or park's own page, Statistics Canada...), verify every fact there (section 2), credit and link that.
 
+**a3) Ideas from the Telegram channel «Canada Immigration News» (the owner, 2026-12-07):** WebFetch
+`https://t.me/s/canadaimmigrationnews` (public web page). It collects immigration articles from CIC News, Moving2Canada and
+Immigration News Canada. Useful: Express Entry and provincial nominee (PNP) draws, new IRCC rules, work and study permit changes,
+"new laws this month" round-ups, living-wage and cost-of-living news (topics 4, 1, 2, 17). Ignore: US immigration (ICE, US courts),
+law-firm or consultant promotion, quizzes and sales offers. IDEAS ONLY, as in a): never mention or credit the channel or copy its
+text or images; verify every fact on the OFFICIAL page (canada.ca/IRCC, the province's own nominee-program page, the government
+news release) and credit and link that. Immigration rules change often: give the exact date of the draw or rule and never guess.
+
 **b) Read these sources** (WebSearch / WebFetch). Start with the run's region:
 - British Columbia (runs b, d): https://news.gov.bc.ca , CBC British Columbia, CTV Vancouver (bc.ctvnews.ca), Global BC, Vancouver Sun,
   The Province, CityNews Vancouver, Daily Hive Vancouver, Vancouver Is Awesome; city news pages (vancouver.ca, Surrey, Burnaby, Richmond,
