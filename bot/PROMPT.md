@@ -158,6 +158,12 @@ verify every fact there (section 2) and credit and link that.
     library programs (classes, digital and AI skills, tax clinics); Ontario Trillium Foundation and city community grants.
   - Quebec: Francisation Quebec (free French classes), Accompagnement Quebec, montreal.ca (activities, libraries, maisons de la culture).
   Check that the program is current (dates, deadline, still open) on its own page before posting; link that page.
+- Volunteering and community building (topic 19): Volunteer Toronto, Volunteer Ottawa, Centre d'action bénévole de Montréal,
+  Volunteer Vancouver / GoVolunteer BC, Volunteer Canada; city and library "get involved" pages; community grant pages.
+- Nature, parks and sports (topics 20, 21): Parks Canada (reservation launch dates, free-admission days), Ontario Parks, BC Parks,
+  Sépaq; city parks & recreation pages (skating, swimming, leagues); provincial sport programs.
+- Registration windows (topic 22): city recreation guides (registration opening days), camp sign-ups, school-board kindergarten and
+  school registration, campsite reservation openings, scholarship and grant deadlines. Post them BEFORE they open or close.
 - Jobs: https://www.jobbank.gc.ca (hiring events, in-demand jobs), provincial job programs, official hiring announcements (e.g. Canada Post seasonal, CBSA, city jobs), free newcomer job workshops (settlement agencies).
 
 **c) Choose 6 DIFFERENT Canada stories (no Kurdistan news)** (see "The owner's plan" at the top: areas A, B and C, at least one each).
