@@ -12,10 +12,9 @@ Each story becomes one album: the Sorani card, then the Kurmanji card, with one 
 
     <first paragraph of the Kurmanji caption>
 
-    ┃ سەرچاوە: <Sorani source name>      ← quote block in italics (owner, 2026-12-08: this part small; Telegram has
-    ┃ Çavkanî: <Kurmanji source name>      no small type). Each source name IS the link (HTML caption, parse_mode HTML);
-    ┃ 📷 <photo credit>                    no link for Kurdish news outlets (config.json name_only_domains)
-(one script per line: Telegram scrambles a line that mixes right-to-left and left-to-right labels)
+    ┃ Çavkanî/سەرچاوە: <source name>    ← quote block in italics (owner, 2026-12-08: this part small; Telegram has
+    ┃ وێنە: <photo credit>                 no small type). The source name, as the source writes it, IS the link (HTML
+                                           caption, parse_mode HTML); no link for Kurdish news outlets (config.json name_only_domains)
 Captions already on the channel are rewritten in this style by bot/tg_recaption_all.py.
 
 Stories are paired by slug (the NN- prefix is ignored); the Sorani run decides which stories are posted.
@@ -138,6 +137,37 @@ def lead(caption, max_lines=99):
     return "".join(out).strip()
 
 
+# The source's own name, as the source writes it (owner, 2026-12-08: «Çavkanî/سەرچاوە: CTV News», «… HealthLink BC»),
+# for posts written before posts.json had "source_name_orig" and whose Kurmanji source_name is a translation.
+# First matching URL part wins.
+ORIG_NAMES = [
+    ("canada.ca/en/revenue-agency", "Canada Revenue Agency"), ("canada.ca/en/canadian-heritage", "Canadian Heritage"),
+    ("canada.ca/en/transport-canada", "Transport Canada"), ("canada.ca/en/immigration-refugees-citizenship", "IRCC"),
+    ("ircc.canada.ca", "IRCC"), ("pm.gc.ca", "Prime Minister of Canada"), ("news.gov.bc.ca", "BC Gov News"),
+    ("gov.bc.ca", "Government of British Columbia"), ("ontario.ca", "Government of Ontario"),
+    ("quebec.ca/en/", "Government of Québec"), ("quebec.ca", "Gouvernement du Québec"),
+    ("montreal.ca/en/", "City of Montréal"), ("montreal.ca", "Ville de Montréal"), ("tpl.ca", "Toronto Public Library"),
+    ("toronto.ca", "City of Toronto"), ("surreylibraries.ca", "Surrey Libraries"), ("surrey.ca", "City of Surrey"),
+    ("portcoquitlam.ca", "City of Port Coquitlam"), ("coquitlam.ca", "City of Coquitlam"),
+    ("vpd.ca", "Vancouver Police Department"), ("dal.ca", "Dalhousie University"),
+    ("thedistillerywintervillage.com", "The Distillery Winter Village"), ("rudaw.net", "Rudaw"),
+    ("kurdistan24.net", "Kurdistan24"),
+]
+
+
+def orig_name(ck, km):
+    """The source name for the Telegram source line: "source_name_orig" if the post has it, else the URL map above,
+    else the Kurmanji source_name (proper names are kept as the source writes them), else the Sorani one."""
+    for q in (ck, km):
+        if q and (q.get("source_name_orig") or "").strip():
+            return q["source_name_orig"].strip()
+    src = ((ck or km).get("source_url") or "").lower()
+    for part, nm in ORIG_NAMES:
+        if part in src:
+            return nm
+    return ((km or {}).get("source_name") or (ck or {}).get("source_name") or "").strip()
+
+
 def caption_for(ck, km):
     """ck/km: the Sorani and Kurmanji post dicts (km may be None)."""
     p = ck or km
@@ -150,19 +180,15 @@ def caption_for(ck, km):
     E = lambda t: html.escape(t, quote=False)
     parts = [E(x) for x in (a, b) if x]
     # The source and photo lines go small (owner, 2026-12-08): Telegram has no small type, so (owner's choice) they sit in a
-    # quote block in italics, and each source name is the link itself (no separate 🔗 line).
-    # One script per line: Telegram lays out each line right-to-left or left-to-right from its first letter, so a line
-    # mixing «سەرچاوە / Çavkanî: …» comes out scrambled. Sorani label line, Kurmanji label line, then the photo credit.
+    # quote block in italics. One source line for both dialects, «Çavkanî/سەرچاوە: <name>», where the name (as the source
+    # itself writes it: orig_name) is the link; then «وێنە: <credit>». No separate 🔗 line.
     link = src.startswith("http") and not name_only(src)
     nm = lambda t: f'<a href="{html.escape(src)}">{E(t)}</a>' if link else E(t)
-    srclines = []
-    if ck:
-        srclines.append(f"سەرچاوە: {nm(ck.get('source_name') or name)}")
-    if km:
-        srclines.append(f"Çavkanî: {nm(km.get('source_name') or name)}")
+    sname = orig_name(ck, km)
+    srclines = [f"Çavkanî/سەرچاوە: {nm(sname)}"] if sname else []
     credit = ((p.get("photo") or {}).get("credit") or "").removeprefix("Photo:").strip()
     if credit:
-        srclines.append(f"📷 {E(credit)}")
+        srclines.append(f"وێنە: {E(credit)}")
     foot = "<blockquote><i>" + "\n".join(srclines) + "</i></blockquote>"
     cap = "\n\n".join(parts + [foot])
     while cap_len(cap) > 1024 and len(parts[0]) > 60:  # shorten the Sorani lead first, then retry

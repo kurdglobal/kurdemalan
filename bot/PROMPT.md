@@ -247,6 +247,8 @@ Skip a story if it was already posted (publish.py also skips a source that is in
    "points": ["...", "...", "...", "..."],          // OR "table": [["label","old or empty","value"], ...]
    "note": "optional one short line",
    "source_name": "ڕووداو",
+   "source_name_orig": "Rudaw",                    // the source's own name exactly as it writes itself (CTV News, City of Toronto,
+                                                    // HealthLink BC, Ville de Montréal); the Telegram source line uses it
    "source_url": "https://...exact article URL...",
    "caption": "full caption (see below)"}
  ]}
@@ -497,7 +499,7 @@ Run this after 5 and 5b, also when 5b was skipped (then the Sorani card is poste
 python bot/telegram.py --check && python bot/telegram.py $WORK $WORK-kmr
 ```
 - Each story becomes one album: the Sorani card, then the Kurmanji card, with one short caption under it (the opening of the
-  Sorani caption, the opening of the Kurmanji caption, «سەرچاوە: …» and «Çavkanî: …» on their own lines + link, «📷 credit»). telegram.py builds it
+  Sorani caption, the opening of the Kurmanji caption, then, small in an italic quote block, «Çavkanî/سەرچاوە: <source name as a link>» and «وێنە: <photo credit>»). telegram.py builds it
   from the posts.json captions you already wrote; do not write separate Telegram text.
 - It skips any story already on the channel (images/*/telegram-log.json), so a re-run never posts twice, and it commits
   `images/$TODAY-$RUN/telegram-log.json`.
