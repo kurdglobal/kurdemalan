@@ -384,7 +384,7 @@ Months always as in section 3 (جانیوەری … دیسەمبەر); names by 
   If you are not sure what the source means, leave that detail out.
 - Never write that something is the "main event", "first", "biggest", "record" etc. unless the source says exactly that.
 - **Exact words and correct verbs (the owner, 2026-12-07; a card is an image, a wrong word means deleting the post):**
-  - Fixed words (both dialects): bus = «ئۆتۆبوس» / «otobûs», NEVER «پاس» / «pas». Ticket or pass = «بلیت» or «کارت» / «bilêt»
+  - Fixed words (both dialects): bus = «ئۆتۆبوس» / «otobus», NEVER «پاس» / «pas». Ticket or pass = «بلیت» or «کارت» / «bilêt»
     or «kart» («بلیتی ئۆتۆبوس»، «کارتی مانگانە»). Service = always «خزمەت» («خزمەتی نیشتەجێبوون»، «خزمەتی تەندروستی»), NEVER
     «خزمەتگوزاری» / «xizmetguzarî» (Kurmanji: «xizmet»).
     Santa Claus = «بابە نوئێل» (two words, this spelling; hashtag #بابەنوئێل) / Kurmanji «Baba Noel» (#BabaNoel);
@@ -454,7 +454,7 @@ mkdir -p $WORK-kmr
    Write the Kurmanji text FROM THE ORIGINAL SOURCE PAGE (English/French), with the same verified facts. Do not translate the Sorani
    text word by word, and add no fact that is not in the Sorani post and on the source page.
 3. Check words, then render and look: `python bot/wordcheck.py $WORK-kmr/posts.json` (must print OK; the word rules of
-   section 3d apply to Kurmanji too: otobûs, bilêt/kart, xizmet, kal û pîr), then `python bot/render.py $WORK-kmr/posts.json $WORK-kmr`, then open every `$WORK-kmr/*.jpg` with the Read tool.
+   section 3d apply to Kurmanji too: otobus, bilêt/kart, xizmet, kal û pîr), then `python bot/render.py $WORK-kmr/posts.json $WORK-kmr`, then open every `$WORK-kmr/*.jpg` with the Read tool.
    The card is left-to-right, with the "Kurdemalan" logo, Kurmanji province names and "Çavkanî:" in the footer (all automatic).
 4. Publish: `python bot/publish.py $WORK-kmr/posts.json $WORK-kmr` (`"lang": "kmr"` sends it to @kurdemalan.ca_k and adds
    «Çavkanî: …» / «Wêne: …» to the captions). Commit `$WORK-kmr/posts.json` to `images/$TODAY-$RUN-kmr/posts.json` and push.

@@ -1,0 +1,143 @@
+[
+ {
+  "slug": "fake-airline-phone-numbers-scam",
+  "ck": "2026-12-07-a",
+  "km": "kmr-2026-12-07",
+  "mid": 4,
+  "ck_fix": "images/_tgfix/2026-12-07-a"
+ },
+ {
+  "slug": "tpl-learn-ai-free-classes",
+  "ck": "2026-12-07-a",
+  "km": "kmr-2026-12-07",
+  "mid": 6,
+  "ck_fix": "images/_tgfix/2026-12-07-a",
+  "ck_card": true,
+  "km_fix": "images/_tgfix/kmr-2026-12-07",
+  "km_card": true
+ },
+ {
+  "slug": "tpl-free-financial-help",
+  "ck": "2026-12-07-a",
+  "km": "kmr-2026-12-07",
+  "mid": 8,
+  "ck_fix": "images/_tgfix/2026-12-07-a"
+ },
+ {
+  "slug": "ttc-line-1-early-closures-dec-7-11",
+  "ck": "2026-12-07-a",
+  "km": "kmr-2026-12-07",
+  "mid": 12,
+  "ck_fix": "images/_tgfix/2026-12-07-a",
+  "ck_card": true
+ },
+ {
+  "slug": "highway-1-langley-hov-lanes",
+  "ck": "2026-12-07-b",
+  "km": "kmr-2026-12-07",
+  "mid": 16,
+  "ck_fix": "images/_tgfix/2026-12-07-b",
+  "ck_card": true
+ },
+ {
+  "slug": "bc-bus-pass-low-income-seniors",
+  "ck": "2026-12-07-b",
+  "km": "kmr-2026-12-07",
+  "mid": 18,
+  "ck_fix": "images/_tgfix/2026-12-07-b",
+  "ck_card": true
+ },
+ {
+  "slug": "interac-data-security-incident",
+  "ck": "2026-12-07-b",
+  "km": "kmr-2026-12-07",
+  "mid": 20,
+  "ck_fix": "images/_tgfix/2026-12-07-b",
+  "km_fix": "images/_tgfix/kmr-2026-12-07"
+ },
+ {
+  "slug": "bc211-free-helpline",
+  "ck": "2026-12-07-b",
+  "km": "kmr-2026-12-07",
+  "mid": 22,
+  "ck_fix": "images/_tgfix/2026-12-07-b",
+  "ck_card": true,
+  "km_fix": "images/_tgfix/kmr-2026-12-07",
+  "km_card": true
+ },
+ {
+  "slug": "letters-to-santa-deadline",
+  "ck": "2026-12-06-a",
+  "km": "kmr-2026-12-06",
+  "mid": 70,
+  "ck_fix": "images/_tgfix/2026-12-06-a",
+  "ck_card": true,
+  "km_fix": "images/_tgfix/kmr-2026-12-06",
+  "km_card": true
+ },
+ {
+  "slug": "vancouver-property-tax-2027",
+  "ck": "2026-12-06-b",
+  "km": "kmr-2026-12-06",
+  "mid": 74,
+  "ck_fix": "images/_tgfix/2026-12-06-b"
+ },
+ {
+  "slug": "surrey-free-settlement-services",
+  "ck": "2026-12-07-t",
+  "km": "kmr-2026-12-07",
+  "mid": 96,
+  "ck_fix": "images/_tgfix/2026-12-07-t",
+  "ck_card": true,
+  "km_fix": "images/_tgfix/kmr-2026-12-07",
+  "km_card": true
+ },
+ {
+  "slug": "ontario-health811-pharmacists",
+  "ck": "2026-12-07-t2",
+  "km": "kmr-2026-12-07",
+  "mid": 112,
+  "ck_fix": "images/_tgfix/2026-12-07-t2"
+ },
+ {
+  "slug": "ircc-newcomer-services-time-limit",
+  "ck": "2026-12-07-e",
+  "km": "2026-12-07-e-kmr",
+  "mid": 121,
+  "ck_fix": "images/_tgfix/2026-12-07-e",
+  "ck_card": true
+ },
+ {
+  "slug": "ontario-seniors-dental-care-program",
+  "ck": "2026-12-07-c",
+  "km": "2026-12-07-c-kmr",
+  "mid": 137,
+  "ck_fix": "images/_tgfix/2026-12-07-c",
+  "ck_card": true,
+  "km_fix": "images/_tgfix/2026-12-07-c-kmr",
+  "km_card": true
+ },
+ {
+  "slug": "scanner-price-accuracy-toronto-quebec",
+  "ck": "2026-12-07-c",
+  "km": "2026-12-07-c-kmr",
+  "mid": 141,
+  "ck_fix": "images/_tgfix/2026-12-07-c",
+  "ck_card": true
+ },
+ {
+  "slug": "surrey-free-recreation-pass-seniors",
+  "ck": "2026-12-07-d",
+  "km": "2026-12-07-d-kmr",
+  "mid": 147,
+  "ck_fix": "images/_tgfix/2026-12-07-d",
+  "ck_card": true
+ },
+ {
+  "slug": "healthlink-bc-811-free-health-advice",
+  "ck": "2026-12-07-d",
+  "km": "2026-12-07-d-kmr",
+  "mid": 151,
+  "ck_fix": "images/_tgfix/2026-12-07-d"
+ }
+]

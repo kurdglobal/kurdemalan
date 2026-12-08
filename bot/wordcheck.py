@@ -29,7 +29,7 @@ W = r"\b"
 KMR = [
     (r"(?i)" + W + r"kal[eê]?m[eê]r\w*", "«kalemêr» is only an old man: write «kal û pîr», «kesên pîr», «jin û mêrên pîr» or «kal û pîran»"),
     (r"(?i)" + W + r"p[iî]rem[eê]r\w*", "«pîremêr» is only an old man: write «kal û pîr» / «kesên pîr»"),
-    (r"(?i)" + W + r"pas(?:ê|a|ên|an|ek|eke|ekê|ekî)?" + W, "bus = «otobûs», ticket/pass = «bilêt» or «kart»; never «pas»"),
+    (r"(?i)" + W + r"pas(?:ê|a|ên|an|ek|eke|ekê|ekî)?" + W, "bus = «otobus», ticket/pass = «bilêt» or «kart»; never «pas»"),
     (r"(?i)" + W + r"t[iî]k[eê]t\w*", "ticket = «bilêt» or «kart»"),
     (r"(?i)xizmetguzar\w*", "use «xizmet», not «xizmetguzarî»"),
     (W + r"Santa" + W, "Santa Claus = «Baba Noel» (an official English event name may stay only in brackets after the Kurmanji words)"),
