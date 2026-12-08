@@ -335,11 +335,32 @@ Months always as in section 3 (جانیوەری … دیسەمبەر); names by 
 - No garbled or half-translated sentences ("هەڵیت و پەڵیت"). If a sentence does not read naturally, rewrite it shorter.
   If you are not sure what the source means, leave that detail out.
 - Never write that something is the "main event", "first", "biggest", "record" etc. unless the source says exactly that.
+- **Exact words and correct verbs (the owner, 2026-12-07; a card is an image, a wrong word means deleting the post):**
+  - Fixed words (both dialects): bus = «ئۆتۆبوس» / «otobûs», NEVER «پاس» / «pas». Ticket or pass = «بلیت» or «کارت» / «bilêt»
+    or «kart» («بلیتی ئۆتۆبوس»، «کارتی مانگانە»). Service = always «خزمەت» («خزمەتی نیشتەجێبوون»، «خزمەتی تەندروستی»), NEVER
+    «خزمەتگوزاری» / «xizmetguzarî» (Kurmanji: «xizmet»).
+  - Older people: use a word for BOTH women and men. Sorani: «پیران»، «کەسانی بەتەمەن»، «ژن و پیاوی پیر» (never «پیرەمێرد»).
+    Kurmanji: «kal û pîr», «pîr û kal», «kal û pîran», «kesên pîr», «jin û mêrên pîr» (never «kalemêr» = an old MAN only).
+    Same for any group: never a men-only word for a group of women and men.
+  - Transitive vs intransitive verbs: Kurdish has many pairs that look almost the same. Before writing a verb, ask: does the subject
+    do it to itself (intransitive), or to something else (transitive)? Then inflect THAT verb correctly. Pairs to keep apart:
+    «گەڕانەوە» (sb/sth comes back by itself) / «گەڕاندنەوە» (sb brings/sends sth back) / «گێڕانەوە» (to retell a story);
+    «شکان» / «شکاندن»؛ «ڕمان» / «ڕماندن»؛ «خوران» / «خوراندن»؛ «داکەوتن» / «داخستن»؛ «هەڵبەزین(ەوە)» / «هەڵبەزاندنەوە».
+    Kurmanji: «vegerîn» (comes back) / «vegerandin» (brings back) / «vegotin» (to retell); «şikestin» / «şikandin».
+    Example (the owner): a car recall is NOT «فۆرد 83 هەزار ئۆتۆمبێل دەگێڕێتەوە» (= Ford retells cars) but
+    «فۆرد داوای گەڕاندنەوەی 83,000 ئۆتۆمبێل لە کەنەدا دەکات». A refund: «پارەکەت دەگەڕێننەوە» (they give it back), the money itself
+    «دەگەڕێتەوە». If you are not 100% sure of a verb form, use a simpler sentence with a verb you are sure of.
+  - Clear titles and sentences: the reader must understand at once WHO does WHAT to WHOM. Not «نرخی کاشێر زیاتر بوو» (unclear) but
+    «کاشێر پارەی زیاتری لێت سەندووە؟» or «کاشێر زیاتری حساب کردووە؟». Not literal translation of the English headline: say what
+    actually happens, in Kurdish (a "recall" = «داوای گەڕاندنەوە دەکات»).
+  - `python bot/wordcheck.py $WORK/posts.json` must print «OK» before rendering (section 4); it catches the banned words above and
+    the «گێڕانەوە» mistake. It cannot check everything else: read every verb yourself.
 - No disclaimers about other people's figures («ئەو ژمارانەی ... پشتڕاستکراو نین»): either the source states it (then attribute it:
   «بەپێی کوردستان24») or leave it out.
 
 ## 4. Render and check
 ```bash
+python bot/wordcheck.py $WORK/posts.json   # must print OK (exit 0); exit 1 = a banned word: fix it as the message says, run again
 python bot/render.py $WORK/posts.json $WORK
 ```
 - Exit code 2 = text too long on a card: shorten that post's title/points and run again.
@@ -368,7 +389,8 @@ mkdir -p $WORK-kmr
 2. Write `$WORK-kmr/posts.json` with `"lang": "kmr"` at the top: `{"date": "YYYY-MM-DD", "lang": "kmr", "posts": [...]}`.
    Write the Kurmanji text FROM THE ORIGINAL SOURCE PAGE (English/French), with the same verified facts. Do not translate the Sorani
    text word by word, and add no fact that is not in the Sorani post and on the source page.
-3. Render and look: `python bot/render.py $WORK-kmr/posts.json $WORK-kmr`, then open every `$WORK-kmr/*.jpg` with the Read tool.
+3. Check words, then render and look: `python bot/wordcheck.py $WORK-kmr/posts.json` (must print OK; the word rules of
+   section 3d apply to Kurmanji too: otobûs, bilêt/kart, xizmet, kal û pîr), then `python bot/render.py $WORK-kmr/posts.json $WORK-kmr`, then open every `$WORK-kmr/*.jpg` with the Read tool.
    The card is left-to-right, with the "Kurdemalan" logo, Kurmanji province names and "Çavkanî:" in the footer (all automatic).
 4. Publish: `python bot/publish.py $WORK-kmr/posts.json $WORK-kmr` (`"lang": "kmr"` sends it to @kurdemalan.ca_k and adds
    «Çavkanî: …» / «Wêne: …» to the captions). Commit `$WORK-kmr/posts.json` to `images/$TODAY-$RUN-kmr/posts.json` and push.
