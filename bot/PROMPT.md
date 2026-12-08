@@ -339,6 +339,8 @@ Months always as in section 3 (جانیوەری … دیسەمبەر); names by 
   - Fixed words (both dialects): bus = «ئۆتۆبوس» / «otobûs», NEVER «پاس» / «pas». Ticket or pass = «بلیت» or «کارت» / «bilêt»
     or «kart» («بلیتی ئۆتۆبوس»، «کارتی مانگانە»). Service = always «خزمەت» («خزمەتی نیشتەجێبوون»، «خزمەتی تەندروستی»), NEVER
     «خزمەتگوزاری» / «xizmetguzarî» (Kurmanji: «xizmet»).
+    Santa Claus = «بابە نوئێل» (two words, this spelling; hashtag #بابەنوئێل) / Kurmanji «Baba Noel» (#BabaNoel);
+    never «سانتا»، «بابانوێل»، «Bavê Noelê», «Santa».
   - Older people: use a word for BOTH women and men. Sorani: «پیران»، «کەسانی بەتەمەن»، «ژن و پیاوی پیر» (never «پیرەمێرد»).
     Kurmanji: «kal û pîr», «pîr û kal», «kal û pîran», «kesên pîr», «jin û mêrên pîr» (never «kalemêr» = an old MAN only).
     Same for any group: never a men-only word for a group of women and men.

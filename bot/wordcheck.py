@@ -20,6 +20,9 @@ CKB = [
     (L + r"(?:دە|نا|ب|نە)?گێڕ(?:ێتەوە|ێنەوە|ایەوە|اوەتەوە|دراوەتەوە)",
      "«گێڕانەوە» means to retell a story. Something coming back by itself = «گەڕانەوە»; making something come back "
      "(a recall, a refund) = «گەڕاندنەوە», e.g. «فۆرد داوای گەڕاندنەوەی 83,000 ئۆتۆمبیل دەکات». Check this verb."),
+    (L + r"سانتا[ؠ-ۿ]*", "Santa Claus = «بابە نوئێل» (hashtag #بابەنوئێل)"),
+    (L + r"(?:(?:بابا|باوکە|باوکی|بابە)[ ‌]?(?:نوێل|نۆئێل|نۆێل|نوئیل|نۆئیل|نوێڵ)|بابانوئێل|(?<!#)بابەنوئێل)" + R,
+     "Santa Claus = «بابە نوئێل», two words, exactly this spelling"),
 ]
 W = r"\b"
 KMR = [
@@ -28,6 +31,8 @@ KMR = [
     (r"(?i)" + W + r"pas(?:ê|a|ên|an|ek|eke|ekê|ekî)?" + W, "bus = «otobûs», ticket/pass = «bilêt» or «kart»; never «pas»"),
     (r"(?i)" + W + r"t[iî]k[eê]t\w*", "ticket = «bilêt» or «kart»"),
     (r"(?i)xizmetguzar\w*", "use «xizmet», not «xizmetguzarî»"),
+    (W + r"Santa" + W, "Santa Claus = «Baba Noel» (an official English event name may stay only in brackets after the Kurmanji words)"),
+    (r"(?i)bav[êe]\s?noel\w*", "Santa Claus = «Baba Noel» (hashtag #BabaNoel)"),
 ]
 
 
@@ -49,6 +54,10 @@ def main():
     bad = 0
     for p in data.get("posts", []):
         for where, t in texts(p):
+            if data.get("lang") == "kmr":
+                t = re.sub(r"\([^)]*\)", "", re.sub(r"https?://\S+", "", t))   # official names in brackets, links
+            else:
+                t = re.sub(r"https?://\S+", "", t)
             for rx, msg in rules:
                 for m in re.finditer(rx, t):
                     bad += 1
