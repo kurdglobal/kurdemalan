@@ -42,6 +42,8 @@ still change their clocks. When you give event times, Vancouver = UTC-7 all year
       that people may not know about, including services and grants a community can ASK the government or the city for.
    Every run: at least 1 post from A, 1 from B and 1 from C; the other three from whichever area has the most useful news.
    A story about the Kurdish community in Canada counts and is always welcome. A strange/surprising story: at most 1 per run.
+   **Never post unimportant items (the owner, 2026-12-07):** restaurant tips ("where to eat"), differences between English in
+   different countries, singers, celebrities and entertainment gossip. Every post must help people in their daily life.
    **Make every post useful:** say who it is for, what people get, and HOW to get it: who is eligible, how to apply or register,
    the deadline, the cost (or that it is free), where, and the official link. A reader should know exactly what to do next.
    **Cover ALL of life, miss nothing (the owner, 2026-12-06 and 2026-12-07).** The owner's goal, in their words: the page must make
@@ -128,12 +130,12 @@ For every story find the ORIGINAL source (the government/city/police/company pag
 verify every fact there (section 2) and credit and link that.
 
 **a2) Ideas from the Telegram channel «Canada News & Life» (the owner, 2026-12-07):** WebFetch `https://t.me/s/canada` (its public
-web page; no login, no token) and read the latest posts. Useful there: Canada-wide news (Express Entry draws, jobs numbers,
-immigration programs), "Where to go in <province>" (museums, parks, free hours), "Where to eat", and "Canadian English" words.
+web page; no login, no token) and read the latest posts. Take ONLY the important, useful ones: Canada-wide news (Express Entry
+draws, jobs numbers, immigration programs, benefits), and places to go (museums, parks, free hours, family outings).
+**Ignore the unimportant ones (the owner, 2026-12-07):** "where to eat" restaurant tips, "Canadian English" word posts and quizzes,
+singers, celebrities and entertainment gossip, and similar light items.
 Same rules as a): IDEAS ONLY. Never mention or credit the channel, never copy its text or images. Find the original source
 (canada.ca, the museum's or park's own page, Statistics Canada...), verify every fact there (section 2), credit and link that.
-Its "Canadian English" posts are a good idea for topic 6 (language): explain a Canadian word or phrase newcomers meet (in rental
-listings, at school, at work) in simple Kurdish, checked in a dictionary page (e.g. Merriam-Webster, Cambridge), never copied.
 
 **b) Read these sources** (WebSearch / WebFetch). Start with the run's region:
 - British Columbia (runs b, d): https://news.gov.bc.ca , CBC British Columbia, CTV Vancouver (bc.ctvnews.ca), Global BC, Vancouver Sun,
