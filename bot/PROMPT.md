@@ -409,7 +409,8 @@ Months always as in section 3 (جانیوەری … دیسەمبەر); names by 
     «فۆرد داوای گەڕاندنەوەی 83,000 ئۆتۆمبێل لە کەنەدا دەکات». A refund: «پارەکەت دەگەڕێننەوە» (they give it back), the money itself
     «دەگەڕێتەوە». If you are not 100% sure of a verb form, use a simpler sentence with a verb you are sure of.
   - Clear titles and sentences: the reader must understand at once WHO does WHAT to WHOM. Not «نرخی کاشێر زیاتر بوو» (unclear) but
-    «کاشێر پارەی زیاتری لێت سەندووە؟» or «کاشێر زیاتری حساب کردووە؟». Not literal translation of the English headline: say what
+    «کاشێر پارەی زیاتری لێت سەندووە؟» or «کاشێر زیاتری حساب کردووە؟». Kurmanji (the owner): «Kasiyer zêdetir ji te hesab kiriye?»,
+    not «Li kasê biha zêdetir bû?». Not literal translation of the English headline: say what
     actually happens, in Kurdish (a "recall" = «داوای گەڕاندنەوە دەکات»).
   - **Perspective: write from the PROVIDER's side, not the receiver's** (the owner, 2026-12-07). English puts the person who
     RECEIVES a service first («Seniors get free dental care»); Kurdish puts the weight on the service being PROVIDED. Not
