@@ -55,8 +55,8 @@ CKB_FONT = os.environ.get("KM_CKB_FONT", "91_Sarchia_Taran.ttf")
 # Only the Kurdish letters change (owner, 2026-12-08: «فۆنتە کرمانجیەکە و لاتینیەکانی نێو سۆرانیەکە مەگۆڕە»): Latin letters and
 # digits on a Sorani card (CTV News, 2026, @kurdemalan.ca) stay in the old faces; the Kurmanji card keeps Roboto Slab.
 ARAB = "U+0020, U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFF"
-# Sorani text is drawn this much bigger than the base sizes in CSS (owner chose the +20% samples); FIT_JS shrinks it back if a card overflows.
-CKB_SCALE = float(os.environ.get("KM_CKB_SCALE", "1.2"))
+# Sorani text is drawn this much bigger than the base sizes in CSS (owner: +20% first, then «تۆزێک چکۆلەی بکەوە» -> +10%); FIT_JS shrinks it back if a card overflows.
+CKB_SCALE = float(os.environ.get("KM_CKB_SCALE", "1.1"))
 GROW_JS = """(s => { document.querySelectorAll('h1, li, .sub, .tag, .reg span').forEach(e =>
   e.style.fontSize = (parseFloat(getComputedStyle(e).fontSize) * s) + 'px');
   // the bigger province label must not cover the photo credit: move the credit down below it
