@@ -23,6 +23,7 @@ CKB = [
     (L + r"سانتا[ؠ-ۿ]*", "Santa Claus = «بابە نوئێل» (hashtag #بابەنوئێل)"),
     (L + r"(?:(?:بابا|باوکە|باوکی|بابە)[ ‌]?(?:نوێل|نۆئێل|نۆێل|نوئیل|نۆئیل|نوێڵ)|بابانوئێل|(?<!#)بابەنوئێل)" + R,
      "Santa Claus = «بابە نوئێل», two words, exactly this spelling"),
+    (r"زیرەکی", "intelligence in AI = «ژیری»: «ژیریی دەستکرد» (#ژیریی_دەستکرد), never «زیرەکیی دەستکرد»"),
 ]
 W = r"\b"
 KMR = [
@@ -33,6 +34,8 @@ KMR = [
     (r"(?i)xizmetguzar\w*", "use «xizmet», not «xizmetguzarî»"),
     (W + r"Santa" + W, "Santa Claus = «Baba Noel» (an official English event name may stay only in brackets after the Kurmanji words)"),
     (r"(?i)bav[êe]\s?noel\w*", "Santa Claus = «Baba Noel» (hashtag #BabaNoel)"),
+    (r"(?i)z[iî]rek[iî]\w*\s*(?:ya\s+)?çêkir\w*|z[iî]rekiya\s+destçêkir\w*|zekaya\s+(?:sûnî|çêkirî)",
+     "AI = «jîriya çêkirî» (intelligence = «jîrî»), never «zîrekiya çêkirî»"),
 ]
 
 
