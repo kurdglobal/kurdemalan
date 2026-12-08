@@ -53,12 +53,42 @@ def fu(n):
 
 
 LAT = "U+0000-024F, U+2000-206F, U+20AC"
-# Sorani card font (owner, 2026-12-08: «Sarchia Taran لە هەمووی باشترە»). Sarchia Kurdish Bold drew the letters too small next to the
-# Kurmanji card in an Instagram grid or a Telegram album; Taran is bold and clear even at thumbnail size.
-CKB_FONT = os.environ.get("KM_CKB_FONT", "91_Sarchia_Taran.ttf")
+# Sorani card font (owner, 2026-12-08). Sarchia Kurdish Bold drew the letters too small next to the Kurmanji card; the owner first
+# chose Sarchia Taran (bot/fonts/91_Sarchia_Taran.ttf), then Rudaw Bold drawn plainly, with no outline («ئەمە باشە»).
+CKB_FONT = os.environ.get("KM_CKB_FONT", "rudawbold.ttf")
 # Only the Kurdish letters change (owner, 2026-12-08: «فۆنتە کرمانجیەکە و لاتینیەکانی نێو سۆرانیەکە مەگۆڕە»): Latin letters and
 # digits on a Sorani card (CTV News, 2026, @kurdemalan.ca) stay in the old faces; the Kurmanji card keeps Roboto Slab.
-ARAB = "U+0020, U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFF"
+# U+060C (the comma «،») is left out: Rudaw draws it like a full stop, so it comes from the old face.
+ARAB = "U+0020, U+0600-060B, U+060D-06FF, U+0750-077F, U+08A0-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFF"
+# The CSS draws an outline (-webkit-text-stroke) round the text to thicken the old thin font. Rudaw Bold is already heavy and the
+# outline fills it in (owner: «تێکترنجاو و بڕگە بڕگەیە»), so on Sorani cards the Kurdish letters get no outline (KM_CKB_STROKE=1
+# brings it back). Latin letters and digits inside the Sorani text, the list numbers and the date keep their outline as before.
+CKB_STROKE = os.environ.get("KM_CKB_STROKE", "0") == "1"
+UNSTROKE_JS = r"""(() => {
+  const LAT = /[A-Za-z0-9\u00C0-\u024F$%&@#+\/().,:;'"!?\-]+(?:[ \u00A0]+[A-Za-z0-9\u00C0-\u024F$%&@#+\/().,:;'"!?\-]+)*/g;
+  document.querySelectorAll('h1, li, .tag, .reg, .sub, .foot b, .foot span:first-child, .row .lb, .note').forEach(el => {
+    const w = getComputedStyle(el).webkitTextStrokeWidth;
+    if (!w || parseFloat(w) === 0) return;
+    el.style.setProperty('--sw', w);
+    const tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), nodes = [];
+    while (tw.nextNode()) if (!tw.currentNode.parentElement.closest('.lat')) nodes.push(tw.currentNode);
+    nodes.forEach(n => {
+      const t = n.nodeValue; LAT.lastIndex = 0; if (!LAT.test(t)) return; LAT.lastIndex = 0;
+      const f = document.createDocumentFragment(); let i = 0, m;
+      while ((m = LAT.exec(t))) {
+        if (m.index > i) f.appendChild(document.createTextNode(t.slice(i, m.index)));
+        const sp = document.createElement('span'); sp.className = 'lat'; sp.style.webkitTextStrokeWidth = w;
+        sp.textContent = m[0]; f.appendChild(sp); i = m.index + m[0].length;
+      }
+      if (i < t.length) f.appendChild(document.createTextNode(t.slice(i)));
+      n.parentNode.replaceChild(f, n);
+    });
+    el.style.webkitTextStrokeWidth = '0px';
+  });
+  const st = document.createElement('style');
+  st.textContent = 'li:before{-webkit-text-stroke-width:var(--sw,0px)}';   // the list numbers keep their outline
+  document.head.appendChild(st);
+})()"""
 # Sorani text is drawn this much bigger than the base sizes in CSS (owner: +20% first, then «تۆزێک چکۆلەی بکەوە» -> +10%); FIT_JS shrinks it back if a card overflows.
 CKB_SCALE = float(os.environ.get("KM_CKB_SCALE", "1.1"))
 GROW_JS = """(s => { document.querySelectorAll('h1, li, .sub, .tag, .reg span').forEach(e =>
@@ -349,6 +379,8 @@ def main():
             pg.goto(h.as_uri()); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(300)
             if lang == "ckb" and CKB_SCALE != 1:
                 pg.evaluate(GROW_JS + f"({CKB_SCALE})")  # bigger Sorani text, so it reads as well as the Kurmanji card
+            if lang == "ckb" and not CKB_STROKE:
+                pg.evaluate(UNSTROKE_JS)  # Rudaw is drawn as it is, with no outline round the Kurdish letters
             pg.evaluate(FIT_JS)  # if the text no longer fits, shrink it a little (down to 64%) until it does
             # overflow check: footer must end inside the card, spacer must not be negative
             over = pg.evaluate("(() => { const f=document.querySelector('.foot').getBoundingClientRect();"
