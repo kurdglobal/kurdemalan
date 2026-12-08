@@ -353,6 +353,12 @@ Months always as in section 3 (جانیوەری … دیسەمبەر); names by 
   - Clear titles and sentences: the reader must understand at once WHO does WHAT to WHOM. Not «نرخی کاشێر زیاتر بوو» (unclear) but
     «کاشێر پارەی زیاتری لێت سەندووە؟» or «کاشێر زیاتری حساب کردووە؟». Not literal translation of the English headline: say what
     actually happens, in Kurdish (a "recall" = «داوای گەڕاندنەوە دەکات»).
+  - **Perspective: write from the PROVIDER's side, not the receiver's** (the owner, 2026-12-07). English puts the person who
+    RECEIVES a service first («Seniors get free dental care»); Kurdish puts the weight on the service being PROVIDED. Not
+    «بەساڵاچووان بە خۆڕایی چارەسەری ددان وەردەگرن» but «چارەسەری ددان بە خۆڕایی بۆ بەساڵاچووان دابین دەکرێت». Use «دابین دەکرێت»،
+    «پێشکەش دەکرێت»، «دەدرێت بە ...»، «بۆ ... هەیە» rather than «... وەردەگرن». Same in Kurmanji: «Ji bo kal û pîran lênêrîna
+    diranan belaş tê dabînkirin», not «Kal û pîr ... werdigirin». Always ask how a Kurdish writer would see the situation, and
+    rebuild the sentence from that angle instead of keeping the English one.
   - `python bot/wordcheck.py $WORK/posts.json` must print «OK» before rendering (section 4); it catches the banned words above and
     the «گێڕانەوە» mistake. It cannot check everything else: read every verb yourself.
 - No disclaimers about other people's figures («ئەو ژمارانەی ... پشتڕاستکراو نین»): either the source states it (then attribute it:
