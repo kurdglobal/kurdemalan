@@ -392,7 +392,10 @@ AI4K_LOOKS = {"a": "night blue, cyan/violet, neural-network mark: tech news, new
               "c": "light white/emerald: learning, how-to, explainers",
               "d": "cream, forest green, mustard: learning, tips, gentle explainers, research",
               "e": "olive green and cream: news, safety, society, ethics"}
-AI4K_FIT = {"ai-news": "aed", "learn": "cde", "safety": "eac", "ai-kurdistan": "bde"}
+AI4K_FIT = {"ai-news": "de", "learn": "de", "safety": "de", "ai-kurdistan": "de"}
+# Owner, 2026-12-09 (after the first posts): from now on ONLY four templates: look d or e, each with a photo (layout "panel")
+# or without one (layout "classic"). Looks a, b, c stay in the code but are never used.
+AI4K_ALLOWED = "de"
 
 
 def pick_look(posts):
@@ -400,6 +403,13 @@ def pick_look(posts):
     import hashlib
     prev = None
     for i, p in enumerate(posts):
+        if p.get("look") and p["look"] not in AI4K_ALLOWED:
+            print(f'{p.get("slug")}: look {p["look"]!r} is no longer used (owner: only d and e); choosing d or e')
+            p["look"] = None
+        if (p.get("photo") or {}).get("file"):
+            p["layout"] = "panel"  # the four templates: d/e with a photo = panel, without = classic
+        else:
+            p.pop("layout", None)
         if not p.get("look"):
             fit = AI4K_FIT.get(p.get("category"), "abcde")
             h = int(hashlib.md5((p.get("slug", "") + str(i)).encode()).hexdigest(), 16)

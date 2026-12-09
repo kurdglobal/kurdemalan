@@ -67,15 +67,15 @@ Same fields as PROMPT.md §3, plus:
 - `"brand": "ai4k"` and `"account": "ai4k"` at the top level.
 - An optional `"look"` per post (a–e). If it is missing, render.py chooses a fitting look, and never the same look twice in a row.
 
-The owner wants **no single fixed format** (2026-12-09): the five looks are used in turn, and the bot can choose one when it fits better.
+**Only four templates (the owner, 2026-12-09, after the first posts).** Every post uses one of these:
+1. Look **d** (cream, forest green, mustard) with a photo: layout "panel".
+2. Look **d** without a photo: the classic card.
+3. Look **e** (olive green and cream) with a photo: layout "panel".
+4. Look **e** without a photo: the classic card.
 
-| Look | Description | Good for |
-|------|-------------|----------|
-| a | night blue, neural-network mark | tech news, models, chips |
-| b | Kurdistan green and sun | AI in Kurdistan, Kurdish-language AI |
-| c | light white/emerald | lessons and how-tos |
-| d | cream, forest green, mustard | lessons, tips, research |
-| e | olive green and cream | news, safety, society |
+Looks a, b and c, and the layouts clean, poster and split, are no longer used.
+- Alternate d and e so two posts in a row never look the same. render.py does this itself: it picks d or e, never the same as the post before, and sets the layout from whether there is a photo.
+- Still put a free-licensed photo on a post whenever there is one, since the photo templates make the page varied.
 
 ### 3a. The Latin-letter version (every post)
 Each post has `"latin": {"tag", "title", "points", "sub" (if the post has one), "source_name", "caption", "names"}`. It is the **same text**, not a new translation: same words, same order, same tense. Write it yourself, word by word.
