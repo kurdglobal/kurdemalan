@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-10",
+ "lang": "ckb",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "posts": [
+  {
+   "slug": "claude-intro",
+   "category": "learn",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "کلۆد چییە و چۆن بەکاری دەهێنیت؟",
+   "points": [
+    "یاریدەدەرێکی ژیریی دەستکردە و کۆمپانیای ئەنترۆپیک دروستی دەکات",
+    "دەنووسێت، وەردەگێڕێت، فایل دەخوێنێتەوە و کۆد دەنووسێت",
+    "پلانێکی بێبەرامبەری هەیە و پلانی پڕۆ مانگانە 20 دۆلارە"
+   ],
+   "source_name": "ئەنترۆپیک",
+   "source_url": "https://claude.com/product/overview",
+   "caption": "🤖 کلۆد یاریدەدەرێکی ژیریی دەستکردە و کۆمپانیای ئەنترۆپیک لە ئەمریکا دروستی دەکات. ئەم کۆمپانیایە لە ساڵی 2021 دامەزراوە و دەڵێت دەیەوێت ژیریی دەستکرد بەسوود، ڕاستگۆ و بێزیان بێت. لە وێنەکەدا: داریۆ ئامۆدەی، یەکێک لە دامەزرێنەران و سەرۆکی کۆمپانیاکە.\n\nچی دەکات؟ نامە و ڕاپۆرت دەنووسێت، دەقی درێژ کورت دەکاتەوە، وەردەگێڕێت و وەڵامی پرسیار دەداتەوە. فایلی پی دی ئێف، وۆرد، ئێکسڵ و وێنەش دەخوێنێتەوە و لە ئینتەرنێت دەگەڕێت. بۆ پرۆگرامسازانیش ئامرازێکی تایبەتی هەیە بە نێوی کلۆد کۆد.\n\nچۆن بەکاری بهێنیت؟ لە ماڵپەڕی claude.ai، یان لە ئەپی مۆبایل و ئەپی کۆمپیوتەر. پلانی بێبەرامبەر سنووری بەکارهێنانی هەیە، و پلانی پڕۆ مانگانە 20 دۆلارە.\n\nئاگاداربە: کلۆد هەڵەش دەکات. وەڵامە گرنگەکان لە سەرچاوەیەکی باوەڕپێکراو بپشکنە. دەتوانیت بە کوردی قسەی لەگەڵ بکەیت، بەڵام ئاستی هەموو زمانەکان وەک یەک نییە.\n\nهەوڵ بدە: دەقێکی ئینگلیزی بدە بە کلۆد و پێی بڵێ بە کوردییەکی سادە ڕوونی بکاتەوە.",
+   "latin": {
+    "names": {
+     "کلۆد کۆد": "Claude Code",
+     "کلۆد": "Claude",
+     "ئەنترۆپیک": "Anthropic",
+     "داریۆ ئامۆدەی": "Dario Amodei",
+     "پی دی ئێف": "PDF",
+     "وۆرد": "Word",
+     "ئێکسڵ": "Excel",
+     "فەیبڵ": "Fable",
+     "ئۆپەس": "Opus",
+     "سۆنێت": "Sonnet",
+     "هایکوو": "Haiku",
+     "پڕۆ": "Pro"
+    },
+    "tag": "Fêrbûnî jîrîy destkird",
+    "title": "Claude çîye û çon bekarî dehênît?",
+    "points": [
+     "Yarîdederêkî jîrîy destkirde û kompanyay Anthropic drustî dekat",
+     "Denûsêt, werdegêřêt, fayl dexwênêtewe û kod denûsêt",
+     "Planêkî bêberamberî heye û planî Pro mangane 20 dolare"
+    ],
+    "source_name": "Anthropic",
+    "caption": "🤖 Claude yarîdederêkî jîrîy destkirde û kompanyay Anthropic le Emrîka drustî dekat. Em kompanyaye le sałî 2021 damezrawe û dełêt deyewêt jîrîy destkird besud, řastgo û bêziyan bêt. Le wênekeda: Dario Amodei, yekêk le damezrêneran û serokî kompanyake.\n\nÇî dekat? Name û řaport denûsêt, deqî drêj kurt dekatewe, werdegêřêt û wełamî pirsyar dedatewe. Faylî PDF, Word, Excel û wêneş dexwênêtewe û le înternêt degeřêt. Bo programsazanîş amrazêkî taybetî heye be nêwî Claude Code.\n\nÇon bekarî bihênît? Le małpeřî claude.ai, yan le epî mobayl û epî kompyûter. Planî bêberamber snûrî bekarhênanî heye, û planî Pro mangane 20 dolare.\n\nAgadarbe: Claude hełeş dekat. Wełame girngekan le serçaweyekî baweřpêkraw bipşkine. Detwanît be Kurdî qisey legeł bikeyt, bełam astî hemû zimanekan wek yek nîye.\n\nHewł bide: deqêkî Înglîzî bide be Claude û pêy biłê be Kurdîyekî sade řûnî bikatewe.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #Claude #Anthropic #یاریدەدەری_ژیر"
+   },
+   "photo": {
+    "file": "photos/claude.jpg",
+    "credit": "Photo: TechCrunch / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01.jpg"
+   },
+   "layout": "panel",
+   "look": "e"
+  }
+ ]
+}

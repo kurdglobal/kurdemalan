@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-10",
+ "lang": "ckb",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "posts": [
+  {
+   "slug": "antigravity-intro",
+   "category": "learn",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "ئەنتیگراڤیتی چییە؟ بەرنامەسازی بە یارمەتیی ژیریی دەستکرد",
+   "points": [
+    "لێی دەنووسیت چیت دەوێت و ژیریی دەستکرد کۆدەکە دەنووسێت و تاقی دەکاتەوە",
+    "لە ویندۆز، مەک و لینوکس کار دەکات",
+    "پلانی بێبەرامبەری هەیە بۆ تەمەنی 18 ساڵ و زیاتر"
+   ],
+   "source_name": "گووگڵ",
+   "source_url": "https://antigravity.google/docs/faq",
+   "caption": "💻 گووگڵ ئەنتیگراڤیتی بۆ ئەوە دروست کردووە کە بە یارمەتیی ژیریی دەستکرد بەرنامە و ماڵپەڕ دروست بکەیت. گووگڵ لە نۆڤەمبەری 2025دا بڵاوی کردەوە.\n\nجیاوازییەکەی چییە؟ تۆ دەڵێیت چیت دەوێت، و بریکارەکان، واتە بەرنامەی ژیریی دەستکرد کە خۆیان کار دەکەن، پلان دادەنێن، کۆد دەنووسن، فەرمان جێبەجێ دەکەن و لە وێبگەڕدا ئەنجامەکە تاقی دەکەنەوە. پاشان لیستی کار، پلان، وێنە و ڤیدیۆی کارەکەیان نیشانت دەدەن تا بیپشکنیت و تێبینیی خۆت بنووسیت.\n\nچۆن بەکاری بهێنیت؟ لە ماڵپەڕی antigravity.google دای بگرە. بۆ ویندۆز، مەک و لینوکس هەیە. پلانی بێبەرامبەر بڕێکی سنوورداری بەکارهێنانی هەیە کە هەفتانە نوێ دەبێتەوە. پلانی پڕۆی گووگڵ مانگانە 20 دۆلارە.\n\nئاگاداربە: کەمێک دوای بڵاوبوونەوەی، توێژەران کێشەی ئاسایشیان تێدا دۆزییەوە و گووگڵ دانی پێدا نا. با بریکارەکە پێش هەر کارێکی گرنگ ڕێگەت لێ وەربگرێت، و فایل و ماڵپەڕی نەناسراو مەدە پێی.\n\nسەرچاوە: گووگڵ و تێکڕادار\n🔗 https://antigravity.google/docs/faq\n🔗 https://www.techradar.com/pro/googles-ai-powered-antigravity-ide-already-has-some-worrying-security-issues",
+   "latin": {
+    "names": {
+     "ئەنتیگراڤیتی": "Antigravity",
+     "گووگڵ": "Google",
+     "تێکڕادار": "TechRadar",
+     "جێمینای": "Gemini",
+     "کلۆد": "Claude",
+     "ویندۆز": "Windows",
+     "مەک و": "Mac û",
+     "لینوکس": "Linux",
+     "پڕۆ": "Pro"
+    },
+    "tag": "Fêrbûnî jîrîy destkird",
+    "title": "Antigravity çîye? Bernamesazî be yarmetîy jîrîy destkird",
+    "points": [
+     "Lêy denûsît çît dewêt û jîrîy destkird kodeke denûsêt û taqî dekatewe",
+     "Le Windows, Mac û Linux kar dekat",
+     "Planî bêberamberî heye bo temenî 18 sał û ziyatir"
+    ],
+    "source_name": "Google",
+    "caption": "💻 Google Antigravity bo ewe drust kirduwe ke be yarmetîy jîrîy destkird bername û małpeř drust bikeyt. Google le Novemberî 2025da biławî kirdewe.\n\nCiyawazîyekey çîye? To dełêyt çît dewêt, û brîkarekan, wate bernamey jîrîy destkird ke xoyan kar deken, plan dadenên, kod denûsin, ferman cêbecê deken û le wêbgeřda encameke taqî dekenewe. Paşan lîstî kar, plan, wêne û vîdyoy karekeyan nîşanit deden ta bîpişkinît û têbînîy xot binûsît.\n\nÇon bekarî bihênît? Le małpeřî antigravity.google day bigre. Bo Windows, Mac û Linux heye. Planî bêberamber biřêkî snûrdarî bekarhênanî heye ke heftane nwê debêtewe. Planî Proy Google mangane 20 dolare.\n\nAgadarbe: kemêk dway biławbûnewey, twêjeran kêşey asayişyan têda dozîyewe û Google danî pêda na. Ba brîkareke pêş her karêkî girng řêget lê werbigrêt, û fayl û małpeřî nenasraw mede pêy.\n\nSerçawe: Google û TechRadar\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #Google #Antigravity #بەرنامەسازی"
+   },
+   "photo": {
+    "file": "photos/antigravity.jpg",
+    "credit": "Photo: Asoundd / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg"
+   },
+   "layout": "panel",
+   "look": "e"
+  }
+ ]
+}
