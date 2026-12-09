@@ -434,6 +434,10 @@ Do not start a line with a Latin word or number either (write «بەپێی IRCC 
 ### 3d. Language check (the owner reads every word; spelling mistakes in names and common words are NOT acceptable)
 The owner's words (2026-12-05): write naturally in Central Kurdish, **like a text originally written in Kurdish**; this is critical.
 Months always as in section 3 (جانیوەری … دیسەمبەر); names by the rules in section 3 ("Names"), with the correct pronunciation.
+- **Same tense in every point (the owner, 2026-12-09).** When a card or a caption lists short sentences (points, bullets),
+  all their verbs must be in the SAME tense. The CMHC card mixed «گەیشتووەتە 4.2%» and «4% دابەزیوە» (present perfect)
+  with «2.8% زیادی کرد» (simple past); the owner corrected it to «2.8% زیادی کردووە». Before rendering, read the points
+  together and make their verbs match (e.g. all «...ووە/...یوە», or all simple past). The same rule holds in Kurmanji.
 - **The owner's word lists come first (2026-12-09).** The private repo has the owner's own lists (`dict/glossary_*.json`,
   now: all sports, in English, Sorani and Kurmanji). `python bot/dict.py en "<word>"` prints them FIRST as «OWNER'S LIST (use this)»:
   use that word, in both dialects, and never build your own. For EVERY sport or game in a post, look it up first.
