@@ -135,7 +135,7 @@ As in PROMPT.md: the emoji and dot on their own line, the Kurdish text below, th
 - Sample: G:/My Drive/Kurdemalan/AI4Kurdistan (sample-two-alphabets.jpg, sample-caption-two-alphabets.txt).
 
 ## 6. Publish: NOT READY YET
-- **Instagram:** publish.py already supports this account: `"account": "ai4k"` looks for the username ai4kurdistan on the token, and posts with a `-latin.jpg` slide go out as a 2-slide carousel. It works only once the owner connects AI4Kurdistan in Meta Business Suite; check with `python bot/publish.py --check --lang ai4k`.
+- **Instagram:** publish.py already supports this account: `"account": "ai4k"` looks for the username ai4kurdistan on the token, and posts with a `-latin.jpg` slide go out as a 2-slide carousel. Connected on 2026-12-09: the account is in the business portfolio and assigned to Kurdemalan Bot (Content + Insights). The check `python bot/publish.py --check --lang ai4k` gives «Publishing as: ai4kurdistan 17841413209655159».
 - **Telegram:** no channel yet.
 
 Until both are ready, a run only renders the cards and commits them as a draft. It never publishes.
