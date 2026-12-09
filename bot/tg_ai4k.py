@@ -1,0 +1,162 @@
+"""Post an AI4Kurdistan run to the Telegram channel t.me/AI4Kurdistan (owner, 2026-12-09).
+
+    python bot/tg_ai4k.py --check                   # the bot can post to the channel?
+    python bot/tg_ai4k.py $WORK --dry-run           # print every message, post nothing
+    python bot/tg_ai4k.py $WORK                     # post
+
+Every post becomes two messages:
+  1. an album of the two cards (Kurdish letters, then Latin letters) with the title in both alphabets under it;
+  2. right after it, one text message with the full explanation: the post's "telegram" text (fuller and more detailed
+     than the Instagram caption, owner 2026-12-09; the caption if there is none), then «— — —», then latin.telegram. Each part ends with its source and photo lines, small (italic quote block), where the source
+     name is the link (no link for Kurdish news outlets: config.json name_only_domains). No hashtags.
+Telegram's limits: 1024 characters under an album, 4096 in a text message, so nothing is cut.
+
+A source already in any images/ai4k/*/telegram-log.json is skipped, so a run never posts twice.
+Auth: env TELEGRAM_BOT_TOKEN, the same bot as t.me/kurdemalan_ca (never print it, never commit it).
+Channel: config.json editions.ai4k.telegram_channel. The bot must be a channel admin with "Post messages".
+"""
+import html, json, pathlib, re, sys, time
+
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from publish import CONFIG, name_only, repo_root  # shared helpers
+import telegram as tg                              # api() (token-safe errors), tg_len()
+
+CHANNEL = CONFIG.get("editions", {}).get("ai4k", {}).get("telegram_channel", "@AI4Kurdistan")
+E = lambda t: html.escape(t, quote=False)
+
+
+def check():
+    me = tg.api("getMe")
+    print("Bot:", "@" + me.get("username", "?"))
+    chat = tg.api("getChat", {"chat_id": CHANNEL})
+    print("Channel:", chat.get("title"), "| t.me/" + (chat.get("username") or "?"))
+    m = tg.api("getChatMember", {"chat_id": CHANNEL, "user_id": me["id"]})
+    ok = m.get("status") == "creator" or (m.get("status") == "administrator" and m.get("can_post_messages"))
+    print("Bot can post:", bool(ok))
+    if not ok:
+        raise SystemExit("The bot is not an admin of the channel with 'Post messages'.")
+
+
+def body(caption):
+    """A caption without its hashtag paragraphs and bare link lines (the source link goes in the quote block)."""
+    paras = [q.strip() for q in caption.strip().split("\n\n") if q.strip()]
+    paras = [q for q in paras if not q.lstrip().startswith("#")]
+    out = []
+    for q in paras:
+        lines = [l for l in q.split("\n") if not re.match(r"^\s*(🔗\s*)?https?://\S+\s*$", l)]
+        if lines:
+            out.append("\n".join(lines))
+    return "\n\n".join(out)
+
+
+def foot(src_label, photo_label, name, src, credit, has_src):
+    link = src.startswith("http") and not name_only(src)
+    lines = []
+    if name and not has_src:
+        lines.append(f"{src_label}: " + (f'<a href="{html.escape(src)}">{E(name)}</a>' if link else E(name)))
+    if credit:
+        lines.append(f"{photo_label}: {E(credit)}")
+    return "<blockquote><i>" + "\n".join(lines) + "</i></blockquote>" if lines else ""
+
+
+def messages(p):
+    """(album caption, full text) for one post, both HTML."""
+    lat = p.get("latin") or {}
+    src = p.get("source_url", "")
+    credit = ((p.get("photo") or {}).get("credit") or "").removeprefix("Photo:").strip()
+    album = f"<b>{E(p['title'])}</b>\n<b>{E(lat.get('title', ''))}</b>".strip()
+    ck = body(p.get("telegram") or p["caption"])  # "telegram": a fuller text for the channel (owner, 2026-12-09)
+    # The source's own name, as the source writes it (house rule: «سەرچاوە: Anthropic», not a Kurdish rendering)
+    orig = (p.get("source_name_orig") or lat.get("source_name") or p.get("source_name", "")).strip()
+    parts = [E(ck), foot("سەرچاوە", "وێنە", orig, src, credit, "سەرچاوە:" in ck)]
+    if lat.get("telegram") or lat.get("caption"):
+        lc = body(lat.get("telegram") or lat["caption"])
+        parts += ["— — —", E(lc), foot("Serçawe", "Wêne", orig, src, credit,
+                                         "Serçawe:" in lc)]
+    text = "\n\n".join(x for x in parts if x)
+    return album, text
+
+
+def visible(s):
+    return tg.tg_len(html.unescape(re.sub(r"<[^>]+>", "", s)))
+
+
+def already_posted():
+    found = {}
+    root = repo_root()
+    if root:
+        for f in pathlib.Path(root).glob("images/ai4k/*/telegram-log.json"):
+            try:
+                found.update({e["source_url"]: e["message_id"] for e in json.loads(f.read_text(encoding="utf-8"))
+                              if e.get("message_id")})
+            except (ValueError, OSError, KeyError):
+                pass
+    return found
+
+
+def save(d, log):
+    import subprocess
+    f = pathlib.Path(d) / "telegram-log.json"
+    old = []
+    try:
+        old = json.loads(f.read_text(encoding="utf-8"))
+    except (ValueError, OSError):
+        pass
+    f.write_text(json.dumps(old + log, ensure_ascii=False, indent=1), encoding="utf-8")
+    root = repo_root()
+    if not root or not any(e.get("message_id") for e in log):
+        return
+    g = lambda *a: subprocess.run(["git", "-C", root, *a], capture_output=True, text=True)
+    g("add", str(f.resolve()))
+    g("-c", "user.name=kurdemalan-bot", "-c", "user.email=bot@kurdemalan.ca", "commit", "-m", f"ai4k telegram log {f.parent.name}")
+    g("fetch", "-q", "origin", "main"); g("rebase", "-q", "origin/main")
+    print("Pushed telegram log." if g("push", "-q", "origin", "HEAD:refs/heads/main").returncode == 0
+          else "Could not push the telegram log (saved locally).")
+
+
+def main():
+    if "--check" in sys.argv:
+        check(); return
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    dry = "--dry-run" in sys.argv
+    d = pathlib.Path(args[0])
+    posts = json.loads((d / "posts.json").read_text(encoding="utf-8"))["posts"]
+    if not dry:
+        check()
+    posted = {} if dry else already_posted()
+    log = []
+    try:
+        for i, p in enumerate(posts, 1):
+            slug = f'{i:02d}-{p["slug"]}'
+            src = p.get("source_url", "")
+            if src in posted:
+                print(f"SKIP {slug}: already on Telegram."); continue
+            cards = [c for c in (d / f"{slug}.jpg", d / f"{slug}-latin.jpg") if c.exists()]
+            if not cards:
+                print(f"SKIP {slug}: no rendered card."); continue
+            album, text = messages(p)
+            if visible(album) > 1024 or visible(text) > 4096:
+                raise SystemExit(f"{slug}: too long for Telegram ({visible(album)}/1024, {visible(text)}/4096).")
+            print(f"--- {slug} ({len(cards)} cards, album {visible(album)}, text {visible(text)} chars)\n{album}\n\n{text}\n")
+            if dry:
+                continue
+            media = [{"type": "photo", "media": f"attach://p{k}"} for k in range(len(cards))]
+            media[0]["caption"], media[0]["parse_mode"] = album, "HTML"
+            r = tg.api("sendMediaGroup", {"chat_id": CHANNEL, "media": json.dumps(media, ensure_ascii=False)},
+                       {f"p{k}": c for k, c in enumerate(cards)})
+            time.sleep(2)
+            t = tg.api("sendMessage", {"chat_id": CHANNEL, "text": text, "parse_mode": "HTML",
+                                       "link_preview_options": {"is_disabled": True}})
+            link = f"https://t.me/{CHANNEL.lstrip('@')}/{r[0]['message_id']}"
+            print(f"PUBLISHED {slug}: {link}")
+            log.append({"slug": slug, "source_url": src, "message_id": r[0]["message_id"],
+                        "text_id": t["message_id"], "link": link})
+            posted[src] = r[0]["message_id"]
+            time.sleep(4)
+    finally:
+        if not dry:
+            save(d, log)
+
+
+if __name__ == "__main__":
+    main()

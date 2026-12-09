@@ -22,7 +22,7 @@ AR = {"ا": "a", "آ": "a", "ب": "b", "پ": "p", "ت": "t", "ج": "c", "چ": "�
       "و": "U", "ی": "Y", "ي": "Y", "ى": "Y", "ئ": "", "ء": ""}
 KU_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789")
 LAT = {"û": "U", "u": "U", "w": "U", "î": "Y", "y": "Y", "i": "", "ı": ""}
-FIELDS = ("title", "tag", "sub", "source_name", "points", "caption")
+FIELDS = ("title", "tag", "sub", "source_name", "points", "caption", "telegram")  # telegram: the fuller Telegram text (AI4K)
 
 
 def skeleton(text):
@@ -72,7 +72,7 @@ def check(path):
             pairs = list(zip(a, b)) if f == "points" else [(a, b)]
             if f == "points" and len(a) != len(b):
                 print(f"{i:02d}-{p['slug']}: {len(a)} points but {len(b)} Latin points"); bad += 1
-            if f == "caption":  # the caption may differ in emoji, links and hashtags: compare the text lines only
+            if f in ("caption", "telegram"):  # the caption may differ in emoji, links and hashtags: compare the text lines only
                 keep = lambda t: "\n".join(l for l in t.split("\n") if not re.search(r"https?://|#", l))
                 pairs = [(keep(a), keep(b))]
             for x, y in pairs:
