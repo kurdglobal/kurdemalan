@@ -375,6 +375,31 @@ body.clean{{background:#3d5636}} .clean .bgph:before{{background:linear-gradient
 """}
 
 
+# AI4Kurdistan uses all its looks, not one fixed format (owner, 2026-12-09: «keep the four and use them ... based on which one is
+# more fitting, or just for the diversity of the page»). posts.json "brand": "ai4k" + per post "look": "a".."e" picks one;
+# with no "look", pick_look() chooses one that fits the category and differs from the post before it.
+AI4K_LOOKS = {"a": "night blue, cyan/violet, neural-network mark: tech news, new models, chips",
+              "b": "Kurdistan green, gold sun with AI: AI news from Kurdistan, Kurdish language and AI",
+              "c": "light white/emerald: learning, how-to, explainers",
+              "d": "cream, forest green, mustard: learning, tips, gentle explainers, research",
+              "e": "olive green and cream: news, safety, society, ethics"}
+AI4K_FIT = {"ai-news": "aed", "learn": "cde", "safety": "eac", "ai-kurdistan": "bde"}
+
+
+def pick_look(posts):
+    """Fill in a "look" for every AI4Kurdistan post that has none: fitting the category, never the same as the post before."""
+    import hashlib
+    prev = None
+    for i, p in enumerate(posts):
+        if not p.get("look"):
+            fit = AI4K_FIT.get(p.get("category"), "abcde")
+            h = int(hashlib.md5((p.get("slug", "") + str(i)).encode()).hexdigest(), 16)
+            opts = [x for x in fit if x != prev] or list(fit)
+            p["look"] = opts[h % len(opts)]
+        prev = p["look"]
+    return posts
+
+
 # If the card overflows (Kurmanji runs long; Sorani is drawn bigger), shrink headline/points/rows/note step by step (down to 64%) until it fits.
 FIT_JS = """(() => {
   const over = () => { const f = document.querySelector('.foot').getBoundingClientRect();
@@ -480,6 +505,9 @@ def main():
     if lang not in LANGS:
         raise SystemExit(f'posts.json "lang" must be one of {list(LANGS)}')
     date_label = kurdish_date(data["date"], lang)
+    if data.get("brand") == "ai4k":
+        pick_look(data["posts"])
+        posts_file.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")  # keep the chosen looks
     bad = []
     with sync_playwright() as pw:
         br = pw.chromium.launch()
@@ -496,7 +524,10 @@ def main():
                 if not p["photo"].get("credit"):
                     raise SystemExit(f"{slug}: photo needs a credit (author / licence)")
                 photo_uri = ph.resolve().as_uri()
-            h.write_text(card_html(p, date_label, photo_uri, lang, p.get("brand") or data.get("brand")), encoding="utf-8")
+            brand = p.get("brand") or data.get("brand")
+            if brand == "ai4k":
+                brand = "ai4k-" + p["look"]
+            h.write_text(card_html(p, date_label, photo_uri, lang, brand), encoding="utf-8")
             pg.goto(h.as_uri()); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(300)
             if lang == "ckb" and CKB_SCALE != 1:
                 pg.evaluate(GROW_JS + f"({CKB_SCALE})")  # bigger Sorani text, so it reads as well as the Kurmanji card
