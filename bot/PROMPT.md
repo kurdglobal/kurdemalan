@@ -52,6 +52,23 @@ still change their clocks. When you give event times, Vancouver = UTC-7 all year
      people). Report only what a reliable outlet (Reuters, AP, BBC, CBC, CTV, The Canadian Press) or the official source
      (the company, the university, Health Canada, WHO, the journal) states; say clearly what is proven and what is not yet
      (a study in mice is not a cure). Never health advice beyond what the official source says.
+   **Every day at least 1 health post and at least 1 AI post** (the owner, 2026-12-09: «هەموو خزمەت و ئیمکانێک کە بۆ کوردان
+   هەیە بیناسێنە بەڵام هاوکات هەواڵە گرنگە سیاسی و ئابووری و کۆمەڵایەتی و تەندروستیەکان لەبەرچاو بگرە و گرنگترین هەواڵەکانی
+   ئەی ئای‌یش کە پەیوەندی بە خەڵکەوە هەیە بڵاو بکەوە»). Choose the AI story that matters MOST to ordinary people: a change in
+   the AI tools people use (ChatGPT, Claude, Gemini, Copilot, Meta AI: new features, shutdowns, price and rule changes, with
+   the date and what users must do), AI and jobs, privacy and security, AI laws and government rules (Canada first), and big
+   research that makes AI cheaper, safer or useful in health. The owner's examples (2026-12-09), with how they checked out:
+   - Anthropic barred using Claude to break widely used encryption (9 Dec 2026), and Anthropic and OpenAI said in a joint
+     statement that they had found weaknesses in some internet encryption and told the US government. Good story. But do not
+     write that the NSA asked for the ban: the NSA warned on 2 Dec, and Anthropic told AFP there was no such request.
+   - MIT's "Network of Theseus" makes deep-learning models need less memory, power and training time (MIT News, 9 Dec 2026).
+     Good story, from the university's own news page; leave out figures that only a secondary summary gives.
+   - "Claude launches inside Microsoft Copilot today" came from an AI blog and was wrong: Claude has been in Microsoft 365
+     Copilot since September 2025, and the 9 Dec 2026 change was a UK-only default. Skip stories like this, or post only
+     what the official page says. A better story the same week: OpenAI retires custom GPTs on 11 Dec 2026 (OpenAI help page),
+     and users must move them to plugins before then.
+   AI blogs and "AI news" round-up sites are ideas only, like rule 2's immigration blogs: confirm on the company's own news
+   or help page, the university, or a major outlet, and link that.
    **The owner's focus for the six Canada posts (2026-12-06; read it together with the balanced mix above):** make life easier for the
    Kurdish community and make the Canadian system KNOWN and EASY TO ACCESS for them. Choose what really matters in daily life,
    especially things people do not know about. Three areas:
@@ -210,8 +227,10 @@ program page, the government news release) and credit and link THAT page, not CI
 - Health and medical breakthroughs (topics 7, 25): https://www.cbc.ca/news/health , https://www.ctvnews.ca/health/ , Reuters health,
   AP health, BBC health, Health Canada and Public Health Agency of Canada news, WHO news, university and hospital news releases
   (UBC, U of T, McGill, SickKids, UHN), and the journal article itself when it is open.
-- Artificial intelligence (topic 24): Reuters technology (AI), AP technology, BBC technology, CBC/CTV tech, the official blog or
-  news release of the company or lab, Government of Canada AI news (ISED). Big news only, explained in plain words.
+- Artificial intelligence (topic 24): Reuters technology (AI), AP technology, BBC technology, CBC/CTV tech, CNBC tech, MIT News
+  (https://news.mit.edu/topic/artificial-intelligence2), the companies' own news and help pages (anthropic.com/news, openai.com/news,
+  help.openai.com, blog.google, Microsoft 365 roadmap and blog), Government of Canada AI news (ISED). Big news that touches people,
+  explained in plain words.
 - Places to go (topic 23): city parks and recreation pages (pools, rinks, trails, drop-in schedules), Parks Canada, Ontario Parks,
   BC Parks, Sépaq, Destination Toronto, Destination Vancouver, Tourisme Montréal, Ottawa Tourism, ski hills' own sites, blogTO /
   Daily Hive / MTL Blog / Vancouver Is Awesome weekend guides for ideas (confirm hours and prices on the place's own page).
