@@ -331,6 +331,49 @@ body.clean{{background:#ffffff}} .clean .bgph:before{{background:linear-gradient
 """},
 }
 
+# Soft colours (owner, 2026-12-09: «combination of mild colors ... are better»): cream, forest green, mustard, sage.
+SOFT_COLORS = {"ai-news": "#c9a227", "learn": "#c9a227", "safety": "#b5563c", "ai-kurdistan": "#c9a227"}
+SOFT_BASE = AI4K_BASE + """
+.tag{{border-radius:40px;padding:6px 34px 12px;-webkit-text-stroke:0}}
+.sunbg{{display:none}}
+li:before{{-webkit-text-stroke:0}}
+.cr{{background:rgba(46,74,43,.75)}}
+"""
+BRANDS["ai4k-d"] = {"name": "AI4Kurdistan", "en": "ژیریی دەستکرد بۆ کوردستان", "handle": "@AI4Kurdistan",
+    "mark": mark_nodes("#2e4a2b", "#c9a227"), "colors": SOFT_COLORS, "css": SOFT_BASE + """
+body{{background:#f6ead3;color:#2e4a2b}}
+.hero{{background:#f6ead3;color:#2e4a2b}}
+.hero:before{{content:'';position:absolute;left:-150px;top:-170px;width:460px;height:460px;border-radius:50%;background:#cfdcb4;opacity:.7}}
+.hero:after,.stripe{{height:5px;left:41%;right:41%;bottom:18px;background:#c9a227;border-radius:3px}}
+.stripe{{display:none}}
+.logo .nm{{color:#2e4a2b}} .logo .en{{color:#8a6d12}} .date{{color:#6b7a5e}}
+.tag{{color:#2e4a2b}} li:before{{background:#2e4a2b;color:#f6ead3}}
+.foot{{background:#2e4a2b;color:#f6ead3}} .foot b{{color:#f6ead3}} .foot .h{{color:#e2c560}}
+.row{{background:#efe0c2}} .row .new{{color:#2e4a2b}} .note{{color:#4a5a40}}
+.badge{{background:rgba(246,234,211,.95)}} .badge .date{{color:#6b7a5e;border-color:#d9c9a6}}
+.panel .main{{background:#f6ead3}} .panel h1,.panel li{{color:#2e4a2b}} .panel li:before{{background:#2e4a2b;color:#f6ead3}}
+body.clean{{background:#f6ead3}} .clean .bgph:before{{background:linear-gradient(180deg,#f6ead3 0,rgba(246,234,211,.6) 14%,rgba(246,234,211,0) 32%)}}
+.clean h1{{color:#2e4a2b;text-shadow:none}} .clean .foot{{background:rgba(46,74,43,.9)}}
+.poster h1 .hi,.poster li{{color:#e2c560}}
+"""}
+BRANDS["ai4k-e"] = {"name": "AI4Kurdistan", "en": "ژیریی دەستکرد بۆ کوردستان", "handle": "@AI4Kurdistan",
+    "mark": mark_nodes("#f6ead3", "#c9a227"), "colors": SOFT_COLORS, "css": SOFT_BASE + """
+body{{background:#f6ead3;color:#2e4a2b}}
+.hero{{background:#3d5636;color:#f6ead3}}
+.hero:before{{content:'';position:absolute;left:-150px;top:-170px;width:460px;height:460px;border-radius:50%;background:#4f6a46;opacity:.8}}
+.hero:after{{height:8px;background:#c9a227}}
+.stripe{{height:8px;background:#c9a227}}
+.logo .nm{{color:#f6ead3}} .logo .en{{color:#e2c560}} .date{{color:#cfdcb4}}
+.tag{{color:#2e4a2b}} li:before{{background:#c9a227;color:#2e4a2b}}
+.foot{{background:#3d5636;color:#f6ead3}} .foot b{{color:#f6ead3}} .foot .h{{color:#e2c560}}
+.row{{background:#efe0c2}} .row .new{{color:#2e4a2b}} .note{{color:#4a5a40}}
+.badge{{background:rgba(61,86,54,.95)}} .badge .logo .nm{{color:#f6ead3}} .badge .date{{color:#cfdcb4;border-color:#5b7552}}
+.panel .main{{background:#3d5636}} .panel h1,.panel li{{color:#f6ead3}} .panel li:before{{background:#c9a227;color:#2e4a2b}}
+body.clean{{background:#3d5636}} .clean .bgph:before{{background:linear-gradient(180deg,#3d5636 0,rgba(61,86,54,.6) 14%,rgba(61,86,54,0) 32%)}}
+.clean .foot{{background:rgba(61,86,54,.92)}}
+.poster h1 .hi,.poster li{{color:#e2c560}}
+"""}
+
 
 # If the card overflows (Kurmanji runs long; Sorani is drawn bigger), shrink headline/points/rows/note step by step (down to 64%) until it fits.
 FIT_JS = """(() => {
@@ -358,6 +401,7 @@ def card_html(p, date_label, photo_uri=None, lang="ckb", brand=None):
     B = BRANDS.get(brand or "") or {}
     if B:
         L = dict(L, page=B["name"], en=e(B["en"]), handle=B["handle"])
+        color = B.get("colors", {}).get(p.get("category"), color)
     logo = (f'<div class="logo">{B.get("mark") or sun()}<div><div class="nm">{e(L["page"])}</div>'
             f'<div class="en">{L["en"]}</div></div></div>')
     tag = f'<div class="tag" style="background:{color}">{e(p["tag"])}</div>'
