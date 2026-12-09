@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-10",
+ "lang": "ckb",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "posts": [
+  {
+   "slug": "claude-intro",
+   "category": "learn",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "کلۆد چییە و چۆن بەکاری دەهێنیت؟",
+   "points": [
+    "یاریدەدەرێکی ژیریی دەستکردە و کۆمپانیای ئەنترۆپیک دروستی دەکات",
+    "دەنووسێت، وەردەگێڕێت، فایل دەخوێنێتەوە و کۆد دەنووسێت",
+    "پلانێکی بەخۆڕایی هەیە و پلانی پڕۆ مانگانە 20 دۆلارە"
+   ],
+   "source_name": "ئەنترۆپیک",
+   "source_url": "https://claude.com/product/overview",
+   "caption": "🤖 کلۆد یاریدەدەرێکی ژیریی دەستکردە و کۆمپانیای ئەنترۆپیک لە ئەمریکا دروستی دەکات. ئەم کۆمپانیایە لە ساڵی 2021 دامەزراوە و دەڵێت دەیەوێت ژیریی دەستکرد بەسوود، ڕاستگۆ و بێزیان بێت. لە وێنەکەدا: داریۆ ئامۆدەی، یەکێک لە دامەزرێنەران و سەرۆکی کۆمپانیاکە.\n\nچی دەکات؟ نامە و ڕاپۆرت دەنووسێت، دەقی درێژ کورت دەکاتەوە، وەردەگێڕێت و وەڵامی پرسیار دەداتەوە. فایلی پی دی ئێف، وۆرد، ئێکسڵ و وێنەش دەخوێنێتەوە و لە ئینتەرنێت دەگەڕێت. بۆ پرۆگرامسازانیش ئامرازێکی تایبەتی هەیە بە نێوی کلۆد کۆد.\n\nچۆن بەکاری بهێنیت؟ لە ماڵپەڕی claude.ai، یان لە ئەپی مۆبایل و ئەپی کۆمپیوتەر. پلانی بەخۆڕایی سنووری بەکارهێنانی هەیە، و پلانی پڕۆ مانگانە 20 دۆلارە.\n\nئاگاداربە: کلۆد هەڵەش دەکات. وەڵامە گرنگەکان لە سەرچاوەیەکی باوەڕپێکراو بپشکنە. دەتوانیت بە کوردی قسەی لەگەڵ بکەیت، بەڵام ئاستی هەموو زمانەکان وەک یەک نییە.\n\nهەوڵ بدە: دەقێکی ئینگلیزی بدە بە کلۆد و پێی بڵێ بە کوردییەکی سادە ڕوونی بکاتەوە.",
+   "latin": {
+    "names": {
+     "کلۆد کۆد": "Claude Code",
+     "کلۆد": "Claude",
+     "ئەنترۆپیک": "Anthropic",
+     "داریۆ ئامۆدەی": "Dario Amodei",
+     "پی دی ئێف": "PDF",
+     "وۆرد": "Word",
+     "ئێکسڵ": "Excel",
+     "فەیبڵ": "Fable",
+     "ئۆپەس": "Opus",
+     "سۆنێت": "Sonnet",
+     "هایکوو": "Haiku",
+     "پڕۆ": "Pro"
+    },
+    "tag": "Fêrbûnî jîrîy destkird",
+    "title": "Claude çîye û çon bekarî dehênît?",
+    "points": [
+     "Yarîdederêkî jîrîy destkirde û kompanyay Anthropic drustî dekat",
+     "Denûsêt, werdegêřêt, fayl dexwênêtewe û kod denûsêt",
+     "Planêkî bexořayî heye û planî Pro mangane 20 dolare"
+    ],
+    "source_name": "Anthropic",
+    "caption": "🤖 Claude yarîdederêkî jîrîy destkirde û kompanyay Anthropic le Emrîka drustî dekat. Em kompanyaye le sałî 2021 damezrawe û dełêt deyewêt jîrîy destkird besud, řastgo û bêziyan bêt. Le wênekeda: Dario Amodei, yekêk le damezrêneran û serokî kompanyake.\n\nÇî dekat? Name û řaport denûsêt, deqî drêj kurt dekatewe, werdegêřêt û wełamî pirsyar dedatewe. Faylî PDF, Word, Excel û wêneş dexwênêtewe û le înternêt degeřêt. Bo programsazanîş amrazêkî taybetî heye be nêwî Claude Code.\n\nÇon bekarî bihênît? Le małpeřî claude.ai, yan le epî mobayl û epî kompyûter. Planî bexořayî snûrî bekarhênanî heye, û planî Pro mangane 20 dolare.\n\nAgadarbe: Claude hełeş dekat. Wełame girngekan le serçaweyekî baweřpêkraw bipşkine. Detwanît be Kurdî qisey legeł bikeyt, bełam astî hemû zimanekan wek yek nîye.\n\nHewł bide: deqêkî Înglîzî bide be Claude û pêy biłê be Kurdîyekî sade řûnî bikatewe.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #Claude #Anthropic #یاریدەدەری_ژیر"
+   },
+   "photo": {
+    "file": "photos/claude.jpg",
+    "credit": "Photo: TechCrunch / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01.jpg"
+   },
+   "layout": "panel",
+   "look": "e"
+  },
+  {
+   "slug": "nano-banana-3",
+   "category": "ai-news",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "نانۆ بەنانا 3: مۆدێلی نوێی گووگڵ بۆ وێنە",
+   "points": [
+    "وێنە دەکاتە چەند چین: پاشبنەما، شتەکان و نووسین",
+    "پاشبنەمای وێنە شەفاف دەکات بۆ ستیکەر و ئایکۆن",
+    "نیشانەیەکی نادیار دەخاتە سەر هەموو وێنەکان"
+   ],
+   "source_name": "گووگڵ",
+   "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+   "caption": "🎨 گووگڵ لە 8ی دیسەمبەردا مۆدێلی نانۆ بەنانا 3 بڵاو کردەوە. ئەم مۆدێلە وێنە دروست دەکات و دەستکاریی وێنە دەکات، و گووگڵ دەڵێت باشترین مۆدێلی وێنەیە کە تا ئێستا هەیبووە.\n\nچی نوێیە؟ دەتوانێت وێنەیەکی ئاسایی جیا بکاتەوە بۆ چەند چین: پاشبنەما، شتەکانی ناو وێنە و نووسین. ئەو بەشانەش پڕ دەکاتەوە کە لە پشت هەر شتێکەوە شاردرابوونەوە. بەم شێوەیە دەتوانیت هەر بەشێک بە تەنیا بگۆڕیت. هەروەها پاشبنەمای وێنە شەفاف دەکات بۆ ستیکەر و ئایکۆن، و وێنەی 1K و 2K دروست دەکات و دەتوانێت تا 8K گەورەیان بکات.\n\nلە کوێ بەکاری بهێنیت؟ لە ئەپی جێمینای، بۆ هەموو بەکارهێنەرانی تەمەن 18 ساڵ و زیاتر. بەکارهێنەری بەخۆڕایی هەر جارێک دەتوانێت تا 4 وێنە دروست بکات، و بەشداربووانی پڕۆ و ئەڵترا تا 10 وێنە. هەروەها لە هەموو جیهاندا لە گەڕانی گووگڵ بەردەست دەبێت.\n\nبۆ ئاسایش: نیشانەیەکی نادیار بە نێوی سینت ئایدی دەخاتە سەر هەموو وێنەکان، لەگەڵ زانیارییەک کە دەڵێت وێنەکە بە ژیریی دەستکرد دروست کراوە. دەتوانیت لە ئەپی جێمینای یان گەڕانی گووگڵ بپرسیت ئایا وێنەیەک بەم مۆدێلانە دروست کراوە.",
+   "latin": {
+    "names": {
+     "نانۆ بەنانا": "Nano Banana",
+     "گووگڵ": "Google",
+     "جێمینای": "Gemini",
+     "پڕۆ": "Pro",
+     "ئەڵترا": "Ultra",
+     "سینت ئایدی": "SynthID"
+    },
+    "tag": "Hewałî jîrîy destkird",
+    "title": "Nano Banana 3: modêlî nwêy Google bo wêne",
+    "points": [
+     "Wêne dekate çend çîn: paşbinema, ştekan û nûsîn",
+     "Paşbinemay wêne şefaf dekat bo stîker û aykon",
+     "Nîşaneyekî nadiyar dexate ser hemû wênekan"
+    ],
+    "source_name": "Google",
+    "caption": "🎨 Google le 8î Dîsemberda modêlî Nano Banana 3 biław kirdewe. Em modêle wêne drust dekat û destkarîy wêne dekat, û Google dełêt baştirîn modêlî wêneye ke ta êsta heybuwe.\n\nÇî nwêye? Detwanêt wêneyekî asayî ciya bikatewe bo çend çîn: paşbinema, ştekanî naw wêne û nûsîn. Ew beşaneş piř dekatewe ke le pişt her ştêkewe şardirabûnewe. Bem şêweye detwanît her beşêk be tenya bigořît. Herweha paşbinemay wêne şefaf dekat bo stîker û aykon, û wêney 1K û 2K drust dekat û detwanêt ta 8K gewreyan bikat.\n\nLe kwê bekarî bihênît? Le epî Gemini, bo hemû bekarhêneranî temen 18 sał û ziyatir. Bekarhênerî bexořayî her carêk detwanêt ta 4 wêne drust bikat, û beşdarbuwanî Pro û Ultra ta 10 wêne. Herweha le hemû cîhanda le geřanî Google berdest debêt.\n\nBo asayiş: nîşaneyekî nadiyar be nêwî SynthID dexate ser hemû wênekan, legeł zanyarîyek ke dełêt wêneke be jîrîy destkird drust krawe. Detwanît le epî Gemini yan geřanî Google bipirsît aya wêneyek bem modêlane drust krawe.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #Google #Gemini #NanoBanana"
+   },
+   "look": "d"
+  },
+  {
+   "slug": "manus-intro",
+   "category": "learn",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "مانوس: ژیریی دەستکردێک کە کارەکە خۆی دەکات",
+   "points": [
+    "پلان دادەنێت و لە کۆمپیوتەرێکی ئینتەرنێتیی خۆیدا کار دەکات",
+    "ڕاپۆرت، سلاید، ماڵپەڕ و شیکاریی داتا ئامادە دەکات",
+    "پلانی بەخۆڕایی ڕۆژانە 300 کرێدیت دەدات"
+   ],
+   "source_name": "مانوس",
+   "source_url": "https://manus.im/docs/introduction/welcome",
+   "caption": "🦾 مانوس جۆرێکی تری ژیریی دەستکردە. چاتبۆت تەنیا وەڵامی پرسیار دەداتەوە، بەڵام مانوس کارەکە خۆی دەکات: پلان دادەنێت، لە کۆمپیوتەرێکی ئینتەرنێتیی خۆیدا کار دەکات و ئەنجامەکەت دەداتێ.\n\nبۆ نموونە دەتوانیت داوای لێ بکەیت لە بارەی بابەتێکەوە لێکۆڵینەوە بکات و ڕاپۆرتێک بنووسێت، سلایدی پێشکەشکردن ئامادە بکات، ماڵپەڕێک دروست بکات یان داتا شی بکاتەوە.\n\nمانوس لە مارچی 2025 بڵاو کرایەوە. کۆمپانیاکەی لە ساڵی 2022 لە چین دامەزراوە. مێتا لە کۆتایی 2025دا ویستی بیکڕێت، بەڵام چین ڕێگەی نەدا. مانوس لە سێپتەمبەری 2026ەوە دیسان کۆمپانیایەکی سەربەخۆیە.\n\nچۆن بەکاری بهێنیت؟ لە ماڵپەڕی manus.im، ئەپی مۆبایل و ئەپی کۆمپیوتەر. پلانی بەخۆڕایی ڕۆژانە 300 کرێدیت دەدات، و هەر کارێک بەپێی قورسییەکەی کرێدیتی دەوێت. پلانی پڕۆ لە 20 دۆلار دەست پێ دەکات.\n\nئاگاداربە: ئەگەر ڕێگەی پێ بدەیت، مانوس دەتوانێت بچێتە ناو هەژمارەکانت، بۆیە زانیاریی هەستیار بە ئاگاییەوە بدە پێی. هەڵەش دەکات، و خودی مانوس دەڵێت ئەنجامەکانی خاڵی دەستپێکن، نەک وەڵامی کۆتایی. تەمەنت دەبێت لانیکەم 18 ساڵ بێت.\n\nسەرچاوە: مانوس و سی ئێن بی سی\n🔗 https://manus.im/docs/introduction/welcome\n🔗 https://www.cnbc.com/2026/08/11/manus-china-meta-acquisition.html",
+   "latin": {
+    "names": {
+     "سی ئێن بی سی": "CNBC",
+     "مانوس": "Manus",
+     "مێتا": "Meta",
+     "پڕۆ": "Pro"
+    },
+    "tag": "Fêrbûnî jîrîy destkird",
+    "title": "Manus: jîrîy destkirdêk ke kareke xoy dekat",
+    "points": [
+     "Plan dadenêt û le kompyûterêkî înternêtîy xoyda kar dekat",
+     "Řaport, slayd, małpeř û şîkarîy data amade dekat",
+     "Planî bexořayî řojane 300 krêdît dedat"
+    ],
+    "source_name": "Manus",
+    "caption": "🦾 Manus corêkî tirî jîrîy destkirde. Çatbot tenya wełamî pirsyar dedatewe, bełam Manus kareke xoy dekat: plan dadenêt, le kompyûterêkî înternêtîy xoyda kar dekat û encameket dedatê.\n\nBo nimûne detwanît daway lê bikeyt le barey babetêkewe lêkołînewe bikat û řaportêk binûsêt, slaydî pêşkeşkirdin amade bikat, małpeřêk drust bikat yan data şî bikatewe.\n\nManus le Marçî 2025 biław krayewe. Kompanyakey le sałî 2022 le Çîn damezrawe. Meta le kotayî 2025da wîstî bîkřêt, bełam Çîn řêgey neda. Manus le Sêptemberî 2026ewe dîsan kompanyayekî serbexoye.\n\nÇon bekarî bihênît? Le małpeřî manus.im, epî mobayl û epî kompyûter. Planî bexořayî řojane 300 krêdît dedat, û her karêk bepêy qursîyekey krêdîtî dewêt. Planî Pro le 20 dolar dest pê dekat.\n\nAgadarbe: eger řêgey pê bideyt, Manus detwanêt biçête naw hejmarekanit, boye zanyarîy hestyar be agayiyewe bide pêy. Hełeş dekat, û xudî Manus dełêt encamekanî xałî destpêkin, nek wełamî kotayî. Temenit debêt lanîkem 18 sał bêt.\n\nSerçawe: Manus û CNBC\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #Manus #بریکاری_ژیریی_دەستکرد"
+   },
+   "look": "e"
+  },
+  {
+   "slug": "mazdek-kurdish-ai",
+   "category": "ai-kurdistan",
+   "tag": "ژیریی دەستکرد لە کوردستان",
+   "title": "مەزدەک: ژیریی دەستکردێک بۆ زمانی کوردی",
+   "points": [
+    "سۆرانی، کورمانجی و زازاکی بە هەردوو ئەلفوبێ دەناسێت",
+    "دەنگ دەکات بە نووسین، وەردەگێڕێت و هەڵەی ڕێنووس ڕاست دەکاتەوە",
+    "ئەپی مۆبایلی هەیە و پلانێکی بەخۆڕایی تێدایە"
+   ],
+   "source_name": "کوردستان24",
+   "source_url": "https://www.kurdistan24.net/en/story/942038",
+   "caption": "🗣️ مەزدەک ئەی ئای پلاتفۆرمێکی ژیریی دەستکردە بۆ زمانی کوردی. کورمانجی، سۆرانی و زازاکی دەناسێت، بە هەردوو ئەلفوبێی لاتینی و عەرەبی.\n\nچی دەکات؟ دەنگ و ڤیدیۆی کوردی دەکات بە نووسین، وەردەگێڕێت، هەڵەی ڕێنووس و ڕێزمان ڕاست دەکاتەوە، ژێرنووس دروست دەکات و نووسین دەکات بە دەنگ.\n\nچۆن بەکاری بهێنیت؟ ئەپی ئەندرۆید و ئای ئۆ ئێسی هەیە، و لە تێلێگرامیشدا هەیە. بۆ قوتابیان و بەکارهێنەرانی ئاسایی بەشێکی بەخۆڕایی هەیە.\n\nکۆمپانیاکە لە سویسرایە، نەک لە کوردستان. فەرهات بایسال، ئەندازیاری ژیریی دەستکرد لەم کۆمپانیایە، بە کوردستان24ی گوتووە زۆر گرنگە زمانی کوردی ببێتە زمانی تەکنەلۆژیا. بەپێی قسەی کۆمپانیاکە، لە چەند ڕۆژی یەکەمدا نزیکەی 15 هەزار کەس دەستیان بە بەکارهێنانی کردووە، و داتاکان لە سێرڤەرەکانی ئەورووپا، بە تایبەتی سویسرا، هەڵدەگیرێن و نافرۆشرێن. بەپێی ڕووداو، ئێستا قسەکەرانی سۆرانی لە هەرێمی کوردستان زۆرترین بەکارهێنەری ئەم پلاتفۆرمەن.\n\nهەوڵ بدە: دەنگێکی کورتی کوردی تۆمار بکە و سەیر بکە چەند بە ڕاستی دەیکات بە نووسین.\n\nسەرچاوە: کوردستان24 و ڕووداو",
+   "latin": {
+    "names": {
+     "مەزدەک ئەی ئای": "Mazdek AI",
+     "مەزدەک": "Mazdek",
+     "ئەندرۆید": "Android",
+     "ئای ئۆ ئێس": "iOS",
+     "ڕووداو": "Rudaw",
+     "فەرهات بایسال": "Ferhat Baysal"
+    },
+    "tag": "Jîrîy destkird le Kurdistan",
+    "title": "Mazdek: jîrîy destkirdêk bo zimanî Kurdî",
+    "points": [
+     "Soranî, Kurmancî û Zazakî be herdû elfubê denasêt",
+     "Deng dekat be nûsîn, werdegêřêt û hełey řênûs řast dekatewe",
+     "Epî mobaylî heye û planêkî bexořayî têdaye"
+    ],
+    "source_name": "Kurdistan24",
+    "caption": "🗣️ Mazdek AI platformêkî jîrîy destkirde bo zimanî Kurdî. Kurmancî, Soranî û Zazakî denasêt, be herdû elfubêy Latînî û 'Erebî.\n\nÇî dekat? Deng û vîdyoy Kurdî dekat be nûsîn, werdegêřêt, hełey řênûs û řêziman řast dekatewe, jêrnûs drust dekat û nûsîn dekat be deng.\n\nÇon bekarî bihênît? Epî Android û iOSî heye, û le Têlêgramîşda heye. Bo qutabyan û bekarhêneranî asayî beşêkî bexořayî heye.\n\nKompanyake le Swîsraye, nek le Kurdistan. Ferhat Baysal, endazyarî jîrîy destkird lem kompanyaye, be Kurdistan24î gutuwe zor girnge zimanî Kurdî bibête zimanî teknelojya. Bepêy qisey kompanyake, le çend řojî yekemda nizîkey 15 hezar kes destyan be bekarhênanî kirduwe, û datakan le sêrverekanî Ewrûpa, be taybetî Swîsra, hełdegîrên û nafroşrên. Bepêy Rudaw, êsta qisekeranî Soranî le Herêmî Kurdistan zortirîn bekarhênerî em platformen.\n\nHewł bide: dengêkî kurtî Kurdî tomar bike û seyr bike çend be řastî deykat be nûsîn.\n\nSerçawe: Kurdistan24 û Rudaw\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #زمانی_کوردی #Kurdish #MazdekAI"
+   },
+   "look": "d"
+  },
+  {
+   "slug": "antigravity-intro",
+   "category": "learn",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "ئەنتیگراڤیتی چییە؟ بەرنامەسازی بە یارمەتیی ژیریی دەستکرد",
+   "points": [
+    "لێی دەنووسیت چیت دەوێت و ژیریی دەستکرد کۆدەکە دەنووسێت و تاقی دەکاتەوە",
+    "لە ویندۆز، مەک و لینوکس کار دەکات",
+    "پلانی بەخۆڕایی هەیە بۆ تەمەنی 18 ساڵ و زیاتر"
+   ],
+   "source_name": "گووگڵ",
+   "source_url": "https://antigravity.google/docs/faq",
+   "caption": "💻 گووگڵ ئەنتیگراڤیتی بۆ ئەوە دروست کردووە کە بە یارمەتیی ژیریی دەستکرد بەرنامە و ماڵپەڕ دروست بکەیت. گووگڵ لە نۆڤەمبەری 2025دا بڵاوی کردەوە.\n\nجیاوازییەکەی چییە؟ تۆ دەڵێیت چیت دەوێت، و بریکارەکان، واتە بەرنامەی ژیریی دەستکرد کە خۆیان کار دەکەن، پلان دادەنێن، کۆد دەنووسن، فەرمان جێبەجێ دەکەن و لە وێبگەڕدا ئەنجامەکە تاقی دەکەنەوە. پاشان لیستی کار، پلان، وێنە و ڤیدیۆی کارەکەیان نیشانت دەدەن تا بیپشکنیت و تێبینیی خۆت بنووسیت.\n\nچۆن بەکاری بهێنیت؟ لە ماڵپەڕی antigravity.google دای بگرە. بۆ ویندۆز، مەک و لینوکس هەیە. پلانی بەخۆڕایی بڕێکی سنوورداری بەکارهێنانی هەیە کە هەفتانە نوێ دەبێتەوە. پلانی پڕۆی گووگڵ مانگانە 20 دۆلارە.\n\nئاگاداربە: کەمێک دوای بڵاوبوونەوەی، توێژەران کێشەی ئاسایشیان تێدا دۆزییەوە و گووگڵ دانی پێدا نا. با بریکارەکە پێش هەر کارێکی گرنگ ڕێگەت لێ وەربگرێت، و فایل و ماڵپەڕی نەناسراو مەدە پێی.\n\nسەرچاوە: گووگڵ و تێکڕادار\n🔗 https://antigravity.google/docs/faq\n🔗 https://www.techradar.com/pro/googles-ai-powered-antigravity-ide-already-has-some-worrying-security-issues",
+   "latin": {
+    "names": {
+     "ئەنتیگراڤیتی": "Antigravity",
+     "گووگڵ": "Google",
+     "تێکڕادار": "TechRadar",
+     "جێمینای": "Gemini",
+     "کلۆد": "Claude",
+     "ویندۆز": "Windows",
+     "مەک و": "Mac û",
+     "لینوکس": "Linux",
+     "پڕۆ": "Pro"
+    },
+    "tag": "Fêrbûnî jîrîy destkird",
+    "title": "Antigravity çîye? Bernamesazî be yarmetîy jîrîy destkird",
+    "points": [
+     "Lêy denûsît çît dewêt û jîrîy destkird kodeke denûsêt û taqî dekatewe",
+     "Le Windows, Mac û Linux kar dekat",
+     "Planî bexořayî heye bo temenî 18 sał û ziyatir"
+    ],
+    "source_name": "Google",
+    "caption": "💻 Google Antigravity bo ewe drust kirduwe ke be yarmetîy jîrîy destkird bername û małpeř drust bikeyt. Google le Novemberî 2025da biławî kirdewe.\n\nCiyawazîyekey çîye? To dełêyt çît dewêt, û brîkarekan, wate bernamey jîrîy destkird ke xoyan kar deken, plan dadenên, kod denûsin, ferman cêbecê deken û le wêbgeřda encameke taqî dekenewe. Paşan lîstî kar, plan, wêne û vîdyoy karekeyan nîşanit deden ta bîpişkinît û têbînîy xot binûsît.\n\nÇon bekarî bihênît? Le małpeřî antigravity.google day bigre. Bo Windows, Mac û Linux heye. Planî bexořayî biřêkî snûrdarî bekarhênanî heye ke heftane nwê debêtewe. Planî Proy Google mangane 20 dolare.\n\nAgadarbe: kemêk dway biławbûnewey, twêjeran kêşey asayişyan têda dozîyewe û Google danî pêda na. Ba brîkareke pêş her karêkî girng řêget lê werbigrêt, û fayl û małpeřî nenasraw mede pêy.\n\nSerçawe: Google û TechRadar\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #Google #Antigravity #بەرنامەسازی"
+   },
+   "photo": {
+    "file": "photos/antigravity.jpg",
+    "credit": "Photo: Asoundd / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg"
+   },
+   "layout": "panel",
+   "look": "e"
+  },
+  {
+   "slug": "medgemma-2",
+   "category": "ai-news",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "مێدجێما 2: ژیریی دەستکردی بەخۆڕایی گووگڵ بۆ تەندروستی",
+   "points": [
+    "بۆ دروستکەرانی بەرنامەی نەخۆشخانە و کلینیکە",
+    "وەشانە بچووکەکەی بێ ئینتەرنێت لە مۆبایلدا کار دەکات",
+    "گووگڵ دەڵێت دەبێت پزیشک چاودێریی بکات"
+   ],
+   "source_name": "گووگڵ",
+   "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "caption": "🩺 گووگڵ لە 3ی دیسەمبەردا وەشانی دووەمی مێدجێمای بڵاو کردەوە. ئەمە مۆدێلێکی کراوەی ژیریی دەستکردە بۆ بواری تەندروستی و بەخۆڕایی دادەگیرێت.\n\nبۆ کێیە؟ بۆ ئەو کەسانەیە کە بەرنامە بۆ نەخۆشخانە و کلینیک دروست دەکەن، نەک بۆ ئەوەی خەڵک خۆیان پێی چارەسەر بکەن. دەتوانێت لە دۆسیەی نەخۆشدا بگەڕێت، پێوەرە پزیشکییەکان حیساب بکات، ئەو زانیارییانە دیاری بکات کە کەمن، و ڕێنمایی پزیشکی وەک سەرچاوە نیشان بدات.\n\nدوو قەبارەی هەیە. وەشانە بچووکەکەی لە مۆبایل، تابلێت و لاپتۆپدا بێ ئینتەرنێت کار دەکات. وەشانەکانی پێشووی مێدجێما زیاتر لە 10 ملیۆن جار داگیراون. لە تانزانیا و هیندستان بۆ کاری تەندروستی بەکار دەهێنرێت.\n\nچی سەلمێنراوە؟ لە تاقیکردنەوەکانی خودی گووگڵدا لە مۆدێلی ئاسایی جێما 4 باشتر بووە. بەڵام ئەمە تاقیکردنەوەیەکی خودی گووگڵ بووە، نەک توێژینەوەی کلینیکی لەسەر نەخۆش. گووگڵ خۆی دەڵێت ئەم مۆدێلە بۆ ئەوە دانەنراوە کە ڕاستەوخۆ بڕیار لە دەستنیشانکردنی نەخۆشی بدات، و پزیشک دەبێت چاودێری بکات.",
+   "latin": {
+    "names": {
+     "مێدجێما": "MedGemma",
+     "جێما": "Gemma",
+     "گووگڵ": "Google"
+    },
+    "tag": "Hewałî jîrîy destkird",
+    "title": "MedGemma 2: jîrîy destkirdî bexořayî Google bo tendrustî",
+    "points": [
+     "Bo drustkeranî bernamey nexoşxane û klînîke",
+     "Weşane biçûkekey bê înternêt le mobaylda kar dekat",
+     "Google dełêt debêt pizîşk çawdêrîy bikat"
+    ],
+    "source_name": "Google",
+    "caption": "🩺 Google le 3î Dîsemberda weşanî duwemî MedGemmay biław kirdewe. Eme modêlêkî kirawey jîrîy destkirde bo bwarî tendrustî û bexořayî dadegîrêt.\n\nBo kêye? Bo ew kesaneye ke bername bo nexoşxane û klînîk drust deken, nek bo ewey xełk xoyan pêy çareser biken. Detwanêt le dosyey nexoşda bigeřêt, pêwere pizîşkîyekan ḧîsab bikat, ew zanyarîyane diyarî bikat ke kemin, û řênimayî pizîşkî wek serçawe nîşan bidat.\n\nDû qebarey heye. Weşane biçûkekey le mobayl, tablêt û laptopda bê înternêt kar dekat. Weşanekanî pêşûy MedGemma ziyatir le 10 milyon car dagîrawn. Le Tanzanya û Hîndistan bo karî tendrustî bekar dehênrêt.\n\nÇî selmênrawe? Le taqîkirdinewekanî xudî Googleda le modêlî asayî Gemma 4 baştir buwe. Bełam eme taqîkirdineweyekî xudî Google buwe, nek twêjînewey klînîkî leser nexoş. Google xoy dełêt em modêle bo ewe danenrawe ke řastewxo biřyar le destnîşankirdinî nexoşî bidat, û pizîşk debêt çawdêrî bikat.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #تەندروستی #Google #MedGemma"
+   },
+   "photo": {
+    "file": "photos/medgemma.jpg",
+    "credit": "Photo: Sonarpulse, Huji / Wikimedia Commons / Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Stethoscope-2.png"
+   },
+   "layout": "panel",
+   "look": "d"
+  }
+ ]
+}

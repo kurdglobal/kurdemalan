@@ -26,6 +26,9 @@ CKB = [
      "Santa Claus = «بابە نوئێل», two words, exactly this spelling"),
     (L + r"(?:سەهۆڵباز[ؠ-ۿ]*|سکەیت(?!بۆرد)[ؠ-ۿ]*)", "skating = «خلیسکێن» (the owner's sports list, 2026-12-09): figure skating "
      "«خلیسکێنی هونەری», speed skating «خلیسکێنی خێرایی». Never «سەهۆڵبازی» or «سکەیت». Other sports: python bot/dict.py en \"<sport>\""),
+    (L + r"بێ[ ‌]?بەرامبەر[ؠ-ۿ]*", "free = «بەخۆڕایی» or «بەلاش» (the owner, 2026-12-09): «بێبەرامبەر» is a meaningless calque, never use it. "
+     "e.g. «پلانێکی بەخۆڕایی هەیە», «بلیتی بەلاش»"),
+    (r"(?i)\bbê[ ‌]?beramber\w*", "free = «bexořayî» or «belaş» (Sorani Latin; the owner, 2026-12-09): never «bêberamber»"),
     (r"زیرەکیی?[ _‌]?دەستکرد", "intelligence in AI = «ژیری»: «ژیریی دەستکرد» (#ژیریی_دەستکرد), never «زیرەکیی دەستکرد»"),
 ]
 W = r"\b"
@@ -64,14 +67,14 @@ CKB += [
     (L + r"کورد(?:ی|ە|ان|انی|ەکان|ەکانی)?[ ‌]+(?:عێراقی|ئێرانی|تورکیایی|سووریایی|تورکی|سووری)" + R, _RED),
     (L + r"(?:عێراقی|ئێرانی|تورکیایی|سووریایی)[ ‌]+(?:کورد|کوردەکان)", _RED),
     (L + r"لە[ ‌]+" + _ST + r"(?:یش|دا|یشدا)?[ ‌]+(?:بەردەست|کار[ ‌]دەکات|هەیە|نییە)", _RED),
-    (r"(?i)kurd\w*\s+(?:î\s+)?(?:'?[êe]raq|[êe]ran|tirkya|turkya|sûrya|iraq|iran|turkey|syria)\w*", _RED),
-    (r"(?i)le\s+'?(?:[êe]raq|[êe]ran|tirkya|turkya|sûrya)\w*\s+(?:berdest|kar\s+dekat|heye|nîye)", _RED),
-    (r"(?i)(?:iraqi|iranian|turkish|syrian)\s+kurds?|kurds?\s+(?:of|in|from)\s+(?:iraq|iran|turkey|t[üu]rkiye|syria)", _RED),
+    (r"(?i)\bkurd\w*\s+(?:î\s+)?(?:'?[êe]raq|[êe]ran|tirkya|turkya|sûrya|iraq|iran|turkey|syria)\w*", _RED),
+    (r"(?i)\ble\s+'?(?:[êe]raq|[êe]ran|tirkya|turkya|sûrya)\w*\s+(?:berdest|kar\s+dekat|heye|nîye)", _RED),
+    (r"(?i)\b(?:iraqi|iranian|turkish|syrian)\s+kurds?\b|\bkurds?\s+(?:of|in|from)\s+(?:iraq|iran|turkey|t[üu]rkiye|syria)\b", _RED),
 ]
 KMR += [
-    (r"(?i)kurd(?:ên|an|ê|î|ekî)?\s+(?:ên\s+|yên\s+|li\s+|ji\s+|a\s+)?(?:iraq|îraq|iraqê|îraqê|îran|îranê|iran|tirkiy[eê]|turkiy[eê]|sûriy[eê]|suriy[eê])\w*", _RED),
-    (r"(?i)li\s+(?:iraq|îraq)\w*\s+(?:heye|tê\s+bikaranîn|berdest)|li\s+(?:îran|tirkiy|sûriy)\w*\s+(?:heye|berdest)", _RED),
-    (r"(?i)(?:iraqi|iranian|turkish|syrian)\s+kurds?|kurds?\s+(?:of|in|from)\s+(?:iraq|iran|turkey|t[üu]rkiye|syria)", _RED),
+    (r"(?i)\bkurd(?:ên|an|ê|î|ekî)?\s+(?:ên\s+|yên\s+|li\s+|ji\s+|a\s+)?(?:iraq|îraq|iraqê|îraqê|îran|îranê|iran|tirkiy[eê]|turkiy[eê]|sûriy[eê]|suriy[eê])\w*", _RED),
+    (r"(?i)\bli\s+(?:iraq|îraq)\w*\s+(?:heye|tê\s+bikaranîn|berdest)|\bli\s+(?:îran|tirkiy|sûriy)\w*\s+(?:heye|berdest)", _RED),
+    (r"(?i)\b(?:iraqi|iranian|turkish|syrian)\s+kurds?\b|\bkurds?\s+(?:of|in|from)\s+(?:iraq|iran|turkey|t[üu]rkiye|syria)\b", _RED),
 ]
 _WARN_ST = ("a state is named: OK only as an ACTOR (government, army, ministry, parliament, law). Never as the place, "
             "homeland or identity of Kurds, and never for availability: then write the part of Kurdistan. " + _RED)
@@ -80,7 +83,7 @@ CKB_WARN += [
     (r"(?i)(?<!\w)'?(?:[êe]raq|[êe]ran|tirkya|turkya|sûrya)\w*", _WARN_ST),
 ]
 KMR_WARN += [
-    (r"(?i)(?:iraq|îraq|îran|iran|tirkiy[eê]|turkiy[eê]|türkiye|sûriy[eê]|suriy[eê]|syria|turkey)\w*", _WARN_ST),
+    (r"(?i)\b(?:iraq|îraq|îran|iran|tirkiy[eê]|turkiy[eê]|türkiye|sûriy[eê]|suriy[eê]|syria|turkey)\w*", _WARN_ST),
 ]
 
 
