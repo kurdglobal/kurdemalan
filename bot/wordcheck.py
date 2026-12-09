@@ -23,14 +23,12 @@ CKB = [
     (L + r"سانتا[ؠ-ۿ]*", "Santa Claus = «بابە نوئێل» (hashtag #بابەنوئێل)"),
     (L + r"(?:(?:بابا|باوکە|باوکی|بابە)[ ‌]?(?:نوێل|نۆئێل|نۆێل|نوئیل|نۆئیل|نوێڵ)|بابانوئێل|(?<!#)بابەنوئێل)" + R,
      "Santa Claus = «بابە نوئێل», two words, exactly this spelling"),
-    (L + r"سەهۆڵباز[ؠ-ۿ]*", "skating = «سکەیت» (the owner's sports list, 2026-12-09): figure skating «سکەیتی هونەری», "
-     "speed skating «سکەیتی خێرایی». «سەهۆڵبازی» is an invented word: never. Other sports: python bot/dict.py en \"<sport>\""),
+    (L + r"(?:سەهۆڵباز[ؠ-ۿ]*|سکەیت(?!بۆرد)[ؠ-ۿ]*)", "skating = «خلیسکێن» (the owner's sports list, 2026-12-09): figure skating "
+     "«خلیسکێنی هونەری», speed skating «خلیسکێنی خێرایی». Never «سەهۆڵبازی» or «سکەیت». Other sports: python bot/dict.py en \"<sport>\""),
     (r"زیرەکیی?[ _‌]?دەستکرد", "intelligence in AI = «ژیری»: «ژیریی دەستکرد» (#ژیریی_دەستکرد), never «زیرەکیی دەستکرد»"),
 ]
 W = r"\b"
 KMR = [
-    (r"(?i)" + W + r"pat[îi]n\w*", "skating = «skeyt» (the owner's sports list, 2026-12-09): figure skating «skeyta hunerî», "
-     "speed skating «skeyta lezgînî»; not «patînaj». Other sports: python bot/dict.py en \"<sport>\""),
     (r"(?i)" + W + r"kal[eê]?m[eê]r\w*", "«kalemêr» is only an old man: write «kal û pîr», «kesên pîr», «jin û mêrên pîr» or «kal û pîran»"),
     (r"(?i)" + W + r"p[iî]rem[eê]r\w*", "«pîremêr» is only an old man: write «kal û pîr» / «kesên pîr»"),
     (r"(?i)" + W + r"pas(?:ê|a|ên|an|ek|eke|ekê|ekî)?" + W, "bus = «otobus», ticket/pass = «bilêt» or «kart»; never «pas»"),

@@ -437,7 +437,8 @@ Months always as in section 3 (جانیوەری … دیسەمبەر); names by 
 - **The owner's word lists come first (2026-12-09).** The private repo has the owner's own lists (`dict/glossary_*.json`,
   now: all sports, in English, Sorani and Kurmanji). `python bot/dict.py en "<word>"` prints them FIRST as «OWNER'S LIST (use this)»:
   use that word, in both dialects, and never build your own. For EVERY sport or game in a post, look it up first.
-  Skating is «سکەیت» / «skeyt» («سکەیتی هونەری», «سکەیتی خێرایی»). The bot once wrote «سەهۆڵبازی» (ice + game, an invented word)
+  Skating is «خلیسکێن» / «Patînaj» («خلیسکێنی هونەری» / «Patînaja hunerî», «خلیسکێنی خێرایی» / «Patînaja lezgînî»).
+  The bot once wrote «سەهۆڵبازی» (ice + game, an invented word)
   and the owner deleted the post. If a word is not in the owner's lists or the dictionary, take it from a Kurdish source
   (Rudaw, Kurdistan24, ckb.wikipedia), never from your own word-for-word build of the English.
 - **Sorani grammar lesson (the owner, 2026-12-09).** The Air Canada post (images/2026-12-09-a) had a good Kurmanji
