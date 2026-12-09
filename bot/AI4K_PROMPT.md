@@ -4,6 +4,13 @@ AI4Kurdistan (instagram.com/AI4Kurdistan, handle @AI4Kurdistan) is the owner's s
 Its aim (the owner, 2026-12-09) is to publish the latest important, valuable AI news, and to **introduce AI to the people of Kurdistan**.
 The audience is people in the Kurdistan Region and Kurds everywhere, not Canada: no Canadian news, no Canada flags or provinces.
 
+**One dialect, two alphabets (the owner, 2026-12-09).** AI4Kurdistan is in **Sorani (Central Kurdish) only**: no Kurmanji edition.
+But every post is written in **both alphabets**:
+- **Instagram:** 2 slides per post (a carousel). Slide 1 is the card in Kurdish letters; slide 2 is the same card in Latin letters.
+- **Caption:** the Kurdish-letter text first, then a «— — —» line, then the same text in Latin letters.
+
+See §3a.
+
 Everything in PROMPT.md that is not about Canada applies here word for word. In particular:
 - §2 accuracy: verify every fact on the original or a major source and link it.
 - §3b photos: free-licensed only, with credit.
@@ -57,7 +64,7 @@ As in PROMPT.md §0. Then use `WORK=images/ai4k/$(date -u +%F)-<a|b>`, where a =
 
 ## 3. posts.json
 Same fields as PROMPT.md §3, plus:
-- `"brand": "ai4k"` at the top level.
+- `"brand": "ai4k"` and `"account": "ai4k"` at the top level.
 - An optional `"look"` per post (a–e). If it is missing, render.py chooses a fitting look, and never the same look twice in a row.
 
 The owner wants **no single fixed format** (2026-12-09): the five looks are used in turn, and the bot can choose one when it fits better.
@@ -70,14 +77,46 @@ The owner wants **no single fixed format** (2026-12-09): the five looks are used
 | d | cream, forest green, mustard | lessons, tips, research |
 | e | olive green and cream | news, safety, society |
 
-Tags on the card:
-- ai-news: «هەواڵی ژیریی دەستکرد»
-- learn: «فێربوونی ژیریی دەستکرد»
-- safety: «ئاسایش و ژیریی دەستکرد»
-- ai-kurdistan: «ژیریی دەستکرد لە کوردستان»
+### 3a. The Latin-letter version (every post)
+Each post has `"latin": {"tag", "title", "points", "sub" (if the post has one), "source_name", "caption", "names"}`. It is the **same text**, not a new translation: same words, same order, same tense. Write it yourself, word by word.
+
+**Letters** (house style, as in «KURDEMAŁAN»):
+
+| Kurdish | Latin | Kurdish | Latin | Kurdish | Latin |
+|---|---|---|---|---|---|
+| ا | a | ڕ | ř | ێ | ê |
+| ب | b | ز | z | ۆ | o |
+| پ | p | ژ | j | وو | û |
+| ت | t | س | s | ی | î or y |
+| ج | c | ش | ş | و | w, u or û |
+| چ | ç | ع | ' | و alone ("and") | û |
+| ح | ḧ | غ | ẍ | ئ | not written |
+| خ | x | ف | f | ە | e |
+| د | d | ڤ | v | ه | h |
+| ر | r | ق | q | | |
+| ک | k | گ | g | | |
+| ل | l | ڵ | ł | | |
+| م | m | ن | n | | |
+
+- Write the short unwritten «i» (bizroke) where it is spoken: «کرد» = «kird», «پرسیار» = «pirsyar», «بپشکنیت» = «bipişkinît».
+- Start each sentence and each name with a capital letter.
+- Use Latin digits.
+
+**Names** that have a Latin form (MIT, OpenAI, Claude, ChatGPT, Google, Erbil→Hewlêr as ckb.wikipedia writes it) are written in that form on the Latin slide. List each in `"names": {"ئێم ئای تی": "MIT"}`.
+
+**Check before rendering:** `python bot/latin.py check $WORK/posts.json` must say `Latin check: OK`. It compares every field letter by letter with the Kurdish text and shows every word that differs. `python bot/latin.py guess "<Kurdish>"` gives a rough starting point, but it does not add the «i»: always correct it yourself.
+
+render.py makes `NN-slug.jpg` (Kurdish letters) and `NN-slug-latin.jpg` (Latin letters) in the same look. publish.py posts both slides as one carousel.
+
+Tags on the card (Kurdish slide / Latin slide):
+- ai-news: «هەواڵی ژیریی دەستکرد» / «Hewałî jîrîy destkird»
+- learn: «فێربوونی ژیریی دەستکرد» / «Fêrbûnî jîrîy destkird»
+- safety: «ئاسایش و ژیریی دەستکرد» / «Asayiş û jîrîy destkird»
+- ai-kurdistan: «ژیریی دەستکرد لە کوردستان» / «Jîrîy destkird le Kurdistan»
 
 ## 4. Words
-- Artificial intelligence = Sorani «ژیریی دەستکرد», Kurmanji **«Jîrîya Çêkirî»**, exactly as the owner wrote it (2026-12-09); in running text «jîrîya çêkirî». Never «Hişê çêkirî» or «Zîrekiya destkird».
+- Artificial intelligence = «ژیریی دەستکرد», in Latin letters «jîrîy destkird».
+- (For a later Kurmanji use only, the owner chose «Jîriya Çêkirî». The page itself is Sorani only.)
 - The AI word list: once the owner approves it, it goes to the private repo as dict/glossary_ai.json, and dict.py shows it first, like the sports list.
   - Until then, take each term from Rudaw, Kurdistan24 or ckb.wikipedia.
   - Never build a word from English.
@@ -88,9 +127,15 @@ Tags on the card:
 As in PROMPT.md: the emoji and dot on their own line, the Kurdish text below, the source line and the photo line. For AI4Kurdistan:
 - End **learn** posts with one practical «هەوڵ بدە:» (try it) line.
 - Hashtags: #ژیریی_دەستکرد #AI4Kurdistan #کوردستان plus 2–4 relevant ones.
+- Two alphabets:
+  - `caption` holds the Kurdish-letter text only, with no hashtags.
+  - `latin.caption` holds the Latin-letter text and ends with the hashtag paragraph.
+  - publish.py joins them with «— — —». It adds the source and link and «وێنە:» to the Kurdish part, and «Serçawe:» and «Wêne:» to the Latin part.
+  - Keep each part under about 900 characters (Instagram's limit is 2200 for both together).
+- Sample: G:/My Drive/Kurdemalan/AI4Kurdistan (sample-two-alphabets.jpg, sample-caption-two-alphabets.txt).
 
 ## 6. Publish: NOT READY YET
-- **Instagram:** publish.py only knows the Kurdemalan accounts. Once the owner connects AI4Kurdistan in Meta Business Suite, its account id goes into config.json, and publish.py gets a `"brand": "ai4k"` route.
+- **Instagram:** publish.py already supports this account: `"account": "ai4k"` looks for the username ai4kurdistan on the token, and posts with a `-latin.jpg` slide go out as a 2-slide carousel. It works only once the owner connects AI4Kurdistan in Meta Business Suite; check with `python bot/publish.py --check --lang ai4k`.
 - **Telegram:** no channel yet.
 
 Until both are ready, a run only renders the cards and commits them as a draft. It never publishes.

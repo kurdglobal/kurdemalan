@@ -34,7 +34,14 @@ LANGS = {
             "months": ["Kanûna Paşîn", "Sibat", "Adar", "Nîsan", "Gulan", "Hezîran",
                        "Tîrmeh", "Tebax", "Îlon", "Cotmeh", "Mijdar", "Kanûna Pêşîn"],
             "regions": {"ca": "Hemû Kanada", "bc": "British Columbia", "on": "Ontario", "qc": "Quebec"}},
+    # Sorani in the Latin alphabet (AI4Kurdistan, owner 2026-12-09: every post as 2 slides, Kurdish letters then Latin letters).
+    # Letters: ڕ=ř, ڵ=ł (as in «KURDEMAŁAN»), ە=e, ێ=ê, ۆ=o, وو=û, ی=î/y, ج=c, چ=ç, ش=ş, ژ=j, خ=x, ح=ḧ, غ=ẍ, ع=', ڤ=v.
+    "ckb-latn": {"page": "AI4Kurdistan", "en": "", "src": "Serçawe:", "handle": "@AI4Kurdistan",
+                 "months": ["Canîwerî", "Fêbrwerî", "Març", "Eyprił", "Mey", "Cûn",
+                            "Cûlay", "Ogest", "Sêptember", "Oktober", "November", "Dîsember"],
+                 "regions": {}},
 }
+LTR = ("kmr", "ckb-latn")
 
 
 KU_DIGITS = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
@@ -45,6 +52,8 @@ def kurdish_date(iso, lang="ckb"):
     m = LANGS[lang]["months"][d.month - 1]
     if lang == "kmr":
         return f"{d.day} {m} {d.year}"
+    if lang == "ckb-latn":  # «٩ی دیسەمبەری ٢٠٢٦» in Latin letters
+        return f"{d.day}î {m}î {d.year}"
     # Sorani date in Kurdish digits (owner, 2026-12-08: «بە ژمارەی کوردی بینووسە نەک ژمارەی لاتینی»): ٨ی دیسەمبەری ٢٠٢٦
     return f"{d.day}ی {m}{'' if m.endswith('ی') else 'ی'} {d.year}".translate(KU_DIGITS)
 
@@ -300,7 +309,7 @@ AI4K_BASE = """
 """
 BRANDS = {
     # A: night blue, cyan and violet, a neural-network mark
-    "ai4k-a": {"name": "AI4Kurdistan", "en": "ژیریی دەستکرد بۆ کوردستان", "handle": "@AI4Kurdistan", "mark": mark_nodes(),
+    "ai4k-a": {"name": "AI4Kurdistan", "en": "ژیریی دەستکرد بۆ کوردستان", "en_latn": "Jîrîy destkird bo Kurdistan", "handle": "@AI4Kurdistan", "mark": mark_nodes(),
                "big": mark_nodes("#ffffff", "#ffffff"), "css": AI4K_BASE + """
 body{{background:#070b1f}} .hero{{background:#0b1030}} .hero:after,.stripe{{background:linear-gradient(90deg,#22d3ee,#8b5cf6 55%,#ec4899)}}
 .logo .en{{color:#22d3ee}} .foot{{background:#22d3ee;color:#070b1f}} .foot b,.foot .h{{color:#070b1f}}
@@ -310,19 +319,19 @@ body.clean{{background:#0b1030}} .clean .bgph:before{{background:linear-gradient
 .clean .foot{{background:rgba(7,11,31,.85)}} .clean .foot .h{{color:#22d3ee}} .clean .foot b{{color:#fff}} .clean .foot{{color:#e3e9f2}}
 """},
     # B: Kurdistan green with the gold sun (a chip at its heart) and the flag's red-white-green stripe
-    "ai4k-b": {"name": "AI4Kurdistan", "en": "ژیریی دەستکرد بۆ کوردستان", "handle": "@AI4Kurdistan", "mark": mark_chipsun(),
+    "ai4k-b": {"name": "AI4Kurdistan", "en": "ژیریی دەستکرد بۆ کوردستان", "en_latn": "Jîrîy destkird bo Kurdistan", "handle": "@AI4Kurdistan", "mark": mark_chipsun(),
                "big": sun("#ffffff"), "css": AI4K_BASE + """
 body{{background:#04241a}} .hero{{background:#06301c}} .logo .en{{color:#f2b705}}
 li:before{{background:#c8102e}} .row{{background:#0b3d28}} .badge{{background:rgba(4,36,26,.92)}}
 body.clean{{background:#06301c}} .clean .bgph:before{{background:linear-gradient(180deg,#06301c 0,rgba(6,48,28,.6) 14%,rgba(6,48,28,0) 32%)}}
 """},
     # C: light and calm, emerald green, an «AI» square
-    "ai4k-c": {"name": "AI4Kurdistan", "en": "ژیریی دەستکرد بۆ کوردستان", "handle": "@AI4Kurdistan", "mark": mark_mono(),
+    "ai4k-c": {"name": "AI4Kurdistan", "en": "ژیریی دەستکرد بۆ کوردستان", "en_latn": "Jîrîy destkird bo Kurdistan", "handle": "@AI4Kurdistan", "mark": mark_mono(), "badge_nm": "#0f172a",
                "big": mark_mono("#10b981", "#10b981"), "css": AI4K_BASE + """
 body{{background:#f4f6f9;color:#0f172a}} .hero{{background:#ffffff;color:#0f172a}} .hero:after,.stripe{{background:linear-gradient(90deg,#10b981,#0ea5e9)}}
 .logo .nm{{color:#0f172a}} .logo .en{{color:#059669}} .date{{color:#64748b}} .sunbg{{opacity:.07}}
 .foot{{background:#0f172a;color:#e2e8f0}} .foot b{{color:#fff}} .foot .h{{color:#34d399}}
-li:before{{background:#10b981}} .note{{color:#334155}} .row{{background:#fff}} .row .new{{color:#059669}}
+li:before{{background:#10b981}} .tag{{color:#fff}} .note{{color:#334155}} .row{{background:#fff}} .row .new{{color:#059669}}
 .badge{{background:rgba(255,255,255,.94)}} .badge .logo .nm{{color:#0f172a}} .badge .date{{color:#475569;border-color:#cbd5e1}}
 .panel .main{{background:#fff}} .panel h1{{color:#0f172a}} .panel li{{color:#0f172a}} .panel li:before{{background:#10b981;color:#fff}}
 body.clean{{background:#ffffff}} .clean .bgph:before{{background:linear-gradient(180deg,#fff 0,rgba(255,255,255,.6) 14%,rgba(255,255,255,0) 32%)}}
@@ -339,8 +348,8 @@ SOFT_BASE = AI4K_BASE + """
 li:before{{-webkit-text-stroke:0}}
 .cr{{background:rgba(46,74,43,.75)}}
 """
-BRANDS["ai4k-d"] = {"name": "AI4Kurdistan", "en": "ژیریی دەستکرد بۆ کوردستان", "handle": "@AI4Kurdistan",
-    "mark": mark_nodes("#2e4a2b", "#c9a227"), "colors": SOFT_COLORS, "css": SOFT_BASE + """
+BRANDS["ai4k-d"] = {"name": "AI4Kurdistan", "en": "ژیریی دەستکرد بۆ کوردستان", "en_latn": "Jîrîy destkird bo Kurdistan", "handle": "@AI4Kurdistan",
+    "mark": mark_nodes("#2e4a2b", "#c9a227"), "badge_nm": "#2e4a2b", "colors": SOFT_COLORS, "css": SOFT_BASE + """
 body{{background:#f6ead3;color:#2e4a2b}}
 .hero{{background:#f6ead3;color:#2e4a2b}}
 .hero:before{{content:'';position:absolute;left:-150px;top:-170px;width:460px;height:460px;border-radius:50%;background:#cfdcb4;opacity:.7}}
@@ -356,8 +365,8 @@ body.clean{{background:#f6ead3}} .clean .bgph:before{{background:linear-gradient
 .clean h1{{color:#2e4a2b;text-shadow:none}} .clean .foot{{background:rgba(46,74,43,.9)}}
 .poster h1 .hi,.poster li{{color:#e2c560}}
 """}
-BRANDS["ai4k-e"] = {"name": "AI4Kurdistan", "en": "ژیریی دەستکرد بۆ کوردستان", "handle": "@AI4Kurdistan",
-    "mark": mark_nodes("#f6ead3", "#c9a227"), "colors": SOFT_COLORS, "css": SOFT_BASE + """
+BRANDS["ai4k-e"] = {"name": "AI4Kurdistan", "en": "ژیریی دەستکرد بۆ کوردستان", "en_latn": "Jîrîy destkird bo Kurdistan", "handle": "@AI4Kurdistan",
+    "mark": mark_nodes("#f6ead3", "#c9a227"), "badge_nm": "#f6ead3", "colors": SOFT_COLORS, "css": SOFT_BASE + """
 body{{background:#f6ead3;color:#2e4a2b}}
 .hero{{background:#3d5636;color:#f6ead3}}
 .hero:before{{content:'';position:absolute;left:-150px;top:-170px;width:460px;height:460px;border-radius:50%;background:#4f6a46;opacity:.8}}
@@ -425,7 +434,7 @@ def card_html(p, date_label, photo_uri=None, lang="ckb", brand=None):
         lay = "classic"
     B = BRANDS.get(brand or "") or {}
     if B:
-        L = dict(L, page=B["name"], en=e(B["en"]), handle=B["handle"])
+        L = dict(L, page=B["name"], en=e(B.get("en_latn", B["en"]) if lang == "ckb-latn" else B["en"]), handle=B["handle"])
         color = B.get("colors", {}).get(p.get("category"), color)
     logo = (f'<div class="logo">{B.get("mark") or sun()}<div><div class="nm">{e(L["page"])}</div>'
             f'<div class="en">{L["en"]}</div></div></div>')
@@ -486,12 +495,16 @@ def card_html(p, date_label, photo_uri=None, lang="ckb", brand=None):
              f'{tag}<h1>{title}</h1></div><div class="main">{pts}{extra}<div class="spacer"></div></div>')
     b += (f'<div class="stripe"></div><div class="foot"><span>{L["src"]} <b>{e(p["source_name"])}</b></span>'
           f'<span class="h">{L["handle"]}</span></div>')
-    css, d = (CSS + CSS_KMR, "ltr") if lang == "kmr" else (CSS, "rtl")
+    css, d = (CSS + CSS_KMR, "ltr") if lang in LTR else (CSS, "rtl")
     if B:
         css += B["css"].replace("{{", "{").replace("}}", "}")
+        if lang in LTR:  # the brand's Kurdish-letter line under the logo is Latin here
+            css += ".logo .en{font-family:Slab;direction:ltr;text-align:left;font-size:26px}.badge .logo .en{font-size:17px}"
+            css += ".logo .nm{font-family:Slab;font-weight:700;font-size:62px}.badge .logo .nm{font-size:38px}.clean .logo .nm{font-size:46px}"
+            css += ".badge .logo .nm{color:%s}" % B.get("badge_nm", "#fff")  # CSS_KMR makes it white; light badges need dark
     # No lang="ckb" on Sorani cards: the browser then shapes with the font's 'KUR ' language rules, and in Rudaw Bold those hold 1 of
     # its 6 joining features, which breaks ێ، ڵا and ە (owner: «شێواوە ... ێ، ڵ، ە»). Without a language the font's full default rules apply.
-    hl = "kmr" if lang == "kmr" else "und"
+    hl = {"kmr": "kmr", "ckb-latn": "ckb-Latn"}.get(lang, "und")
     return (f'<!DOCTYPE html><html lang="{hl}" dir="{d}"><head><meta charset="utf-8"><style>{css}</style></head>'
             f'<body class="{lay}{" has-reg" if reg else ""}{" flagonly" if " only" in reg else ""}" style="{style}">{b}</body></html>')
 
@@ -512,8 +525,14 @@ def main():
     with sync_playwright() as pw:
         br = pw.chromium.launch()
         pg = br.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=1)
+        jobs = []
         for i, p in enumerate(data["posts"], 1):
-            slug = f'{i:02d}-{p["slug"]}'
+            jobs.append((i, p, lang, ""))
+            if p.get("latin"):  # AI4Kurdistan: slide 2 = the same post in Latin letters
+                jobs.append((i, {**p, **p["latin"]}, "ckb-latn", "-latin"))
+        for i, p, lang, suffix in jobs:
+            date_label = kurdish_date(data["date"], lang)
+            slug = f'{i:02d}-{p["slug"]}{suffix}'
             h = out / f"{slug}.html"
             photo_uri = None
             if (p.get("photo") or {}).get("file"):

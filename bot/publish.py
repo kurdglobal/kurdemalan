@@ -257,7 +257,7 @@ def check(lang="ckb"):
                 except SystemExit as e:
                     print("Direct account check failed:", str(e)[:200])
         print("Instagram accounts on this token:", [a.get("username") for a in accts])
-        pick = [a for a in accts if a.get("username") == want]
+        pick = [a for a in accts if (a.get("username") or "").lower() == want.lower()]
         if not pick and lang == "ckb":
             pick = accts
         if not pick:
@@ -280,7 +280,7 @@ def main():
     if lang not in LABELS:
         raise SystemExit(f'posts.json "lang" must be one of {list(LABELS)}')
     lab = LABELS[lang]
-    ig_id = check(lang)
+    ig_id = check(data.get("account") or lang)  # "account": "ai4k" -> @AI4Kurdistan (Sorani, two alphabets)
     lim = api("GET", f"{ig_id}/content_publishing_limit", fields="quota_usage,config")
     print("Publishing limit:", lim)
     recent = api("GET", f"{ig_id}/media", fields="id,caption,timestamp", limit=50).get("data", [])
@@ -329,6 +329,15 @@ def publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log):
         credit = credit.removeprefix("Photo:").strip() if credit else ""
         if credit and credit not in caption:
             caption = add_block(caption, f"{lab['photo']}: {credit}")
+        if (p.get("latin") or {}).get("caption"):  # AI4Kurdistan: the same caption in Latin letters, after the Kurdish one
+            # The Kurdish part carries the link; the Latin part repeats source and photo in Latin letters and ends with
+            # the hashtags (so write hashtags only in latin.caption, never in caption).
+            lc = p["latin"]["caption"].strip()
+            if "Serçawe" not in lc:
+                lc = add_block(lc, f"Serçawe: {p['latin'].get('source_name', p['source_name'])}")
+            if credit and credit not in lc:
+                lc = add_block(lc, f"Wêne: {credit}")
+            caption = caption.rstrip() + "\n\n— — —\n\n" + lc
         if lang == "ckb":  # right-to-left alignment fix; Kurmanji (Latin, left-to-right) needs none
             caption = rtl_fix(caption)
         if len(caption) > 2200:
@@ -336,18 +345,31 @@ def publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log):
         jpg = img_dir / f"{slug}.jpg"
         url = host_image(jpg, gh)
         print(f"{slug}: hosted at {url}")
+        latin = img_dir / f"{slug}-latin.jpg"  # AI4Kurdistan: slide 2 in Latin letters -> a 2-slide carousel
+        url2 = host_image(latin, gh) if latin.exists() else None
+        if url2:
+            print(f"{slug}: slide 2 hosted at {url2}")
         if dry:
-            log.append({"slug": slug, "image_url": url, "published": False}); continue
-        try:
-            c = api("POST", f"{ig_id}/media", image_url=url, caption=caption)
-            cid = c["id"]
+            log.append({"slug": slug, "image_url": url, "image_url_2": url2, "published": False}); continue
+
+        def ready(cid):
             for _ in range(30):
                 st = api("GET", cid, fields="status_code").get("status_code")
                 if st == "FINISHED":
-                    break
+                    return
                 if st in ("ERROR", "EXPIRED"):
                     raise SystemExit(f"{slug}: container status {st}")
                 time.sleep(10)
+        try:
+            if url2:  # carousel: two item containers, then one CAROUSEL container with the caption
+                kids = []
+                for u in (url, url2):
+                    k = api("POST", f"{ig_id}/media", image_url=u, is_carousel_item="true")["id"]
+                    ready(k); kids.append(k)
+                cid = api("POST", f"{ig_id}/media", media_type="CAROUSEL", children=",".join(kids), caption=caption)["id"]
+            else:
+                cid = api("POST", f"{ig_id}/media", image_url=url, caption=caption)["id"]
+            ready(cid)
             m = api("POST", f"{ig_id}/media_publish", creation_id=cid)
             link = api("GET", m["id"], fields="permalink").get("permalink")
         except SystemExit as e:
