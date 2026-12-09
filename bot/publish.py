@@ -294,6 +294,21 @@ def main():
         save_log(img_dir, log)  # also when a post fails half-way, so the posts already live are recorded
 
 
+def live_twin(ig_id, caption):
+    """The account's newest post with this caption (same first 60 characters) from the last 10 minutes, or None."""
+    import datetime
+    try:
+        recent = api("GET", f"{ig_id}/media", fields="id,caption,timestamp,permalink", limit=5).get("data", [])
+    except SystemExit:
+        return None
+    now = datetime.datetime.now(datetime.timezone.utc)
+    for m in recent:
+        t = datetime.datetime.strptime(m.get("timestamp", "1970-01-01T00:00:00+0000"), "%Y-%m-%dT%H:%M:%S%z")
+        if (m.get("caption") or "").strip()[:60] == caption.strip()[:60] and (now - t).total_seconds() < 600:
+            return m
+    return None
+
+
 def publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log):
     for i, p in enumerate(data["posts"], 1):
         slug = f'{i:02d}-{p["slug"]}'
@@ -323,17 +338,30 @@ def publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log):
         print(f"{slug}: hosted at {url}")
         if dry:
             log.append({"slug": slug, "image_url": url, "published": False}); continue
-        c = api("POST", f"{ig_id}/media", image_url=url, caption=caption)
-        cid = c["id"]
-        for _ in range(30):
-            st = api("GET", cid, fields="status_code").get("status_code")
-            if st == "FINISHED":
-                break
-            if st in ("ERROR", "EXPIRED"):
-                raise SystemExit(f"{slug}: container status {st}")
-            time.sleep(10)
-        m = api("POST", f"{ig_id}/media_publish", creation_id=cid)
-        link = api("GET", m["id"], fields="permalink").get("permalink")
+        try:
+            c = api("POST", f"{ig_id}/media", image_url=url, caption=caption)
+            cid = c["id"]
+            for _ in range(30):
+                st = api("GET", cid, fields="status_code").get("status_code")
+                if st == "FINISHED":
+                    break
+                if st in ("ERROR", "EXPIRED"):
+                    raise SystemExit(f"{slug}: container status {st}")
+                time.sleep(10)
+            m = api("POST", f"{ig_id}/media_publish", creation_id=cid)
+            link = api("GET", m["id"], fields="permalink").get("permalink")
+        except SystemExit as e:
+            # 2026-12-09, run 2026-12-08-c on @kurdemalan.ca_k: Instagram answered 403 "action is blocked" (subcode 2207051)
+            # and yet published the post. So look first: a post that is live is logged (parity and later runs need it).
+            live = live_twin(ig_id, caption)
+            if live:
+                print(f"PUBLISHED {slug}: {live['permalink']}  (Instagram answered with an error, but the post is live)")
+                log.append({"slug": slug, "media_id": live["id"], "permalink": live["permalink"], "source_url": src})
+            if "2207051" in str(e) or "error 403" in str(e):
+                raise SystemExit(f"BLOCKED: Instagram is blocking publishing on this account for now. Stop: do not retry in "
+                                 f"this run (retrying makes a block longer). The next run publishes what is missing "
+                                 f"(PROMPT 5b, step 0).\n{e}")
+            raise
         print(f"PUBLISHED {slug}: {link}")
         log.append({"slug": slug, "media_id": m["id"], "permalink": link, "source_url": src})
         time.sleep(20)

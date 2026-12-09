@@ -451,6 +451,14 @@ published (Sorani never waits for Kurmanji; if anything here fails, the Sorani p
 python bot/publish.py --check --lang kmr     # if this fails: skip 5b and report the error
 mkdir -p $WORK-kmr
 ```
+0. CATCH-UP FIRST (the owner, 2026-12-09: «The Kurmanji part has not uploaded in parallel»): `python bot/parity.py --recent`.
+   For every `CATCH-UP images/<run>-kmr` line it prints, run the command it gives
+   (`python bot/publish.py images/<run>-kmr/posts.json images/<run>-kmr`): it posts only the Kurmanji twins still missing from
+   an earlier run of today or yesterday (the posts.json and cards are already in the repo; do not rewrite them). Report it.
+   **BLOCKED:** if publish.py stops with `BLOCKED` (Instagram 403 "action is blocked", subcode 2207051), publish NOTHING more
+   on @kurdemalan.ca_k in this run: no retry, no step 5 re-run (retrying makes the block longer). Still write
+   `$WORK-kmr/posts.json`, render it and commit it with the cards (`images/$TODAY-$RUN-kmr/`: copy the JPEGs and posts.json
+   there, commit and push), so the next run's catch-up posts them. Telegram (5c) still runs. Tell the owner in the summary.
 1. Take ONLY the stories that were really published on @kurdemalan.ca in this run (same order, same slug, category, region,
    layout, sub/highlight, photo and photo credit; copy the photo files: `cp -r $WORK/photos $WORK-kmr/`).
 2. Write `$WORK-kmr/posts.json` with `"lang": "kmr"` at the top: `{"date": "YYYY-MM-DD", "lang": "kmr", "posts": [...]}`.
@@ -464,7 +472,7 @@ mkdir -p $WORK-kmr
 5. PARALLEL CHECK (the owner, 2026-12-07: the two pages must always carry the same stories):
    `python bot/parity.py $WORK $WORK-kmr`. Exit 0 = parallel. Exit 1 = a story is on one page only: if it is missing on
    Kurmanji, run `python bot/publish.py $WORK-kmr/posts.json $WORK-kmr` once more (it skips what is already live and posts
-   only what is missing), then run parity.py again. If a Kurmanji post is there but its Sorani twin failed, report it (never
+   only what is missing; never after BLOCKED), then run parity.py again. If a Kurmanji post is there but its Sorani twin failed, report it (never
    delete anything yourself). Put the parity.py result in the final summary.
 
 **Kurmanji language rules (the owner reads every word):**
