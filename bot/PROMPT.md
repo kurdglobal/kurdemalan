@@ -145,6 +145,14 @@ law-firm or consultant promotion, quizzes and sales offers. IDEAS ONLY, as in a)
 text or images; verify every fact on the OFFICIAL page (canada.ca/IRCC, the province's own nominee-program page, the government
 news release) and credit and link that. Immigration rules change often: give the exact date of the draw or rule and never guess.
 
+**a4) CIC News, https://www.cicnews.com/ (the owner, 2026-12-09):** read it EVERY run. The quickest way is the RSS feed
+`https://www.cicnews.com/feed` (newest articles with dates; WebFetch or `curl -s -A 'KurdemalanBot/1.0 (https://github.com/kurdglobal/kurdemalan)'`),
+or the home page. Good for: Express Entry and provincial nominee draws, new IRCC rules and fees, processing times, work and study
+permit changes, citizenship and family sponsorship, settlement tips (topics 4, 1, 2, 17). Skip: US-only stories, ancestry
+"claim citizenship" pieces aimed at Americans, law-firm promotion. CIC News belongs to an immigration law firm (CanadaVisa), so
+under rule 2 it is not a source on its own: confirm every fact on the OFFICIAL page (canada.ca/IRCC, the province's nominee
+program page, the government news release) and credit and link THAT page, not CIC News.
+
 **b) Read these sources** (WebSearch / WebFetch). Start with the run's region:
 - British Columbia (runs b, d): https://news.gov.bc.ca , CBC British Columbia, CTV Vancouver (bc.ctvnews.ca), Global BC, Vancouver Sun,
   The Province, CityNews Vancouver, Daily Hive Vancouver, Vancouver Is Awesome; city news pages (vancouver.ca, Surrey, Burnaby, Richmond,
