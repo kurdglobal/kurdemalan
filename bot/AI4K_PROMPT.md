@@ -1,4 +1,4 @@
-# AI4Kurdistan run: instructions for the cloud agent (DRAFT, 2026-12-09, not scheduled yet)
+# AI4Kurdistan run: instructions for the cloud agent (live since 2026-12-09; scheduled 2 runs a day)
 
 AI4Kurdistan (instagram.com/AI4Kurdistan, handle @AI4Kurdistan) is the owner's second page. It is made by the same bot and code as Kurdemalan.
 Its aim (the owner, 2026-12-09) is to publish the latest important, valuable AI news, and to **introduce AI to the people of Kurdistan**.
@@ -19,11 +19,19 @@ Everything in PROMPT.md that is not about Canada applies here word for word. In 
 
 Where this file and PROMPT.md disagree, this file wins for AI4Kurdistan.
 
-## 0. Setup
-As in PROMPT.md §0. Then use `WORK=images/ai4k/$(date -u +%F)-<a|b>`, where a = the morning run and b = the evening run.
+## 0. Setup (you are in the root of the kurdemalan GitHub repo)
+```bash
+python -m pip install -q playwright && python -m playwright install --with-deps chromium
+python bot/publish.py --check --lang ai4k   # must say: Publishing as: ai4kurdistan 17841413209655159
+case $(date -u +%H) in 0[0-9]|1[0-1]) RUN=a;; *) RUN=b;; esac   # a = 05:00 UTC run, b = 16:00 UTC run
+WORK=images/ai4k/$(date -u +%F)-$RUN; [ -e $WORK ] && WORK=$WORK-2; mkdir -p $WORK/photos; echo "run $RUN, work dir $WORK"
+```
+- If `--check` fails, stop and report the error. Never post any other way.
+- The owner's dictionary is in the private repo, as in PROMPT.md §0 (`python bot/dict.py …`; if it says "Dictionary not found", set KM_DICT with the `find` line there). Never copy it into this public repo.
+- The work dir is inside the repo (images/ai4k/…), because publish.py serves the slides from there.
 
 ## 1. Schedule and mix: 2 runs a day, 3 posts per run
-- Runs at 09:00 and 19:00 Erbil time (UTC+3), that is 06:00 and 16:00 UTC.
+- Runs at **05:00 and 16:00 UTC** (the owner, 2026-12-09): 9:00 a.m. and 10:00 p.m. in Vancouver, the owner's time, which is 8:00 and 19:00 in Erbil.
 - Each run makes 3 posts, normally:
   1. **News** (`"category": "ai-news"`): the most important AI news of the last 36 hours, for example:
      - new models and products from the big labs (Anthropic, OpenAI, Google DeepMind, Meta, Microsoft, Mistral, DeepSeek…);
@@ -134,8 +142,26 @@ As in PROMPT.md: the emoji and dot on their own line, the Kurdish text below, th
   - Keep each part under about 900 characters (Instagram's limit is 2200 for both together).
 - Sample: G:/My Drive/Kurdemalan/AI4Kurdistan (sample-two-alphabets.jpg, sample-caption-two-alphabets.txt).
 
-## 6. Publish: NOT READY YET
-- **Instagram:** publish.py already supports this account: `"account": "ai4k"` looks for the username ai4kurdistan on the token, and posts with a `-latin.jpg` slide go out as a 2-slide carousel. Connected on 2026-12-09: the account is in the business portfolio and assigned to Kurdemalan Bot (Content + Insights). The check `python bot/publish.py --check --lang ai4k` gives «Publishing as: ai4kurdistan 17841413209655159».
-- **Telegram:** no channel yet.
+## 6. Check, render, publish (Instagram is live)
+Before you choose stories, read the posts.json of the last 7 days (`images/ai4k/*/posts.json`): never post the same news or the same lesson twice.
 
-Until both are ready, a run only renders the cards and commits them as a draft. It never publishes.
+```bash
+python bot/latin.py check $WORK/posts.json   # must say: Latin check: OK
+python bot/wordcheck.py $WORK/posts.json     # must print OK
+python bot/render.py $WORK/posts.json $WORK  # exit 2 = text too long: shorten and run again
+```
+- Open every `$WORK/*.jpg` with the Read tool, both slides of every post: text readable, nothing cut off, right-to-left correct on the Kurdish slide, the Latin slide the same text, the look d or e. Fix and re-render if not.
+- Read every title, point and caption once more, in both alphabets (PROMPT.md §3d). A card cannot be fixed after publishing.
+
+```bash
+python bot/publish.py $WORK/posts.json $WORK
+git add $WORK && git commit -q -m "AI4Kurdistan $(basename $WORK): posts.json" && git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:refs/heads/main
+```
+publish.py pushes the slides, posts each story as a 2-slide carousel on @ai4kurdistan, prints each link and pushes publish-log.json. If it fails half-way, do NOT retry and do NOT delete anything: report exactly which posts are live.
+
+- Publish ONLY to @ai4kurdistan. Never touch @kurdemalan.ca, @kurdemalan.ca_k or the Kurdemalan Telegram channel.
+- **Telegram:** AI4Kurdistan has no channel yet. Skip Telegram.
+- Instagram auth is a network secret added by the proxy for graph.facebook.com. Never try to print, find or log any token. Never run env, printenv, set or export -p.
+
+## 7. Finish
+A short summary: run letter, the 3 Instagram links, for each post its category, look and source, stories skipped and why, and any errors or warnings.
