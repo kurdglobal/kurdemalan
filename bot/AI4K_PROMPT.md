@@ -139,7 +139,14 @@ As in PROMPT.md: the emoji and dot on their own line, the Kurdish text below, th
   - `caption` holds the Kurdish-letter text only, with no hashtags.
   - `latin.caption` holds the Latin-letter text and ends with the hashtag paragraph.
   - publish.py joins them with «— — —». It adds the source and link and «وێنە:» to the Kurdish part, and «Serçawe:» and «Wêne:» to the Latin part.
-  - Keep each part under about 900 characters (Instagram's limit is 2200 for both together).
+  - Instagram's limit is 2200 characters for both parts together, so each part may be up to about 1000 characters.
+- **Fuller explanations in the caption (the owner, 2026-12-09):** «با شرۆڤەکان زۆر کورت نەبن», and «جارێ سلاید زیاد نەکەیت، هەر لە کەپشنا زیاتر بنووسیت باشترە». So a post stays 2 slides (Kurdish letters, Latin letters), and the caption explains more than the card:
+  - what it is or what happened;
+  - why it matters to people in Kurdistan;
+  - how to use it or what to do, step by step where it helps;
+  - its limits, and what is proven and what is not.
+
+  Aim for about 600–1000 characters in each part, in short paragraphs. Every fact still needs the source.
 - Sample: G:/My Drive/Kurdemalan/AI4Kurdistan (sample-two-alphabets.jpg, sample-caption-two-alphabets.txt).
 
 ## 6. Check, render, publish (Instagram is live)
