@@ -77,7 +77,7 @@ Tags on the card:
 - ai-kurdistan: «ژیریی دەستکرد لە کوردستان»
 
 ## 4. Words
-- Artificial intelligence = «ژیریی دەستکرد». The Kurmanji word is waiting for the owner's choice: «Hişê çêkirî» (Rudaw), «Zîrekiya destkird» (K24) or «Jîriya çêkirî» (Wikipedia).
+- Artificial intelligence = Sorani «ژیریی دەستکرد», Kurmanji **«Jîrîya Çêkirî»**, exactly as the owner wrote it (2026-12-09); in running text «jîrîya çêkirî». Never «Hişê çêkirî» or «Zîrekiya destkird».
 - The AI word list: once the owner approves it, it goes to the private repo as dict/glossary_ai.json, and dict.py shows it first, like the sports list.
   - Until then, take each term from Rudaw, Kurdistan24 or ckb.wikipedia.
   - Never build a word from English.
