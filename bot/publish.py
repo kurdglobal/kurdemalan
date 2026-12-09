@@ -352,11 +352,17 @@ def publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log):
             link = api("GET", m["id"], fields="permalink").get("permalink")
         except SystemExit as e:
             # 2026-12-09, run 2026-12-08-c on @kurdemalan.ca_k: Instagram answered 403 "action is blocked" (subcode 2207051)
-            # and yet published the post. So look first: a post that is live is logged (parity and later runs need it).
+            # and yet published the post. So look first: a post that is live is logged (parity and later runs need it), and
+            # the run goes on; BLOCKED (stop, no retry) only when the post did not go up.
             live = live_twin(ig_id, caption)
             if live:
                 print(f"PUBLISHED {slug}: {live['permalink']}  (Instagram answered with an error, but the post is live)")
                 log.append({"slug": slug, "media_id": live["id"], "permalink": live["permalink"], "source_url": src})
+                # 2026-12-09: on @kurdemalan.ca_k every publish answered 403/2207051 and every one went live anyway.
+                # So go on, slowly; stop only when a post really did not go up.
+                print("  Instagram error, but the post is live: waiting 2 minutes before the next one.", flush=True)
+                time.sleep(120)
+                continue
             if "2207051" in str(e) or "error 403" in str(e):
                 raise SystemExit(f"BLOCKED: Instagram is blocking publishing on this account for now. Stop: do not retry in "
                                  f"this run (retrying makes a block longer). The next run publishes what is missing "
