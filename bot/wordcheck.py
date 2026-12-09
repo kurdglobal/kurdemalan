@@ -4,6 +4,7 @@
     python bot/wordcheck.py $WORK-kmr/posts.json    # Kurmanji
 
 Checks every text field of every post (title, points, sub, highlight, caption ...).
+Also enforces the owner's Kurdistan RED LINE (see below).
 Exit 0 = clean (WARN lines do not fail, but read each one and fix it if it is wrong). Exit 1 = a banned word was found: fix it (the message says what to write instead) and run again.
 A card image cannot be fixed after publishing, so never publish with exit 1.
 """
@@ -50,6 +51,37 @@ CKB_WARN = [
     (L + r"بێئاگا[ؠ-ۿ]*", "unconscious (medical) = «ناخودئاگا»; «بێئاگا» = unaware. Is that what you mean?"),
 ]
 KMR_WARN = []
+
+# RED LINE (the owner, 2026-12-09): Kurds are never Iraqi, Iranian, Turkish or Syrian; Kurdistan is all four parts.
+# Availability, location and identity are given by part of Kurdistan: باشوور/باکوور/ڕۆژهەڵات/ڕۆژاوا, Başûr/Bakur/Rojhelat/Rojava.
+# A state may be named only as an ACTOR (its government, army, ministry, parliament, law), as the source reports it.
+_RED = ("RED LINE (Kurdistan, not the four states): never tie Kurds, the Kurdish language or Kurdish places to "
+        "Iraq/Iran/Turkey/Syria. Write the part of Kurdistan instead (باشوور/باکوور/ڕۆژهەڵات/ڕۆژاوا; Başûr/Bakur/Rojhelat/Rojava), "
+        "e.g. «لە باشوور و باکووری کوردستان بەردەستە؛ لە ڕۆژهەڵات و ڕۆژاوا بەردەست نییە». See PROMPT.md, the red line section.")
+_ST = r"(?:عێراق|ئێران|تورکیا|سووریا|سوریا)"
+CKB += [
+    (L + r"کورد(?:ی|ە|ان|انی|ەکان|ەکانی)?[ ‌]+" + _ST, _RED),
+    (L + r"کورد(?:ی|ە|ان|انی|ەکان|ەکانی)?[ ‌]+(?:عێراقی|ئێرانی|تورکیایی|سووریایی|تورکی|سووری)" + R, _RED),
+    (L + r"(?:عێراقی|ئێرانی|تورکیایی|سووریایی)[ ‌]+(?:کورد|کوردەکان)", _RED),
+    (L + r"لە[ ‌]+" + _ST + r"(?:یش|دا|یشدا)?[ ‌]+(?:بەردەست|کار[ ‌]دەکات|هەیە|نییە)", _RED),
+    (r"(?i)kurd\w*\s+(?:î\s+)?(?:'?[êe]raq|[êe]ran|tirkya|turkya|sûrya|iraq|iran|turkey|syria)\w*", _RED),
+    (r"(?i)le\s+'?(?:[êe]raq|[êe]ran|tirkya|turkya|sûrya)\w*\s+(?:berdest|kar\s+dekat|heye|nîye)", _RED),
+    (r"(?i)(?:iraqi|iranian|turkish|syrian)\s+kurds?|kurds?\s+(?:of|in|from)\s+(?:iraq|iran|turkey|t[üu]rkiye|syria)", _RED),
+]
+KMR += [
+    (r"(?i)kurd(?:ên|an|ê|î|ekî)?\s+(?:ên\s+|yên\s+|li\s+|ji\s+|a\s+)?(?:iraq|îraq|iraqê|îraqê|îran|îranê|iran|tirkiy[eê]|turkiy[eê]|sûriy[eê]|suriy[eê])\w*", _RED),
+    (r"(?i)li\s+(?:iraq|îraq)\w*\s+(?:heye|tê\s+bikaranîn|berdest)|li\s+(?:îran|tirkiy|sûriy)\w*\s+(?:heye|berdest)", _RED),
+    (r"(?i)(?:iraqi|iranian|turkish|syrian)\s+kurds?|kurds?\s+(?:of|in|from)\s+(?:iraq|iran|turkey|t[üu]rkiye|syria)", _RED),
+]
+_WARN_ST = ("a state is named: OK only as an ACTOR (government, army, ministry, parliament, law). Never as the place, "
+            "homeland or identity of Kurds, and never for availability: then write the part of Kurdistan. " + _RED)
+CKB_WARN += [
+    (L + _ST + r"[ؠ-ۿ]*", _WARN_ST),
+    (r"(?i)(?<!\w)'?(?:[êe]raq|[êe]ran|tirkya|turkya|sûrya)\w*", _WARN_ST),
+]
+KMR_WARN += [
+    (r"(?i)(?:iraq|îraq|îran|iran|tirkiy[eê]|turkiy[eê]|türkiye|sûriy[eê]|suriy[eê]|syria|turkey)\w*", _WARN_ST),
+]
 
 
 
