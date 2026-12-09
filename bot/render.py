@@ -14,7 +14,8 @@ MONTHS = ["جانیوەری", "فێبروەری", "مارچ", "ئەیپریڵ", 
 COLORS = {"kurdistan": "#138a43", "canada": "#c8102e", "world": "#1f5fa8", "community": "#b8860b",
           "money": "#6a3fb5", "travel": "#0e7c86", "events": "#e2662b", "jobs": "#2b7a0b",
           "food": "#c2410c", "health": "#d6336c", "housing": "#1d4ed8", "culture": "#9d174d",
-          "sports": "#0369a1", "weather": "#475569"}
+          "sports": "#0369a1", "weather": "#475569",
+          "ai-news": "#2563eb", "learn": "#7c3aed", "safety": "#dc2626", "ai-kurdistan": "#138a43"}  # AI4Kurdistan
 # Province label (owner, 2026-12-07): every Canada post shows WHERE it is, by name and colour.
 # posts.json "region": ca (Canada-wide/federal), bc, on, qc; any other province: "region_name" with grey.
 REGIONS = {"ca": ("هەموو کەنەدا", "#c8102e"), "bc": ("بریتش کۆلۆمبیا", "#00796b"),
@@ -263,6 +264,74 @@ def sun(color="#f2b705", rays=21):
     return f'<svg viewBox="0 0 100 100" fill="{color}"><circle cx="50" cy="50" r="27"/>{"".join(pts)}</svg>'
 
 
+# ---- Brands: the same bot draws cards for more than one page (owner, 2026-12-09: AI4Kurdistan). posts.json "brand" picks one;
+# no "brand" = Kurdemalan. A brand sets the logo (mark + name + line under it), the handle in the footer, and CSS added after CSS.
+def mark_nodes(c1="#22d3ee", c2="#a78bfa"):
+    """A small neural network: three layers of nodes and their links."""
+    L = [[(18, 28), (18, 72)], [(50, 16), (50, 50), (50, 84)], [(82, 34), (82, 66)]]
+    lines = "".join(f'<line x1="{a[0]}" y1="{a[1]}" x2="{b[0]}" y2="{b[1]}"/>'
+                    for i in range(2) for a in L[i] for b in L[i + 1])
+    dots = "".join(f'<circle cx="{x}" cy="{y}" r="{9 if k == 1 else 8}" fill="{c1 if k != 1 else c2}"/>'
+                   for k, layer in enumerate(L) for x, y in layer)
+    return f'<svg viewBox="0 0 100 100"><g stroke="{c1}" stroke-width="3" opacity=".75">{lines}</g>{dots}</svg>'
+
+
+def mark_chipsun(color="#f2b705", chip="#06301c"):
+    """The Kurdistan sun with a chip at its heart."""
+    s = sun(color).replace("</svg>", "")
+    pins = "".join(f'<rect x="{x}" y="29" width="3" height="6" fill="{color}"/><rect x="{x}" y="65" width="3" height="6" fill="{color}"/>'
+                   f'<rect x="29" y="{x}" width="6" height="3" fill="{color}"/><rect x="65" y="{x}" width="6" height="3" fill="{color}"/>'
+                   for x in (40, 48.5, 57))
+    return (s + f'<rect x="33" y="33" width="34" height="34" rx="5" fill="{chip}"/>{pins}'
+            f'<text x="50" y="57.5" text-anchor="middle" font-family="Slab" font-size="21" font-weight="700" fill="{color}">AI</text></svg>')
+
+
+def mark_mono(bg="#10b981", fg="#ffffff"):
+    """«AI» in a rounded square."""
+    return (f'<svg viewBox="0 0 100 100"><rect x="4" y="4" width="92" height="92" rx="24" fill="{bg}"/>'
+            f'<text x="50" y="66" text-anchor="middle" font-family="Slab" font-size="46" font-weight="700" fill="{fg}">AI</text></svg>')
+
+
+AI4K_BASE = """
+.logo .nm{{font-family:Slab;-webkit-text-stroke:0;font-weight:700;letter-spacing:.5px;direction:ltr}}
+.logo .en{{font-family:Head;letter-spacing:0;direction:rtl;font-size:32px;margin-top:8px;-webkit-text-stroke:0}}
+.badge .logo .en{{font-size:21px;margin-top:2px}} .clean .logo .en{{font-size:24px}}
+.badge .logo .nm{{font-size:38px}} .clean .logo .nm{{font-size:46px}}
+"""
+BRANDS = {
+    # A: night blue, cyan and violet, a neural-network mark
+    "ai4k-a": {"name": "AI4Kurdistan", "en": "ژیریی دەستکرد بۆ کوردستان", "handle": "@AI4Kurdistan", "mark": mark_nodes(),
+               "big": mark_nodes("#ffffff", "#ffffff"), "css": AI4K_BASE + """
+body{{background:#070b1f}} .hero{{background:#0b1030}} .hero:after,.stripe{{background:linear-gradient(90deg,#22d3ee,#8b5cf6 55%,#ec4899)}}
+.logo .en{{color:#22d3ee}} .foot{{background:#22d3ee;color:#070b1f}} .foot b,.foot .h{{color:#070b1f}}
+li:before{{background:#8b5cf6}} .panel li:before{{background:#22d3ee;color:#070b1f}} .poster h1 .hi,.poster li{{color:#22d3ee}}
+.row{{background:#141a45}} .row .new{{color:#22d3ee}} .badge{{background:rgba(11,16,48,.92)}}
+body.clean{{background:#0b1030}} .clean .bgph:before{{background:linear-gradient(180deg,#0b1030 0,rgba(11,16,48,.6) 14%,rgba(11,16,48,0) 32%)}}
+.clean .foot{{background:rgba(7,11,31,.85)}} .clean .foot .h{{color:#22d3ee}} .clean .foot b{{color:#fff}} .clean .foot{{color:#e3e9f2}}
+"""},
+    # B: Kurdistan green with the gold sun (a chip at its heart) and the flag's red-white-green stripe
+    "ai4k-b": {"name": "AI4Kurdistan", "en": "ژیریی دەستکرد بۆ کوردستان", "handle": "@AI4Kurdistan", "mark": mark_chipsun(),
+               "big": sun("#ffffff"), "css": AI4K_BASE + """
+body{{background:#04241a}} .hero{{background:#06301c}} .logo .en{{color:#f2b705}}
+li:before{{background:#c8102e}} .row{{background:#0b3d28}} .badge{{background:rgba(4,36,26,.92)}}
+body.clean{{background:#06301c}} .clean .bgph:before{{background:linear-gradient(180deg,#06301c 0,rgba(6,48,28,.6) 14%,rgba(6,48,28,0) 32%)}}
+"""},
+    # C: light and calm, emerald green, an «AI» square
+    "ai4k-c": {"name": "AI4Kurdistan", "en": "ژیریی دەستکرد بۆ کوردستان", "handle": "@AI4Kurdistan", "mark": mark_mono(),
+               "big": mark_mono("#10b981", "#10b981"), "css": AI4K_BASE + """
+body{{background:#f4f6f9;color:#0f172a}} .hero{{background:#ffffff;color:#0f172a}} .hero:after,.stripe{{background:linear-gradient(90deg,#10b981,#0ea5e9)}}
+.logo .nm{{color:#0f172a}} .logo .en{{color:#059669}} .date{{color:#64748b}} .sunbg{{opacity:.07}}
+.foot{{background:#0f172a;color:#e2e8f0}} .foot b{{color:#fff}} .foot .h{{color:#34d399}}
+li:before{{background:#10b981}} .note{{color:#334155}} .row{{background:#fff}} .row .new{{color:#059669}}
+.badge{{background:rgba(255,255,255,.94)}} .badge .logo .nm{{color:#0f172a}} .badge .date{{color:#475569;border-color:#cbd5e1}}
+.panel .main{{background:#fff}} .panel h1{{color:#0f172a}} .panel li{{color:#0f172a}} .panel li:before{{background:#10b981;color:#fff}}
+body.clean{{background:#ffffff}} .clean .bgph:before{{background:linear-gradient(180deg,#fff 0,rgba(255,255,255,.6) 14%,rgba(255,255,255,0) 32%)}}
+.clean .foot{{background:rgba(15,23,42,.85)}} .clean .foot .h{{color:#34d399}}
+.poster h1 .hi,.poster li{{color:#34d399}} .sunbg{{display:none}}
+"""},
+}
+
+
 # If the card overflows (Kurmanji runs long; Sorani is drawn bigger), shrink headline/points/rows/note step by step (down to 64%) until it fits.
 FIT_JS = """(() => {
   const over = () => { const f = document.querySelector('.foot').getBoundingClientRect();
@@ -277,7 +346,7 @@ FIT_JS = """(() => {
   return 0; })()"""
 
 
-def card_html(p, date_label, photo_uri=None, lang="ckb"):
+def card_html(p, date_label, photo_uri=None, lang="ckb", brand=None):
     """Layouts (p["layout"]): photo cards -> "clean" (default, Hawlati style), "panel", "poster", "split"; no photo -> "classic".
     Vary layouts across a day's posts; all keep white-on-dark (or dark-on-light) high contrast."""
     e = html.escape
@@ -286,7 +355,10 @@ def card_html(p, date_label, photo_uri=None, lang="ckb"):
     lay = p.get("layout") or ("clean" if photo_uri else "classic")
     if not photo_uri:
         lay = "classic"
-    logo = (f'<div class="logo">{sun()}<div><div class="nm">{e(L["page"])}</div>'
+    B = BRANDS.get(brand or "") or {}
+    if B:
+        L = dict(L, page=B["name"], en=e(B["en"]), handle=B["handle"])
+    logo = (f'<div class="logo">{B.get("mark") or sun()}<div><div class="nm">{e(L["page"])}</div>'
             f'<div class="en">{L["en"]}</div></div></div>')
     tag = f'<div class="tag" style="background:{color}">{e(p["tag"])}</div>'
     reg = ""
@@ -340,12 +412,14 @@ def card_html(p, date_label, photo_uri=None, lang="ckb"):
         b = (f'<div class="main" style="--sb:{sb};--sf:{sf}">{badge}<h1>{title}</h1></div>'
              f'<div class="ph" style="background-image:url(&quot;{photo_uri}&quot;)">{tag}<div class="cr">{credit}</div>{sub}</div>')
     else:
-        big = sun("#ffffff").replace("<svg ", '<svg class="sunbg" ')
+        big = (B.get("big") or sun("#ffffff")).replace("<svg ", '<svg class="sunbg" ')
         b = (f'<div class="hero">{big}<div class="top">{logo}<div class="date">{e(date_label)}</div></div>'
              f'{tag}<h1>{title}</h1></div><div class="main">{pts}{extra}<div class="spacer"></div></div>')
     b += (f'<div class="stripe"></div><div class="foot"><span>{L["src"]} <b>{e(p["source_name"])}</b></span>'
           f'<span class="h">{L["handle"]}</span></div>')
     css, d = (CSS + CSS_KMR, "ltr") if lang == "kmr" else (CSS, "rtl")
+    if B:
+        css += B["css"].replace("{{", "{").replace("}}", "}")
     # No lang="ckb" on Sorani cards: the browser then shapes with the font's 'KUR ' language rules, and in Rudaw Bold those hold 1 of
     # its 6 joining features, which breaks ێ، ڵا and ە (owner: «شێواوە ... ێ، ڵ، ە»). Without a language the font's full default rules apply.
     hl = "kmr" if lang == "kmr" else "und"
@@ -378,7 +452,7 @@ def main():
                 if not p["photo"].get("credit"):
                     raise SystemExit(f"{slug}: photo needs a credit (author / licence)")
                 photo_uri = ph.resolve().as_uri()
-            h.write_text(card_html(p, date_label, photo_uri, lang), encoding="utf-8")
+            h.write_text(card_html(p, date_label, photo_uri, lang, p.get("brand") or data.get("brand")), encoding="utf-8")
             pg.goto(h.as_uri()); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(300)
             if lang == "ckb" and CKB_SCALE != 1:
                 pg.evaluate(GROW_JS + f"({CKB_SCALE})")  # bigger Sorani text, so it reads as well as the Kurmanji card
