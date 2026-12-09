@@ -5,40 +5,29 @@
  "account": "ai4k",
  "posts": [
   {
-   "slug": "mit-network-of-theseus",
-   "category": "ai-news",
-   "look": "d",
-   "layout": "panel",
-   "tag": "هەواڵی ژیریی دەستکرد",
-   "photo": {
-    "file": "photos/01.jpg",
-    "credit": "Photo: Beyond My Ken / Wikimedia Commons / CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:2017_Maclaurin_Buildings_(MIT_Building_10)_and_Great_Dome_close.jpg"
-   },
-   "title": "ڕێگەیەکی نوێی ئێم ئای تی بۆ ژیریی دەستکردی کەمخەرجتر",
+   "slug": "what-is-ai",
+   "category": "learn",
+   "look": "c",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "ژیریی دەستکرد چییە؟",
    "points": [
-    "بەشەکانی مۆدێلێکی گەورە چین بە چین دەگوازنەوە بۆ مۆدێلێکی بچووک",
-    "مۆدێلە بچووکەکە میمۆری و کارەبای کەمتری دەوێت",
-    "لە کۆنفرانسی نیوریپس پێشکەش دەکرێت"
+    "بەرنامەیەکی کۆمپیوتەرە و لە زانیاریی زۆرەوە فێر دەبێت",
+    "دەنووسێت، وەردەگێڕێت و وەڵامی پرسیار دەداتەوە",
+    "هەڵەش دەکات و دەبێت زانیارییەکانی بپشکنیت"
    ],
-   "source_name": "ئێم ئای تی",
-   "source_name_orig": "MIT News",
-   "source_url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
-   "caption": "🧠 توێژەرانی زانکۆی ئێم ئای تی لە ئەمریکا ڕێگەیەکی نوێیان دۆزیوەتەوە بۆ دروستکردنی مۆدێلی ژیریی دەستکردی بچووکتر، کە میمۆری و کارەبای کەمتریان دەوێت.\nبەشەکانی مۆدێلێکی گەورە چین بە چین دەگوازنەوە بۆ مۆدێلێکی بچووک، و مۆدێلە بچووکەکە وەک مۆدێلە گەورەکان کار دەکات.\nتوێژینەوەکە لە کۆنفرانسی نیوریپس پێشکەش دەکرێت و هێشتا بەرهەم نییە.",
+   "source_name": "Elements of AI",
+   "source_url": "https://www.elementsofai.com/",
+   "caption": "💡 ژیریی دەستکرد بەرنامەیەکی کۆمپیوتەرە کە لە زانیاریی زۆرەوە فێر دەبێت.\nدەتوانێت بنووسێت، وەربگێڕێت و وەڵامی پرسیار بداتەوە، بەڵام هەڵەش دەکات.\nهەوڵ بدە: پرسیارێک لە چاتبۆتێک بکە و وەڵامەکەی لە سەرچاوەیەکی تر بپشکنە.",
    "latin": {
-    "names": {
-     "ئێم ئای تی": "MIT",
-     "نیوریپس": "NeurIPS"
-    },
-    "tag": "Hewałî jîrîy destkird",
-    "title": "Řêgeyekî nwêy MIT bo jîrîy destkirdî kemxerctir",
+    "tag": "Fêrbûnî jîrîy destkird",
+    "title": "Jîrîy destkird çîye?",
     "points": [
-     "Beşekanî modêlêkî gewre çîn be çîn degwazinewe bo modêlêkî biçûk",
-     "Modêle biçûkeke mîmorî û karebay kemtirî dewêt",
-     "Le konfiransî NeurIPS pêşkeş dekrêt"
+     "Bernameyekî kompyûtere û le zanyarîy zorewe fêr debêt",
+     "Denûsêt, werdegêřêt û wełamî pirsyar dedatewe",
+     "Hełeş dekat û debêt zanyarîyekanî bipişkinît"
     ],
-    "source_name": "MIT",
-    "caption": "🧠 Twêjeranî zankoy MIT le Emrîka řêgeyekî nwêyan dozîwetewe bo drustkirdinî modêlî jîrîy destkirdî biçûktir, ke mîmorî û karebay kemtiryan dewêt.\nBeşekanî modêlêkî gewre çîn be çîn degwazinewe bo modêlêkî biçûk, û modêle biçûkeke wek modêle gewrekan kar dekat.\nTwêjîneweke le konfiransî NeurIPS pêşkeş dekrêt û hêşta berhem nîye.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #MIT #NeurIPS"
+    "source_name": "Elements of AI",
+    "caption": "💡 Jîrîy destkird bernameyekî kompyûtere ke le zanyarîy zorewe fêr debêt.\nDetwanêt binûsêt, werbigêřêt û wełamî pirsyar bidatewe, bełam hełeş dekat.\nHewł bide: pirsyarêk le çatbotêk bike û wełamekey le serçaweyekî tir bipişkine.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #فێربوون #چاتبۆت"
    }
   },
   {
@@ -73,29 +62,40 @@
    }
   },
   {
-   "slug": "what-is-ai",
-   "category": "learn",
-   "look": "c",
-   "tag": "فێربوونی ژیریی دەستکرد",
-   "title": "ژیریی دەستکرد چییە؟",
+   "slug": "mit-network-of-theseus",
+   "category": "ai-news",
+   "look": "d",
+   "layout": "panel",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Beyond My Ken / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Maclaurin_Buildings_(MIT_Building_10)_and_Great_Dome_close.jpg"
+   },
+   "title": "ڕێگەیەکی نوێی ئێم ئای تی بۆ ژیریی دەستکردی کەمخەرجتر",
    "points": [
-    "بەرنامەیەکی کۆمپیوتەرە و لە زانیاریی زۆرەوە فێر دەبێت",
-    "دەنووسێت، وەردەگێڕێت و وەڵامی پرسیار دەداتەوە",
-    "هەڵەش دەکات و دەبێت زانیارییەکانی بپشکنیت"
+    "بەشەکانی مۆدێلێکی گەورە چین بە چین دەگوازنەوە بۆ مۆدێلێکی بچووک",
+    "مۆدێلە بچووکەکە میمۆری و کارەبای کەمتری دەوێت",
+    "لە کۆنفرانسی نیوریپس پێشکەش دەکرێت"
    ],
-   "source_name": "Elements of AI",
-   "source_url": "https://www.elementsofai.com/",
-   "caption": "💡 ژیریی دەستکرد بەرنامەیەکی کۆمپیوتەرە کە لە زانیاریی زۆرەوە فێر دەبێت.\nدەتوانێت بنووسێت، وەربگێڕێت و وەڵامی پرسیار بداتەوە، بەڵام هەڵەش دەکات.\nهەوڵ بدە: پرسیارێک لە چاتبۆتێک بکە و وەڵامەکەی لە سەرچاوەیەکی تر بپشکنە.",
+   "source_name": "ئێم ئای تی",
+   "source_name_orig": "MIT News",
+   "source_url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+   "caption": "🧠 توێژەرانی زانکۆی ئێم ئای تی لە ئەمریکا ڕێگەیەکی نوێیان دۆزیوەتەوە بۆ دروستکردنی مۆدێلی ژیریی دەستکردی بچووکتر، کە میمۆری و کارەبای کەمتریان دەوێت.\nبەشەکانی مۆدێلێکی گەورە چین بە چین دەگوازنەوە بۆ مۆدێلێکی بچووک، و مۆدێلە بچووکەکە وەک مۆدێلە گەورەکان کار دەکات.\nتوێژینەوەکە لە کۆنفرانسی نیوریپس پێشکەش دەکرێت و هێشتا بەرهەم نییە.",
    "latin": {
-    "tag": "Fêrbûnî jîrîy destkird",
-    "title": "Jîrîy destkird çîye?",
+    "names": {
+     "ئێم ئای تی": "MIT",
+     "نیوریپس": "NeurIPS"
+    },
+    "tag": "Hewałî jîrîy destkird",
+    "title": "Řêgeyekî nwêy MIT bo jîrîy destkirdî kemxerctir",
     "points": [
-     "Bernameyekî kompyûtere û le zanyarîy zorewe fêr debêt",
-     "Denûsêt, werdegêřêt û wełamî pirsyar dedatewe",
-     "Hełeş dekat û debêt zanyarîyekanî bipişkinît"
+     "Beşekanî modêlêkî gewre çîn be çîn degwazinewe bo modêlêkî biçûk",
+     "Modêle biçûkeke mîmorî û karebay kemtirî dewêt",
+     "Le konfiransî NeurIPS pêşkeş dekrêt"
     ],
-    "source_name": "Elements of AI",
-    "caption": "💡 Jîrîy destkird bernameyekî kompyûtere ke le zanyarîy zorewe fêr debêt.\nDetwanêt binûsêt, werbigêřêt û wełamî pirsyar bidatewe, bełam hełeş dekat.\nHewł bide: pirsyarêk le çatbotêk bike û wełamekey le serçaweyekî tir bipişkine.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #فێربوون #چاتبۆت"
+    "source_name": "MIT",
+    "caption": "🧠 Twêjeranî zankoy MIT le Emrîka řêgeyekî nwêyan dozîwetewe bo drustkirdinî modêlî jîrîy destkirdî biçûktir, ke mîmorî û karebay kemtiryan dewêt.\nBeşekanî modêlêkî gewre çîn be çîn degwazinewe bo modêlêkî biçûk, û modêle biçûkeke wek modêle gewrekan kar dekat.\nTwêjîneweke le konfiransî NeurIPS pêşkeş dekrêt û hêşta berhem nîye.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #MIT #NeurIPS"
    }
   }
  ]

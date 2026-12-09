@@ -110,6 +110,15 @@ def repo_root():
     return subprocess.run(["git", "rev-parse", "--show-toplevel"], capture_output=True, text=True).stdout.strip()
 
 
+def repo_dir(root, img_dir):
+    """img_dir's path inside the repo (images/<day> for Kurdemalan, images/ai4k/<day> for AI4Kurdistan).
+    A run dir outside the repo maps to images/<its name>, as before."""
+    try:
+        return pathlib.Path(img_dir).resolve().relative_to(pathlib.Path(root).resolve())
+    except ValueError:
+        return pathlib.Path("images") / pathlib.Path(img_dir).name
+
+
 def already_posted(recent):
     """source_url values of posts that are still live on Instagram: links in recent captions, plus
     images/*/publish-log.json entries whose media_id is still among the account's recent media.
@@ -118,7 +127,7 @@ def already_posted(recent):
     found = set(re.findall(r"https?://\S+", "\n".join(m.get("caption", "") for m in recent)))
     root = repo_root()
     if root:
-        for f in pathlib.Path(root).glob("images/*/publish-log.json"):
+        for f in [*pathlib.Path(root).glob("images/*/publish-log.json"), *pathlib.Path(root).glob("images/*/*/publish-log.json")]:
             try:
                 for e in json.loads(f.read_text(encoding="utf-8")):
                     if e.get("media_id") in live and e.get("source_url"):
@@ -133,7 +142,7 @@ def save_log(img_dir, log):
     runs know which sources are live (captions of Kurdish-news posts carry no link to match)."""
     root = repo_root()
     old = []
-    for f in [img_dir / "publish-log.json"] + ([pathlib.Path(root) / "images" / img_dir.name / "publish-log.json"] if root else []):
+    for f in [img_dir / "publish-log.json"] + ([pathlib.Path(root) / repo_dir(root, img_dir) / "publish-log.json"] if root else []):
         try:
             old += [e for e in json.loads(f.read_text(encoding="utf-8")) if e.get("media_id")]
         except (ValueError, OSError):
@@ -148,7 +157,7 @@ def save_log(img_dir, log):
     (img_dir / "publish-log.json").write_text(body, encoding="utf-8")
     if not root or not any(e.get("media_id") for e in log):
         return
-    dest = pathlib.Path(root) / "images" / img_dir.name
+    dest = pathlib.Path(root) / repo_dir(root, img_dir)
     dest.mkdir(parents=True, exist_ok=True)
     (dest / "publish-log.json").write_text(body, encoding="utf-8")
     g = lambda *a: subprocess.run(["git", "-C", root, *a], capture_output=True, text=True)
@@ -182,10 +191,12 @@ def github_publish_images(img_dir):
     root = subprocess.run(["git", "rev-parse", "--show-toplevel"], capture_output=True, text=True).stdout.strip()
     if not root:
         return {}
-    dest = pathlib.Path(root) / "images" / img_dir.name
+    rel = repo_dir(root, img_dir)
+    dest = pathlib.Path(root) / rel
     dest.mkdir(parents=True, exist_ok=True)
     for j in sorted(img_dir.glob("*.jpg")):
-        (dest / j.name).write_bytes(j.read_bytes())
+        if j.resolve() != (dest / j.name).resolve():
+            (dest / j.name).write_bytes(j.read_bytes())
     g = lambda *a: subprocess.run(["git", "-C", root, *a], capture_output=True, text=True)
     g("add", str(dest))
     g("-c", "user.name=kurdemalan-bot", "-c", "user.email=bot@kurdemalan.ca", "commit", "-m", f"images {img_dir.name}")
@@ -203,7 +214,7 @@ def github_publish_images(img_dir):
             print(f"git push to {target} failed:", push.stderr[-300:])
         if not pushed:
             return {}
-    urls = {j.name: f"https://raw.githubusercontent.com/{repo}/{sha}/images/{img_dir.name}/{j.name}"
+    urls = {j.name: f"https://raw.githubusercontent.com/{repo}/{sha}/{rel.as_posix()}/{j.name}"
             for j in dest.glob("*.jpg")}
     for _ in range(12):  # raw.githubusercontent.com can take a few seconds
         if all(_is_jpeg_url(u) for u in urls.values()):
