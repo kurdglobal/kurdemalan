@@ -2,6 +2,7 @@
 
 Usage:
   python bot/dict.py en "sumac"            # Kurdish words whose English meaning contains "sumac"  -> pick the Kurdish word from here
+                                           # (the owner's own word lists, e.g. sports, are shown FIRST and are the rule)
   python bot/dict.py ku "سماق"             # entries for a Kurdish word (exact, then words starting with it)
   python bot/dict.py check FILE_OR_TEXT    # Kurdish words in a text/posts.json that are NOT in the dictionary, with close suggestions
 
@@ -42,6 +43,17 @@ def stems(w):
     return out
 
 
+def glossaries():
+    """The owner's own word lists (private repo dict/glossary_*.json): [category, English, Sorani, Kurmanji] rows."""
+    for c in CANDIDATES:
+        if c and pathlib.Path(c).is_file():
+            out = []
+            for g in sorted(pathlib.Path(c).parent.glob("glossary_*.json")):
+                out += json.loads(g.read_text(encoding="utf-8"))["terms"]
+            return out
+    return []
+
+
 def main():
     if len(sys.argv) < 3:
         print(__doc__); return
@@ -49,6 +61,9 @@ def main():
     d = load()
     if cmd == "en":
         q = arg.lower()
+        own = [t for t in glossaries() if re.search(r"\b" + re.escape(q), t[1].lower())]
+        for t in own:
+            print(f"OWNER'S LIST (use this): {t[1]}  =  {t[2]}  |  Kurmanji: {t[3]}")
         hits = [x for x in d if re.search(r"\b" + re.escape(q) + r"\b", x["En"].lower())]
         hits.sort(key=lambda x: (len(x["En"]), len(x["Ku"])))
         for x in hits[:25]:
