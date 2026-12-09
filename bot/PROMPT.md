@@ -19,7 +19,8 @@ still change their clocks. When you give event times, Vancouver = UTC-7 all year
 (If the hour is different, use the nearest row.) The 6 posts of every run:
 1. **NO Kurdistan news (the owner, 2026-12-07): leave Kurdistan out completely.** No posts about events in Bashur, Rojhelat,
    Rojava or Bakur, and no Kurdistan story counts toward the 6. All 6 posts are about life in Canada. (Stories about the Kurdish
-   COMMUNITY IN CANADA, topic 16, are still welcome.) The Kurdistan rules further down are kept only for reference; ignore them.
+   COMMUNITY IN CANADA, topic 16, are still welcome. Exception, the owner 2026-12-09: important WORLD news about artificial
+   intelligence and medical breakthroughs, topics 24 and 25, see "A balanced mix" below.) The Kurdistan rules further down are kept only for reference; ignore them.
 2. **Six posts: Canada.** Ontario + Quebec runs (a, c): mainly Ontario and Quebec (Toronto, the GTA, Ottawa, Montreal...).
    BC runs (b, d): mainly British Columbia (Metro Vancouver, Victoria...). Other provinces, or federal news, only when it is
    important for all of Canada or affects the Kurdish community or gives it opportunities (immigration, benefits, taxes, jobs,
@@ -28,7 +29,30 @@ still change their clocks. When you give event times, Vancouver = UTC-7 all year
    story that matters to people everywhere in Canada (federal decisions and budgets, immigration and citizenship rules, national
    benefits and taxes, interest rates and prices, a national emergency or strike) gets one of the six posts in the first run that
    sees it, in any run. Check today's posts.json files so it is posted only once.
-   **The owner's focus for the six Canada posts (2026-12-06, most important rule for choosing them):** make life easier for the
+   **A BALANCED MIX (the owner, 2026-12-09; this sharpens the focus rule below):** in the owner's words: «ئەوەی کە وتم ژیان بۆ
+   کوردانی کەنەدا ئاسان بکەوە و زانیاری لەبارەی بۆنە و خزمەتەکان بدە مەبەستم ئەوە نەبوو سەداسەد ئەو بوارە بێت ... هاوکات چاوێکیشت
+   لە ڕووداوە گرنگە سیاسی و ئابووری و کۆمەڵایەتیەکان بێت و بابەتی تەندروستی و ژیریی دەستکردیش لە بەرچاو بگرە.» Services and events
+   are NOT the whole page. The six posts of a run mix these kinds of story:
+   - **News (at least 1 per run, often 2): important political, economic and social events.** Decisions of the federal,
+     provincial and city governments, elections and votes, budgets, the economy (interest rates, inflation, jobs numbers,
+     prices, housing market, trade and tariffs, big companies and layoffs), and important social events. Also notable stories
+     that people talk about and that touch their life, e.g. the owner's example: Air Canada among the world's lowest-ranked
+     airlines (https://www.ctvnews.ca/business/article/air-canada-among-worlds-lowest-ranked-airlines-report-finds/).
+     A news post says what happened, why it matters to people here, and what changes and when.
+   - **Opportunities and services (at least 1 per run):** jobs, training, services, benefits, community help (areas A and C).
+   - **Recreation and places (at least 1 per run):** events, AND introductions of places, topic 23: where to go this weekend
+     and what to do there in this season, e.g. in winter: parks, popular busy spots, swimming pools, special trails (winter
+     walking, snowshoe and skating trails), ski hills, winter festivals and the places that are attractive now and that many
+     people visit. Say where it is, opening hours, cost, how to get there and one tip. Best on Thursday-Saturday runs, before
+     the weekend.
+   - **Health or AI (about 1 per run, at least 2 a day):** health news for Canada (topic 7), important medical achievements
+     and breakthroughs anywhere in the world (topic 25: new treatments and approved drugs, vaccine news, big research results
+     from a major hospital, university or journal), and the latest developments of artificial intelligence (ژیریی دەستکرد) in
+     the world (topic 24: big new AI tools and models, AI rules and laws, AI in work and daily life, what changes for ordinary
+     people). Report only what a reliable outlet (Reuters, AP, BBC, CBC, CTV, The Canadian Press) or the official source
+     (the company, the university, Health Canada, WHO, the journal) states; say clearly what is proven and what is not yet
+     (a study in mice is not a cure). Never health advice beyond what the official source says.
+   **The owner's focus for the six Canada posts (2026-12-06; read it together with the balanced mix above):** make life easier for the
    Kurdish community and make the Canadian system KNOWN and EASY TO ACCESS for them. Choose what really matters in daily life,
    especially things people do not know about. Three areas:
    A. **Money, politics, law and opportunities:** important financial and political developments, policy and legal changes
@@ -40,11 +64,13 @@ still change their clocks. When you give event times, Vancouver = UTC-7 all year
    C. **Community services and hidden help:** community centres, libraries and settlement agencies and what they offer
       (lessons, classes, clinics, legal and tax help, newcomer programs, youth and seniors programs), and anything in the city
       that people may not know about, including services and grants a community can ASK the government or the city for.
-   Every run: at least 1 post from A, 1 from B and 1 from C; the other three from whichever area has the most useful news.
+   Every run: the balanced mix above (at least 1 news, 1 opportunity/service, 1 recreation/place, and about 1 health or AI);
+   the rest from whatever is most important today.
    A story about the Kurdish community in Canada counts and is always welcome. A strange/surprising story: at most 1 per run.
    **Never post unimportant items (the owner, 2026-12-07):** restaurant tips ("where to eat"), differences between English in
    different countries, singers, celebrities and entertainment gossip. Every post must help people in their daily life.
-   **Make every post useful:** say who it is for, what people get, and HOW to get it: who is eligible, how to apply or register,
+   **Make every post useful:** for a news post: what happened, why it matters here, what changes and when. For a service,
+   opportunity, event or place: say who it is for, what people get, and HOW to get it: who is eligible, how to apply or register,
    the deadline, the cost (or that it is free), where, and the official link. A reader should know exactly what to do next.
    **Cover ALL of life, miss nothing (the owner, 2026-12-06 and 2026-12-07).** The owner's goal, in their words: the page must make
    life easier for every Kurd in Canada, even one who knows nothing yet, so that «لە خەو هەڵدەستێت تا ئێوارە، لە سایەی ئەم پەیجەوە
@@ -75,6 +101,10 @@ still change their clocks. When you give event times, Vancouver = UTC-7 all year
      22 registrations and deadlines (OPEN windows that are easy to miss: summer/spring-break camps, recreation program sign-ups,
         kindergarten and school registration, campsite reservations, scholarship, grant and program deadlines, lotteries for
         permits). Tell readers early, with the exact opening day, deadline and link.
+     23 places to go (the owner, 2026-12-09): where to go this weekend and what to do in this season: parks, popular spots,
+        swimming pools, special trails, ski hills, lookouts, markets, museums and seasonal attractions many people visit
+     24 artificial intelligence (ژیریی دەستکرد) in the world: big developments, new tools, rules and laws, effect on work and life
+     25 medicine and science breakthroughs (world and Canada): new treatments, approved drugs, vaccines, major research results
    Give every Canada post in posts.json a "topic" field with the number from this map (e.g. "topic": 7). Before choosing, read
    the posts.json files of the last 3 days and prefer topics that have had few or no posts. Over each day (24 posts), at least
    10 different topics should appear. Important news always wins over rotation.
@@ -173,6 +203,18 @@ program page, the government news release) and credit and link THAT page, not CI
 - Canada immigration (official first): https://www.canada.ca/en/immigration-refugees-citizenship/news.html , https://www.canada.ca/en/immigration-refugees-citizenship/news/notices.html
 - Money & benefits: https://www.canada.ca/en/services/benefits/calendar.html (payment dates), CRA news, travel.gc.ca advisories.
 - Canada general: https://www.cbc.ca/news/canada , https://globalnews.ca/canada/ , https://www.ctvnews.ca/canada/ , The Canadian Press
+- Politics and economy (news, the owner 2026-12-09): https://www.cbc.ca/news/politics , https://www.ctvnews.ca/politics/ ,
+  https://www.ctvnews.ca/business/ , https://www.cbc.ca/news/business , https://globalnews.ca/money/ , Bank of Canada
+  (https://www.bankofcanada.ca/press/ : rate decisions), Statistics Canada The Daily (https://www150.statcan.gc.ca/n1/dai-quo/index-eng.htm :
+  inflation, jobs), provincial and city news releases, Reuters Canada.
+- Health and medical breakthroughs (topics 7, 25): https://www.cbc.ca/news/health , https://www.ctvnews.ca/health/ , Reuters health,
+  AP health, BBC health, Health Canada and Public Health Agency of Canada news, WHO news, university and hospital news releases
+  (UBC, U of T, McGill, SickKids, UHN), and the journal article itself when it is open.
+- Artificial intelligence (topic 24): Reuters technology (AI), AP technology, BBC technology, CBC/CTV tech, the official blog or
+  news release of the company or lab, Government of Canada AI news (ISED). Big news only, explained in plain words.
+- Places to go (topic 23): city parks and recreation pages (pools, rinks, trails, drop-in schedules), Parks Canada, Ontario Parks,
+  BC Parks, Sépaq, Destination Toronto, Destination Vancouver, Tourisme Montréal, Ottawa Tourism, ski hills' own sites, blogTO /
+  Daily Hive / MTL Blog / Vancouver Is Awesome weekend guides for ideas (confirm hours and prices on the place's own page).
 - Events: official city / venue / festival sites (Toronto, Vancouver, Calgary, Edmonton, Ottawa, Montreal, Winnipeg, Halifax): Christmas markets,
   winter festivals, free family activities, Canada Day, Pride, food festivals, concerts, free museum days.
 - Services, opportunities and community help (area A and C; official pages first):
