@@ -72,7 +72,8 @@ def rtl_fix(caption):
         while i < len(line) and not line[i].isspace() and not line[i].isalnum():
             i += 1
         lead, rest = line[:i], line[i:].strip()
-        if lead and rest and not lead.startswith("#") and not rest.startswith(("http", "#")):
+        if (lead and rest and not lead.startswith("#") and not rest.startswith(("http", "#"))
+                and any(c.isalpha() for c in rest)):  # a line of only symbols (the «— — —» separator) stays as it is
             out.append(lead.rstrip(".") + ".")
             out.append(rest)
         else:
