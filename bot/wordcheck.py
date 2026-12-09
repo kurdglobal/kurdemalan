@@ -107,12 +107,13 @@ def main():
                 t = re.sub(r"\([^)]*\)", "", re.sub(r"https?://\S+", "", t))   # official names in brackets, links
             else:
                 t = re.sub(r"https?://\S+", "", t)
+            unq = re.sub(r"«[^»]*»|\"[^\"]*\"|“[^”]*”", lambda m: " " * len(m.group(0)), t)   # quotes: someone else's words
             for rx, msg in rules:
-                for m in re.finditer(rx, t):
+                for m in re.finditer(rx, unq if msg is _RED else t):
                     bad += 1
                     print(f'{p.get("slug")} {where}: «{m.group(0)}» -> {msg}')
             for rx, msg in (KMR_WARN if data.get("lang") == "kmr" else CKB_WARN):
-                for m in re.finditer(rx, t):
+                for m in re.finditer(rx, unq if msg is _WARN_ST else t):
                     print(f'WARN {p.get("slug")} {where}: «{m.group(0)}» -> {msg}')
     print("OK: no banned words" if not bad else f"{bad} banned word(s): fix them and run again")
     sys.exit(1 if bad else 0)
