@@ -80,7 +80,7 @@ The owner wants **no single fixed format** (2026-12-09): the five looks are used
 ### 3a. The Latin-letter version (every post)
 Each post has `"latin": {"tag", "title", "points", "sub" (if the post has one), "source_name", "caption", "names"}`. It is the **same text**, not a new translation: same words, same order, same tense. Write it yourself, word by word.
 
-**Letters** (house style, as in «KURDEMAŁAN»):
+**Letters** (confirmed by the owner, 2026-12-09: ڕ = **ř** and ڵ = **ł**, never rr or ll):
 
 | Kurdish | Latin | Kurdish | Latin | Kurdish | Latin |
 |---|---|---|---|---|---|
