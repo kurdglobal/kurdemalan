@@ -435,16 +435,18 @@ Do not start a line with a Latin word or number either (write «بەپێی IRCC 
 The owner's words (2026-12-05): write naturally in Central Kurdish, **like a text originally written in Kurdish**; this is critical.
 Months always as in section 3 (جانیوەری … دیسەمبەر); names by the rules in section 3 ("Names"), with the correct pronunciation.
 - **Sorani grammar lesson (the owner, 2026-12-09).** The Air Canada post (images/2026-12-09-a) had a good Kurmanji
-  text and a Sorani text so weak that the owner wanted it gone. «یەکێکە لە 10 کۆمپانیای فڕۆکەوانیی کۆتایی جیهان» ("airlines of the END OF
-  THE WORLD", a word-for-word «lowest-ranked») → the owner wrote «یەکێکە لە 10 خراپترین کۆمپانیای فڕۆکەوانیی جیهان». The card title
-  «ئێر کەنەدا پلەی 112ی لە 118 کۆمپانیا هێنا» ("brought rank 112", an English calque) → the owner's plain Kurdish:
-  **«ئێر کانادا لە نێو 118 کۆمپانیادا بوو بە 112یەم»**. Rules from it:
-  - A rank is «بوو بە 112یەم» / «بوو بە یەکەم», never «پلەی ...ی هێنا». Ordinals: 40یەم، 112یەم، 254یەم.
-  - Never write the same sentence pattern again and again (the old caption had «پلەی ...ی هێناوە» five times), and never
-    repeat the title word for word in the points or the caption's first lines.
-  - Before writing a Sorani sentence, ask how a Kurdish speaker would SAY it. If the Kurmanji sounds natural and the Sorani
-    sounds translated, rewrite the Sorani from the meaning, not from the English words.
-  - Company names by their English sound: «ئێر کانادا» (Air Canada), «ئێرهێلپ», «وێستجێت». The COUNTRY stays «کەنەدا».
+  text and a Sorani text so weak that the owner wanted it gone. The owner's corrected text is in images/2026-12-09-a-fix/posts.json;
+  read it as the model. What the owner changed:
+  - «10 کۆمپانیای فڕۆکەوانیی کۆتایی جیهان» ("END OF THE WORLD", a word-for-word «lowest-ranked») → «10 خراپترین کۆمپانیای فڕۆکەوانیی جیهان».
+  - Card title «ئێر کەنەدا پلەی 112ی لە 118 کۆمپانیا هێنا» → «ئێر کەنەدا لە نێو 118 کۆمپانیادا بوو بە 112یەم».
+  - «پلەی 112ی هێناوە» → «پلەی 112ی بە دەست هێناوە» (a rank is «بە دەست هێنان», or «بوو بە 112یەم»; never a bare «هێنا»).
+  - «کار لەسەر مافی گەشتیاران دەکات» → «لە بواری مافی گەشتیاران کار دەکات».
+  - «لە سەرەوەی لیستەکەش کوانتاسی ئوسترالیا هەیە» → «باشترین کۆمپانیای نێو لیستەکەش کوانتاسی ئوسترالیا (Qantas) یە».
+  - The owner cut the weak or unneeded lines (passenger opinion score, airports, method paragraph): a shorter, clear caption
+    is better than a long one with stiff sentences.
+  - The owner kept «ئێر کەنەدا»: Canadian brand names with «Canada» keep the page's «کەنەدا».
+  Before writing a Sorani sentence, ask how a Kurdish speaker would SAY it. If the Kurmanji sounds natural and the Sorani
+  sounds translated, rewrite the Sorani from the meaning, not from the English words. Never repeat the title word for word in the points.
 - **ALWAYS find the same story in Sorani Kurdish** (the owner's rule, 2026-12-04). Kurdistan24, Rudaw, NRT... publish most stories in
   Sorani too: open kurdistan24.net/ckb, rudaw.net/sorani (or search the Kurdish keywords) and find the Kurdish version. Use THAT page as
   `source_url`, and take every name, place and key word from it (e.g. Kurdistan24 Sorani: «جان سیمۆن», «شەڕکەر», «ڕاوەند», «شەتڵ»,
