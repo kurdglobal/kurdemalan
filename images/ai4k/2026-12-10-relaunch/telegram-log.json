@@ -1,0 +1,79 @@
+[
+ {
+  "slug": "01-what-is-ai",
+  "source_url": "https://www.elementsofai.com/",
+  "message_id": 6,
+  "text_id": 8,
+  "link": "https://t.me/AI4Kurdistan/6"
+ },
+ {
+  "slug": "03-voice-clone-scam",
+  "source_url": "https://www.ic3.gov/PSA/2024/PSA241203",
+  "message_id": 9,
+  "text_id": 11,
+  "link": "https://t.me/AI4Kurdistan/9"
+ },
+ {
+  "slug": "07-kurdistan-ai-olympiad",
+  "source_url": "https://www.rudaw.net/sorani/categories/kurdistan/1877349",
+  "message_id": 12,
+  "text_id": 14,
+  "link": "https://t.me/AI4Kurdistan/12"
+ },
+ {
+  "slug": "09-good-prompt",
+  "source_url": "https://support.microsoft.com/en-us/topic/learn-about-copilot-prompts-f6c3b467-f07c-4db1-ae54-ffac96184dd5",
+  "message_id": 15,
+  "text_id": 17,
+  "link": "https://t.me/AI4Kurdistan/15"
+ },
+ {
+  "slug": "11-medgemma-2",
+  "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+  "message_id": 18,
+  "text_id": 20,
+  "link": "https://t.me/AI4Kurdistan/18"
+ },
+ {
+  "slug": "13-spot-deepfakes",
+  "source_url": "https://www.ic3.gov/PSA/2024/PSA241203#deepfakes",
+  "message_id": 21,
+  "text_id": 23,
+  "link": "https://t.me/AI4Kurdistan/21"
+ },
+ {
+  "slug": "15-mazdek-kurdish-ai",
+  "source_url": "https://www.kurdistan24.net/en/story/942038",
+  "message_id": 24,
+  "text_id": 26,
+  "link": "https://t.me/AI4Kurdistan/24"
+ },
+ {
+  "slug": "17-check-ai-answers",
+  "source_url": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+  "message_id": 27,
+  "text_id": 29,
+  "link": "https://t.me/AI4Kurdistan/27"
+ },
+ {
+  "slug": "19-nano-banana-3",
+  "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+  "message_id": 30,
+  "text_id": 32,
+  "link": "https://t.me/AI4Kurdistan/30"
+ },
+ {
+  "slug": "21-chatbot-privacy",
+  "source_url": "https://support.google.com/gemini/answer/13594961?hl=en",
+  "message_id": 33,
+  "text_id": 35,
+  "link": "https://t.me/AI4Kurdistan/33"
+ },
+ {
+  "slug": "23-quantum-progress",
+  "source_url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+  "message_id": 36,
+  "text_id": 38,
+  "link": "https://t.me/AI4Kurdistan/36"
+ }
+]
