@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-10",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "chatgpt-violence-safeguards",
+   "category": "ai-news",
+   "look": "e",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Jernej Furman from Slovenia / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_ChatGPT_(52917076309).jpg"
+   },
+   "layout": "panel",
+   "source_url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+   "source_name_orig": "OpenAI",
+   "lang": "ckb",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "چات جی پی تی (ChatGPT) زووتر ڕێگری لە توندوتیژی دەکات",
+   "points": [
+    "لە گفتوگۆی مەترسیداردا ئاگادارت دەکاتەوە",
+    "دەتوانێت گفتوگۆکە کۆتایی پێ بهێنێت",
+    "هەژمارەکە بۆ 24 کاتژمێر ڕادەگرێت"
+   ],
+   "source_name": "ئۆپن ئەی ئای",
+   "caption": "🛡️.\nکۆمپانیای ئۆپن ئەی ئای (OpenAI) لە 9ی دیسەمبەری 2026 ڕایگەیاند کە چات جی پی تی (ChatGPT) چەند ڕێگەیەکی نوێی بۆ ڕێگریکردن لە توندوتیژی هەیە. ئەم کارەی لەگەڵ ڕێکخراوی مونشات (Moonshot) کردووە، کە لە بواری ڕێگریکردن لە توندوتیژیدا کار دەکات.\n\nچی گۆڕا؟\nئەگەر کەسێک زۆر بیر لە توندوتیژی بکاتەوە، چات جی پی تی لە نێو گفتوگۆکەدا ئاگاداری دەکاتەوە.\nئەگەر گفتوگۆیەک مەترسی بۆ خەڵکی تر هەبێت، دەتوانێت کۆتایی پێ بهێنێت و هۆکارەکەی ڕوون بکاتەوە.\nئەگەر ئەمە لە چەند گفتوگۆدا دووبارە بێتەوە، هەژمارەکە بۆ 24 کاتژمێر ڕادەگیرێت.\nلەوانەیە ئاگادارکردنەوەیەک بۆ ئەو دایک و باوکانە بنێردرێت کە هەژماری منداڵە هەرزەکارەکەیان بە هەژماری خۆیانەوە بەستووە.\n\nبۆچی گرنگە؟ زۆر کەس لە کوردستان، بە هەرزەکارانیشەوە، چات جی پی تی بەکار دەهێنن. ئۆپن ئەی ئای دەڵێت تەنیا باسکردنی توندوتیژی هۆکار نییە بۆ کۆتاییهێنان بە گفتوگۆ.\n\nچی هێشتا ڕوون نییە؟ ئۆپن ئەی ئای دەڵێت لە ماوەی بڵاوکردنەوەدا، ئەو هەژمارانەی ئەم ڕێگایانەیان بۆ چالاک کرابوو، بە تێکڕا 43% کەمتر نامەی مەترسیداریان نارد. بەڵام ئەمانە تەنیا یەکەم ئەنجامن. کۆمپانیاکە خۆی دەڵێت هیچ تەکنەلۆژیایەک ناتوانێت ڕێگری لە هەموو کارێکی توندوتیژ بکات. ئەم گۆڕانکارییانە هێدی هێدی بڵاو دەکرێنەوە.\n\nئەگەر تۆ یان کەسێکی نزیکت لە مەترسیدان، قسە لەگەڵ کەسێکی متمانەپێکراو یان پسپۆڕێک بکە.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #سەلامەتی"
+  },
+  {
+   "slug": "chatgpt-violence-safeguards",
+   "category": "ai-news",
+   "look": "e",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Jernej Furman from Slovenia / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_ChatGPT_(52917076309).jpg"
+   },
+   "layout": "panel",
+   "source_url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+   "source_name_orig": "OpenAI",
+   "lang": "kmr",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "ChatGPT zûtir pêşî li tundiyê digire",
+   "points": [
+    "Di axaftinên xeternak de te hişyar dike",
+    "Dikare axaftinê bi dawî bîne",
+    "Hesabê ji bo 24 saetan radiwestîne"
+   ],
+   "source_name": "OpenAI",
+   "caption": "🛡️ Şirketa OpenAI di 9ê Kanûna Pêşîn a 2026an de ragihand ku ChatGPT çend rêyên nû ji bo pêşîgirtina li tundiyê bi kar tîne. OpenAI ev kar bi rêxistina Moonshot re kiriye, ku li ser pêşîgirtina tundiyê dixebite.\n\nÇi guherî?\nHeke kesek pir li ser tundiyê bifikire, ChatGPT di nav axaftinê de wî hişyar dike.\nHeke axaftinek ji bo kesên din xeternak be, ChatGPT dikare wê bi dawî bîne û sedemê rave bike.\nHeke ev di çend axaftinan de dubare bibe, hesab ji bo 24 saetan tê rawestandin.\nDibe ku hişyariyek ji wan dê û bavan re were şandin ku hesabê zarokê xwe yê ciwan bi hesabê xwe ve girêdane.\n\nÇima girîng e? Li Kurdistanê gelek kes, ciwan jî di nav de, ChatGPT bi kar tînin. OpenAI dibêje ku tenê axaftina li ser tundiyê ne sedem e ku axaftin bi dawî bibe.\n\nÇi hîn ne zelal e? OpenAI dibêje ku di dema belavkirinê de, hesabên ku ev rê ji bo wan vekirî bûn, bi navînî 43% kêmtir peyamên xeternak şandin. Lê ev tenê encamên pêşîn in. Şirket bi xwe dibêje ku ti teknolojî nikare pêşî li hemû kirinên tundiyê bigire. Ev guhertin hêdî hêdî tên belavkirin.\n\nHeke tu an kesekî nêzî te di xeterê de be, bi kesekî ku tu jê bawer dikî an bi pisporekî re biaxive.\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan #Ewlehî"
+  },
+  {
+   "slug": "chatgpt-study-mode",
+   "category": "learn",
+   "look": "d",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: D00264450 / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Study_Areas_on_3rd_Floor_at_the_HCC.jpg"
+   },
+   "layout": "panel",
+   "source_url": "https://help.openai.com/en/articles/11780217-chatgpt-study-mode-faq",
+   "source_name_orig": "OpenAI Help Center",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "چۆن بە یارمەتیی چات جی پی تی (ChatGPT) بخوێنیت؟",
+   "points": [
+    "دۆخی خوێندن (Study) هەڵبژێرە",
+    "داوا بکە پرسیارت لێ بکات و تاقیت بکاتەوە",
+    "خۆت زانیارییە گرنگەکان بپشکنە"
+   ],
+   "source_name": "ئۆپن ئەی ئای",
+   "caption": "📚.\nچات جی پی تی (ChatGPT) دۆخێکی تایبەتی بۆ خوێندن هەیە، بە ناوی دۆخی خوێندن (Study mode). لەم دۆخەدا ڕاستەوخۆ وەڵامی کۆتایی نادات، بەڵکو هەنگاو بە هەنگاو یارمەتیت دەدات بابەتەکە تێ بگەیت.\n\nچی دەکات؟\nدەپرسێت پێشتر چی دەزانیت و هەنگاوی داهاتووت چییە.\nسەرەتا بە سادەیی ڕوونی دەکاتەوە، ئینجا وردەکاری زیاد دەکات.\nیەک بە یەک پرسیارت لێ دەکات و هەڵەکانت پێ دەڵێت.\nدەتوانێت لە تێبینی، فایلی PDF و وێنەی وانەکانت سوود وەربگرێت.\n\nچۆن چالاکی بکەیت؟\nلە وێبگەڕ: لە سەرەتای نامەکەت ‎@study بنووسە، یان دوگمەی + دابگرە و Study بدۆزەرەوە.\nلە مۆبایل: لە سەرەتای نامەکەت ‎@study بنووسە و Study هەڵبژێرە.\n\nبۆچی گرنگە؟ ئەگەر وەڵامەکە تەنیا کۆپی بکەیت، فێر نابیت. ئەم دۆخە یارمەتیت دەدات خۆت بیر بکەیتەوە.\n\nسنوورەکەی: ئۆپن ئەی ئای خۆی دەڵێت ئەم دۆخە دەکرێت هەڵە بکات و جێی مامۆستا و کتێبی وانەکان ناگرێتەوە. لە بەشی پڕۆژەکان (Projects) و جی پی تی تایبەتەکاندا بەردەست نییە.\n\nهەوڵ بدە: ‎@study بنووسە و داوا بکە بە پێنج پرسیار لە وانەیەکی ئەمڕۆت تاقیت بکاتەوە.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #خوێندن"
+  },
+  {
+   "slug": "chatgpt-study-mode",
+   "category": "learn",
+   "look": "d",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: D00264450 / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Study_Areas_on_3rd_Floor_at_the_HCC.jpg"
+   },
+   "layout": "panel",
+   "source_url": "https://help.openai.com/en/articles/11780217-chatgpt-study-mode-faq",
+   "source_name_orig": "OpenAI Help Center",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Tu çawa bi alîkariya ChatGPT dixwînî?",
+   "points": [
+    "Moda xwendinê (Study) hilbijêre",
+    "Bixwaze ku pirsan ji te bike û te biceribîne",
+    "Tu bi xwe agahiyên girîng kontrol bike"
+   ],
+   "source_name": "OpenAI",
+   "caption": "📚 Di ChatGPT de modeke taybet ji bo xwendinê heye: Study mode (moda xwendinê). Di vê modê de ew rasterast bersiva dawî nade, lê gav bi gav alîkariya te dike ku tu mijarê fêm bikî.\n\nÇi dike?\nDipirse ka tu berê çi dizanî û gava te ya din çi ye.\nPêşî bi hêsanî rave dike, paşê hûrguliyan zêde dike.\nYek bi yek pirsan ji te dike û şaşiyên te nîşan dide.\nDikare ji notên te, pelên PDF û wêneyên dersên te sûd wergire.\n\nTu çawa wê vekî?\nLi ser gerokê: Di destpêka peyama xwe de @study binivîse, an li ser bişkoka + bitikîne û li Study bigere.\nLi ser mobîlê: Di destpêka peyama xwe de @study binivîse û Study hilbijêre.\n\nÇima girîng e? Heke tu tenê bersivê kopî bikî, tu fêr nabî. Ev mod alîkariya te dike ku tu bi xwe bifikirî.\n\nSînor: OpenAI bi xwe dibêje ku ev mod dikare şaşiyan bike û cihê mamoste û pirtûkên dersê nagire. Di Projects û GPTyên taybet de tune ye.\n\nBiceribîne: @study binivîse û bixwaze ku bi pênc pirsan te li ser dersekê ya îro biceribîne.\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan #Xwendin"
+  },
+  {
+   "slug": "course-anthropic-ai-fluency",
+   "category": "learn",
+   "look": "e",
+   "source_url": "https://anthropic.skilljar.com/ai-fluency-framework-foundations",
+   "source_name_orig": "Anthropic Academy",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "خولێکی ئەنترۆپیک (Anthropic) بۆ کار لەگەڵ ژیریی دەستکرد",
+   "points": [
+    "بزانە چ کارێک بە ژیریی دەستکرد بسپێریت",
+    "فێر بە داواکەت بە ڕوونی بنووسیت",
+    "وەڵامەکانی بە وردی هەڵبسەنگێنە"
+   ],
+   "source_name": "ئەنترۆپیک ئەکادیمی",
+   "caption": "🎓.\nئەنترۆپیک (Anthropic)، کۆمپانیای دروستکەری کلۆد (Claude)، خولێکی ئۆنلاینی هەیە بە ناوی ئەی ئای فلوێنسی (AI Fluency: Framework & Foundations). ئامانجی ئەوەیە فێر بیت بە شێوەیەکی کارا، ئەخلاقی و سەلامەت لەگەڵ ژیریی دەستکرد کار بکەیت.\n\nخولەکە لەگەڵ دوو مامۆستای زانکۆ ئامادە کراوە: جۆزێف فێلەر (Joseph Feller) لە زانکۆی کۆرک (University College Cork) و ڕیک داکان (Rick Dakan) لە کۆلێجی ڕینگلینگ (Ringling College).\n\nچی فێر دەبیت؟\nژیریی دەستکرد چۆن دەق و وێنە دروست دەکات، توانا و سنوورەکانی چین.\nچ کارێک بە ژیریی دەستکرد بسپێریت و چ کارێک خۆت بیکەیت.\nچۆن داواکەت بە ڕوونی بنووسیت.\nچۆن وەڵامەکانی هەڵبسەنگێنیت و بەرپرسیارێتیی کارەکە بگریتە ئەستۆ.\n\nبۆ کێیە؟ ئەنترۆپیک دەڵێت خولەکە بۆ هەمووانە، چ تازە دەست پێ بکەیت چ پێشتر ژیریی دەستکردت بەکار هێنابێت. تۆمارکردنی پارەی لێ وەرناگیرێت. لە کۆتاییدا تاقیکردنەوەیەک دەکەیت و بڕوانامەی تەواوکردن وەردەگریت.\n\nبۆچی ئەم خولە؟ لە دوو خولی پێشوودا، ئێلێمێنتس ئۆف ئەی ئای (Elements of AI) و خولەکەی گووگڵ (Google)، بنەماکانمان ناساند. ئەم خولە هەنگاوێکی ترە: بۆ ئەوانەیە کە دەیانەوێت لە کار و خوێندندا ژیریی دەستکرد بەکار بهێنن.\n\nسنوورەکەی: خولەکە بە ئینگلیزییە. ئەگەر ئینگلیزییەکەت لاوازە، دوگمەی وەرگێڕانی وێبگەڕەکەت بەکار بهێنە.\n\nهەوڵ بدە: سەردانی anthropic.skilljar.com بکە، خولی AI Fluency بدۆزەرەوە و دوگمەی Register دابگرە.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #فێربوون"
+  },
+  {
+   "slug": "course-anthropic-ai-fluency",
+   "category": "learn",
+   "look": "e",
+   "source_url": "https://anthropic.skilljar.com/ai-fluency-framework-foundations",
+   "source_name_orig": "Anthropic Academy",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Qurseke Anthropic ji bo xebata bi Jîriya Çêkirî re",
+   "points": [
+    "Bizane kîjan kar bidî Jîriya Çêkirî",
+    "Hîn bibe daxwaza xwe bi zelalî binivîsî",
+    "Bersivên wê bi baldarî binirxîne"
+   ],
+   "source_name": "Anthropic Academy",
+   "caption": "🎓 Anthropic, şirketa ku Claude çêkiriye, qurseke serhêl amade kiriye: AI Fluency: Framework & Foundations. Armanc ew e ku tu fêr bibî bi awayekî bikêr, exlaqî û ewle bi Jîriya Çêkirî re bixebitî.\n\nQurs bi du mamosteyên zanîngehê re hatiye amadekirin: Joseph Feller ji University College Cork û Rick Dakan ji Ringling College.\n\nTu çi hîn dibî?\nJîriya Çêkirî çawa nivîs û wêneyan çêdike, hêz û sînorên wê çi ne.\nKîjan kar bidî Jîriya Çêkirî û kîjan kar tu bi xwe bikî.\nTu çawa daxwaza xwe bi zelalî binivîsî.\nTu çawa bersivan binirxînî û berpirsiyariya karê xwe hilgirî.\n\nJi bo kê ye? Anthropic dibêje ku qurs ji bo hemûyan e, çi tu nû dest pê bikî çi te berê Jîriya Çêkirî bi kar anîbe. Ji bo qeydbûnê pere nayê standin. Di dawiyê de tu ezmûnekê dikî û belgeya qedandinê distînî.\n\nÇima ev qurs? Di du qursên berê de, Elements of AI û qursa Google, me bingeh nas kirin. Ev qurs gaveke din e: ji bo kesên ku dixwazin di kar û xwendinê de Jîriya Çêkirî bi kar bînin.\n\nSînor: Qurs bi îngilîzî ye. Heke îngilîziya te qels e, bişkoka wergerê ya geroka xwe bi kar bîne.\n\nBiceribîne: Here anthropic.skilljar.com, li qursa AI Fluency bigere û li ser Register bitikîne.\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan #Fêrbûn"
+  }
+ ]
+}
