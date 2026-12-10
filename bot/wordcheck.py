@@ -108,11 +108,12 @@ def texts(x, path=""):
 
 def main():
     data = json.loads(open(sys.argv[1], encoding="utf-8").read())
-    rules = KMR if data.get("lang") == "kmr" else CKB
     bad = 0
     for p in data.get("posts", []):
+        plang = p.get("lang") or data.get("lang")  # AI4Kurdistan: Sorani and Kurmanji posts in one file
+        rules = KMR if plang == "kmr" else CKB
         for where, t in texts(p):
-            if data.get("lang") == "kmr":
+            if plang == "kmr":
                 t = re.sub(r"\([^)]*\)", "", re.sub(r"https?://\S+", "", t))   # official names in brackets, links
             else:
                 t = re.sub(r"https?://\S+", "", t)
@@ -121,7 +122,7 @@ def main():
                 for m in re.finditer(rx, unq if msg is _RED else t):
                     bad += 1
                     print(f'{p.get("slug")} {where}: «{m.group(0)}» -> {msg}')
-            for rx, msg in (KMR_WARN if data.get("lang") == "kmr" else CKB_WARN):
+            for rx, msg in (KMR_WARN if plang == "kmr" else CKB_WARN):
                 for m in re.finditer(rx, unq if msg is _WARN_ST else t):
                     print(f'WARN {p.get("slug")} {where}: «{m.group(0)}» -> {msg}')
         # Kurdemalan (owner, 2026-12-09): do not fill the page with "free". Never in the headline (title / caption's

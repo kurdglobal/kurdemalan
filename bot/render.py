@@ -341,14 +341,15 @@ body.clean{{background:#ffffff}} .clean .bgph:before{{background:linear-gradient
 }
 
 # Soft colours (owner, 2026-12-09: «combination of mild colors ... are better»): cream, forest green, mustard, sage.
-SOFT_COLORS = {"ai-news": "#c9a227", "learn": "#c9a227", "safety": "#b5563c", "ai-kurdistan": "#c9a227"}
+# Safety: a deeper red with near-white text (owner, 2026-12-10: the old #b5563c with dark green text had too little contrast).
+SOFT_COLORS = {"ai-news": "#c9a227", "learn": "#c9a227", "safety": "#9e432c", "ai-kurdistan": "#c9a227"}
 SOFT_BASE = AI4K_BASE + """
 .tag{{border-radius:40px;padding:6px 34px 12px;-webkit-text-stroke:0}}
 .sunbg{{display:none}}
 li:before{{-webkit-text-stroke:0}}
 .cr{{background:rgba(46,74,43,.75)}}
 """
-BRANDS["ai4k-d"] = {"name": "AI4Kurdistan", "en": "ژیریی دەستکرد بۆ کوردستان", "en_latn": "Jîrîy destkird bo Kurdistan", "handle": "@AI4Kurdistan",
+BRANDS["ai4k-d"] = {"name": "AI4Kurdistan", "en": "ژیریی دەستکرد بۆ کوردستان", "en_latn": "Jîrîy destkird bo Kurdistan", "en_kmr": "Jîriya Çêkirî ji bo Kurdistanê", "handle": "@AI4Kurdistan",
     "mark": mark_nodes("#2e4a2b", "#c9a227"), "badge_nm": "#2e4a2b", "colors": SOFT_COLORS, "css": SOFT_BASE + """
 body{{background:#f6ead3;color:#2e4a2b}}
 .hero{{background:#f6ead3;color:#2e4a2b}}
@@ -365,7 +366,8 @@ body.clean{{background:#f6ead3}} .clean .bgph:before{{background:linear-gradient
 .clean h1{{color:#2e4a2b;text-shadow:none}} .clean .foot{{background:rgba(46,74,43,.9)}}
 .poster h1 .hi,.poster li{{color:#e2c560}}
 """}
-BRANDS["ai4k-e"] = {"name": "AI4Kurdistan", "en": "ژیریی دەستکرد بۆ کوردستان", "en_latn": "Jîrîy destkird bo Kurdistan", "handle": "@AI4Kurdistan",
+BRANDS["ai4k-d"]["more_css"] = ".more{background:#2e4a2b;color:#f6ead3}"
+BRANDS["ai4k-e"] = {"name": "AI4Kurdistan", "en": "ژیریی دەستکرد بۆ کوردستان", "en_latn": "Jîrîy destkird bo Kurdistan", "en_kmr": "Jîriya Çêkirî ji bo Kurdistanê", "handle": "@AI4Kurdistan",
     "mark": mark_nodes("#f6ead3", "#c9a227"), "badge_nm": "#f6ead3", "colors": SOFT_COLORS, "css": SOFT_BASE + """
 body{{background:#f6ead3;color:#2e4a2b}}
 .hero{{background:#3d5636;color:#f6ead3}}
@@ -382,6 +384,9 @@ body.clean{{background:#3d5636}} .clean .bgph:before{{background:linear-gradient
 .clean .foot{{background:rgba(61,86,54,.92)}}
 .poster h1 .hi,.poster li{{color:#e2c560}}
 """}
+
+
+BRANDS["ai4k-e"]["more_css"] = ".more{background:#c9a227;color:#2e4a2b}"
 
 
 # AI4Kurdistan uses all its looks, not one fixed format (owner, 2026-12-09: «keep the four and use them ... based on which one is
@@ -410,6 +415,8 @@ def pick_look(posts):
             p["layout"] = "panel"  # the four templates: d/e with a photo = panel, without = classic
         else:
             p.pop("layout", None)
+        if i and posts[i - 1].get("slug") == p.get("slug") and posts[i - 1].get("look"):
+            p["look"] = posts[i - 1]["look"]  # owner, 2026-12-10: the Kurmanji twin sits next to the Sorani post, same template
         if not p.get("look"):
             fit = AI4K_FIT.get(p.get("category"), "abcde")
             h = int(hashlib.md5((p.get("slug", "") + str(i)).encode()).hexdigest(), 16)
@@ -433,6 +440,16 @@ FIT_JS = """(() => {
   return 0; })()"""
 
 
+# AI4Kurdistan (owner, 2026-12-10): every card says the rest is in the caption, with an arrow pointing down to it.
+MORE = {"ckb": "درێژەکەی لە کەپشندایە", "kmr": "Hûrgulî di nivîsa jêrîn de"}
+ARROW = ('<svg viewBox="0 0 24 24"><path d="M12 4v15m0 0l-6.5-6.5M12 19l6.5-6.5" fill="none" stroke="currentColor" '
+         'stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+MORE_CSS = (".tag.cat-safety{color:#fffaf0}"
+            ".more{align-self:flex-end;display:flex;align-items:center;gap:12px;margin:10px 0 26px;padding:8px 26px 12px;"
+            "border-radius:40px;font-size:32px;line-height:1.3;flex-shrink:0}.more svg{width:32px;height:32px;margin-top:4px}"
+            "html[dir=ltr] .more{font-family:Slab;font-weight:500;font-size:30px;padding:10px 26px}")
+
+
 def card_html(p, date_label, photo_uri=None, lang="ckb", brand=None):
     """Layouts (p["layout"]): photo cards -> "clean" (default, Hawlati style), "panel", "poster", "split"; no photo -> "classic".
     Vary layouts across a day's posts; all keep white-on-dark (or dark-on-light) high contrast."""
@@ -444,11 +461,12 @@ def card_html(p, date_label, photo_uri=None, lang="ckb", brand=None):
         lay = "classic"
     B = BRANDS.get(brand or "") or {}
     if B:
-        L = dict(L, page=B["name"], en=e(B.get("en_latn", B["en"]) if lang == "ckb-latn" else B["en"]), handle=B["handle"])
+        en = B.get("en_latn", B["en"]) if lang == "ckb-latn" else B.get("en_kmr", B["en"]) if lang == "kmr" else B["en"]
+        L = dict(L, page=B["name"], en=e(en), handle=B["handle"])
         color = B.get("colors", {}).get(p.get("category"), color)
     logo = (f'<div class="logo">{B.get("mark") or sun()}<div><div class="nm">{e(L["page"])}</div>'
             f'<div class="en">{L["en"]}</div></div></div>')
-    tag = f'<div class="tag" style="background:{color}">{e(p["tag"])}</div>'
+    tag = f'<div class="tag cat-{e(p.get("category", ""))}" style="background:{color}">{e(p["tag"])}</div>'
     reg = ""
     r = (p.get("region") or "").lower()
     if r in REGIONS or p.get("region_name"):
@@ -472,6 +490,8 @@ def card_html(p, date_label, photo_uri=None, lang="ckb", brand=None):
             + f'<div class="new">{e(r[2])}</div></div>' for r in p["table"]) + "</div>"
     if p.get("note"):
         extra += f'<div class="note">{e(p["note"])}</div>'
+    if B and (brand or "").startswith("ai4k") and lang in MORE and p.get("more", True) is not False:
+        extra += f'<div class="spacer"></div><div class="more">{e(p.get("more") or MORE[lang])}{ARROW}</div>'
     credit = e((p.get("photo") or {}).get("credit", ""))
     badge = f'<div class="badge">{logo}<div class="date">{e(date_label)}</div></div>'
     title = e(p["title"])
@@ -507,7 +527,7 @@ def card_html(p, date_label, photo_uri=None, lang="ckb", brand=None):
           f'<span class="h">{L["handle"]}</span></div>')
     css, d = (CSS + CSS_KMR, "ltr") if lang in LTR else (CSS, "rtl")
     if B:
-        css += B["css"].replace("{{", "{").replace("}}", "}")
+        css += B["css"].replace("{{", "{").replace("}}", "}") + MORE_CSS + B.get("more_css", "")
         if lang in LTR:  # the brand's Kurdish-letter line under the logo is Latin here
             css += ".logo .en{font-family:Slab;direction:ltr;text-align:left;font-size:26px}.badge .logo .en{font-size:17px}"
             css += ".logo .nm{font-family:Slab;font-weight:700;font-size:62px}.badge .logo .nm{font-size:38px}.clean .logo .nm{font-size:46px}"
@@ -537,7 +557,7 @@ def main():
         pg = br.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=1)
         jobs = []
         for i, p in enumerate(data["posts"], 1):
-            jobs.append((i, p, lang, ""))
+            jobs.append((i, p, p.get("lang") or lang, ""))
             if p.get("latin"):  # AI4Kurdistan: slide 2 = the same post in Latin letters
                 jobs.append((i, {**p, **p["latin"]}, "ckb-latn", "-latin"))
         for i, p, lang, suffix in jobs:

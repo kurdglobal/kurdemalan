@@ -1,0 +1,464 @@
+{
+ "date": "2026-12-10",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "what-is-ai",
+   "lang": "ckb",
+   "category": "learn",
+   "look": "d",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "ژیریی دەستکرد چییە و چی دەکات؟",
+   "points": [
+    "لە زانیاریی زۆرەوە فێر دەبێت و نموونەکان دەناسێتەوە",
+    "دەنووسێت، وەردەگێڕێت و وەڵامی پرسیار دەداتەوە",
+    "هەندێک جار هەڵە دەکات و پێویستی بە پشکنین هەیە"
+   ],
+   "source_name": "Elements of AI",
+   "source_name_orig": "Elements of AI",
+   "source_url": "https://www.elementsofai.com/",
+   "caption": "💡 ژیریی دەستکرد (Artificial Intelligence – AI) بەرنامەیەکی کۆمپیوتەرە کە لە زانیاریی زۆرەوە فێر دەبێت. بۆ نموونە، کاتێک ملیۆنان دەق دەخوێنێتەوە، فێر دەبێت چۆن ڕستە دروست بکات و وەڵامی پرسیار بداتەوە.\n\nچی دەکات؟\nدەنووسێت و دەقی درێژ کورت دەکاتەوە.\nوەردەگێڕێت.\nوێنە و دەنگ دەناسێتەوە.\nوەڵامی پرسیار دەداتەوە و ڕێنمایی دەدات.\n\nناسراوترین نموونەکانی چاتبۆتن (chatbot)، وەک چات جی پی تی (ChatGPT)، جێمینای (Gemini) و کلۆد (Claude). بە نووسین یان بە دەنگ قسەیان لەگەڵ دەکەیت و وەڵامت دەدەنەوە.\n\nئاگاداربە: ژیریی دەستکرد هەندێک جار هەڵە دەکات، بە تایبەتی لە ژمارە، ناو و هەواڵی نوێدا. بۆیە وەڵامە گرنگەکان لە سەرچاوەیەکی تر بپشکنە.\n\nئەگەر دەتەوێت زیاتر فێر بیت، خولی Elements of AI ـی زانکۆی هێلسینکی بەخۆڕاییە و بە چەند زمانێک لە ئینتەرنێتدا هەیە.\n\nهەوڵ بدە: پرسیارێک لە چاتبۆتێک بکە و وەڵامەکەی لە سەرچاوەیەکی تر بپشکنە.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان"
+  },
+  {
+   "slug": "what-is-ai",
+   "lang": "kmr",
+   "category": "learn",
+   "look": "d",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Jîriya Çêkirî çi ye û çi dike?",
+   "points": [
+    "Ji gelek agahiyan hîn dibe û nimûneyan nas dike",
+    "Dinivîse, werdigerîne û bersiva pirsan dide",
+    "Carinan şaşiyan dike û divê bersivên wê bên kontrolkirin"
+   ],
+   "source_name": "Elements of AI",
+   "source_name_orig": "Elements of AI",
+   "source_url": "https://www.elementsofai.com/",
+   "caption": "💡 Jîriya Çêkirî (Artificial Intelligence – AI) bernameyeke komputerê ye ku ji gelek agahiyan hîn dibe. Bo nimûne, dema ku milyonan nivîsan dixwîne, hîn dibe ka çawa hevokan çêke û bersiva pirsan bide.\n\nÇi dike?\nDinivîse û nivîsên dirêj kurt dike.\nWerdigerîne.\nWêne û dengan nas dike.\nBersiva pirsan dide û rê nîşan dide.\n\nNimûneyên herî naskirî chatbot in, wek ChatGPT, Gemini û Claude. Tu bi nivîsê an bi dengê bi wan re diaxivî û ew bersiva te didin.\n\nHişyar be: Jîriya Çêkirî carinan şaşiyan dike, bi taybetî di hejmar, nav û nûçeyên nû de. Loma bersivên girîng ji çavkaniyeke din kontrol bike.\n\nHeke tu dixwazî bêtir hîn bibî, qursa Elements of AI ya Zanîngeha Helsinkiyê belaş e û bi gelek zimanan li ser înternetê heye.\n\nBiceribîne: Pirsekê ji chatbotekê bike û bersiva wê ji çavkaniyeke din kontrol bike.\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan"
+  },
+  {
+   "slug": "voice-clone-scam",
+   "lang": "ckb",
+   "category": "safety",
+   "look": "e",
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "title": "دەنگی خزمەکەت بوو یان دەنگی ساختە؟",
+   "points": [
+    "لەگەڵ خێزانەکەت وشەیەکی نهێنی دابنێ",
+    "تەلەفۆنەکە دابخە و خۆت پەیوەندی بە ژمارە ناسراوەکەوە بکە",
+    "پارە بۆ کەسێک مەنێرە کە دڵنیا نیت کێیە"
+   ],
+   "source_name": "ئێف بی ئای",
+   "source_name_orig": "FBI",
+   "source_url": "https://www.ic3.gov/PSA/2024/PSA241203",
+   "caption": "⚠️ فێڵبازان ئێستا بە ژیریی دەستکرد دەنگی خەڵک لاسایی دەکەنەوە. ئێف بی ئای (FBI) دەڵێت بە پارچە دەنگێکی کورتی خزمێکت، دەنگێکی ساختە دروست دەکەن. پاشان پەیوەندیت پێوە دەکەن و وا خۆیان نیشان دەدەن کە خزمەکەت لە تەنگانەدایە و پارەی پێویستە.\n\nخۆت چۆن بپارێزیت؟ ئێف بی ئای ئەم ڕێنماییانە دەدات:\nیەکەم، لەگەڵ خێزانەکەت وشە یان ڕستەیەکی نهێنی دابنێ و لە پەیوەندیی گوماناویدا پرسیاری بکە.\nدووەم، تەلەفۆنەکە دابخە و خۆت پەیوەندی بە ژمارە ناسراوەکەی خزمەکەتەوە بکە.\nسێیەم، بە وردی گوێ لە دەنگ و وشەکانی بگرە.\nچوارەم، هەژمارەکانی سۆشیاڵ میدیات تایبەت بکە و وێنە و دەنگی خۆت کەمتر لە ئینتەرنێت دابنێ.\nپێنجەم، پارە، کارتی دیاری یان دراوی دیجیتاڵی بۆ کەسێک مەنێرە کە نایناسیت.\n\nئەم پۆستە بۆ خێزان و خزمەکانت بنێرە.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان"
+  },
+  {
+   "slug": "voice-clone-scam",
+   "lang": "kmr",
+   "category": "safety",
+   "look": "e",
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "title": "Dengê xizmê te bû an dengê sexte?",
+   "points": [
+    "Bi malbata xwe re peyveke veşartî diyar bike",
+    "Têlefonê daxe û bi xwe li hejmara naskirî bigere",
+    "Pereyan ji kesekî re neşîne ku tu nizanî kî ye"
+   ],
+   "source_name": "FBI",
+   "source_name_orig": "FBI",
+   "source_url": "https://www.ic3.gov/PSA/2024/PSA241203",
+   "caption": "⚠️ Xapînok niha bi Jîriya Çêkirî dengê mirovan teqlîd dikin. FBI dibêje ew bi perçeyekî kurt ji dengê xizmekî te dengekî sexte çêdikin. Paşê li te digerin û xwe wisa nîşan didin ku xizmê te di tengasiyê de ye û pere jê re lazim e.\n\nTu çawa xwe biparêzî? FBI van şîretan dide:\nYekem, bi malbata xwe re peyv an hevokeke veşartî diyar bike û di bangeke gumanbar de wê bipirse.\nDuyem, têlefonê daxe û bi xwe li hejmara naskirî ya xizmê xwe bigere.\nSêyem, bi baldarî guh bide deng û peyvên wî.\nÇarem, hesabên xwe yên medyaya civakî taybet bike û kêmtir wêne û dengê xwe li ser înternetê belav bike.\nPêncem, pere, karta diyariyê an pereyê dîjîtal ji kesekî re neşîne ku tu wî nas nakî.\n\nVê postê ji malbat û xizmên xwe re bişîne.\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan"
+  },
+  {
+   "slug": "claude-intro",
+   "lang": "ckb",
+   "category": "learn",
+   "look": "d",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "کلۆد (Claude) چییە و چۆن بەکاری دەهێنیت؟",
+   "points": [
+    "نامە و ڕاپۆرت دەنووسێت و دەقی درێژ کورت دەکاتەوە",
+    "وەردەگێڕێت و فایل و وێنە دەخوێنێتەوە",
+    "پلانێکی بەخۆڕایی و پلانی پڕۆی مانگانە 20 دۆلاری هەیە"
+   ],
+   "source_name": "ئەنترۆپیک",
+   "source_name_orig": "Anthropic",
+   "source_url": "https://claude.com/product/overview",
+   "caption": "🤖 کلۆد (Claude) یاریدەدەرێکی ژیریی دەستکردە و کۆمپانیای ئەنترۆپیک (Anthropic) لە ئەمریکا دروستی دەکات. ئەم کۆمپانیایە لە ساڵی 2021 دامەزراوە و دەڵێت دەیەوێت ژیریی دەستکرد بەسوود، ڕاستگۆ و بێزیان بێت. لە وێنەکەدا: داریۆ ئامۆدەی (Dario Amodei)، یەکێک لە دامەزرێنەران و سەرۆکی کۆمپانیاکە.\n\nچی دەکات؟ نامە و ڕاپۆرت دەنووسێت، دەقی درێژ کورت دەکاتەوە، وەردەگێڕێت و وەڵامی پرسیار دەداتەوە. فایلی پی دی ئێف، وۆرد، ئێکسڵ و وێنەش دەخوێنێتەوە و لە ئینتەرنێت دەگەڕێت. بۆ پرۆگرامسازانیش ئامرازێکی تایبەتی هەیە بە ناوی کلۆد کۆد (Claude Code).\n\nچۆن بەکاری بهێنیت؟ لە ماڵپەڕی claude.ai، یان لە ئەپی مۆبایل و ئەپی کۆمپیوتەر. پلانی بەخۆڕایی سنووری بەکارهێنانی هەیە، و پلانی پڕۆ (Pro) مانگانە 20 دۆلارە.\n\nئاگاداربە: کلۆد هەڵەش دەکات. وەڵامە گرنگەکان لە سەرچاوەیەکی باوەڕپێکراو بپشکنە. دەتوانیت بە کوردی قسەی لەگەڵ بکەیت، بەڵام ئاستی هەموو زمانەکان وەک یەک نییە.\n\nهەوڵ بدە: دەقێکی ئینگلیزی بدە بە کلۆد و پێی بڵێ بە کوردییەکی سادە ڕوونی بکاتەوە.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان",
+   "photo": {
+    "file": "photos/claude.jpg",
+    "credit": "Photo: TechCrunch / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01.jpg"
+   },
+   "layout": "panel"
+  },
+  {
+   "slug": "claude-intro",
+   "lang": "kmr",
+   "category": "learn",
+   "look": "d",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Claude çi ye û tu çawa wê bi kar tînî?",
+   "points": [
+    "Name û raporan dinivîse û nivîsên dirêj kurt dike",
+    "Werdigerîne û pel û wêneyan dixwîne",
+    "Planeke belaş û plana Pro ya mehane bi 20 dolarî heye"
+   ],
+   "source_name": "Anthropic",
+   "source_name_orig": "Anthropic",
+   "source_url": "https://claude.com/product/overview",
+   "caption": "🤖 Claude alîkarekî Jîriya Çêkirî ye û şirketa Anthropic li Amerîkayê wê çêdike. Ev şirket di sala 2021ê de hatiye damezrandin û dibêje dixwaze Jîriya Çêkirî bikêrhatî, rastgo û bêzirar be. Di wêneyê de: Dario Amodei, yek ji damezrîneran û serokê şirketê.\n\nÇi dike? Name û raporan dinivîse, nivîsên dirêj kurt dike, werdigerîne û bersiva pirsan dide. Pelên PDF, Word, Excel û wêneyan jî dixwîne û li ser înternetê digere. Ji bo bernamesazan jî amûreke taybet bi navê Claude Code heye.\n\nTu çawa wê bi kar tînî? Li ser malpera claude.ai, an jî bi sepana mobîl û komputerê. Plana belaş sînorê bikaranînê heye, û plana Pro mehane 20 dolar e.\n\nHişyar be: Claude jî şaşiyan dike. Bersivên girîng ji çavkaniyeke pêbawer kontrol bike. Tu dikarî bi kurdî bi wê re biaxivî, lê asta hemû zimanan ne wek hev e.\n\nBiceribîne: Nivîseke îngilîzî bide Claude û jê re bêje bi kurdiyeke sade rave bike.\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan",
+   "photo": {
+    "file": "photos/claude.jpg",
+    "credit": "Photo: TechCrunch / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01.jpg"
+   },
+   "layout": "panel"
+  },
+  {
+   "slug": "kurdistan-ai-olympiad",
+   "lang": "ckb",
+   "category": "ai-kurdistan",
+   "look": "e",
+   "tag": "ژیریی دەستکرد لە کوردستان",
+   "title": "یەکەمین ئۆڵۆمپیادی ژیریی دەستکرد لە هەرێمی کوردستان",
+   "points": [
+    "100 گەنج لە نێو زیاتر لە 2000 کەس بەشداری دەکەن",
+    "لە پێنج شاری کوردستان ڕاهێنان دەکەن",
+    "سێ براوەکە بۆ ڕاهێنان دەچنە کۆریای باشوور"
+   ],
+   "source_name": "ڕووداو",
+   "source_name_orig": "Rudaw",
+   "source_url": "https://www.rudaw.net/sorani/categories/kurdistan/1877349",
+   "caption": "🏆 یەکەمین ئۆڵۆمپیادی ژیریی دەستکرد لە هەرێمی کوردستان لە 28ی نۆڤەمبەر دەستی پێکرد.\n\nچۆن بەڕێوە دەچێت؟ زیاتر لە 2000 گەنج خۆیان تۆمار کرد و 100 کەسیان هەڵبژێردران. ئەو 100 گەنجە لە هەولێر، سلێمانی، دهۆک، کەرکووک و زاخۆ ڕاهێنانی ژیریی دەستکرد دەکەن.\n\nئۆڵۆمپیادەکە بە هاوبەشیی کۆریای باشوور ڕێک دەخرێت، و سێ براوەکەی بۆ ڕاهێنانی پێشکەوتوو دەنێردرێنە ئەوێ.\n\nبۆچی گرنگە؟ ژیریی دەستکرد بەشێکی گەورەی کاری داهاتوو دەبێت. ئەم جۆرە پێشبڕکێیانە دەرفەت دەدەن گەنجانی کوردستان زوو فێری ببن و ببنە پسپۆڕ، نەک تەنیا بەکارهێنەر.\n\nئەگەر گەنجیت و حەزت لەم بوارەیە، لە ئێستاوە دەست پێ بکە: خولی بەخۆڕایی ببینە، زمانی ئینگلیزی و بیرکاری بەهێز بکە، و ئاگاداری پێشبڕکێکانی داهاتوو بە.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان"
+  },
+  {
+   "slug": "kurdistan-ai-olympiad",
+   "lang": "kmr",
+   "category": "ai-kurdistan",
+   "look": "e",
+   "tag": "Jîriya Çêkirî li Kurdistanê",
+   "title": "Yekemîn Olîmpiyada Jîriya Çêkirî li Herêma Kurdistanê",
+   "points": [
+    "100 ciwan ji nav zêdetirî 2000 kesan beşdar dibin",
+    "Li pênc bajarên Kurdistanê perwerde dibin",
+    "Sê serketî ji bo perwerdeyê diçin Koreya Başûr"
+   ],
+   "source_name": "Rûdaw",
+   "source_name_orig": "Rudaw",
+   "source_url": "https://www.rudaw.net/sorani/categories/kurdistan/1877349",
+   "caption": "🏆 Yekemîn Olîmpiyada Jîriya Çêkirî li Herêma Kurdistanê di 28ê Mijdarê de dest pê kir.\n\nÇawa pêk tê? Zêdetirî 2000 ciwanan xwe tomar kirin û 100 kes ji wan hatin hilbijartin. Ev 100 ciwan li Hewlêr, Silêmanî, Duhok, Kerkûk û Zaxoyê perwerdeya Jîriya Çêkirî dibînin.\n\nOlîmpiyad bi hevkariya Koreya Başûr tê lidarxistin, û sê serketiyên wê ji bo perwerdeya pêşketî diçin wir.\n\nÇima girîng e? Jîriya Çêkirî dê bibe beşeke mezin a karên pêşerojê. Pêşbaziyên wiha derfetê didin ciwanên Kurdistanê ku zû fêr bibin û bibin pispor, ne tenê bikarhêner.\n\nHeke tu ciwan î û ev war ji te re balkêş e, ji niha ve dest pê bike: qursên belaş bibîne, îngilîzî û matematîka xwe xurt bike, û li pêşbaziyên pêşerojê binêre.\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan"
+  },
+  {
+   "slug": "good-prompt",
+   "lang": "ckb",
+   "category": "learn",
+   "look": "d",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "چۆن پرسیارێکی باش لە ژیریی دەستکرد بکەیت؟",
+   "points": [
+    "بڵێ چیت دەوێت و بۆچی پێویستتە",
+    "زانیاری و نموونەی پێویستی پێ بدە",
+    "بڵێ وەڵامەکەت بە چ شێوەیەک دەوێت"
+   ],
+   "source_name": "مایکرۆسۆفت",
+   "source_name_orig": "Microsoft",
+   "source_url": "https://support.microsoft.com/en-us/topic/learn-about-copilot-prompts-f6c3b467-f07c-4db1-ae54-ffac96184dd5",
+   "caption": "✍️ ئەو ڕستەیەی بۆ ژیریی دەستکردی دەنووسیت، پێی دەگوترێت پرۆمپت (prompt). هەتا ڕوونتر بنووسیت، وەڵامی باشتر وەردەگریت. مایکرۆسۆفت (Microsoft) بۆ پرۆمپتی باش چوار بەش پێشنیار دەکات:\n\nیەکەم، ئامانج: چیت دەوێت؟\nدووەم، زانیاریی پاشخان: بۆچی پێویستتە و بۆ کێیە؟\nسێیەم، سەرچاوە: چ زانیاری یان نموونەیەک بەکار بهێنێت؟\nچوارەم، شێوەی وەڵام: درێژ یان کورت، بە خاڵ یان بە پەرەگراف، بە کوردی یان بە ئینگلیزی؟\n\nپرۆمپتی لاواز: «نامەیەک بنووسە».\nپرۆمپتی باش: «نامەیەکی کورت و ڕێزدار بە کوردی بنووسە بۆ بەڕێوەبەری قوتابخانەی کوڕەکەم و بڵێ دوو ڕۆژ نەخۆش بووە و ناتوانێت بێتە قوتابخانە».\n\nئەگەر وەڵامی یەکەم باش نەبوو، قسەکە بەردەوام بکە و داوای گۆڕانکاری بکە. هەمان پرسیار هەر جارەی دەکرێت وەڵامێکی جیاوازی هەبێت. هەمیشە وەڵامەکان بپشکنە.\n\nهەوڵ بدە: هەمان پرسیار جارێک کورت و جارێک بە هەر چوار بەشەکەوە بنووسە و وەڵامەکان بەراورد بکە.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان"
+  },
+  {
+   "slug": "good-prompt",
+   "lang": "kmr",
+   "category": "learn",
+   "look": "d",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Tu çawa pirseke baş ji Jîriya Çêkirî dikî?",
+   "points": [
+    "Bêje tu çi dixwazî û çima pêwîst e",
+    "Agahî û nimûneyên pêwîst bide wê",
+    "Bêje tu bersivê bi çi awayî dixwazî"
+   ],
+   "source_name": "Microsoft",
+   "source_name_orig": "Microsoft",
+   "source_url": "https://support.microsoft.com/en-us/topic/learn-about-copilot-prompts-f6c3b467-f07c-4db1-ae54-ffac96184dd5",
+   "caption": "✍️ Ew hevoka ku tu ji Jîriya Çêkirî re dinivîsî, jê re prompt tê gotin. Çiqas zelaltir binivîsî, ewqas bersiva baştir digirî. Microsoft ji bo promptek baş çar beşan pêşniyar dike:\n\nYekem, armanc: tu çi dixwazî?\nDuyem, paşxane: çima pêwîst e û ji bo kê ye?\nSêyem, çavkanî: divê kîjan agahî an nimûneyê bi kar bîne?\nÇarem, awayê bersivê: dirêj an kurt, bi xalan an bi paragrafan, bi kurdî an bi îngilîzî?\n\nPrompta qels: «Nameyekê binivîse».\nPrompta baş: «Nameyeke kurt û bi rêz bi kurdî ji rêveberê dibistana kurê min re binivîse û bêje ku ew du roj nexweş bû û nikare were dibistanê».\n\nHeke bersiva yekem ne baş bû, axaftinê bidomîne û daxwaza guhertinê bike. Heman pirs her carê dikare bersiveke cuda bide. Her tim bersivan kontrol bike.\n\nBiceribîne: Heman pirsê carekê kurt û carekê bi her çar beşan binivîse û bersivan bide ber hev.\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan"
+  },
+  {
+   "slug": "medgemma-2",
+   "lang": "ckb",
+   "category": "ai-news",
+   "look": "e",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "مێدجێما 2 (MedGemma 2): مۆدێلی تەندروستیی گووگڵ",
+   "points": [
+    "یارمەتیی دروستکەرانی بەرنامەی نەخۆشخانە دەدات",
+    "وەشانە بچووکەکەی بێ ئینتەرنێت لە مۆبایلدا کار دەکات",
+    "جێگەی پزیشک ناگرێتەوە و پێویستی بە چاودێری هەیە"
+   ],
+   "source_name": "گووگڵ",
+   "source_name_orig": "Google",
+   "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "caption": "🩺 گووگڵ (Google) لە 3ی دیسەمبەردا وەشانی دووەمی مێدجێمای (MedGemma) بڵاو کردەوە. ئەمە مۆدێلێکی کراوەی ژیریی دەستکردە بۆ بواری تەندروستی و بەخۆڕایی دادەگیرێت.\n\nبۆ کێیە؟ بۆ ئەو کەسانەیە کە بەرنامە بۆ نەخۆشخانە و کلینیک دروست دەکەن، نەک بۆ ئەوەی خەڵک خۆیان پێی چارەسەر بکەن. دەتوانێت لە دۆسیەی نەخۆشدا بگەڕێت، پێوەرە پزیشکییەکان حیساب بکات، ئەو زانیارییانە دیاری بکات کە کەمن، و ڕێنمایی پزیشکی وەک سەرچاوە نیشان بدات.\n\nدوو قەبارەی هەیە. وەشانە بچووکەکەی لە مۆبایل، تابلێت و لاپتۆپدا بێ ئینتەرنێت کار دەکات. وەشانەکانی پێشووی مێدجێما زیاتر لە 10 ملیۆن جار داگیراون.\n\nچی سەلمێنراوە؟ لە تاقیکردنەوەکانی خودی گووگڵدا لە مۆدێلی ئاسایی جێما 4 (Gemma 4) باشتر بووە. بەڵام ئەمە تاقیکردنەوەی خودی گووگڵ بووە، نەک توێژینەوەی کلینیکی لەسەر نەخۆش. گووگڵ خۆی دەڵێت ئەم مۆدێلە بۆ ئەوە دانەنراوە کە ڕاستەوخۆ بڕیار لە دەستنیشانکردنی نەخۆشی بدات، و پزیشک دەبێت چاودێری بکات.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان",
+   "photo": {
+    "file": "photos/medgemma.jpg",
+    "credit": "Photo: Sonarpulse, Huji / Wikimedia Commons / Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Stethoscope-2.png"
+   },
+   "layout": "panel"
+  },
+  {
+   "slug": "medgemma-2",
+   "lang": "kmr",
+   "category": "ai-news",
+   "look": "e",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "MedGemma 2: modela tenduristiyê ya Google",
+   "points": [
+    "Alîkariya çêkerên bernameyên nexweşxaneyan dike",
+    "Guhertoya wê ya biçûk bê înternet li ser mobîlê dixebite",
+    "Cihê bijîşk nagire û divê bijîşk çavdêriya wê bike"
+   ],
+   "source_name": "Google",
+   "source_name_orig": "Google",
+   "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "caption": "🩺 Google di 3ê Kanûna Pêşîn de guhertoya duyem a MedGemma belav kir. Ev modeleke vekirî ya Jîriya Çêkirî ye ji bo warê tenduristiyê û belaş tê daxistin.\n\nJi bo kê ye? Ji bo wan kesan e ku ji bo nexweşxane û klînîkan bernameyan çêdikin, ne ji bo ku xelk xwe pê derman bikin. Dikare di dosyayên nexweşan de bigere, pîvanên bijîşkî hesab bike, agahiyên ku kêm in diyar bike, û rêbernameyên bijîşkî wek çavkanî nîşan bide.\n\nDu mezinahiyên wê hene. Guhertoya biçûk li ser mobîl, tablet û laptopê bê înternet dixebite. Guhertoyên berê yên MedGemma zêdetirî 10 milyon caran hatine daxistin.\n\nÇi hatiye îspatkirin? Di ceribandinên Google bi xwe de ji modela asayî ya Gemma 4 baştir bû. Lê ev ceribandina Google bi xwe bû, ne lêkolîneke klînîkî li ser nexweşan. Google bi xwe dibêje ev model ne ji bo wê hatiye çêkirin ku rasterast biryara teşhîsa nexweşiyan bide, û divê bijîşk çavdêriyê bike.\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan",
+   "photo": {
+    "file": "photos/medgemma.jpg",
+    "credit": "Photo: Sonarpulse, Huji / Wikimedia Commons / Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Stethoscope-2.png"
+   },
+   "layout": "panel"
+  },
+  {
+   "slug": "spot-deepfakes",
+   "lang": "ckb",
+   "category": "safety",
+   "look": "d",
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "title": "چۆن وێنە و ڤیدیۆی ساختە بناسیتەوە؟",
+   "points": [
+    "سەیری دەست، ددان، چاو و سێبەر بکە",
+    "گوێ لە دەنگ بگرە و سەیری جووڵەکان بکە",
+    "هەواڵەکە لە سەرچاوەی ڕەسەن و چەند شوێنی تر بپشکنە"
+   ],
+   "source_name": "ئێف بی ئای و یونیسێف",
+   "source_name_orig": "FBI, UNICEF",
+   "source_url": "https://www.ic3.gov/PSA/2024/PSA241203#deepfakes",
+   "caption": "🔍 ژیریی دەستکرد ئێستا وێنە و ڤیدیۆی ساختە دروست دەکات کە زۆر وەک ڕاستەقینە دەردەکەون. بەمانە دەگوترێت دیپفەیک (deepfake). ئەمە چەند ڕێنماییەکی ئێف بی ئای (FBI) و یونیسێفە (UNICEF) بۆ ناسینەوەیان:\n\nیەکەم، سەیری وردەکارییەکان بکە: دەست و پێی ناڕێک، ددان و چاوی نائاسایی، و سێبەری هەڵە.\nدووەم، لە ڤیدیۆدا سەیر بکە ئایا دەنگ لەگەڵ جووڵەی دەم یەک دەگرێتەوە، و ئایا جووڵەکان ئاسایین یان دوا دەکەون.\nسێیەم، بگەڕێوە بۆ سەرچاوەی ڕەسەنی هەواڵەکە. ئەگەر چەند سەرچاوەی جیاواز هەمان هەواڵیان بڵاو کردبێتەوە، کەمتر دەکرێت ساختە بێت.\nچوارەم، پێش بڵاوکردنەوە بیر بکەرەوە: یونیسێف دەڵێت ئێمە زۆرجار بە هەست بڕیار لەسەر زانیاری دەدەین، نەک بە عەقڵ.\n\nبۆ منداڵان: بەپێی توێژینەوەیەکی یونیسێف و ئینتەرپۆڵ لە 11 وڵات، لانیکەم 1.2 ملیۆن منداڵ گوتوویانە لە ماوەی ساڵێکدا وێنەکانیان بە ژیریی دەستکرد کراوەتە وێنەی سێکسیی ساختە. لەگەڵ منداڵەکانت لە بارەی مەترسیی بڵاوکردنەوەی وێنەی خۆیان قسە بکە، و هەژمارەکانیان تایبەت بکە.\n\nسەرچاوە: ئێف بی ئای و یونیسێف\n🔗 https://www.ic3.gov/PSA/2024/PSA241203#deepfakes\n🔗 https://www.unicef.org/eca/stories/quick-guide-spotting-misinformation\n🔗 https://www.unicef.org/mena/press-releases/deepfake-abuse-abuse\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان"
+  },
+  {
+   "slug": "spot-deepfakes",
+   "lang": "kmr",
+   "category": "safety",
+   "look": "d",
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "title": "Tu çawa wêne û vîdyoyên sexte nas dikî?",
+   "points": [
+    "Li dest, diran, çav û siyan binêre",
+    "Guh bide deng û li tevgeran binêre",
+    "Nûçeyê ji çavkaniya resen û çend cihên din kontrol bike"
+   ],
+   "source_name": "FBI û UNICEF",
+   "source_name_orig": "FBI, UNICEF",
+   "source_url": "https://www.ic3.gov/PSA/2024/PSA241203#deepfakes",
+   "caption": "🔍 Jîriya Çêkirî niha wêne û vîdyoyên sexte çêdike ku pir wek yên rastîn xuya dikin. Ji wan re deepfake tê gotin. Ev çend şîretên FBI û UNICEFê ne ji bo naskirina wan:\n\nYekem, li hûrguliyan binêre: dest û lingên ne asayî, diran û çavên xerîb, û siyên şaş.\nDuyem, di vîdyoyê de binêre ka deng bi tevgera devê re li hev tê, û ka tevger asayî ne an dereng dimînin.\nSêyem, vegere çavkaniya resen a nûçeyê. Heke çend çavkaniyên cuda heman nûçe belav kiribin, îhtîmala sexte bûnê kêmtir e.\nÇarem, berî belavkirinê bifikire: UNICEF dibêje em gelek caran bi hestên xwe biryarê li ser agahiyan didin, ne bi aqil.\n\nJi bo zarokan: Li gorî lêkolîneke UNICEF û Interpolê li 11 welatan, herî kêm 1,2 milyon zarokan gotiye ku di salekê de wêneyên wan bi Jîriya Çêkirî bûne wêneyên seksî yên sexte. Bi zarokên xwe re li ser xetereya belavkirina wêneyên wan biaxive, û hesabên wan taybet bike.\n\nÇavkanî: FBI û UNICEF\n🔗 https://www.ic3.gov/PSA/2024/PSA241203#deepfakes\n🔗 https://www.unicef.org/eca/stories/quick-guide-spotting-misinformation\n🔗 https://www.unicef.org/mena/press-releases/deepfake-abuse-abuse\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan"
+  },
+  {
+   "slug": "mazdek-kurdish-ai",
+   "lang": "ckb",
+   "category": "ai-kurdistan",
+   "look": "e",
+   "tag": "ژیریی دەستکرد لە کوردستان",
+   "title": "مەزدەک (Mazdek AI): ژیریی دەستکردێک بۆ زمانی کوردی",
+   "points": [
+    "سۆرانی، کورمانجی و زازاکی بە هەردوو ئەلفوبێ دەناسێت",
+    "دەنگ دەکات بە نووسین و هەڵەی ڕێنووس ڕاست دەکاتەوە",
+    "ئەپی مۆبایلی هەیە و بەشێکی بەخۆڕایی تێدایە"
+   ],
+   "source_name": "کوردستان24",
+   "source_name_orig": "Kurdistan24",
+   "source_url": "https://www.kurdistan24.net/en/story/942038",
+   "caption": "🗣️ مەزدەک (Mazdek AI) پلاتفۆرمێکی ژیریی دەستکردە بۆ زمانی کوردی. کورمانجی، سۆرانی و زازاکی دەناسێت، بە هەردوو ئەلفوبێی لاتینی و عەرەبی.\n\nچی دەکات؟ دەنگ و ڤیدیۆی کوردی دەکات بە نووسین، وەردەگێڕێت، هەڵەی ڕێنووس و ڕێزمان ڕاست دەکاتەوە، ژێرنووس دروست دەکات و نووسین دەکات بە دەنگ.\n\nچۆن بەکاری بهێنیت؟ ئەپی ئەندرۆید و ئای ئۆ ئێسی هەیە، و لە تێلێگرامیشدا هەیە. بۆ قوتابیان و بەکارهێنەرانی ئاسایی بەشێکی بەخۆڕایی هەیە.\n\nکۆمپانیاکە لە سویسرایە. فەرهات بایسال، ئەندازیاری ژیریی دەستکرد لەم کۆمپانیایە، بە کوردستان24ی گوتووە زۆر گرنگە زمانی کوردی ببێتە زمانی تەکنەلۆژیا. بەپێی قسەی کۆمپانیاکە، لە چەند ڕۆژی یەکەمدا نزیکەی 15 هەزار کەس دەستیان بە بەکارهێنانی کردووە، و داتاکان لە سێرڤەرەکانی ئەورووپا، بە تایبەتی سویسرا، هەڵدەگیرێن و نافرۆشرێن.\n\nهەوڵ بدە: دەنگێکی کورتی کوردی تۆمار بکە و سەیر بکە چەند بە ڕاستی دەیکات بە نووسین.\n\nسەرچاوە: کوردستان24 و ڕووداو\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان"
+  },
+  {
+   "slug": "mazdek-kurdish-ai",
+   "lang": "kmr",
+   "category": "ai-kurdistan",
+   "look": "e",
+   "tag": "Jîriya Çêkirî li Kurdistanê",
+   "title": "Mazdek AI: Jîriya Çêkirî ji bo zimanê kurdî",
+   "points": [
+    "Soranî, Kurmancî û Zazakî bi her du alfabeyan nas dike",
+    "Dengê dike nivîs û şaşiyên rastnivîsê rast dike",
+    "Sepana wê ya mobîlê û beşeke wê ya belaş heye"
+   ],
+   "source_name": "Kurdistan24",
+   "source_name_orig": "Kurdistan24",
+   "source_url": "https://www.kurdistan24.net/en/story/942038",
+   "caption": "🗣️ Mazdek AI platformeke Jîriya Çêkirî ye ji bo zimanê kurdî. Kurmancî, Soranî û Zazakî nas dike, bi her du alfabeyên latînî û erebî.\n\nÇi dike? Deng û vîdyoyên kurdî dike nivîs, werdigerîne, şaşiyên rastnivîs û rêzimanê rast dike, binnivîsan çêdike û nivîsê dike deng.\n\nTu çawa wê bi kar tînî? Sepanên wê yên Android û iOS hene, û li ser Telegramê jî heye. Ji bo xwendekar û bikarhênerên asayî beşeke belaş heye.\n\nŞirket li Swîsreyê ye. Ferhat Baysal, endezyarê Jîriya Çêkirî li vê şirketê, ji Kurdistan24ê re got ku pir girîng e zimanê kurdî bibe zimanê teknolojiyê. Li gorî şirketê, di çend rojên pêşîn de nêzîkî 15 hezar kesan dest bi bikaranîna wê kirine, û dane li ser serverên Ewropayê, bi taybetî li Swîsreyê, tên hilanîn û nayên firotin.\n\nBiceribîne: Dengekî kurt ê kurdî tomar bike û binêre ka çiqas rast dike nivîs.\n\nÇavkanî: Kurdistan24 û Rûdaw\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan"
+  },
+  {
+   "slug": "check-ai-answers",
+   "lang": "ckb",
+   "category": "learn",
+   "look": "d",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "چۆن وەڵامەکانی ژیریی دەستکرد بپشکنیت؟",
+   "points": [
+    "ژمارە، ناو و ڕێکەوتەکان لە سەرچاوەیەکی تر بپشکنە",
+    "لینکی سەرچاوەکان بکەرەوە و بیانخوێنەوە",
+    "بۆ تەندروستی، یاسا و پارە پرسیار لە پسپۆڕ بکە"
+   ],
+   "source_name": "ئۆپن ئەی ئای",
+   "source_name_orig": "OpenAI",
+   "source_url": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+   "caption": "🧐 ژیریی دەستکرد هەندێک جار شتێک دەڵێت کە ڕاست نییە، بەڵام زۆر بە دڵنیاییەوە دەیڵێت. بە ئینگلیزی بەمە دەگوترێت (hallucination). ئۆپن ئەی ئای (OpenAI)، دروستکەری چات جی پی تی (ChatGPT)، دەڵێت لەوانەیە ئەم ئامرازانە ناوی سەرچاوە و کتێب دروست بکەن کە بوونیان نییە، و ئەگەر لە ئینتەرنێت نەگەڕێن، ئاگایان لە ڕووداوە نوێیەکان نییە.\n\nچۆن وەڵامەکان بپشکنیت؟\nیەکەم، هەر ژمارە، ناو، ڕێکەوت و وتەیەک لە سەرچاوەیەکی تر بپشکنە.\nدووەم، ئەگەر لینکی سەرچاوەی دا، خۆت لینکەکە بکەرەوە و بزانە ئایا هەمان شت دەڵێت.\nسێیەم، بۆ پرسیاری تەندروستی، یاسا و پارە، تەنیا پشت بە ژیریی دەستکرد مەبەستە؛ پرسیار لە پسپۆڕ بکە.\nچوارەم، وەڵامی ژیریی دەستکرد وەک ڕەشنووسی یەکەم سەیر بکە، نەک وەک سەرچاوەی کۆتایی.\n\nهەوڵ بدە: لە چاتبۆتێک بپرسە «سێ کتێب لە بارەی مێژووی هەولێر ناو بنێ لەگەڵ نووسەرەکانیان»، پاشان بگەڕێ بزانە ئەو کتێبانە بەڕاستی هەن یان نا.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان"
+  },
+  {
+   "slug": "check-ai-answers",
+   "lang": "kmr",
+   "category": "learn",
+   "look": "d",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Tu çawa bersivên Jîriya Çêkirî kontrol dikî?",
+   "points": [
+    "Hejmar, nav û dîrokan ji çavkaniyeke din kontrol bike",
+    "Girêdanên çavkaniyan veke û wan bixwîne",
+    "Ji bo tenduristî, qanûn û pereyan ji pisporan bipirse"
+   ],
+   "source_name": "OpenAI",
+   "source_name_orig": "OpenAI",
+   "source_url": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+   "caption": "🧐 Jîriya Çêkirî carinan tiştekî dibêje ku ne rast e, lê bi bawerîyeke mezin dibêje. Bi îngilîzî jê re (hallucination) tê gotin. OpenAI, çêkera ChatGPT, dibêje dibe ku ev amûr navên çavkanî û pirtûkan çêbikin ku tune ne, û heke li ser înternetê negerin, ji bûyerên nû agahdar nînin.\n\nTu çawa bersivan kontrol dikî?\nYekem, her hejmar, nav, dîrok û gotinekê ji çavkaniyeke din kontrol bike.\nDuyem, heke girêdana çavkaniyê da, bi xwe girêdanê veke û binêre ka heman tiştî dibêje an na.\nSêyem, ji bo pirsên tenduristî, qanûn û pereyan, tenê xwe nespêre Jîriya Çêkirî; ji pisporan bipirse.\nÇarem, li bersiva Jîriya Çêkirî wek reşnivîsa yekem binêre, ne wek çavkaniya dawî.\n\nBiceribîne: Ji chatbotekê bipirse «Navê sê pirtûkên li ser dîroka Hewlêrê bi nivîskarên wan re bide», paşê bigere ka ew pirtûk bi rastî hene an na.\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan"
+  },
+  {
+   "slug": "nano-banana-3",
+   "lang": "ckb",
+   "category": "ai-news",
+   "look": "e",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "نانۆ بەنانا 3 (Nano Banana 3): مۆدێلی نوێی گووگڵ بۆ وێنە",
+   "points": [
+    "وێنە دەکاتە چەند چین: پاشبنەما، شتەکان و نووسین",
+    "پاشبنەمای وێنە شەفاف دەکات بۆ ستیکەر و ئایکۆن",
+    "نیشانەیەکی نادیار دەخاتە سەر هەموو وێنەکان"
+   ],
+   "source_name": "گووگڵ",
+   "source_name_orig": "Google",
+   "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+   "caption": "🎨 گووگڵ (Google) لە 8ی دیسەمبەردا مۆدێلی نانۆ بەنانا 3 (Nano Banana 3) بڵاو کردەوە. ئەم مۆدێلە وێنە دروست دەکات و دەستکاریی وێنە دەکات، و گووگڵ دەڵێت باشترین مۆدێلی وێنەیە کە تا ئێستا هەیبووە.\n\nچی نوێیە؟ دەتوانێت وێنەیەکی ئاسایی جیا بکاتەوە بۆ چەند چین: پاشبنەما، شتەکانی ناو وێنە و نووسین. ئەو بەشانەش پڕ دەکاتەوە کە لە پشت هەر شتێکەوە شاردرابوونەوە. بەم شێوەیە دەتوانیت هەر بەشێک بە تەنیا بگۆڕیت. هەروەها پاشبنەمای وێنە شەفاف دەکات بۆ ستیکەر و ئایکۆن، و وێنەی 1K و 2K دروست دەکات و دەتوانێت تا 8K گەورەیان بکات.\n\nلە کوێ بەکاری بهێنیت؟ لە ئەپی جێمینای (Gemini)، بۆ هەموو بەکارهێنەرانی تەمەن 18 ساڵ و زیاتر. بەکارهێنەری بەخۆڕایی هەر جارێک دەتوانێت تا 4 وێنە دروست بکات، و بەشداربووانی پڕۆ و ئەڵترا تا 10 وێنە.\n\nبۆ ئاسایش: نیشانەیەکی نادیار بە ناوی سینت ئایدی (SynthID) دەخاتە سەر هەموو وێنەکان، لەگەڵ زانیارییەک کە دەڵێت وێنەکە بە ژیریی دەستکرد دروست کراوە. دەتوانیت لە ئەپی جێمینای بپرسیت ئایا وێنەیەک بە ئامرازەکانی گووگڵ دروست کراوە.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان"
+  },
+  {
+   "slug": "nano-banana-3",
+   "lang": "kmr",
+   "category": "ai-news",
+   "look": "e",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "Nano Banana 3: modela nû ya Google ji bo wêneyan",
+   "points": [
+    "Wêneyê dike çend qat: paşxane, tişt û nivîs",
+    "Paşxaneya wêneyê ji bo stîker û îkonan şefaf dike",
+    "Nîşaneyeke nedîtî dide ser hemû wêneyan"
+   ],
+   "source_name": "Google",
+   "source_name_orig": "Google",
+   "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+   "caption": "🎨 Google di 8ê Kanûna Pêşîn de modela Nano Banana 3 belav kir. Ev model wêneyan çêdike û wêneyan diguherîne, û Google dibêje ew modela wêneyan a herî baş e ku heta niha hebûye.\n\nÇi nû ye? Dikare wêneyeke asayî bike çend qat: paşxane, tiştên di wêneyê de û nivîs. Ew beşên ku li pişt her tiştî veşartî bûn jî tije dike. Bi vî awayî tu dikarî her beşekê bi serê xwe biguherînî. Her wiha paşxaneya wêneyê ji bo stîker û îkonan şefaf dike, wêneyên 1K û 2K çêdike û dikare wan heta 8K mezin bike.\n\nLi ku bi kar bînî? Di sepana Gemini de, ji bo hemû bikarhênerên 18 salî û mezintir. Bikarhênerên belaş her carê dikarin heta 4 wêneyan çêbikin, û aboneyên Pro û Ultra heta 10 wêneyan.\n\nJi bo ewlehiyê: Nîşaneyeke nedîtî bi navê SynthID dide ser hemû wêneyan, ligel agahiyekê ku dibêje wêne bi Jîriya Çêkirî hatiye çêkirin. Tu dikarî di sepana Gemini de bipirsî ka wêneyek bi amûrên Google hatiye çêkirin an na.\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan"
+  },
+  {
+   "slug": "chatbot-privacy",
+   "lang": "ckb",
+   "category": "safety",
+   "look": "d",
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "title": "چ زانیارییەک نابێت بە چاتبۆت بدەیت؟",
+   "points": [
+    "وشەی نهێنی و ژمارەی کارتی بانک مەنووسە",
+    "زانیاریی تەندروستی و نهێنیی خەڵکی تر مەنووسە",
+    "پێش ناردنی بەڵگەنامە، ناو و ژمارەکان بشارەوە"
+   ],
+   "source_name": "گووگڵ",
+   "source_name_orig": "Google",
+   "source_url": "https://support.google.com/gemini/answer/13594961?hl=en",
+   "caption": "🔒 کاتێک لەگەڵ چاتبۆتێکی ژیریی دەستکرد قسە دەکەیت، قسەکانت هەمیشە لە نێوان تۆ و ئامێرەکەدا نامێننەوە. گووگڵ (Google) لە پەڕەی پاراستنی نهێنییەکانی جێمینایدا (Gemini) ئەمە بە ڕوونی دەڵێت:\n\nیەکەم، هەندێک لە گفتوگۆکان مرۆڤ دەیانخوێنێتەوە، لەوانە کارمەندی ئەو کۆمپانیایانەی کار بۆ گووگڵ دەکەن.\nدووەم، ئەو گفتوگۆیانەی خوێندراونەتەوە تا 3 ساڵ هەڵدەگیرێن. ئەگەر مێژووی گفتوگۆکانت بسڕیتەوە، ئەوانە ناسڕێنەوە.\nسێیەم، گووگڵ خۆی دەڵێت زانیاریی نهێنی مەنووسە کە ناتەوێت خوێنەرێک بیبینێت.\n\nچی بکەیت؟\nوشەی نهێنی، ژمارەی کارتی بانک و ژمارەی ناسنامە مەنووسە.\nزانیاریی تەندروستی و کێشەی تایبەتی خەڵکی تر مەنووسە.\nپێش ناردنی وێنە و بەڵگەنامە، ناو و ژمارەکانی سەری بشارەوە.\nلە ڕێکخستنەکاندا مێژووی گفتوگۆ (History) بکوژێنەوە، یان گفتوگۆی کاتی بەکار بهێنە.\n\nئەم ڕێنماییانە بۆ چاتبۆتەکانی تریش بەسوودن.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان",
+   "photo": {
+    "file": "photos/privacy.jpg",
+    "credit": "Photo: www.Pixel.la Free Stock Photos / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hand-laptop-notebook-typing_(23698140194).jpg"
+   },
+   "layout": "panel"
+  },
+  {
+   "slug": "chatbot-privacy",
+   "lang": "kmr",
+   "category": "safety",
+   "look": "d",
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "title": "Divê tu kîjan agahiyan nedî chatbotê?",
+   "points": [
+    "Şîfre û hejmara karta bankê nenivîse",
+    "Agahiyên tenduristiyê û nehêniyên xelkê nenivîse",
+    "Berî şandina belgeyan, nav û hejmaran veşêre"
+   ],
+   "source_name": "Google",
+   "source_name_orig": "Google",
+   "source_url": "https://support.google.com/gemini/answer/13594961?hl=en",
+   "caption": "🔒 Dema ku tu bi chatbotekê Jîriya Çêkirî re diaxivî, gotinên te her tim di navbera te û amûrê de namînin. Google di rûpela nehêniyê ya Gemini de vê bi zelalî dibêje:\n\nYekem, hin axaftin ji aliyê mirovan ve tên xwendin, di nav wan de karmendên wan şirketan ku ji bo Google kar dikin.\nDuyem, ew axaftinên ku hatine xwendin heta 3 salan tên hilanîn. Heke tu dîroka axaftinên xwe jê bibî, ew jê nabin.\nSêyem, Google bi xwe dibêje agahiyên nehênî yên ku tu naxwazî xwendevanek bibîne nenivîse.\n\nÇi bikî?\nŞîfre, hejmara karta bankê û hejmara nasnameyê nenivîse.\nAgahiyên tenduristiyê û pirsgirêkên taybet ên xelkê din nenivîse.\nBerî şandina wêne û belgeyan, nav û hejmarên li ser wan veşêre.\nDi mîhengan de dîroka axaftinan (History) bigire, an axaftina demkî bi kar bîne.\n\nEv şîret ji bo chatbotên din jî bikêr in.\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan",
+   "photo": {
+    "file": "photos/privacy.jpg",
+    "credit": "Photo: www.Pixel.la Free Stock Photos / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hand-laptop-notebook-typing_(23698140194).jpg"
+   },
+   "layout": "panel"
+  },
+  {
+   "slug": "quantum-progress",
+   "lang": "ckb",
+   "category": "ai-news",
+   "look": "e",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "کۆمپیوتەری کوانتۆم (Quantum Computer) گەیشتووەتە کوێ؟",
+   "points": [
+    "کۆمپانیاکان هەڵەکانی کۆمپیوتەری کوانتۆم زۆر کەم دەکەنەوە",
+    "ئای بی ئێم، کوانتینوم و مایکرۆسۆفت ساڵی 2029 دەکەنە ئامانج",
+    "پسپۆڕان دەڵێن هێشتا لە کۆمپیوتەری ئاسایی بەسوودتر نییە"
+   ],
+   "source_name": "کوانتینوم و ئای بی ئێم",
+   "source_name_orig": "Quantinuum, IBM",
+   "source_url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+   "caption": "⚛️ کۆمپیوتەری کوانتۆم (Quantum Computer) جۆرێکی نوێی کۆمپیوتەرە کە لە جیاتی بیت (bit)، کیوبیت (qubit) بەکار دەهێنێت. ئەگەر سەرکەوتوو بێت، دەتوانێت هەندێک کێشە زۆر خێراتر چارەسەر بکات، وەک دۆزینەوەی دەرمان و ماددەی نوێ. بەڵام گەورەترین کێشەی ئەوەیە کە کیوبیتەکان زۆر هەڵە دەکەن.\n\nدوایین پێشکەوتنەکان:\nلە 2ی دیسەمبەردا، کوانتینوم (Quantinuum) ڕایگەیاند کە یەکەمین ژمێرکاریی کوانتۆمیی بەرگەگری هەڵەی (fault-tolerant) ئەنجام داوە و هەڵەکانی نزیکەی 15 جار کەم کردووەتەوە.\nلە 11ی نۆڤەمبەردا، ئای بی ئێم (IBM) ڕایگەیاند کە چیپی نایتهۆکی (Nighthawk) 120 کیوبیتی زیاتر لە 7500 کرداری کوانتۆمی ئەنجام دەدات، و لە 2027دا سیستەمێکی 1040 کیوبیتی دروست دەکات.\nلە ئۆکتۆبەردا، گووگڵ (Google) لەسەر چیپی ویلۆو (Willow) هەڵەکانی بەشێکی گرنگی ژمێرکاریی کوانتۆمیی نزیکەی 40 جار کەم کردەوە.\n\nکەی دەگاتە ئامانج؟\nئای بی ئێم دەڵێت لە 2029دا یەکەمین کۆمپیوتەری گەورەی بەرگەگری هەڵە، بە ناوی ستارلینگ (Starling)، دروست دەکات.\nکوانتینوم بۆ هەمان ساڵ کۆمپیوتەری ئەپۆلۆ (Apollo) دەکاتە ئامانج.\nمایکرۆسۆفت (Microsoft) دەڵێت لە 2029دا کۆمپیوتەرێکی کوانتۆمیی بەکارهاتوو دروست دەکات.\nئایۆن کیو (IonQ) ساڵی 2030 دەکاتە ئامانج.\n\nئاگاداربە: ئەمانە پلانی کۆمپانیاکانن، نەک شتی سەلمێنراو. ئای بی ئێم خۆی دەڵێت زۆربەی ئەنجامەکان تا ئێستا سوودێکی گەورە بەسەر کۆمپیوتەری ئاسایی نیشان نادەن. واتە کۆمپیوتەری کوانتۆمیی بەسوود هێشتا چەند ساڵێکی ماوە.\n\nسەرچاوەکان: کوانتینوم، ئای بی ئێم و مایکرۆسۆفت\n🔗 https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding\n🔗 https://newsroom.ibm.com/2026-11-11-ibm-quantum-nighthawk-demonstrates-new-levels-of-speed-and-quality,-with-plans-to-scale-beyond-1,000-qubits-in-2027\n🔗 https://research.ibm.com/blog/path-to-starling\n🔗 https://quantum.microsoft.com/en-us/insights/blogs/majorana-2-scalable-quantum-processor\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان",
+   "photo": {
+    "file": "photos/quantum.jpg",
+    "credit": "Photo: IBM Research / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_Q_system_(Fraunhofer_2).jpg"
+   },
+   "layout": "panel"
+  },
+  {
+   "slug": "quantum-progress",
+   "lang": "kmr",
+   "category": "ai-news",
+   "look": "e",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "Komputera kuantûmê (Quantum Computer) gihîştiye ku derê?",
+   "points": [
+    "Şirket xeletiyên komputerên kuantûmê gelek kêm dikin",
+    "IBM, Quantinuum û Microsoft sala 2029an dikin armanc",
+    "Pispor dibêjin hêj ji komputerên asayî bikêrtir nîne"
+   ],
+   "source_name": "Quantinuum û IBM",
+   "source_name_orig": "Quantinuum, IBM",
+   "source_url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+   "caption": "⚛️ Komputera kuantûmê (Quantum Computer) cureyekî nû yê komputerê ye ku li şûna bit, qubit bi kar tîne. Heke biserkeve, dikare hin pirsgirêkan pir zûtir çareser bike, wek dîtina derman û madeyên nû. Lê pirsgirêka wê ya herî mezin ev e ku qubit gelek şaşiyan dikin.\n\nPêşketinên dawî:\nDi 2yê Kanûna Pêşîn de, Quantinuum ragihand ku yekemîn hesabkirina kuantûmê ya li hember şaşiyan berxwedêr (fault-tolerant) pêk aniye û şaşî nêzîkî 15 caran kêm kirine.\nDi 11ê Mijdarê de, IBM ragihand ku çîpa Nighthawk a bi 120 qubitan zêdetirî 7500 operasyonên kuantûmê pêk tîne, û ew ê di 2027an de pergaleke bi 1040 qubitan çêke.\nDi Cotmehê de, Google li ser çîpa Willow şaşiyên beşeke girîng a hesabkirina kuantûmê nêzîkî 40 caran kêm kirin.\n\nKengî digihîje armancê?\nIBM dibêje di 2029an de yekemîn komputera mezin a li hember şaşiyan berxwedêr, bi navê Starling, çêdike.\nQuantinuum ji bo heman salê komputera Apollo dike armanc.\nMicrosoft dibêje di 2029an de komputereke kuantûmê ya bikêrhatî çêdike.\nIonQ sala 2030an dike armanc.\n\nHişyar be: Ev planên şirketan in, ne tiştên îspatkirî. IBM bi xwe dibêje piraniya encaman heta niha li hember komputerên asayî feydeyeke mezin nîşan nadin. Ango komputera kuantûmê ya bikêr hêj çend salên wê mane.\n\nÇavkanî: Quantinuum, IBM û Microsoft\n🔗 https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding\n🔗 https://newsroom.ibm.com/2026-11-11-ibm-quantum-nighthawk-demonstrates-new-levels-of-speed-and-quality,-with-plans-to-scale-beyond-1,000-qubits-in-2027\n🔗 https://research.ibm.com/blog/path-to-starling\n🔗 https://quantum.microsoft.com/en-us/insights/blogs/majorana-2-scalable-quantum-processor\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan",
+   "photo": {
+    "file": "photos/quantum.jpg",
+    "credit": "Photo: IBM Research / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_Q_system_(Fraunhofer_2).jpg"
+   },
+   "layout": "panel"
+  }
+ ]
+}

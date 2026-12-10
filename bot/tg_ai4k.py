@@ -4,7 +4,11 @@
     python bot/tg_ai4k.py $WORK --dry-run           # print every message, post nothing
     python bot/tg_ai4k.py $WORK                     # post
 
-Every post becomes two messages:
+Since 2026-12-10 (owner) a story is a Sorani post followed by its Kurmanji twin (same slug, "lang": "kmr") in posts.json:
+the two become ONE Telegram story: an album of the Sorani and the Kurmanji card, then one text message with the Sorani
+text, «— — —», and the Kurmanji text (each with its own source/photo lines: سەرچاوە/وێنە, Çavkanî/Wêne).
+
+Before that, every post became two messages:
   1. an album of the two cards (Kurdish letters, then Latin letters) with the title in both alphabets under it;
   2. right after it, one text message with the full explanation: the post's "telegram" text (fuller and more detailed
      than the Instagram caption, owner 2026-12-09; the caption if there is none), then «— — —», then latin.telegram. Each part ends with its source and photo lines, small (italic quote block), where the source
@@ -59,9 +63,12 @@ def foot(src_label, photo_label, name, src, credit, has_src):
     return "<blockquote><i>" + "\n".join(lines) + "</i></blockquote>" if lines else ""
 
 
-def messages(p):
-    """(album caption, full text) for one post, both HTML."""
+def messages(p, km=None):
+    """(album caption, full text) for one post (and its Kurmanji twin, if given), both HTML."""
     lat = p.get("latin") or {}
+    if km:
+        lat = {"title": km["title"], "source_name": km.get("source_name_orig") or km.get("source_name"),
+               "telegram": km.get("telegram") or km["caption"]}
     src = p.get("source_url", "")
     credit = ((p.get("photo") or {}).get("credit") or "").removeprefix("Photo:").strip()
     album = f"<b>{E(p['title'])}</b>\n<b>{E(lat.get('title', ''))}</b>".strip()
@@ -71,8 +78,8 @@ def messages(p):
     parts = [E(ck), foot("سەرچاوە", "وێنە", orig, src, credit, "سەرچاوە:" in ck)]
     if lat.get("telegram") or lat.get("caption"):
         lc = body(lat.get("telegram") or lat["caption"])
-        parts += ["— — —", E(lc), foot("Serçawe", "Wêne", orig, src, credit,
-                                         "Serçawe:" in lc)]
+        sl, pl = ("Çavkanî", "Wêne") if km else ("Serçawe", "Wêne")
+        parts += ["— — —", E(lc), foot(sl, pl, orig, src, credit, f"{sl}:" in lc)]
     text = "\n\n".join(x for x in parts if x)
     return album, text
 
@@ -129,12 +136,16 @@ def main():
         for i, p in enumerate(posts, 1):
             slug = f'{i:02d}-{p["slug"]}'
             src = p.get("source_url", "")
+            if p.get("lang") == "kmr" and i > 1 and posts[i - 2]["slug"] == p["slug"]:
+                continue  # the Kurmanji twin went out with its Sorani post
+            km = posts[i] if i < len(posts) and posts[i].get("lang") == "kmr" and posts[i]["slug"] == p["slug"] else None
             if src in posted:
                 print(f"SKIP {slug}: already on Telegram."); continue
-            cards = [c for c in (d / f"{slug}.jpg", d / f"{slug}-latin.jpg") if c.exists()]
+            twin = d / f'{i + 1:02d}-{p["slug"]}.jpg' if km else d / f"{slug}-latin.jpg"
+            cards = [c for c in (d / f"{slug}.jpg", twin) if c.exists()]
             if not cards:
                 print(f"SKIP {slug}: no rendered card."); continue
-            album, text = messages(p)
+            album, text = messages(p, km)
             if visible(album) > 1024 or visible(text) > 4096:
                 raise SystemExit(f"{slug}: too long for Telegram ({visible(album)}/1024, {visible(text)}/4096).")
             print(f"--- {slug} ({len(cards)} cards, album {visible(album)}, text {visible(text)} chars)\n{album}\n\n{text}\n")

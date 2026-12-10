@@ -119,19 +119,25 @@ def repo_dir(root, img_dir):
         return pathlib.Path("images") / pathlib.Path(img_dir).name
 
 
+def cap_lang(text):
+    """'ckb' if the caption has Kurdish (Arabic-script) letters, else 'kmr' (Latin)."""
+    return "ckb" if re.search(r"[\u0600-\u06ff]", text or "") else "kmr"
+
+
 def already_posted(recent):
-    """source_url values of posts that are still live on Instagram: links in recent captions, plus
+    """(source_url, lang) of posts that are still live on Instagram: links in recent captions, plus
     images/*/publish-log.json entries whose media_id is still among the account's recent media.
-    A post the owner deleted no longer counts, so it can be reposted."""
+    A post the owner deleted no longer counts, so it can be reposted. The language is part of the key, because
+    AI4Kurdistan posts each story twice on one account: Sorani, then Kurmanji (owner, 2026-12-10)."""
     live = {m.get("id") for m in recent}
-    found = set(re.findall(r"https?://\S+", "\n".join(m.get("caption", "") for m in recent)))
+    found = {(u, cap_lang(m.get("caption"))) for m in recent for u in re.findall(r"https?://\S+", m.get("caption") or "")}
     root = repo_root()
     if root:
         for f in [*pathlib.Path(root).glob("images/*/publish-log.json"), *pathlib.Path(root).glob("images/*/*/publish-log.json")]:
             try:
                 for e in json.loads(f.read_text(encoding="utf-8")):
                     if e.get("media_id") in live and e.get("source_url"):
-                        found.add(e["source_url"])
+                        found.add((e["source_url"], e.get("lang") or ("kmr" if f.parent.name.endswith("-kmr") else "ckb")))
             except (ValueError, OSError):
                 pass
     return found
@@ -327,20 +333,22 @@ def publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log):
         src = p.get("source_url", "")
         if not src.startswith("http") or not p.get("source_name"):
             raise SystemExit(f"{slug}: every post needs source_name and source_url.")
-        if src in posted:
-            print(f"SKIP {slug}: already posted (this source is in a live post).")
+        plang = p.get("lang") or lang  # AI4Kurdistan (owner, 2026-12-10): a Sorani post, then its Kurmanji twin, same account
+        plab = LABELS[plang]
+        if (src, plang) in posted:
+            print(f"SKIP {slug}: already posted (this source is in a live {plang} post).")
             continue
         caption = p["caption"].strip()
         if name_only(src):  # Kurdish news outlet: name only, no link
             caption = strip_news_links(caption)
-            if lab["src"] not in caption:
-                caption = add_block(caption, f"{lab['src']}: {p['source_name']}")
+            if plab["src"] not in caption:
+                caption = add_block(caption, f"{plab['src']}: {p['source_name']}")
         elif src not in caption:
-            caption = add_block(caption, f"{lab['src']}: {p['source_name']}\n🔗 {src}")
+            caption = add_block(caption, f"{plab['src']}: {p['source_name']}\n🔗 {src}")
         credit = (p.get("photo") or {}).get("credit")
         credit = credit.removeprefix("Photo:").strip() if credit else ""
         if credit and credit not in caption:
-            caption = add_block(caption, f"{lab['photo']}: {credit}")
+            caption = add_block(caption, f"{plab['photo']}: {credit}")
         if (p.get("latin") or {}).get("caption"):  # AI4Kurdistan: the same caption in Latin letters, after the Kurdish one
             # The Kurdish part carries the link; the Latin part repeats source and photo in Latin letters and ends with
             # the hashtags (so write hashtags only in latin.caption, never in caption).
@@ -350,7 +358,7 @@ def publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log):
             if credit and credit not in lc:
                 lc = add_block(lc, f"Wêne: {credit}")
             caption = caption.rstrip() + "\n\n— — —\n\n" + lc
-        if lang == "ckb":  # right-to-left alignment fix; Kurmanji (Latin, left-to-right) needs none
+        if plang == "ckb":  # right-to-left alignment fix; Kurmanji (Latin, left-to-right) needs none
             caption = rtl_fix(caption)
         if len(caption) > 2200:
             raise SystemExit(f"{slug}: caption is {len(caption)} chars (Instagram max 2200).")
@@ -391,7 +399,7 @@ def publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log):
             live = live_twin(ig_id, caption)
             if live:
                 print(f"PUBLISHED {slug}: {live['permalink']}  (Instagram answered with an error, but the post is live)")
-                log.append({"slug": slug, "media_id": live["id"], "permalink": live["permalink"], "source_url": src})
+                log.append({"slug": slug, "media_id": live["id"], "permalink": live["permalink"], "source_url": src, "lang": plang})
                 # 2026-12-09: on @kurdemalan.ca_k every publish answered 403/2207051 and every one went live anyway.
                 # So go on, slowly; stop only when a post really did not go up.
                 print("  Instagram error, but the post is live: waiting 2 minutes before the next one.", flush=True)
@@ -403,7 +411,7 @@ def publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log):
                                  f"(PROMPT 5b, step 0).\n{e}")
             raise
         print(f"PUBLISHED {slug}: {link}")
-        log.append({"slug": slug, "media_id": m["id"], "permalink": link, "source_url": src})
+        log.append({"slug": slug, "media_id": m["id"], "permalink": link, "source_url": src, "lang": plang})
         time.sleep(20)
 
 
