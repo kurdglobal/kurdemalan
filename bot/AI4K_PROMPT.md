@@ -120,6 +120,20 @@ The Sorani post has `"lang": "ckb"`.
   write its English name in brackets after the Kurdish one, on the card and on its first mention in the caption:
   «کلۆد (Claude)», «جێمینای (Gemini)», «نانۆ بەنانا 3 (Nano Banana 3)», «ئای بی ئێم (IBM)». Kurmanji writes the names as they are.
 
+### 3a2. Free AI courses: a standing series (the owner, 2026-12-10)
+The owner: «من دەمەوێت کۆمەڵگای کوردستان هەرچی زووتر خۆیان فێری AI بکەن. زۆر گرنگە.» Introduce free online AI courses
+often, as **learn** posts (about one in every two or three learn slots), one course per post.
+- **Start from the most basic courses and go up.** First courses for everyone (no maths, no programming), then courses for
+  people who use AI at work or school, and only later courses that need programming. Prefer courses from universities and
+  well-known public programmes, from different places.
+- Before each course post, read the images/ai4k/*/posts.json files with "course" in the slug, so no course is posted twice
+  and the series goes up step by step. Use the slug `course-<name>`.
+- Verify on the course's own page: who made it, that it is free (and which parts cost money, e.g. a certificate), how long
+  it takes, what it needs (maths, programming, English), and how to start. Never invent a language list or a number.
+- Caption: what you learn, who it is for, how long it takes, how to sign up, what is paid, and the next course in the
+  series. If the course is only in English, say so and suggest the browser's translate button.
+- Done so far: Elements of AI (images/ai4k/2026-12-10-course).
+
 ### 3b. Cards: short, complete and the same form (the owner, 2026-12-10)
 - Title + 3 points. Each point is a complete, simple sentence.
 - The verbs of the 3 points are all in the same form: all imperative («… بکە»، «… مەنووسە»), or all present 3rd person
