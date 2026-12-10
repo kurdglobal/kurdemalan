@@ -126,6 +126,9 @@ def main():
         check(); return
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     dry = "--dry-run" in sys.argv
+    # --text-only=<album message id>: the album of the FIRST story went out but its text did not (connection error);
+    # send only that text and log it with the album id.
+    text_only = next((int(a.split("=", 1)[1]) for a in sys.argv if a.startswith("--text-only=")), None)
     d = pathlib.Path(args[0])
     posts = json.loads((d / "posts.json").read_text(encoding="utf-8"))["posts"]
     if not dry:
@@ -151,11 +154,14 @@ def main():
             print(f"--- {slug} ({len(cards)} cards, album {visible(album)}, text {visible(text)} chars)\n{album}\n\n{text}\n")
             if dry:
                 continue
-            media = [{"type": "photo", "media": f"attach://p{k}"} for k in range(len(cards))]
-            media[0]["caption"], media[0]["parse_mode"] = album, "HTML"
-            r = tg.api("sendMediaGroup", {"chat_id": CHANNEL, "media": json.dumps(media, ensure_ascii=False)},
-                       {f"p{k}": c for k, c in enumerate(cards)})
-            time.sleep(2)
+            if text_only:
+                r = [{"message_id": text_only}]
+            else:
+                media = [{"type": "photo", "media": f"attach://p{k}"} for k in range(len(cards))]
+                media[0]["caption"], media[0]["parse_mode"] = album, "HTML"
+                r = tg.api("sendMediaGroup", {"chat_id": CHANNEL, "media": json.dumps(media, ensure_ascii=False)},
+                           {f"p{k}": c for k, c in enumerate(cards)})
+                time.sleep(2)
             t = tg.api("sendMessage", {"chat_id": CHANNEL, "text": text, "parse_mode": "HTML",
                                        "link_preview_options": {"is_disabled": True}})
             link = f"https://t.me/{CHANNEL.lstrip('@')}/{r[0]['message_id']}"
@@ -163,6 +169,8 @@ def main():
             log.append({"slug": slug, "source_url": src, "message_id": r[0]["message_id"],
                         "text_id": t["message_id"], "link": link})
             posted[src] = r[0]["message_id"]
+            if text_only:
+                break
             time.sleep(4)
     finally:
         if not dry:
