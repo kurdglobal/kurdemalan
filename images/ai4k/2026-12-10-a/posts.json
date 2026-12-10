@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-10",
+ "lang": "ckb",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "posts": [
+  {
+   "slug": "ai-water-electricity",
+   "category": "ai-news",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: BalticServers.com / Wikimedia Commons / CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
+   },
+   "title": "چات جی پی تی چەند کارەبا و ئاو بەکار دەهێنێت؟",
+   "points": [
+    "پرسیارێک وەک 15 چرکە تەلەفزیۆن کارەبا دەبات",
+    "لە ناوەندی داتادا دڵۆپێکی بچووک ئاو دەبات",
+    "ژمارەکان هی خودی کۆمپانیاکەن"
+   ],
+   "source_name": "ئۆپن ئەی ئای",
+   "source_name_orig": "OpenAI",
+   "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+   "caption": "⚡.\nئۆپن ئەی ئای لە 9ی دیسەمبەری 2026 ژمارەی کارەبا و ئاوی پرسیارەکانی چات جی پی تی و کۆدێکس بڵاو کردەوە. ژمارەکان هی پرسیاری ڕاستەقینەی مانگی جوولای 2026ن.\n\nپرسیارێکی ئاسایی:\nکارەبا: 0.33 وات کاتژمێر، وەک ئەوەی تەلەفزیۆنێک 15 چرکە کار بکات.\nئاو لە ناوەندی داتادا: 0.002 میلیلیتر، دڵۆپێک بە قەد دەنکە کونجییەک.\n\nنیوەی پرسیارەکان لەمە کەمتر و نیوەکەی تر زیاتر بەکار دەهێنن. تێکڕای هەموو پرسیارەکان 2.9 وات کاتژمێرە، واتە کەمێک زیاتر لە دوو خولەک تەلەفزیۆن.\nبەراوردێک: بوتڵێکی نیو لیتری ئاو بەشی نزیکەی 250 هەزار پرسیاری ئاسایی دەکات.\nلە مارچەوە تا جوولای، کارەبای تێکڕای پرسیارێک 27% کەم بووەتەوە.\n\nچی هێشتا ڕوون نییە؟\nئەمانە ژمارەی خودی کۆمپانیاکەن. ئۆپن ئەی ئای خۆی دەڵێت داتاکە تەنیا کەمێک زیاتر لە چارەکی ئەو کۆمپیوتەرانە دەگرێتەوە کە وەڵامی پرسیارەکان دەدەنەوە، و هی یەک مانگە. کارەبای ڕاهێنانی مۆدێلەکان، دروستکردنی ناوەندی داتا و دروستکردنی چیپیشی تێدا نییە.",
+   "latin": {
+    "names": {
+     "ئۆپن ئەی ئای": "OpenAI",
+     "چات جی پی تی": "ChatGPT",
+     "کۆدێکس": "Codex"
+    },
+    "tag": "Hewałî jîrîy destkird",
+    "title": "ChatGPT çend kareba û aw bekar dehênêt?",
+    "points": [
+     "Pirsyarêk wek 15 çirke telefizyon kareba debat",
+     "Le nawendî datada dłopêkî biçûk aw debat",
+     "Jimarekan hî xudî kompanyaken"
+    ],
+    "source_name": "OpenAI",
+    "caption": "⚡.\nOpenAI le 9î dîsemberî 2026 jimarey kareba û awî pirsyarekanî ChatGPT û Codex biław kirdewe. Jimarekan hî pirsyarî řasteqîney mangî cûlay 2026n.\n\nPirsyarêkî asayî:\nKareba: 0.33 wat katjimêr, wek ewey telefizyonêk 15 çirke kar bikat.\nAw le nawendî datada: 0.002 mîlîlîtir, dłopêk be qed denke kuncîyek.\n\nNîwey pirsyarekan leme kemtir û nîwekey tir ziyatir bekar dehênin. Têkřay hemû pirsyarekan 2.9 wat katjimêre, wate kemêk ziyatir le dû xulek telefizyon.\nBerawirdêk: butłêkî nîw lîtirî aw beşî nizîkey 250 hezar pirsyarî asayî dekat.\nLe marçewe ta cûlay, karebay têkřay pirsyarêk 27% kem bûwetewe.\n\nÇî hêşta řûn nîye?\nEmane jimarey xudî kompanyaken. OpenAI xoy dełêt datake tenya kemêk ziyatir le çarekî ew kompyuterane degrêtewe ke wełamî pirsyarekan dedenewe, û hî yek mange. Karebay řahênanî modêlekan, drustkirdinî nawendî data û drustkirdinî çîpîşî têda nîye.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #کارەبا #ئاو #ChatGPT"
+   },
+   "look": "e",
+   "layout": "panel"
+  },
+  {
+   "slug": "how-chatbots-write",
+   "category": "learn",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Jernej Furman from Slovenia / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Smartphone_with_ChatGPT_app_(52917381673).jpg"
+   },
+   "title": "چات جی پی تی چۆن وەڵام دەنووسێت؟",
+   "points": [
+    "لە ملیۆنان ڕستە فێری پەیوەندیی وشەکان دەبێت",
+    "وشە بە وشە، وشەی دواتر پێشبینی دەکات",
+    "هەر جارە دەکرێت وەڵامێکی جیاواز بدات"
+   ],
+   "source_name": "ئۆپن ئەی ئای",
+   "source_name_orig": "OpenAI",
+   "source_url": "https://help.openai.com/en/articles/7842364-how-chatgpt-and-our-language-models-are-developed",
+   "caption": "🧠.\nچات جی پی تی جۆرێکە لە ژیریی دەستکرد کە پێی دەگوترێت مۆدێلی زمان. ئەی چۆن دەزانێت چی بنووسێت؟ ئۆپن ئەی ئای بەم شێوەیە ڕوونی دەکاتەوە:\n\nیەکەم، ڕاهێنان: مۆدێلەکە بڕێکی زۆر نووسین، وێنە، دەنگ و ڤیدیۆ دەبینێت و فێر دەبێت وشەکان زۆرجار چۆن لە پاڵ یەک دێن.\nدووەم، پێشبینی: کاتێک وەڵام دەنووسێت، وشە بە وشە، ئەو وشەیە هەڵدەبژێرێت کە زۆرترین ئەگەری هەیە دوای وشەکانی پێشوو بێت.\nسێیەم، نموونە: لە ڕاهێناندا دەبێت ڕستەیەکی وەک «لە جیاتی ئەوەی بەرەو چەپ بسووڕێتەوە، بەرەو ... سووڕایەوە» تەواو بکات. لە سەرەتادا وەڵامەکانی هەڕەمەکین، بەڵام دوای ملیۆنان ڕستە باشتر پێشبینی دەکات.\nچوارەم، ئەم ڕستەیە بە چەند شێوە تەواو دەبێت: «ڕاست» یان «دواوە». بۆیە هەمان پرسیار لەوانەیە هەر جارە وەڵامێکی جیاوازی هەبێت.\n\nبۆیە وەڵامەکانی ژیریی دەستکرد هەمیشە بپشکنە.\n\nهەوڵ بدە: هەمان پرسیار دوو جار لە چاتبۆتێک بکە و سەیر بکە وەڵامەکان چەند جیاوازن.",
+   "latin": {
+    "names": {
+     "ئۆپن ئەی ئای": "OpenAI",
+     "چات جی پی تی": "ChatGPT"
+    },
+    "tag": "Fêrbûnî jîrîy destkird",
+    "title": "ChatGPT çon wełam denûsêt?",
+    "points": [
+     "Le milyonan řiste fêrî peywendîy wişekan debêt",
+     "Wişe be wişe, wişey dwatir pêşbînî dekat",
+     "Her care dekrêt wełamêkî ciyawaz bidat"
+    ],
+    "source_name": "OpenAI",
+    "caption": "🧠.\nChatGPT corêke le jîrîy destkird ke pêy degutrêt modêlî ziman. Ey çon dezanêt çî binûsêt? OpenAI bem şêweye řûnî dekatewe:\n\nYekem, řahênan: modêleke biřêkî zor nûsîn, wêne, deng û vîdyo debînêt û fêr debêt wişekan zorcar çon le pał yek dên.\nDuwem, pêşbînî: katêk wełam denûsêt, wişe be wişe, ew wişeye hełdebjêrêt ke zortirîn egerî heye dway wişekanî pêşû bêt.\nSêyem, nimûne: le řahênanda debêt řisteyekî wek «Le ciyatî ewey berew çep bisûřêtewe, berew ... sûřayewe» tewaw bikat. Le seretada wełamekanî heřemekîn, bełam dway milyonan řiste baştir pêşbînî dekat.\nÇwarem, em řisteye be çend şêwe tewaw debêt: «řast» yan «dwawe». Boye heman pirsyar lewaneye her care wełamêkî ciyawazî hebêt.\n\nBoye wełamekanî jîrîy destkird hemîşe bipşkine.\n\nHewł bide: heman pirsyar dû car le çatbotêk bike û seyr bike wełamekan çend ciyawazin.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #فێربوون #مۆدێلی_زمان #ChatGPT"
+   },
+   "look": "d",
+   "layout": "panel"
+  },
+  {
+   "slug": "chatbot-privacy",
+   "category": "safety",
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: www.Pixel.la Free Stock Photos / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hand-laptop-notebook-typing_(23698140194).jpg"
+   },
+   "title": "چ زانیارییەک نابێت بە چاتبۆت بدەیت؟",
+   "points": [
+    "لە جێمینای، مرۆڤ هەندێک گفتوگۆ دەخوێنێتەوە",
+    "ئەو گفتوگۆیانە تا 3 ساڵ هەڵدەگیرێن",
+    "بە سڕینەوەی مێژووش ناسڕێنەوە"
+   ],
+   "source_name": "گووگڵ",
+   "source_name_orig": "Google",
+   "source_url": "https://support.google.com/gemini/answer/13594961?hl=en",
+   "caption": "🔒.\nکاتێک لەگەڵ چاتبۆتێکی ژیریی دەستکرد قسە دەکەیت، قسەکانت هەمیشە لە نێوان تۆ و ئامێرەکەدا نامێننەوە. گووگڵ لە پەڕەی پاراستنی نهێنییەکانی جێمینایدا ئەمە بە ڕوونی دەڵێت:\n\nیەکەم، هەندێک لە گفتوگۆکان مرۆڤ دەیانخوێنێتەوە، لەوانە کارمەندی ئەو کۆمپانیایانەی کار بۆ گووگڵ دەکەن.\nدووەم، ئەو گفتوگۆیانەی خوێندراونەتەوە تا 3 ساڵ هەڵدەگیرێن. ئەگەر مێژووی گفتوگۆکانت بسڕیتەوە، ئەوانە ناسڕێنەوە.\nسێیەم، گووگڵ خۆی دەڵێت زانیاریی نهێنی مەنووسە کە ناتەوێت خوێنەرێک بیبینێت.\n\nچی بکەیت؟\nوشەی نهێنی، ژمارەی کارتی بانک و ژمارەی ناسنامە مەنووسە.\nزانیاریی تەندروستی و کێشەی تایبەتی خەڵکی تر مەنووسە.\nپێش ناردنی وێنە و بەڵگەنامە، ناو و ژمارەکانی سەری بشارەوە.\nلە ڕێکخستنەکاندا مێژووی گفتوگۆ (History) بکوژێنەوە، یان گفتوگۆی کاتی بەکار بهێنە. گووگڵ دەڵێت گفتوگۆی کاتی بۆ ڕاهێنانی مۆدێلەکانی بەکار ناهێنێت.\n\nئەم ڕێنماییانە بۆ چاتبۆتەکانی تریش بەسوودن.",
+   "latin": {
+    "names": {
+     "گووگڵ": "Google",
+     "جێمینای": "Gemini"
+    },
+    "tag": "Asayiş û jîrîy destkird",
+    "title": "Ç zanyarîyek nabêt be çatbot bideyt?",
+    "points": [
+     "Le Gemini, mirov hendêk giftugo dexwênêtewe",
+     "Ew giftugoyane ta 3 sał hełdegîrên",
+     "Be siřînewey mêjûş nasřênewe"
+    ],
+    "source_name": "Google",
+    "caption": "🔒.\nKatêk legeł çatbotêkî jîrîy destkird qise dekeyt, qisekanit hemîşe le nêwan to û amêrekeda namênnewe. Google le peřey parastinî nihênîyekanî Geminida eme be řûnî dełêt:\n\nYekem, hendêk le giftugokan mirov deyanxwênêtewe, lewane karmendî ew kompanyayaney kar bo Google deken.\nDuwem, ew giftugoyaney xwêndrawnetewe ta 3 sał hełdegîrên. Eger mêjûy giftugokanit bisřîtewe, ewane nasřênewe.\nSêyem, Google xoy dełêt zanyarîy nihênî menûse ke natewêt xwênerêk bîbînêt.\n\nÇî bikeyt?\nWişey nihênî, jimarey kartî bank û jimarey nasname menûse.\nZanyarîy tendrustî û kêşey taybetî xełkî tir menûse.\nPêş nardinî wêne û bełgename, naw û jimarekanî serî bişarewe.\nLe řêkxistinekanda mêjûy giftugo (History) bikujênewe, yan giftugoy katî bekar bihêne. Google dełêt giftugoy katî bo řahênanî modêlekanî bekar nahênêt.\n\nEm řênimayiyane bo çatbotekanî tirîş besûdin.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #ئاسایش #پاراستنی_نهێنی #Gemini"
+   },
+   "look": "e",
+   "layout": "panel"
+  }
+ ]
+}
