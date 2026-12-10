@@ -15,6 +15,20 @@ The owner's words, in short: the Kurdish homeland was divided among Iraq, Iran, 
 - **Quoting is fine; our own voice is not** (the owner, 2026-12-09): reporting what someone said, e.g. «سەرۆکوەزیرانی عێراق گوتوویەتی پێشمەرگە بەشێکە لە ئاسایشی عێراق», is news, so type their words as they said them (as a quote / reported speech, attributed). What is banned is OUR OWN framing, e.g. «فڵانە AI لە عێراق بەردەستە»: that is disrespect to Kurds. `wordcheck.py` skips text inside «…» and "…" for the red-line rules, so put quoted words in quotation marks.
 - `python bot/wordcheck.py` FAILS on the clear cases (Kurds + state, «لە عێراق بەردەستە») and WARNS on every state name. Read every WARN and rewrite it unless the state is the actor.
 
+## Not so much "free" (the owner, 2026-12-09)
+
+Do not fill the page with «بەخۆڕایی / بەلاش» (Kurmanji «belaş»). Said again and again it makes the community sound
+like beggars living on handouts. A free thing is still worth posting; say it another way:
+- **Never in the headline** (card title, highlight, the caption's first line). Write what the reader gets or can do:
+  «ئاهەنگی سەری ساڵ لە کەناراوەکانی تۆرۆنتۆ بۆ هەمووان کراوەیە» (not «… بەخۆڕاییە»),
+  «چێژی خلیسکێن لە تۆهۆی مۆنتریاڵ لەدەست مەدە» (not «خلیسکێن لە … بەخۆڕاییە»);
+  Kurmanji «Şahiya sersalê … ji bo hemûyan vekirî ye», «Kêfa patînajê li TOHUyê ji dest nede».
+- **Lower down, once is fine**: a point or a sentence such as «چوونە ژوورەوە بەخۆڕاییە» / «Ketin belaş e».
+- Vary it: «بۆ هەمووان کراوەیە»، «پارەی لێ وەرناگیرێت»، «لەدەست مەدە»، «سەردانی بکە»; Kurmanji «ji bo hemûyan vekirî ye»,
+  «pere jê nayê standin», «ji dest nede». Never «بێبەرامبەر».
+- bot/wordcheck.py fails on a «free» word in the title, highlight or caption's first line, and warns when a post has it
+  more than twice.
+
 ## The owner's plan (2026-12-05): 4 runs a day × 6 posts
 The bot runs 4 times a day, at the busiest social-media hours of Toronto/Montreal and Vancouver (24 posts a day;
 Instagram allows 100 per 24 hours). Find your run from the UTC hour when you start (`date -u +%H`):

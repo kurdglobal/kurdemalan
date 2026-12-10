@@ -88,6 +88,12 @@ KMR_WARN += [
 
 
 
+FREE_RX = r"(?i)(?:بە[ ‌]?)?خۆڕایی[ؠ-ۿ]*|بەلاش[ؠ-ۿ]*|بێ[ ‌]?پارە[ؠ-ۿ]*|\bbelaş\w*|\bbê[ ‌]?pere\w*|\bfree\b"
+FREE_MSG = ("not so much «free» (owner, 2026-12-09: it makes the community look like beggars). Never in the headline; "
+            "say it another way: «بۆ هەمووان کراوەیە», «لەدەست مەدە», «پارەی لێ وەرناگیرێت» / «ji bo hemûyan vekirî ye», "
+            "«ji dest nede». One mention lower down («چوونە ژوورەوە بەخۆڕاییە») is fine.")
+
+
 def texts(x, path=""):
     if isinstance(x, str):
         yield path, x
@@ -118,6 +124,20 @@ def main():
             for rx, msg in (KMR_WARN if data.get("lang") == "kmr" else CKB_WARN):
                 for m in re.finditer(rx, unq if msg is _WARN_ST else t):
                     print(f'WARN {p.get("slug")} {where}: «{m.group(0)}» -> {msg}')
+        # Kurdemalan (owner, 2026-12-09): do not fill the page with "free". Never in the headline (title / caption's
+        # first line): «ئاهەنگی سەری ساڵ ... بۆ هەمووان کراوەیە», «چێژی خلیسکێن لە ... لەدەست مەدە». Once lower down is fine.
+        if data.get("brand") != "ai4k" and p.get("account") != "ai4k":
+            heads = [("title", p.get("title", "")), ("highlight", p.get("highlight") or ""),
+                     ("caption first line", next((l for l in p.get("caption", "").split("\n")
+                                                   if any(c.isalpha() for c in l)), ""))]
+            for where, t in heads:
+                m = re.search(FREE_RX, t)
+                if m:
+                    bad += 1
+                    print(f'{p.get("slug")} {where}: «{m.group(0)}» -> {FREE_MSG}')
+            n = len(re.findall(FREE_RX, " ".join(t for _, t in texts(p))))
+            if n > 2:
+                print(f'WARN {p.get("slug")}: "free" {n} times -> {FREE_MSG}')
     print("OK: no banned words" if not bad else f"{bad} banned word(s): fix them and run again")
     sys.exit(1 if bad else 0)
 
