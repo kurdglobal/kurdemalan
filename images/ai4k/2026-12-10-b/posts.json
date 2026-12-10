@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-10",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "radar-rare-disease",
+   "category": "ai-news",
+   "look": "d",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Shixart1985 / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Middle-aged_female_doctor_working_on_a_laptop_at_home_during_a_remote_consultation_session_in_a_cozy_room.jpg"
+   },
+   "source_url": "https://www.nature.com/articles/s41591-026-04765-0",
+   "source_name_orig": "Nature Medicine",
+   "lang": "ckb",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "ڕاداڕ (RaDaR): ژیریی دەستکرد بۆ نەخۆشیی دەگمەن",
+   "points": [
+    "یارمەتیی پزیشکان دەدات نەخۆشییەکە بدۆزنەوە",
+    "دەستنیشانکردنی دروست 21.4 خاڵ زیاد دەکات",
+    "هەموو توێژەرێک دەتوانێت بەکاری بهێنێت"
+   ],
+   "source_name": "نەیچەر مێدیسن",
+   "caption": "🩺.\nنەخۆشیی دەگمەن زۆر جار درەنگ دەناسرێتەوە. ئێستا توێژەران مۆدێلێکی ژیریی دەستکردیان دروست کردووە کە یارمەتیی پزیشکان دەدات ئەم نەخۆشییانە زووتر بدۆزنەوە. ناوی ڕاداڕە (RaDaR).\n\nڕاداڕ لە زانکۆی چینهوا (Tsinghua) و نەخۆشخانەی پێکینگ یونیەن (Peking Union Medical College Hospital) لە بێجینگ دروست کراوە. توێژینەوەکە لە 9ی دیسەمبەری 2026 لە گۆڤاری نەیچەر مێدیسن (Nature Medicine) بڵاو کرایەوە.\n\nچی دۆزرایەوە؟\nلە تاقیکردنەوەیەکدا، ئەو پزیشکانەی ڕاداڕیان بەکار هێنا 21.4 خاڵی سەدی زیاتر نەخۆشییەکەیان بە دروستی دەستنیشان کرد، بە بەراورد لەگەڵ ئەو پزیشکانەی تەنیا لە ئینتەرنێت گەڕان.\nلە پشکنینی دۆسیەی کۆنی نەخۆشاندا، ڕاداڕ لە 61.1%ی حاڵەتەکاندا نەخۆشییە ڕاستەقینەکەی لە نێو 5 پێشنیاری یەکەمیدا هەبوو، پێش ئەوەی پزیشکان گومانی لێ بکەن. بە تێکڕا 1.9 مانگ زووتر بوو.\n\nبۆچی گرنگە؟ ملیۆنان کەس لە جیهاندا نەخۆشیی دەگمەنیان هەیە. مۆدێلەکە و کۆدەکەی بۆ هەمووان کراوەن، بۆیە زانکۆ و نەخۆشخانەکانی کوردستانیش دەتوانن تاقیی بکەنەوە.\n\nسنوورەکەی: ڕاداڕ بۆ یارمەتیدانی پزیشک تاقی کراوەتەوە، نەک بۆ ئەوەی خەڵک خۆیان نەخۆشی بۆ خۆیان دەستنیشان بکەن. ئەگەر گومانت لە نەخۆشییەک هەیە، سەردانی پزیشک بکە.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #تەندروستی #نەخۆشیی_دەگمەن",
+   "layout": "panel"
+  },
+  {
+   "slug": "radar-rare-disease",
+   "category": "ai-news",
+   "look": "d",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Shixart1985 / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Middle-aged_female_doctor_working_on_a_laptop_at_home_during_a_remote_consultation_session_in_a_cozy_room.jpg"
+   },
+   "source_url": "https://www.nature.com/articles/s41591-026-04765-0",
+   "source_name_orig": "Nature Medicine",
+   "lang": "kmr",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "RaDaR: Jîriya Çêkirî ji bo nexweşiyên kêmdîtî",
+   "points": [
+    "Alîkariya bijîşkan dike ku nexweşiyê bibînin",
+    "Teşhîsa rast 21.4 xalan zêde dike",
+    "Her lêkoler dikare wê bi kar bîne"
+   ],
+   "source_name": "Nature Medicine",
+   "caption": "🩺 Nexweşiyên kêmdîtî gelek caran dereng têne naskirin. Niha lêkolîneran modeleke Jîriya Çêkirî çêkirine ku alîkariya bijîşkan dike da ku van nexweşiyan zûtir bibînin. Navê wê RaDaR e.\n\nRaDaR li Zanîngeha Tsinghua û nexweşxaneya Peking Union Medical College Hospital li Pekînê hatiye çêkirin. Lêkolîn di 9ê Kanûna Pêşîn a 2026an de di kovara Nature Medicine de hat weşandin.\n\nÇi derket holê?\nDi ceribandinekê de, bijîşkên ku RaDaR bi kar anîn, 21.4 xalên sedî zêdetir nexweşî rast teşhîs kirin, li hember bijîşkên ku tenê li ser înternetê lê geriyan.\nDi kontrolkirina dosyayên kevn ên nexweşan de, di 61.1% ji rewşan de nexweşiya rastîn di nav 5 pêşniyarên pêşîn ên RaDaR de hebû, berî ku bijîşkan guman jê bikin. Bi navînî 1.9 meh zûtir bû.\n\nÇima girîng e? Li cîhanê bi milyonan kes nexweşiyên kêmdîtî hene. Model û koda wê ji bo hemûyan vekirî ne, loma zanîngeh û nexweşxaneyên Kurdistanê jî dikarin wê biceribînin.\n\nSînor: RaDaR ji bo alîkariya bijîşkan hatiye ceribandin, ne ji bo ku xelk bi xwe nexweşiya xwe teşhîs bikin. Heke te guman ji nexweşiyekê heye, here cem bijîşk.\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan #Tenduristî",
+   "layout": "panel"
+  },
+  {
+   "slug": "course-google-intro-genai",
+   "category": "learn",
+   "look": "e",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Austin McKinley / Wikimedia Commons / CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Google_Campus,_Mountain_View,_CA.jpg"
+   },
+   "source_url": "https://ai.google/learn-ai-skills/",
+   "source_name_orig": "Google AI",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "خولێکی کورتی گووگڵ (Google) بۆ دەستپێکەران",
+   "points": [
+    "فێر بە کە ژیریی دەستکرد چۆن دەق و وێنە دروست دەکات",
+    "جیاوازییەکەی لەگەڵ فێربوونی ئامێر بزانە",
+    "لە کۆتاییدا نیشانی تەواوکردن وەربگرە"
+   ],
+   "source_name": "گووگڵ",
+   "caption": "🎓.\nئەگەر دەتەوێت بزانیت چات جی پی تی (ChatGPT) و جێمینای (Gemini) چۆن دەق و وێنە دروست دەکەن، گووگڵ (Google) خولێکی ڤیدیۆیی کورتی بۆ دەستپێکەران هەیە: ناساندنی ئەو ژیرییە دەستکردەی دەق و وێنە دروست دەکات (Introduction to Generative AI).\n\nچی فێر دەبیت؟\nئەم جۆرە ژیرییە دەستکردە چییە.\nچۆن و لە کوێدا بەکار دەهێنرێت.\nجیاوازییەکەی لەگەڵ فێربوونی ئامێری (Machine Learning) کۆن چییە.\n\nبۆ کێیە؟ گووگڵ ئاستەکەی بە «دەستپێکەر» داناوە. پارەی لێ وەرناگیرێت و لە کۆتاییدا نیشانێکی (Badge) تەواوکردن وەردەگریت.\n\nبۆچی ئەم خولە؟ لە خولی پێشووماندا، ئێلێمێنتس ئۆف ئەی ئای (Elements of AI)، بنەماکانی ژیریی دەستکردمان ناساند. ئەم خولە هەنگاوێکی ترە: ڕوونی دەکاتەوە ئەو ئامرازانەی ڕۆژانە بەکاریان دەهێنیت چۆن کار دەکەن.\n\nسنوورەکەی: خولەکە بە ئینگلیزییە. ئەگەر ئینگلیزییەکەت لاوازە، وەرگێڕی وێبگەڕەکەت و ژێرنووسی ڤیدیۆکان بەکار بهێنە.\n\nهەوڵ بدە: سەردانی ai.google/learn-ai-skills بکە، خولی Introduction to Generative AI هەڵبژێرە و یەکەم ڤیدیۆ ببینە.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #فێربوون",
+   "layout": "panel"
+  },
+  {
+   "slug": "course-google-intro-genai",
+   "category": "learn",
+   "look": "e",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Austin McKinley / Wikimedia Commons / CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Google_Campus,_Mountain_View,_CA.jpg"
+   },
+   "source_url": "https://ai.google/learn-ai-skills/",
+   "source_name_orig": "Google AI",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Qurseke kurt a Google ji bo destpêkeran",
+   "points": [
+    "Hîn bibe Jîriya Çêkirî çawa nivîs û wêne çêdike",
+    "Ferqa wê ji fêrbûna makîneyê nas bike",
+    "Di dawiyê de nîşana qedandinê bistîne"
+   ],
+   "source_name": "Google",
+   "caption": "🎓 Heke tu dixwazî bizanî ChatGPT û Gemini çawa nivîs û wêneyan çêdikin, Google qurseke vîdeoyî ya kurt ji bo destpêkeran heye: Introduction to Generative AI (danasîna Jîriya Çêkirî ya ku nivîs û wêneyan çêdike).\n\nTu çi hîn dibî?\nEv cureyê Jîriya Çêkirî çi ye.\nÇawa û li ku tê bikaranîn.\nFerqa wê ji fêrbûna makîneyê (Machine Learning) ya kevn çi ye.\n\nJi bo kê ye? Google asta wê wek «destpêk» daniye. Pere jê nayê standin û di dawiyê de tu nîşaneke (Badge) qedandinê distînî.\n\nÇima ev qurs? Di qursa me ya berê de, Elements of AI, me bingehên Jîriya Çêkirî nas kirin. Ev qurs gaveke din e: ew rave dike ka ew amûrên ku tu her roj bi kar tînî çawa dixebitin.\n\nSînor: Qurs bi îngilîzî ye. Heke îngilîziya te qels e, wergêra geroka xwe û binnivîsên vîdeoyan bi kar bîne.\n\nBiceribîne: Here ai.google/learn-ai-skills, qursa Introduction to Generative AI hilbijêre û vîdeoya yekem temaşe bike.\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan #Fêrbûn",
+   "layout": "panel"
+  },
+  {
+   "slug": "ai-phishing-messages",
+   "category": "safety",
+   "look": "d",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Santeri Viinamäki / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Locked_computer_laptop.jpg"
+   },
+   "source_url": "https://www.which.co.uk/consumer-rights/advice/how-to-spot-and-avoid-ai-scams-aaDn52A8nDhR",
+   "source_name_orig": "Which?",
+   "lang": "ckb",
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "title": "ژیریی دەستکرد نامەی فێڵ بێ هەڵە دەنووسێت",
+   "points": [
+    "پێش کلیککردن، خۆت لینکەکە بپشکنە",
+    "زانیاریی بانکی و وشەی نهێنی مەنێرە",
+    "ئەگەر پەلەیان لێ کردیت، ڕاوەستە"
+   ],
+   "source_name": "ویچ؟",
+   "caption": "🔐.\nپێشتر نامەی فێڵ بە هەڵەی ڕێنووس و زمانی خراپ دەناسرایەوە. ڕێکخراوی ویچ؟ (Which?) لە بەریتانیا، کە لە بواری مافی بەکارهێنەران کار دەکات، دەڵێت ئێستا فێڵبازان بە ژیریی دەستکرد نامەی بێ هەڵە دەنووسن. ئەم نامانە لە شێوەی کورتەنامە، ئیمەیڵ، پۆستی تۆڕە کۆمەڵایەتییەکان و ڕیکلامدا دێن و دەیانەوێت کلیک لە لینکێکی ساختە بکەیت.\n\nنیشانەکانی نامەی فێڵ:\nناوی خۆت و زانیاریی هەژمارەکەتی تێدا نییە.\nداوای زانیاریی بانکی دەکات.\nفایلێکی چاوەڕواننەکراوی پێوەیە.\nلینکەکەی ناچێتە ماڵپەڕی فەرمیی کۆمپانیاکە.\nناونیشانی نێرەرەکە لەگەڵ ناوی کۆمپانیاکە ناگونجێت.\nپەلەت لێ دەکات کە زوو کارێک بکەیت.\n\nچی بکەیت؟\nلە هەر پەیوەندییەکی چاوەڕواننەکراو بە گومان بە.\nخۆت لە ماڵپەڕی فەرمی یان بە ڕێگەیەکی تر قسەکە پشتڕاست بکەرەوە.\nتا دڵنیا نەبیت، زانیاریی تایبەتی و بانکی مەنێرە.\nئەگەر پەلەیان لێ کردیت، ڕاوەستە و بیر بکەرەوە.\n\nسنوورەکەی: هیچ نیشانەیەک بە تەنیا بەڵگە نییە. نامەی بێ هەڵەش دەکرێت ساختە بێت.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #ئاسایش #فێڵ",
+   "layout": "panel"
+  },
+  {
+   "slug": "ai-phishing-messages",
+   "category": "safety",
+   "look": "d",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Santeri Viinamäki / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Locked_computer_laptop.jpg"
+   },
+   "source_url": "https://www.which.co.uk/consumer-rights/advice/how-to-spot-and-avoid-ai-scams-aaDn52A8nDhR",
+   "source_name_orig": "Which?",
+   "lang": "kmr",
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "title": "Jîriya Çêkirî peyamên xapandinê bê şaşî dinivîse",
+   "points": [
+    "Berî tikandinê, tu bi xwe girêdanê kontrol bike",
+    "Agahiyên bankê û şîfreyê neşîne",
+    "Heke lez li te kirin, raweste"
+   ],
+   "source_name": "Which?",
+   "caption": "🔐 Berê peyamên xapandinê bi şaşiyên rastnivîsê û zimanê xirab dihatin naskirin. Rêxistina Which? li Brîtanyayê, ku li ser mafên xerîdaran dixebite, dibêje ku niha xapînok bi Jîriya Çêkirî peyamên bê şaşî dinivîsin. Ev peyam wek SMS, e-name, şandiyên li ser torên civakî û reklaman tên û dixwazin tu li ser girêdaneke sexte bitikînî.\n\nNîşanên peyama xapandinê:\nNavê te û agahiyên hesabê te tê de nînin.\nAgahiyên bankê ji te dixwaze.\nPelek ku tu li bendê nebûyî pê ve ye.\nGirêdan naçe malpera fermî ya şirketê.\nNavnîşana şandiyar li gel navê şirketê nayê.\nLez li te dike ku tu zû tiştekî bikî.\n\nTu çi bikî?\nJi her têkiliyeke ku tu li bendê nebûyî bi guman be.\nTu bi xwe ji malpera fermî an bi rêyeke din gotinê piştrast bike.\nHeta ku tu piştrast nebî, agahiyên xwe yên taybet û yên bankê neşîne.\nHeke lez li te kirin, raweste û bifikire.\n\nSînor: Ti nîşanek bi tenê ne delîl e. Peyameke bê şaşî jî dikare sexte be.\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan #Ewlehî",
+   "layout": "panel"
+  }
+ ]
+}
