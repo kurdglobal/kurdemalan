@@ -1,0 +1,23 @@
+[
+ {
+  "slug": "01-radar-rare-disease",
+  "source_url": "https://www.nature.com/articles/s41591-026-04765-0",
+  "message_id": 42,
+  "text_id": 44,
+  "link": "https://t.me/AI4Kurdistan/42"
+ },
+ {
+  "slug": "03-course-google-intro-genai",
+  "source_url": "https://ai.google/learn-ai-skills/",
+  "message_id": 45,
+  "text_id": 47,
+  "link": "https://t.me/AI4Kurdistan/45"
+ },
+ {
+  "slug": "05-ai-phishing-messages",
+  "source_url": "https://www.which.co.uk/consumer-rights/advice/how-to-spot-and-avoid-ai-scams-aaDn52A8nDhR",
+  "message_id": 48,
+  "text_id": 50,
+  "link": "https://t.me/AI4Kurdistan/48"
+ }
+]
