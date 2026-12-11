@@ -1,0 +1,44 @@
+[
+ {
+  "slug": "01-ai-radiologists-brain-mri",
+  "media_id": "18140763769794690",
+  "permalink": "https://www.instagram.com/p/Dg0PSWRHWDf/",
+  "source_url": "https://www.nature.com/articles/s41467-026-79653-9",
+  "lang": "ckb"
+ },
+ {
+  "slug": "02-ai-radiologists-brain-mri",
+  "media_id": "18576341995078666",
+  "permalink": "https://www.instagram.com/p/Dg0PWGgDkY4/",
+  "source_url": "https://www.nature.com/articles/s41467-026-79653-9",
+  "lang": "kmr"
+ },
+ {
+  "slug": "03-how-ai-learns",
+  "media_id": "17973551438963249",
+  "permalink": "https://www.instagram.com/p/Dg0PZh5jBMX/",
+  "source_url": "https://course.elementsofai.com/4/1",
+  "lang": "ckb"
+ },
+ {
+  "slug": "04-how-ai-learns",
+  "media_id": "18117492215521709",
+  "permalink": "https://www.instagram.com/p/Dg0Pc1ZoN08/",
+  "source_url": "https://course.elementsofai.com/4/1",
+  "lang": "kmr"
+ },
+ {
+  "slug": "05-gemini-verify-ai-images",
+  "media_id": "17872155783692974",
+  "permalink": "https://www.instagram.com/p/Dg0PgVUlPUP/",
+  "source_url": "https://support.google.com/gemini/answer/16722517?hl=en",
+  "lang": "ckb"
+ },
+ {
+  "slug": "06-gemini-verify-ai-images",
+  "media_id": "18114364766235561",
+  "permalink": "https://www.instagram.com/p/Dg0PlAxDg6A/",
+  "source_url": "https://support.google.com/gemini/answer/16722517?hl=en",
+  "lang": "kmr"
+ }
+]
