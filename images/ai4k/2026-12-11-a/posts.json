@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-11",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "claude-duet",
+   "category": "ai-news",
+   "look": "d",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Shixart1985 / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Person_giving_thumbs_up_gesture_while_using_laptop_against_dark_background_in_a_home_office_setting.jpg"
+   },
+   "layout": "panel",
+   "source_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+   "source_name_orig": "Anthropic",
+   "lang": "ckb",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "کلۆد دووێت (Claude Duet) بێ چاوەڕوانی کرایەوە",
+   "points": [
+    "ئیمەیڵ و ساڵنامەکەت دەپشکنێت",
+    "هەندێک کار خۆی دەست پێ دەکات",
+    "هەموو بەیانییەک پوختەیەکت بۆ دەنێرێت"
+   ],
+   "source_name": "ئەنترۆپیک",
+   "caption": "🤖.\nکۆمپانیای ئەنترۆپیک (Anthropic) لە 10ی دیسەمبەری 2026 ڕایگەیاند کە کلۆد دووێت (Claude Duet) لە قۆناغی تاقیکردنەوە دەرچووە و ئیتر لیستی چاوەڕوانیی نییە. دووێت یاریدەدەرێکی کارە، وەک ئەپێکی جیا کار دەکات و بە شێوەی بنەڕەت مۆدێلی کلۆد ئۆپەس 5.5 (Claude Opus 5.5) بەکار دەهێنێت.\n\nچی دەکات؟\nئیمەیڵ، ساڵنامە و ئامرازەکانی تری کارەکەت دەپشکنێت.\nهەندێک کار بێ ئەوەی داوای لێ بکەیت دەست پێ دەکات و ڕەشنووسیان ئامادە دەکات، بەڵام بڕیاری ناردن لای خۆتە.\nکۆمپیوتەر و وێبگەڕی خۆی هەیە، بۆیە کاتێک تۆ لای نیت، هەر کار دەکات.\nهەموو بەیانییەک پوختەیەکی کارە گرنگەکان و ئامادەکاری بۆ کۆبوونەوەکانت بۆ دەنێرێت.\n\nبۆ کێیە؟ تەنیا بۆ بەشداربووانی پلانە پارەدارەکانی کلۆدە (Pro، Max، Ultra و Team) و بە خۆڕایی نییە. لە ئای ئۆ ئێس (iOS)، ئەندرۆید، ماک و وێبدا هەیە. لە زیاتر لە 150 وڵات بەردەستە، بەڵام هێشتا لە یەکێتیی ئەورووپا، بەریتانیا و سویسرا بەردەست نییە.\n\nکوردستان: لیستی ئەنترۆپیک دەڵێت کلۆد لە باشوور و باکووری کوردستان بەردەستە و لە ڕۆژهەڵات و ڕۆژاوا بەردەست نییە. دڵنیا نین دووێت لە هەموو ئەو شوێنانەدا کار دەکات.\n\nسنوور: کارەکانی دووێت لە هەمان سنووری بەکارهێنانی پلانەکەت هەژمار دەکرێن. کاری ئاڵۆزتر، وەک دروستکردنی مۆدێلێکی دارایی، بەشی زیاتری ئەو سنوورە دەبات.\n\nتەنیا ئەو ئامرازانەی پێویستن پێیەوە ببەستە. خۆت هەموو ڕەشنووسێک پێش ناردن بخوێنەوە.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #کلۆد"
+  },
+  {
+   "slug": "claude-duet",
+   "category": "ai-news",
+   "look": "d",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Shixart1985 / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Person_giving_thumbs_up_gesture_while_using_laptop_against_dark_background_in_a_home_office_setting.jpg"
+   },
+   "layout": "panel",
+   "source_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+   "source_name_orig": "Anthropic",
+   "lang": "kmr",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "Claude Duet bê bendemayîn hat vekirin",
+   "points": [
+    "E-name û salnameya te kontrol dike",
+    "Hin karan bi xwe dest pê dike",
+    "Her sibe kurteyekê ji te re dişîne"
+   ],
+   "source_name": "Anthropic",
+   "caption": "🤖 Şirketa Anthropic di 10ê Kanûna Pêşîn a 2026an de ragihand ku Claude Duet ji qonaxa ceribandinê derketiye û êdî lîsteya bendemayînê nemaye. Duet alîkarekî karî ye: wek sepaneke serbixwe dixebite û bi awayê bingehîn modela Claude Opus 5.5 bi kar tîne.\n\nÇi dike?\nE-name, salname û amûrên din ên karê te kontrol dike.\nHin karan bêyî ku tu bixwazî dest pê dike û reşnivîsan amade dike, lê biryara şandinê di destê te de ye.\nKompîtur û geroka wî ya taybet heye, loma dema tu ne li ber kompîtura xwe bî jî, ew dixebite.\nHer sibe kurteyeke karên girîng û amadekariya civînên te ji te re dişîne.\n\nJi bo kê ye? Tenê ji bo beşdarên planên Claude yên bi pere ye (Pro, Max, Ultra û Team), ne belaş e. Li ser iOS, Android, Mac û webê heye. Li zêdetirî 150 welatan heye, lê hê li Yekîtiya Ewropayê, Brîtanya û Swîsreyê tune ye.\n\nKurdistan: Li gorî lîsteya Anthropic, Claude li Başûr û Bakurê Kurdistanê heye û li Rojhilat û Rojava tune ye. Em ne bawer in ku Duet li hemû van deveran dixebite.\n\nSînor: Karên Duet ji heman sînorê bikaranîna plana te tên hesibandin. Karên aloztir, wek çêkirina modeleke darayî, beşeke mezintir ji vî sînorî dibin.\n\nTenê wan amûran pê ve girê bide ku hewce ne. Berî şandinê, her reşnivîsê bi xwe bixwîne.\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan #Claude"
+  },
+  {
+   "slug": "ai-health-questions",
+   "category": "learn",
+   "look": "e",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Shixart1985 / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Close_up_of_a_female_doctor_in_a_blue_suit_with_a_Stethoscope_at_home.jpg"
+   },
+   "layout": "panel",
+   "source_url": "https://www.ama-assn.org/practice-management/digital-health/5-prompts-help-patients-get-most-out-ai-chatbots",
+   "source_name_orig": "American Medical Association",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "پرسیاری تەندروستی چۆن لە ژیریی دەستکرد بکەیت؟",
+   "points": [
+    "بۆ تێگەیشتن بەکاری بهێنە، نەک بۆ چارەسەر",
+    "زانیاریی کەسیی خۆتی پێ مەدە",
+    "لە کاتی مەترسیدا یەکسەر بچۆ نەخۆشخانە"
+   ],
+   "source_name": "کۆمەڵەی پزیشکیی ئەمریکا",
+   "caption": "🩺.\nزۆر کەس ئێستا پرسیاری تەندروستی لە چاتبۆتەکانی وەک چات جی پی تی (ChatGPT)، جێمینای (Gemini) و کلۆد (Claude) دەکەن. کۆمەڵەی پزیشکیی ئەمریکا (AMA) لە مەی 2026 ڕێنماییەکی بۆ نەخۆشان بڵاو کردەوە: ژیریی دەستکرد بۆ فێربوون، بەراوردکردن و خۆئامادەکردن بۆ سەردانی پزیشک باشە، بەڵام جێگەی پزیشک ناگرێتەوە.\n\nئەم 5 پرسیارە تاقی بکەرەوە:\nیەکەم: «ئەم نیشانانەم هەیە [...]. هۆکارە باوەکانیان چین و چ زانیارییەکی تر یارمەتی دەدات؟»\nدووەم: «ئەمە بە وشەی سادە بۆم ڕوون بکەرەوە: [وشەیەکی پزیشکی یان ڕێنماییەکی پزیشکەکەت]»\nسێیەم: «بە پێی تەمەن و شێوازی ژیانم، چی پێویستە بزانم؟»\nچوارەم: «ڕێگاکانی چارەسەری [ناوی نەخۆشییەکە] چین و سوود و مەترسیی هەر یەکەیان چییە؟»\nپێنجەم: «چ پرسیارێک لە پزیشکەکەم بکەم بۆ ئەوەی باشتر تێبگەم؟»\n\nسنوورەکان:\nژیریی دەستکرد ناتوانێت نەخۆشی دەستنیشان بکات و مێژووی تەندروستیت نازانێت.\nلەوانەیە زانیاریی کۆن، ناتەواو یان نەپشکنراو بەکار بهێنێت.\nتەنانەت کاتێک هەڵەشە، بە دڵنیاییەوە قسە دەکات.\nناو، ژمارەی ناسنامە و زانیاریی کەسیی خۆت مەنووسە، چونکە پاراستنی نهێنییەکانت وەک لای پزیشک نییە.\nبۆ بڕیاری چارەسەر و بۆ حاڵەتی فریاکەوتن بەکاری مەهێنە. ئەگەر نیشانەیەکی کتوپڕ و مەترسیدارت هەیە، یەکسەر بچۆ نەخۆشخانە.\n\nهەوڵ بدە: وشەیەکی پزیشکی لە ڕاپۆرتی تاقیگەکەت هەڵبژێرە و لە چاتبۆتێک بپرسە: «ئەمە بە وشەی سادە بۆم ڕوون بکەرەوە». پاشان وەڵامەکە لەگەڵ پزیشکەکەت بپشکنە.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #تەندروستی"
+  },
+  {
+   "slug": "ai-health-questions",
+   "category": "learn",
+   "look": "e",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Shixart1985 / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Close_up_of_a_female_doctor_in_a_blue_suit_with_a_Stethoscope_at_home.jpg"
+   },
+   "layout": "panel",
+   "source_url": "https://www.ama-assn.org/practice-management/digital-health/5-prompts-help-patients-get-most-out-ai-chatbots",
+   "source_name_orig": "American Medical Association",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Pirsên tenduristiyê çawa ji Jîriya Çêkirî bipirsî?",
+   "points": [
+    "Ji bo têgihiştinê bi kar bîne, ne ji bo dermankirinê",
+    "Agahiyên xwe yên kesane nede",
+    "Di rewşa xeternak de yekser here nexweşxaneyê"
+   ],
+   "source_name": "American Medical Association",
+   "caption": "🩺 Niha gelek kes pirsên tenduristiyê ji chatbotên wek ChatGPT, Gemini û Claude dipirsin. Komeleya Bijîşkî ya Amerîkayê (AMA) di Gulana 2026an de rêberek ji bo nexweşan belav kir: Jîriya Çêkirî ji bo fêrbûn, berhevkirin û xwe amadekirina ji bo serdana bijîşk baş e, lê cihê bijîşk nagire.\n\nVan 5 pirsan biceribîne:\nYek: \"Ev nîşan li min hene [...]. Sedemên wan ên herî berbelav çi ne û çi agahiyên din dê alîkar bin?\"\nDu: \"Vê bi peyvên sade ji min re rave bike: [peyveke bijîşkî an şîreteke bijîşkê te]\"\nSê: \"Li gorî temen û awayê jiyana min, divê ez çi bizanim?\"\nÇar: \"Rêyên dermankirina [navê nexweşiyê] çi ne û feyde û xetereyên her yekê çi ne?\"\nPênc: \"Divê ez çi pirsan ji bijîşkê xwe bikim da ku baştir fêm bikim?\"\n\nSînor:\nJîriya Çêkirî nikare nexweşiyê teşhîs bike û dîroka tenduristiya te nizane.\nDibe ku agahiyên kevn, kêm an ne-kontrolkirî bi kar bîne.\nHeta dema xelet be jî, bi bawerî diaxive.\nNav, hejmara nasnameyê û agahiyên xwe yên kesane nenivîse, ji ber ku parastina nepeniyên te wek li cem bijîşk nîne.\nJi bo biryara dermankirinê û rewşên awarte bi kar neyne. Heke nîşaneke ji nişkê ve û xeternak li te hebe, yekser here nexweşxaneyê.\n\nBiceribîne: Peyveke bijîşkî ji rapora tahlîla xwe hilbijêre û ji chatbotekê bipirse: \"Vê bi peyvên sade ji min re rave bike\". Paşê bersivê bi bijîşkê xwe re kontrol bike.\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan #Tenduristî"
+  },
+  {
+   "slug": "ai-kurdish-spelling",
+   "category": "ai-kurdistan",
+   "look": "d",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Osama Shukir Muhammed Amin FRCP(Glasg) / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_page_is_written_in_the_Kurdish_Sorani_dialect_with_corresponding_Arabic_words._Kak_Ahmadi_Sheikh%27s_Book,_for_learning_Arabic_and_Kurdish_languages._1352_AD._Kurd%27s_Heritage_Museum,_Sulaymaniyah,_Iraq.jpg"
+   },
+   "layout": "panel",
+   "source_url": "https://www.kurdistan24.net/ckb/story/924656",
+   "source_name_orig": "Kurdistan24",
+   "lang": "ckb",
+   "tag": "ژیریی دەستکرد لە کوردستان",
+   "title": "ژیریی دەستکرد فێری ڕێنووسی کوردی بکە",
+   "points": [
+    "فایلی ڕێنووسی وەزارەتی پەروەردە دابگرە",
+    "فایلەکە بۆ ناو گفتوگۆکە بار بکە",
+    "داوا بکە هەمیشە بەو ڕێنووسە بنووسێت"
+   ],
+   "source_name": "کوردستان24",
+   "caption": "✍️.\nوەزارەتی پەروەردەی حکوومەتی هەرێمی کوردستان ڕێگەیەکی سادەی بڵاو کردووەتەوە بۆ ئەوەی ژیریی دەستکرد، وەک جێمینای (Gemini) و چات جی پی تی (ChatGPT)، بە ڕێنووسی یەکگرتووی کوردی بنووسێت. لیژنەی ڕێنووس و خاڵبەندیی وەزارەت ئەم ڕێنماییەی ئامادە کردووە و ئەکادیمیای کوردی پەسەندی کردووە.\n\nبۆچی گرنگە؟ ئەم سیستمانە لەسەر دەقی ئینتەرنێت ڕاهێنراون، کە ڕێنووسی جیاوازی تێدایە. بۆیە کاتێک بە کوردی دەنووسن، وەردەگێڕن یان دەق ڕاست دەکەنەوە، ڕێنووسەکەیان هەمیشە یەک نییە. ئامانجی وەزارەت پاراستنی یەکگرتوویی زمانی کوردییە لە جیهانی دیجیتاڵدا.\n\nچۆن؟\nیەکەم، فایلی «پوختەی ڕێنووسی وەزارەتی پەروەردە» دابگرە. لینکی داگرتنەکەی لە هەواڵەکەی کوردستان24دا هەیە.\nدووەم، فایلەکە بۆ ناو گفتوگۆی ژیریی دەستکردەکە بار بکە.\nسێیەم، داوای لێ بکە فایلەکە بە وردی بخوێنێتەوە، ڕێساکان لای خۆی پاشەکەوت بکات و پوختەیەکیان بنووسێتەوە، بۆ ئەوەی دڵنیا بیت تێی گەیشتووە.\nچوارەم، داوای لێ بکە لە هەموو وەرگێڕان، ڕاستکردنەوە و داڕشتنێکدا تەواو پابەندی ئەو ڕێنووسە بێت.\n\nسنوور: وەزارەت خۆی دەڵێت لەوانەیە ژیریی دەستکرد لە سەرەتادا هەندێک خاڵ فێر نەبێت، بەڵام بە دووبارەکردنەوەی داواکە هێدی هێدی فێری ڕێنووسی ستاندارد دەبێت. خۆت دەقەکە پێش بەکارهێنان بخوێنەوە.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #ڕێنووس"
+  },
+  {
+   "slug": "ai-kurdish-spelling",
+   "category": "ai-kurdistan",
+   "look": "d",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Osama Shukir Muhammed Amin FRCP(Glasg) / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_page_is_written_in_the_Kurdish_Sorani_dialect_with_corresponding_Arabic_words._Kak_Ahmadi_Sheikh%27s_Book,_for_learning_Arabic_and_Kurdish_languages._1352_AD._Kurd%27s_Heritage_Museum,_Sulaymaniyah,_Iraq.jpg"
+   },
+   "layout": "panel",
+   "source_url": "https://www.kurdistan24.net/ckb/story/924656",
+   "source_name_orig": "Kurdistan24",
+   "lang": "kmr",
+   "tag": "Jîriya Çêkirî li Kurdistanê",
+   "title": "Jîriya Çêkirî fêrî rênivîsa kurdî bike",
+   "points": [
+    "Dosyeya rênivîsê ya Wezareta Perwerdeyê daxe",
+    "Dosyeyê têxe nav axaftinê",
+    "Bixwaze ku her tim bi wê rênivîsê binivîse"
+   ],
+   "source_name": "Kurdistan24",
+   "caption": "✍️ Wezareta Perwerdeyê ya Hikûmeta Herêma Kurdistanê rêyeke sade belav kiriye da ku Jîriya Çêkirî, wek Gemini û ChatGPT, bi rênivîsa yekgirtî ya kurdî binivîse. Ev rêber ji aliyê komîteya rênivîs û xalbendiyê ya wezaretê ve hatiye amadekirin û Akademiya Kurdî ew pejirandiye.\n\nÇima girîng e? Ev sîstem li ser nivîsên înternetê hatine perwerdekirin, ku rênivîsên cuda tê de hene. Loma dema bi kurdî dinivîsin, wergerînin an nivîsan rast dikin, rênivîsa wan her tim ne yek e. Armanca wezaretê parastina yekîtiya zimanê kurdî ye di cîhana dîjîtal de.\n\nÇawa?\nYek, dosyeya \"Kurteya rênivîsa Wezareta Perwerdeyê\" daxe. Lînka daxistinê di nûçeya Kurdistan24ê de heye.\nDu, dosyeyê têxe nav axaftina bi Jîriya Çêkirî re.\nSê, jê bixwaze ku dosyeyê bi baldarî bixwîne, rêzikan ji bo xwe tomar bike û kurteyekê ji wan binivîse, da ku tu piştrast bibî ku fêm kiriye.\nÇar, jê bixwaze ku di her werger, rastkirin û nivîsandinê de bi temamî li gorî wê rênivîsê be.\n\nSînor: Wezaret bi xwe dibêje ku dibe ku Jîriya Çêkirî di destpêkê de hin xalan fêr nebe, lê bi dubarekirina daxwazê hêdî hêdî fêrî rênivîsa standard dibe. Berî ku tu nivîsê bi kar bînî, bi xwe bixwîne.\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan #Rênivîs"
+  }
+ ]
+}
