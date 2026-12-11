@@ -175,7 +175,8 @@ important sides of society):**
 
 ## 0. Setup (you are in the root of the kurdemalan GitHub repo)
 ```bash
-python -m pip install -q playwright && python -m playwright install --with-deps chromium   # use "python -m pip" (plain pip may be another Python)
+python -m pip install -q playwright      # use "python -m pip" (plain pip may be another Python)
+ls -d /opt/pw-browsers/chromium* >/dev/null 2>&1 || python -m playwright install --with-deps chromium   # only if no browser is pre-installed; render.py uses the pre-installed one
 python bot/publish.py --check        # stops here if Instagram auth fails (token is a network secret for graph.facebook.com)
 TODAY=$(TZ=America/Toronto date +%F)
 case $(date -u +%H) in 1[1-6]) RUN=a;; 1[7-9]|2[0-2]) RUN=b;; 23|0[0-1]) RUN=c;; *) RUN=d;; esac

@@ -1,7 +1,7 @@
 """Render Kurdemalan news cards (1080x1350 JPEG) from a posts.json file.
 
 Usage: python render.py posts.json OUT_DIR
-Needs: pip install playwright && python -m playwright install chromium
+Needs: pip install playwright (uses a pre-installed Chromium if the matching one is missing; else python -m playwright install chromium)
 Exit code 2 if any card's text overflows the image (shorten the text and re-run).
 """
 import os, html, json, math, pathlib, sys, datetime
@@ -539,6 +539,32 @@ def card_html(p, date_label, photo_uri=None, lang="ckb", brand=None):
             f'<body class="{lay}{" has-reg" if reg else ""}{" flagonly" if " only" in reg else ""}" style="{style}">{b}</body></html>')
 
 
+def launch_chromium(pw):
+    """Launch Chromium. If the browser build that this Playwright version expects is not
+    installed (e.g. pip installed a newer Playwright than the pre-installed browser), fall
+    back to any Chromium already on the machine (/opt/pw-browsers, ~/.cache/ms-playwright)."""
+    try:
+        return pw.chromium.launch()
+    except Exception as first:
+        if "Executable doesn't exist" not in str(first):
+            raise
+        import glob, os
+        roots = [os.environ.get("PLAYWRIGHT_BROWSERS_PATH") or "", "/opt/pw-browsers",
+                 os.path.expanduser("~/.cache/ms-playwright")]
+        pats = ["chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell",
+                "chromium-*/chrome-linux*/chrome", "chromium/chrome-linux*/chrome"]
+        cands = sorted({c for r in roots if r for pat in pats for c in glob.glob(os.path.join(r, pat))},
+                       reverse=True)
+        for exe in cands:
+            try:
+                br = pw.chromium.launch(executable_path=exe)
+                print(f"(render: using pre-installed browser {exe})", file=sys.stderr)
+                return br
+            except Exception:
+                continue
+        raise SystemExit("render: no Chromium found. Run: python -m playwright install chromium") from first
+
+
 def main():
     from playwright.sync_api import sync_playwright
     posts_file = pathlib.Path(sys.argv[1]).resolve()
@@ -553,7 +579,7 @@ def main():
         posts_file.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")  # keep the chosen looks
     bad = []
     with sync_playwright() as pw:
-        br = pw.chromium.launch()
+        br = launch_chromium(pw)
         pg = br.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=1)
         jobs = []
         for i, p in enumerate(data["posts"], 1):

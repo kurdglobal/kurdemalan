@@ -35,7 +35,8 @@ The owner's words, in short: the Kurdish homeland was divided among Iraq, Iran, 
 
 ## 0. Setup (you are in the root of the kurdemalan GitHub repo)
 ```bash
-python -m pip install -q playwright && python -m playwright install --with-deps chromium
+python -m pip install -q playwright      # use "python -m pip" (plain pip may be another Python)
+ls -d /opt/pw-browsers/chromium* >/dev/null 2>&1 || python -m playwright install --with-deps chromium   # only if no browser is pre-installed; render.py uses the pre-installed one
 python bot/publish.py --check --lang ai4k   # must say: Publishing as: ai4kurdistan 17841413209655159
 case $(date -u +%H) in 0[0-9]|1[0-1]) RUN=a;; *) RUN=b;; esac   # a = 05:00 UTC run, b = 16:00 UTC run
 WORK=images/ai4k/$(date -u +%F)-$RUN; [ -e $WORK ] && WORK=$WORK-2; mkdir -p $WORK/photos; echo "run $RUN, work dir $WORK"
