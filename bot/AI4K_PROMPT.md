@@ -62,7 +62,8 @@ WORK=images/ai4k/$(date -u +%F)-$RUN; [ -e $WORK ] && WORK=$WORK-2; mkdir -p $WO
      - how to check an AI answer.
 
      Build lessons as a series over the days (simple first, then deeper), and never repeat a lesson you have already posted (check `images/ai4k/*/posts.json`).
-  3. **Safety, or AI in Kurdistan**, taking turns:
+  3. **Safety, or AI in Kurdistan**, taking turns. An AI-in-Kurdistan story is NOT a must (the owner, 2026-12-11):
+     post one only when there is a real top story; otherwise use safety (or a second lesson).
      - Safety (`"category": "safety"`): deepfakes, voice-clone scams, fake news, privacy, protecting children, phishing with AI.
      - AI in Kurdistan (`"category": "ai-kurdistan"`): AI at Kurdistan universities, companies and government, Kurdish-language AI tools, the AI Olympiad. Sources are Rudaw and Kurdistan24 (name only, no link, as in PROMPT.md) and the institution's own page.
 - If a day has no real news, use 2 learn posts instead. Never fill the slot with weak news.
@@ -156,7 +157,12 @@ often, as **learn** posts (about one in every two or three learn slots), one cou
 ## 5. Captions
 As in PROMPT.md: the emoji and dot on their own line, the Kurdish text below, the source line and the photo line. For AI4Kurdistan:
 - End **learn** posts with one practical «هەوڵ بدە:» (try it) line.
-- Hashtags: Sorani #ژیریی_دەستکرد #AI4Kurdistan #کوردستان, Kurmanji #JîriyaÇêkirî #AI4Kurdistan #Kurdistan, at the end of each caption.
+- Hashtags (the owner, 2026-12-11): Kurdish tags in both dialects, plus ONE trending AI tag each in Farsi, Turkish and
+  Arabic, so Kurds in all four parts of Kurdistan see the posts. At the end of each caption, one line:
+  Sorani `#ژیریی_دەستکرد #JîriyaÇêkirî #AI4Kurdistan #کوردستان #<topic> #هوش_مصنوعی #YapayZeka #الذكاء_الاصطناعي`,
+  Kurmanji `#JîriyaÇêkirî #ژیریی_دەستکرد #AI4Kurdistan #Kurdistan #<topic> #هوش_مصنوعی #YapayZeka #الذكاء_الاصطناعي`.
+  Only these three non-Kurdish tags; every other tag is Kurdish. (Instagram's API cannot edit the caption of a post that is
+  already live, so older posts keep their old tags.)
 - Each post has its own caption in its own dialect (Sorani post: Sorani caption; Kurmanji post: Kurmanji caption). publish.py
   adds «سەرچاوە:» / «Çavkanî:» with the link, and «وێنە:» / «Wêne:» with the photo credit.
 - **Concise but complete (the owner, 2026-12-10):** «زۆر درێژ نەبێت، بەڵام کورتیش نەبێت، زانیاری پێویستی تێدا بێت». About
