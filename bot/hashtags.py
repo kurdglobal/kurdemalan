@@ -7,7 +7,10 @@ So every caption ends with at most 5 hashtags, most useful first:
   2. the event's or programme's own name when there is one (#ŞevaHenarî, #CanadaChildBenefit)
   3. a Kurdish-community or topic tag people really use (#Kurdish, #KurdishCanadian, #KurdishCulture, #AI)
   4. a seasonal tag only in its season (#ŞewÇile and #YaldaNight in December, #Newroz in March)
-  5. ONE brand tag, last: #کوردەماڵان (Sorani page), #Kurdemalan (Kurmanji page), #AI4Kurdistan (AI4Kurdistan)
+  5. ONE brand tag, last: #کوردەماڵان (Sorani page), #Kurdemalan (Kurmanji page)
+AI4Kurdistan has the owner's own fixed line (AI4K_PROMPT.md §5, 2026-12-11): exactly these 5, nothing else:
+  Sorani post   #ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي
+  Kurmanji post #JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي
 Never a "free" hashtag (#بەخۆڕایی, #بەلاش, #Belaş, #Free), never two brand tags.
 
     python bot/hashtags.py check posts.json      # what wordcheck.py runs
@@ -22,7 +25,13 @@ TAG = re.compile(r"#[^\s#]+")
 BRAND = {"ckb": "#کوردەماڵان", "kmr": "#Kurdemalan", "ai4k": "#AI4Kurdistan"}
 OLD_BRAND = {"#کوردەماڵان", "#کوردانی_کەنەدا", "#Kurdemalan", "#KurdênKanadayê", "#AI4Kurdistan"}
 BANNED = {"#بەخۆڕایی", "#بەلاش", "#بێبەرامبەر", "#belaş", "#free", "#freeevent", "#freeevents"}
-DEFAULT_EN = {"ckb": "#Canada", "kmr": "#Canada", "ai4k": "#ArtificialIntelligence"}
+DEFAULT_EN = {"ckb": "#Canada", "kmr": "#Canada"}
+AI4K = {"ckb": "#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
+        "kmr": "#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"}
+
+
+def dialect(caption):
+    return "ckb" if any("\u0600" <= c <= "\u06ff" for c in (caption or "")) else "kmr"
 
 
 def tags(caption):
@@ -41,6 +50,11 @@ def latin(t):
 def problems(caption, edition):
     """Errors that must stop publishing, and warnings."""
     ts, err, warn = tags(caption), [], []
+    if edition == "ai4k":
+        want = AI4K[dialect(caption)]
+        if ts != want.split():
+            err.append(f"AI4Kurdistan uses exactly this line (owner): {want}")
+        return err, warn
     if len(ts) > MAX:
         err.append(f"{len(ts)} hashtags: Instagram allows {MAX}. Keep the {MAX} most useful (see bot/hashtags.py)")
     bad = [t for t in ts if t.lower() in BANNED]
@@ -54,8 +68,10 @@ def problems(caption, edition):
     return err, warn
 
 
-def new_line(old, edition):
+def new_line(old, edition, caption=""):
     """A rule-following hashtag line built from a post's old hashtags (for posts already live)."""
+    if edition == "ai4k":
+        return AI4K[dialect(caption)]
     keep = [t for t in old if t not in OLD_BRAND and t.lower() not in BANNED]
     en = [t for t in keep if latin(t)]
     ku = [t for t in keep if not latin(t)]
@@ -111,7 +127,7 @@ def retro(edition, out=None):
             continue
         todo += 1
         lines += [f"## {m.get('timestamp', '')[:10]} · {first}", m.get("permalink", ""), "", "Old: " + " ".join(old),
-                  "", "New:", "", "```", new_line(old, edition), "```", ""]
+                  "", "New:", "", "```", new_line(old, edition, m.get("caption", "")), "```", ""]
     lines.insert(2, f"{todo} posts to change.")
     text = "\n".join(lines) + "\n"
     if out:
