@@ -446,8 +446,25 @@ Caption format (max 2,200 characters):
 سەرچاوە: <outlet name>
 🔗 <source_url>          ← ONLY for non-Kurdish-news sources; for Rudaw, Kurdistan24, NRT, Kurdsat... write the name only
 
-#کوردەماڵان #کوردانی_کەنەدا <3–5 relevant hashtags, Kurdish + English>
+<at most 5 hashtags, most useful first, #کوردەماڵان last: see «Hashtags» below>
 ```
+### Hashtags (the owner, 2026-12-11): at most 5, chosen to be FOUND
+Instagram allows at most 5 hashtags per post (since December 2025) and says a few specific tags beat many general ones.
+Hashtags help people find a post in Instagram search; the caption's words do too. "Trending" tags (#news, #viral) are
+crowded and bury the post: use tags people really search or follow. At the end of the caption, at most 5, in this order:
+1. The most searched English tag for the place or topic: #Vancouver, #Toronto, #Montreal, #TorontoEvents,
+   #CanadaImmigration, #IRCC, #CanadaJobs, #BCHousing (one or two).
+2. The event's or programme's own name when there is one: #ŞevaHenarî, #CanadaChildBenefit, #TOHU.
+3. A Kurdish-community or topic tag people use: #Kurdish, #KurdishCanadian, #KurdishCulture, #Kurdistan; or a Kurdish
+   tag for the topic (#تەندروستی, #Tenduristî).
+4. A seasonal tag only in its season: #ŞewÇile and #YaldaNight (December), #Newroz (March), #Christmas, #CanadaDay.
+5. ONE brand tag, last: #کوردەماڵان on @kurdemalan.ca, #Kurdemalan on @kurdemalan.ca_k (no more #کوردانی_کەنەدا /
+   #KurdênKanadayê next to it).
+Never a "free" tag (#بەخۆڕایی, #بەلاش, #Belaş, #Free). Also put the searchable words in the first two lines of the
+caption: the city, the topic and, where it helps, the English name in brackets («لە ڤانکووڤەر (Vancouver)»).
+Before choosing, read the newest reports/reach-*.md if there is one, and prefer the tags and topics that reached most people.
+bot/wordcheck.py stops a post with more than 5 hashtags, two brand tags or a "free" tag; publish.py refuses more than 5.
+
 **Alignment rule (always):** Instagram mis-aligns a Kurdish line that starts with an emoji, symbol or Latin text.
 So a line may only start with a Kurdish word. If a paragraph opens with an emoji, write the emoji and a dot on
 their own line, then the text on the next line:
@@ -616,8 +633,8 @@ mkdir -p $WORK-kmr
   sentence with a verb («Sînor dibe 7,500 dolar»). `tag` in Kurmanji: Pere û bac, Koç û penaberî, Kar, Xwendin û kar, Tenduristî,
   Xanî û kirê, Malbat û zarok, Çalakî, Civak, Fêrbûna ziman, Ewlehî, Hatin û çûn, Kurdên Kanadayê.
 - Caption: same structure as the Sorani caption (headline, 2–4 short paragraphs: who it is for, what they get, how to get it,
-  deadline, cost, official link), then «Çavkanî: <name>» + «🔗 <url>» (Kurdish news outlets: name only, no link), then hashtags:
-  `#Kurdemalan #KurdênKanadayê <3–5 relevant hashtags, Kurmanji + English>`. No right-to-left alignment rule is needed.
+  deadline, cost, official link), then «Çavkanî: <name>» + «🔗 <url>» (Kurdish news outlets: name only, no link), then at most 5
+  hashtags by the «Hashtags» rules in section 3, with #Kurdemalan last. No right-to-left alignment rule is needed.
 - Before publishing, read every Kurmanji title, point and caption once more only for spelling (ç ê î ş û), izafe and natural
   Kurmanji. If you are not sure of a Kurmanji word, use the word Rudaw/Kurdistan24 Kurmancî use (search their site), or a simpler one.
 

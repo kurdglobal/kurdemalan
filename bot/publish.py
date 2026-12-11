@@ -362,6 +362,8 @@ def publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log):
             caption = rtl_fix(caption)
         if len(caption) > 2200:
             raise SystemExit(f"{slug}: caption is {len(caption)} chars (Instagram max 2200).")
+        if len(set(t.lower() for t in re.findall(r"#[^\s#]+", caption))) > 5:  # Instagram's limit (owner, 2026-12-11)
+            raise SystemExit(f"{slug}: more than 5 hashtags (Instagram's limit). Run bot/wordcheck.py and fix it.")
         jpg = img_dir / f"{slug}.jpg"
         url = host_image(jpg, gh)
         print(f"{slug}: hosted at {url}")

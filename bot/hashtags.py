@@ -1,0 +1,132 @@
+"""Hashtag rules for Kurdemalan and AI4Kurdistan (the owner, 2026-12-11).
+
+Instagram allows at most 5 hashtags per post (since December 2025), and says a few specific hashtags work better
+than many general ones. Hashtags help people find a post in search; they do not raise reach by themselves.
+So every caption ends with at most 5 hashtags, most useful first:
+  1. the most searched English tag for the place or topic (#Vancouver, #TorontoEvents, #CanadaImmigration, #IRCC)
+  2. the event's or programme's own name when there is one (#ŞevaHenarî, #CanadaChildBenefit)
+  3. a Kurdish-community or topic tag people really use (#Kurdish, #KurdishCanadian, #KurdishCulture, #AI)
+  4. a seasonal tag only in its season (#ŞewÇile and #YaldaNight in December, #Newroz in March)
+  5. ONE brand tag, last: #کوردەماڵان (Sorani page), #Kurdemalan (Kurmanji page), #AI4Kurdistan (AI4Kurdistan)
+Never a "free" hashtag (#بەخۆڕایی, #بەلاش, #Belaş, #Free), never two brand tags.
+
+    python bot/hashtags.py check posts.json      # what wordcheck.py runs
+    python bot/hashtags.py retro ckb|kmr|ai4k [OUT.md]
+        lists the posts live on that Instagram account (needs the Instagram auth, as publish.py) and gives each one a
+        new hashtag line by these rules, for the owner to paste in the Instagram app (the API cannot edit captions).
+"""
+import json, pathlib, re, sys
+
+MAX = 5
+TAG = re.compile(r"#[^\s#]+")
+BRAND = {"ckb": "#کوردەماڵان", "kmr": "#Kurdemalan", "ai4k": "#AI4Kurdistan"}
+OLD_BRAND = {"#کوردەماڵان", "#کوردانی_کەنەدا", "#Kurdemalan", "#KurdênKanadayê", "#AI4Kurdistan"}
+BANNED = {"#بەخۆڕایی", "#بەلاش", "#بێبەرامبەر", "#belaş", "#free", "#freeevent", "#freeevents"}
+DEFAULT_EN = {"ckb": "#Canada", "kmr": "#Canada", "ai4k": "#ArtificialIntelligence"}
+
+
+def tags(caption):
+    seen, out = set(), []
+    for t in TAG.findall(caption or ""):
+        t = t.rstrip(".,،;:!?»)")
+        if t.lower() not in seen:
+            seen.add(t.lower()); out.append(t)
+    return out
+
+
+def latin(t):
+    return bool(re.search(r"[A-Za-z]", t))
+
+
+def problems(caption, edition):
+    """Errors that must stop publishing, and warnings."""
+    ts, err, warn = tags(caption), [], []
+    if len(ts) > MAX:
+        err.append(f"{len(ts)} hashtags: Instagram allows {MAX}. Keep the {MAX} most useful (see bot/hashtags.py)")
+    bad = [t for t in ts if t.lower() in BANNED]
+    if bad:
+        err.append(f"no 'free' hashtag: {' '.join(bad)}")
+    brands = [t for t in ts if t in OLD_BRAND]
+    if len(brands) > 1:
+        err.append(f"one brand tag only ({BRAND.get(edition, brands[0])}), not {' '.join(brands)}")
+    if ts and not any(latin(t) for t in ts if t not in OLD_BRAND):
+        warn.append("no English hashtag: add the most searched English tag for the place or topic")
+    return err, warn
+
+
+def new_line(old, edition):
+    """A rule-following hashtag line built from a post's old hashtags (for posts already live)."""
+    keep = [t for t in old if t not in OLD_BRAND and t.lower() not in BANNED]
+    en = [t for t in keep if latin(t)]
+    ku = [t for t in keep if not latin(t)]
+    if not en:
+        en = [DEFAULT_EN[edition]]
+    pick = (en[:3] + ku)[:MAX - 1]
+    return " ".join(pick + [BRAND[edition]])
+
+
+def edition_of(data, p):
+    if data.get("brand") == "ai4k" or p.get("account") == "ai4k":
+        return "ai4k"
+    return "kmr" if (p.get("lang") or data.get("lang")) == "kmr" else "ckb"
+
+
+def check_file(path):
+    data = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+    bad = 0
+    for p in data.get("posts", []):
+        err, warn = problems(p.get("caption", ""), edition_of(data, p))
+        for e in err:
+            bad += 1; print(f'{p.get("slug")} hashtags: {e}')
+        for w in warn:
+            print(f'WARN {p.get("slug")} hashtags: {w}')
+    return bad
+
+
+def retro(edition, out=None):
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    import publish as P  # Instagram auth as in publish.py (never printed)
+    ig = P.check(edition)
+    media, after = [], None
+    while True:
+        kw = {"fields": "id,permalink,timestamp,caption", "limit": 100}
+        if after:
+            kw["after"] = after
+        r = P.api("GET", f"{ig}/media", **kw)
+        media += r.get("data", [])
+        after = (r.get("paging") or {}).get("cursors", {}).get("after")
+        if not after or not r.get("data") or not (r.get("paging") or {}).get("next"):
+            break
+    name = {"ckb": "@kurdemalan.ca", "kmr": "@kurdemalan.ca_k", "ai4k": "@ai4kurdistan"}[edition]
+    lines = [f"# {name}: new hashtag lines ({len(media)} live posts)", "",
+             "Open each link, tap ⋯ › Edit, delete the old hashtag line at the end of the caption and paste the new one.",
+             "Posts marked OK already follow the rules.", ""]
+    todo = 0
+    for m in sorted(media, key=lambda m: m.get("timestamp", ""), reverse=True):
+        old = tags(m.get("caption", ""))
+        err, _ = problems(m.get("caption", ""), edition)
+        first = next((l for l in (m.get("caption") or "").split("\n") if any(c.isalpha() for c in l)), "")[:70]
+        if not err:
+            lines += [f"- OK {m.get('timestamp', '')[:10]} {m.get('permalink')} {first}"]
+            continue
+        todo += 1
+        lines += [f"## {m.get('timestamp', '')[:10]} · {first}", m.get("permalink", ""), "", "Old: " + " ".join(old),
+                  "", "New:", "", "```", new_line(old, edition), "```", ""]
+    lines.insert(2, f"{todo} posts to change.")
+    text = "\n".join(lines) + "\n"
+    if out:
+        pathlib.Path(out).parent.mkdir(parents=True, exist_ok=True)
+        pathlib.Path(out).write_text(text, encoding="utf-8")
+    print(f"{name}: {len(media)} live posts, {todo} to change" + (f" -> {out}" if out else ""))
+    return text
+
+
+if __name__ == "__main__":
+    if len(sys.argv) > 2 and sys.argv[1] == "check":
+        n = check_file(sys.argv[2])
+        print("OK: hashtags" if not n else f"{n} hashtag problem(s)")
+        sys.exit(1 if n else 0)
+    elif len(sys.argv) > 2 and sys.argv[1] == "retro":
+        retro(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
+    else:
+        print(__doc__)

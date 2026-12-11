@@ -8,7 +8,7 @@ Also enforces the owner's Kurdistan RED LINE (see below).
 Exit 0 = clean (WARN lines do not fail, but read each one and fix it if it is wrong). Exit 1 = a banned word was found: fix it (the message says what to write instead) and run again.
 A card image cannot be fixed after publishing, so never publish with exit 1.
 """
-import json, re, sys
+import json, os, re, sys
 
 L = r"(?<![ؠ-ۿ‌])"   # no Arabic-script letter before
 R = r"(?![ؠ-ۿ‌])"    # no Arabic-script letter after
@@ -139,6 +139,10 @@ def main():
             n = len(re.findall(FREE_RX, " ".join(t for _, t in texts(p))))
             if n > 2:
                 print(f'WARN {p.get("slug")}: "free" {n} times -> {FREE_MSG}')
+    # Hashtags (the owner, 2026-12-11): at most 5, one brand tag, no "free" tag; see bot/hashtags.py
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import hashtags
+    bad += hashtags.check_file(sys.argv[1])
     print("OK: no banned words" if not bad else f"{bad} banned word(s): fix them and run again")
     sys.exit(1 if bad else 0)
 
