@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-11",
+ "posts": [
+  {
+   "slug": "vancouver-rental-incentives-cmhc-2026",
+   "category": "housing",
+   "tag": "خانوو و کرێ",
+   "region": "bc",
+   "topic": 8,
+   "area": "A",
+   "kind": "news",
+   "layout": "clean",
+   "sub": "مێترۆ ڤانکووڤەر",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Buiobuione / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:False_Creek_Vancouver_British_Columbia_Canada_01.jpg"
+   },
+   "title": "لە ڤانکووڤەر خانووی بەکرێ زیاتر بووە",
+   "points": [],
+   "source_name": "دەیلی هایڤ",
+   "source_name_orig": "Daily Hive",
+   "source_url": "https://dailyhive.com/vancouver/vancouver-vacancy-rate-2026-steady-supply-demand",
+   "caption": "🏢.\nلە ڤانکووڤەر خانووی بەکرێ زیاتر بووە و خاوەن خانووەکان بۆ کرێچی ڕکابەری دەکەن\n\nکۆمپانیای قەرزی خانووبەرە و نیشتەجێبوونی کەنەدا (CMHC) ڕاپۆرتی ساڵانەی بازاڕی کرێی بڵاو کردەوە. ئەمساڵ لە مێترۆ ڤانکووڤەر زیاتر لە 5,500 ئاپارتمانی نوێ کە تایبەتن بە کرێ، خراونەتە بازاڕەوە. هاوکات ژمارەی خوێندکارانی نێودەوڵەتی و دانیشتووانی کاتی کەم بووەتەوە، بۆیە داواکاری بۆ خانووی بەکرێ کەمتر بووە.\n\nژمارەکان\nڕێژەی ئاپارتمانی چۆڵ 3.6%ە و لە کۆندۆی بەکرێدا 2.9%ە.\nتێکڕای کرێی ئاپارتمانی دوو ژووری 2,419 دۆلارە و لە کۆندۆدا 2,960 دۆلارە.\nتێکڕای کرێ ئەمساڵ تەنها 1.8% بەرز بووەتەوە.\n\nچی بۆ کرێچیی نوێ پێشکەش دەکرێت؟\nئێستا خاوەن خانوو و کۆمپانیاکانی بەڕێوەبردنی خانوو بۆ دۆزینەوەی کرێچی ڕکابەری دەکەن. بۆ نموونە ئەمانە بۆ کرێچیی نوێ دابین دەکرێت:\nیەک یان دوو مانگ بێ کرێ\nکارتی دیاری\nشوێنی ئۆتۆمبێل بێ پارە\nکۆگای کەلوپەل (لۆکەر) بێ پارە\n\nگرانی هێشتا کێشەیە\nئابووریناسی سەرەکیی CMHC بۆ مێترۆ ڤانکووڤەر شیڤا مۆشتەری دووستە. ئەو دەڵێت کرێچییان ئێستا هەڵبژاردنی زیاتریان هەیە، بەڵام کێشەی گرانی چارەسەر نەبووە. تەنها 3%ی خانووە بەکرێکانی ڤانکووڤەر بۆ ئەو خێزانانە گونجاوە کە داهاتیان لە هەموو کەمترە.\nئەگەر بەدوای خانوودا دەگەڕێیت، لە خاوەن خانووەکە بپرسە ئایا ئاسانکاریی لەم جۆرە هەیە.\n\nسەرچاوە: دەیلی هایڤ (Daily Hive)\n🔗 https://dailyhive.com/vancouver/vancouver-vacancy-rate-2026-steady-supply-demand\n\n#کوردەماڵان #کوردانی_کەنەدا #ڤانکووڤەر #کرێی_خانوو #Vancouver #Rent #CMHC"
+  },
+  {
+   "slug": "costco-black-garlic-cheese-listeria-recall",
+   "category": "food",
+   "tag": "ئاگاداری",
+   "region": "ca",
+   "topic": 12,
+   "area": "A",
+   "kind": "news",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Sikander Iqbal / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Thorncliffe_Park_Costco_-_02.jpg"
+   },
+   "title": "ئاگاداری بۆ کڕیارانی پەنیر لە کۆستکۆ",
+   "points": [
+    "پەنیرەکە مەترسیی لیستێریای هەیە",
+    "قەبارەکەی 500 گرامە",
+    "کۆستکۆ هەموو پارەکەت دەداتەوە"
+   ],
+   "source_name": "دەیلی هایڤ",
+   "source_name_orig": "Daily Hive",
+   "source_url": "https://dailyhive.com/canada/costco-recall-canada-cheese-le-fromage-au-village",
+   "caption": "⚠️.\nئەگەر پەنیری سیری ڕەشت لە کۆستکۆ کڕیوە، مەیخۆ\n\nکۆستکۆی کەنەدا ئاگادارییەکی بۆ کڕیارانی هەموو کەنەدا بڵاو کردەوە. کۆمپانیای Le Fromage au Village داوای گەڕاندنەوەی هەندێک لە پەنیری سیری ڕەش (Black Garlic Cheese) دەکات، چونکە لەوانەیە بەکتریای لیستێریای تێدا بێت.\n\nکام بەرهەم؟\nپەنیری Black Garlic Cheese ی کۆمپانیای Le Fromage au Village، قەبارەی 500 گرام\nبەرواری «باشترە پێش ئەم ڕۆژە بخورێت»: لە 25ی مەی تا 12ی جوولای 2027\nلە نێوان ئۆگەست و دیسەمبەری 2026دا لە کۆستکۆ فرۆشراوە\n\nچی بکەیت؟\nمەیخۆ و بە کەسی تریشی مەدە.\nبیبەرەوە بۆ هەر کۆگایەکی کۆستکۆ، هەموو پارەکەت دەدرێتەوە.\nبۆ پرسیار پەیوەندی بە کۆمپانیاکەوە بکە، ژمارەی تەلەفۆن: 819-625-2255\n\nبۆچی مەترسیدارە؟\nخواردنێک کە لیستێریای تێدایە لەوانەیە بۆن و ڕەنگی نەگۆڕێت، بەڵام مرۆڤ نەخۆش دەخات. نیشانەکانی بریتین لە ڕشانەوە، دڵتێکەڵهاتن، تای بەردەوام، ئازاری ماسوولکە، سەرئێشەی توند و ڕەقبوونی مل. ئەگەر پێت وایە نەخۆش کەوتوویت، پەیوەندی بە پزیشکەوە بکە.\n\nسەرچاوە: دەیلی هایڤ (Daily Hive)\n🔗 https://dailyhive.com/canada/costco-recall-canada-cheese-le-fromage-au-village\n\n#کوردەماڵان #کوردانی_کەنەدا #ئاگاداری #تەندروستی #Costco #Recall #Listeria"
+  },
+  {
+   "slug": "cpkc-holiday-train-metro-vancouver-dec-19-20",
+   "category": "events",
+   "tag": "بۆنە و چالاکی",
+   "region": "bc",
+   "topic": 13,
+   "area": "B",
+   "kind": "recreation",
+   "layout": "poster",
+   "highlight": "شەمەندەفەری جەژن",
+   "photo": {
+    "file": "photos/04.jpg",
+    "credit": "Photo: -Tayasuune- / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:CPR_%27Holiday%27_Train_2008.jpg"
+   },
+   "title": "شەمەندەفەری جەژن لە 5 شار دەوەستێت",
+   "points": [
+    "شەممە و یەکشەممە، کۆنسێرت بۆ هەمووان"
+   ],
+   "source_name": "دەیلی هایڤ",
+   "source_name_orig": "Daily Hive",
+   "source_url": "https://dailyhive.com/vancouver/cpkc-holiday-train-bc-headliner-2026",
+   "caption": "🚂.\nشەمەندەفەری جەژن 19 و 20ی دیسەمبەر لە 5 شاری نزیک ڤانکووڤەر دەوەستێت\n\nشەمەندەفەری ڕازاوەی جەژن (CPKC Holiday Train) شەممە و یەکشەممەی داهاتوو دێتە ناوچەی ڤانکووڤەر. لە هەر وێستگەیەک کۆنسێرتێک بۆ هەمووان ساز دەکرێت و گرووپی سام ڕۆبەرتس (Sam Roberts Band) و ئۆوین ڕیگلینگ (Owen Riegling) گۆرانی دەڵێن.\n\nکات و شوێن (بە کاتی ڤانکووڤەر)\nشەممە 19ی دیسەمبەر:\nئاگەسی (Agassiz): 5:45 تا 6:15ی ئێوارە\nمەیپل ڕیج (Maple Ridge): 8 تا 8:30ی شەو\nپیت مێدۆز (Pitt Meadows): 9:05 تا 9:35ی شەو\nیەکشەممە 20ی دیسەمبەر:\nپۆرت مودی (Port Moody): 5:15 تا 5:45ی ئێوارە\nپۆرت کۆکیتلام (Port Coquitlam): 6:45 تا 7:15ی ئێوارە\n\nیارمەتی بۆ بانکی خواردن\nئەم گەشتە بۆ کۆکردنەوەی پارە و خواردنە بۆ بانکەکانی خواردنی ناوچەکان. پارەی بەشداری لێ وەرناگیرێت، بەڵام داوا لە بەشداربووان کراوە خواردن یان پارە بۆ بانکی خواردنی ناوچەکەیان ببەخشن.\nباشترە زوو بچیت و جلی گەرم لەبەر بکەیت.\n\nسەرچاوە: دەیلی هایڤ (Daily Hive)\n🔗 https://dailyhive.com/vancouver/cpkc-holiday-train-bc-headliner-2026\n\n#کوردەماڵان #کوردانی_کەنەدا #بۆنەکانی_زستان #کۆنسێرت #HolidayTrain #Vancouver #MapleRidge"
+  },
+  {
+   "slug": "changpeng-zhao-richest-canadian-2026",
+   "category": "money",
+   "tag": "ئابووری",
+   "region": "ca",
+   "topic": 2,
+   "area": "A",
+   "kind": "news",
+   "layout": "split",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Web Summit / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_-_Press_Conferences_BE0_7008_(52471976626).jpg"
+   },
+   "title": "کەنەدییەک 96.8 ملیار دۆلاری هەیە",
+   "points": [],
+   "source_name": "دەیلی هایڤ",
+   "source_name_orig": "Daily Hive",
+   "source_url": "https://dailyhive.com/canada/canadas-richest-person-changpeng-zhao",
+   "caption": "💰.\nدامەزرێنەری بایننس بۆ دووەم ساڵ لەسەریەک دەوڵەمەندترین کەسی کەنەدایە\n\nگۆڤاری ماکلینز (Maclean's) لیستی ساڵانەی دەوڵەمەندترین کەسانی کەنەدای بڵاو کردەوە. چانگ‌پەنگ جاو (Changpeng Zhao) بۆ دووەم ساڵ لەسەریەک یەکەمی لیستەکەیە.\n\nسامانەکەی چەندە؟\nبە خەمڵاندنی ماکلینز، سامانی جاو 96.8 ملیار دۆلارە. پار 91.3 ملیار دۆلار بوو، واتە لە ماوەی ساڵێکدا 5.5 ملیار دۆلار زیادی کردووە. ئەگەر هەموو ڕۆژێک یەک ملیۆن دۆلار خەرج بکات، نزیکەی 265 ساڵی دەوێت تا سامانەکەی تەواو بێت.\n\nجاو کێیە؟\nجاو کەنەدییەکی چینی‌ڕەگەزە و پرۆگرامسازە. ساڵی 2017 بایننسی دامەزراند، کە گەورەترین بازاڕی ئاڵوگۆڕی دراوی دیجیتاڵییە (کریپتۆ) لە جیهاندا. ساڵی 2023 واز لە پۆستی بەڕێوەبەری کۆمپانیاکە هێنا، بەڵام هێشتا 90%ی کۆمپانیاکە هی ئەوە.\nلە ئەمریکا دانی بەوەدا نا کە کۆمپانیاکەی بەرنامەیەکی کاریگەری بۆ ڕێگرتن لە سپیکردنەوەی پارە نەبووە. 50 ملیۆن دۆلار سزای دا و 4 مانگ لە زیندانێکی کالیفۆرنیا بوو. ئێستا لە ئەبووزەبی دەژی.\n\nسەرچاوە: دەیلی هایڤ (Daily Hive)\n🔗 https://dailyhive.com/canada/canadas-richest-person-changpeng-zhao\n\n#کوردەماڵان #کوردانی_کەنەدا #ئابووری #کەنەدا #Binance #Macleans #Canada"
+  }
+ ]
+}
