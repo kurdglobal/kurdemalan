@@ -1,0 +1,23 @@
+[
+ {
+  "slug": "01-ai-radiologists-brain-mri",
+  "source_url": "https://www.nature.com/articles/s41467-026-79653-9",
+  "message_id": 78,
+  "text_id": 80,
+  "link": "https://t.me/AI4Kurdistan/78"
+ },
+ {
+  "slug": "03-how-ai-learns",
+  "source_url": "https://course.elementsofai.com/4/1",
+  "message_id": 81,
+  "text_id": 83,
+  "link": "https://t.me/AI4Kurdistan/81"
+ },
+ {
+  "slug": "05-gemini-verify-ai-images",
+  "source_url": "https://support.google.com/gemini/answer/16722517?hl=en",
+  "message_id": 84,
+  "text_id": 86,
+  "link": "https://t.me/AI4Kurdistan/84"
+ }
+]
