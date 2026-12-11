@@ -157,12 +157,12 @@ often, as **learn** posts (about one in every two or three learn slots), one cou
 ## 5. Captions
 As in PROMPT.md: the emoji and dot on their own line, the Kurdish text below, the source line and the photo line. For AI4Kurdistan:
 - End **learn** posts with one practical «هەوڵ بدە:» (try it) line.
-- Hashtags (the owner, 2026-12-11): Kurdish tags in both dialects, plus ONE trending AI tag each in Farsi, Turkish and
-  Arabic, so Kurds in all four parts of Kurdistan see the posts. At the end of each caption, one line:
-  Sorani `#ژیریی_دەستکرد #JîriyaÇêkirî #AI4Kurdistan #کوردستان #<topic> #هوش_مصنوعی #YapayZeka #الذكاء_الاصطناعي`,
-  Kurmanji `#JîriyaÇêkirî #ژیریی_دەستکرد #AI4Kurdistan #Kurdistan #<topic> #هوش_مصنوعی #YapayZeka #الذكاء_الاصطناعي`.
-  Only these three non-Kurdish tags; every other tag is Kurdish. (Instagram's API cannot edit the caption of a post that is
-  already live, so older posts keep their old tags.)
+- Hashtags (the owner, 2026-12-11): EXACTLY 5 hashtags, one line at the end of each caption: 2 Kurdish (both dialects)
+  and the most-used AI hashtag in Farsi, Turkish and Arabic, so Kurds who follow Farsi, Turkish and Arabic pages see the
+  Kurdish posts. No other hashtags (no #AI4Kurdistan, #کوردستان or topic tags).
+  Sorani post:   `#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي`
+  Kurmanji post: `#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي`
+  (The Instagram API can neither edit a live caption nor comment with this token; the owner changes old posts by hand.)
 - Each post has its own caption in its own dialect (Sorani post: Sorani caption; Kurmanji post: Kurmanji caption). publish.py
   adds «سەرچاوە:» / «Çavkanî:» with the link, and «وێنە:» / «Wêne:» with the photo credit.
 - **Concise but complete (the owner, 2026-12-10):** «زۆر درێژ نەبێت، بەڵام کورتیش نەبێت، زانیاری پێویستی تێدا بێت». About
