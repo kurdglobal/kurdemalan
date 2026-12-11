@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-11",
+ "posts": [
+  {
+   "slug": "stellantis-brampton-sale-reversed",
+   "category": "jobs",
+   "tag": "کار و ئابووری",
+   "region": "on",
+   "topic": 1,
+   "area": "A",
+   "kind": "news",
+   "layout": "clean",
+   "sub": "برامپتن",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Marek Ślusarczyk (Tupungato) Photo portfolio / Wikimedia Commons / CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice,_Poland.jpg"
+   },
+   "title": "کارگەی ستێلانتیس لە برامپتن نافرۆشرێت",
+   "points": [],
+   "source_name": "سی تی ڤی نیوز",
+   "source_name_orig": "CTV News",
+   "source_url": "https://www.ctvnews.ca/business/autos/article/stellantis-agrees-to-reverse-sale-of-idled-ontario-assembly-plant-says-union/",
+   "caption": "🚗.\nکۆمپانیای ستێلانتیس کارگە ڕاوەستاوەکەی خۆی لە برامپتن نافرۆشێت\n\nحکوومەتی فیدراڵ، حکوومەتی ئانتاریۆ و سەندیکای یونیفۆر (Unifor) ڕۆژی هەینی 11ی دیسەمبەر لە بەیاننامەیەکی هاوبەشدا ڕایانگەیاند کە کۆمپانیای ئۆتۆمبێلسازیی ستێلانتیس (Stellantis) کارگەکەی برامپتن بە کۆمپانیای ڕۆشێل (Roshel) نافرۆشێت. ڕۆشێل کۆمپانیایەکی کەنەدییە و لە بواری بەرگریدا کار دەکات.\n\nڕێککەوتنەکە چی تێدایە؟\nهەردوو حکوومەت بۆ ماوەی سێ ساڵ، ساڵانە تا 159 ملیۆن دۆلار دەدەن بە ستێلانتیس. دوو لەسەر سێی پارەکە حکوومەتی فیدراڵ دەیدات و یەک لەسەر سێی حکوومەتی ئانتاریۆ.\nستێلانتیس تا 31ی دیسەمبەری 2029 خاوەنی کارگەکە دەمێنێت. لە ماوەی ئەو سێ ساڵەدا بێ ڕەزامەندیی هەر چوار لایەن بۆی نییە کارگەکە بفرۆشێت.\nلایەنەکان دەیانەوێت کارگەکە بکەنە ناوچەیەکی پیشەسازی بۆ چەند جۆرە کارێک. تا 1ی مارچی 2027 لیستی ئەو کارانە ئامادە دەکەن. لە گفتوگۆکاندا باسی دروستکردنی ئۆتۆمبێلی کارەبایی و پیشەسازیی بەرگری کراوە.\n\nبۆچی گرنگە؟\nکارگەکە لە دیسەمبەری 2023ەوە ڕاوەستاوە و زیاتر لە 2,200 کرێکاری بێکار بوون و ئێستا پارەی بێکاری وەردەگرن. ستێلانتیس لە 9ی نۆڤەمبەر فرۆشتنی کارگەکەی ڕاگەیاندبوو و مارک کارنی سەرۆکوەزیرانی کەنەدا بە توندی ڕەخنەی لێ گرتبوو.\nبەپێی ڕێککەوتنەکە، ستێلانتیس بەڵێنەکانی خۆی بۆ کارگەی وینزەریش (Windsor) جێبەجێ دەکات، لەوانە پاراستنی هەلی کار و بەردەوامبوونی دروستکردنی ئۆتۆمبێل.\n\nسەرچاوە: سی تی ڤی نیوز (CTV News)\n🔗 https://www.ctvnews.ca/business/autos/article/stellantis-agrees-to-reverse-sale-of-idled-ontario-assembly-plant-says-union/\n\n#کوردەماڵان #کوردانی_کەنەدا #ئانتاریۆ #برامپتن #کار #Stellantis #Brampton"
+  },
+  {
+   "slug": "toronto-ai-data-centre-moratorium",
+   "category": "canada",
+   "tag": "ژیریی دەستکرد",
+   "region": "on",
+   "topic": 24,
+   "area": "A",
+   "kind": "ai",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: BalticServers.com / Wikimedia Commons / CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
+   },
+   "title": "تۆرۆنتۆ ناوەندی داتای زەبەلاح ڕادەگرێت",
+   "points": [
+    "بۆ یەک ساڵ مۆڵەتی بینای نوێ نادرێت",
+    "بینای 5,000 مەتر دووجا و زیاتر دەگرێتەوە",
+    "شار کاریگەرییان لەسەر ئاو و کارەبا دەپشکنێت"
+   ],
+   "source_name": "سی تی ڤی نیوز",
+   "source_name_orig": "CTV News",
+   "source_url": "https://www.ctvnews.ca/toronto/politics/toronto-city-hall/article/toronto-council-approves-one-year-moratorium-on-hyperscale-data-centres/",
+   "caption": "🤖.\nتۆرۆنتۆ بۆ ماوەی یەک ساڵ مۆڵەت بە ناوەندی داتای زەبەلاحی ژیریی دەستکرد نادات\n\nئەنجومەنی شاری تۆرۆنتۆ ڕۆژی پێنجشەممە 10ی دیسەمبەر دەنگی بە ڕاگرتنێکی کاتیی یەک ساڵە دا. لەم ماوەیەدا شار مۆڵەتی بیناسازی بە ناوەندی داتای زۆر گەورە (hyperscale) نادات کە ڕووبەرەکەیان 5,000 مەتر دووجا یان زیاترە. ئەم ناوەندانە هێزی کۆمپیوتەر بۆ بەرنامەکانی ژیریی دەستکرد دابین دەکەن.\n\nبۆچی؟\nئەلێخاندرا براڤۆ (Alejandra Bravo) ئەندامی ئەنجومەنی شار، کە پێشنیارەکەی کرد، دەڵێت ئەم ناوەندانە ئاو و کارەبایەکی زۆری شار بەکار دەهێنن و دەشێت دەنگەدەنگ و پیسبوونی هەوا دروست بکەن.\nشار لەم ساڵەدا کاریگەرییەکانیان هەڵدەسەنگێنێت.\nڕاگرتنەکە تەنها ناوچە پیشەسازییە دیاریکراوەکانی شار دەگرێتەوە.\nلانیکەم 6 شاری تری ئانتاریۆ، لەوانە میسیساگا، پێشتر هەنگاوی هاوشێوەیان ناوە.\n\nحکوومەتی ئانتاریۆ دەڵێت ناوەندی داتا دەبێت هەموو تێچووی وزەی خۆی بدات. داگ فۆرد سەرۆکی حکوومەتی ئانتاریۆ ناوەندی داتا بە «ڕێگای داهاتوو» دەزانێت و ڕەخنەی لە ڕاگرتنی شارەکان گرتووە.\n\nسەرچاوە: سی تی ڤی نیوز (CTV News)\n🔗 https://www.ctvnews.ca/toronto/politics/toronto-city-hall/article/toronto-council-approves-one-year-moratorium-on-hyperscale-data-centres/\n\n#کوردەماڵان #کوردانی_کەنەدا #ژیریی_دەستکرد #تۆرۆنتۆ #AI #DataCentres #Toronto"
+  },
+  {
+   "slug": "acces-cybersecurity-connections-2027",
+   "category": "jobs",
+   "tag": "هەلی کار",
+   "region": "on",
+   "topic": 18,
+   "area": "A",
+   "kind": "opportunity",
+   "layout": "split",
+   "split_bg": "light",
+   "sub": "خولی 8 هەفتەیی",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Tirza van Dijk tirzavandijk / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Laptop_coding_programs_(Unsplash).jpg"
+   },
+   "title": "خولی ئاسایشی سایبەری بۆ پسپۆڕانی کۆچبەر",
+   "points": [],
+   "source_name": "ACCES Employment",
+   "source_name_orig": "ACCES Employment",
+   "source_url": "https://accesemployment.ca/programs/bridging-and-sector-specific-programs/cybersecurity-connections",
+   "caption": "💻.\nخولێکی 8 هەفتەیی بۆ ئەو کۆچبەرانەی لە دەرەوەی کەنەدا لە بواری کۆمپیوتەر (IT) خوێندوویانە و کاریان کردووە\n\nدەزگای ACCES Employment لە تۆرۆنتۆ بەرنامەی Cybersecurity Connections پێشکەش دەکات. ئامانجی ئەوەیە پسپۆڕانی کۆمپیوتەری کۆچبەر لە بواری خۆیاندا لە کەنەدا کار بدۆزنەوە. بەشداربوون پارەی لێ وەرناگیرێت.\n\nچی پێشکەش دەکرێت؟\nوانەی ئۆنلاینی ئاسایشی سایبەری لە دەزگایەکی ناسراوەوە\nناساندنی بازاڕی کاری ئاسایشی سایبەری لە کەنەدا\nڕاهێنان لە زمانی کار و پەیوەندی لە شوێنی کاری کەنەدی\nڕاوێژکارێکی کار کە بە تەنها یارمەتیت دەدات\nیارمەتی لە نووسینی سی ڤی و ئامادەبوون بۆ چاوپێکەوتن\nناساندن بە خاوەنکاران و پسپۆڕانی هەمان بوار\nیارمەتی دوای دۆزینەوەی کار\n\nکێ دەتوانێت بەشدار بێت؟\nدانیشتووی هەمیشەیی (PR)، پەنابەری پەسەندکراو (Convention Refugee) و ئەو کەسانەی ڕەگەزنامەی کەنەدایان وەرگرتووە، بەو مەرجەی لەو شارەدا بژین کە بەرنامەکەی لێیە.\nباشترە ئاستی زمانت CLB 6 یان زیاتر بێت، بڕوانامەی کۆمپیوتەرت لە دەرەوەی کەنەدا هەبێت و لە دەرەوە لە بواری IT یان ئاسایشی سایبەری کارت کردبێت.\n\nکەی و چۆن؟\nخولی داهاتوو لە 11ی جانیوەری تا 5ی مارچی 2027 دەبێت.\nبۆ دەستپێکردن، بەشداری کۆبوونەوەیەکی ناساندن بکە: 15، 17، 22 و 29ی دیسەمبەر یان 5ی جانیوەری، کاتژمێر 10:30 تا 11:30ی بەیانی بە کاتی تۆرۆنتۆ. کۆبوونەوەی 15ی دیسەمبەر ئۆنلاینە.\nبۆ پرسیار پەیوەندی بکە بە ژمارە 416-921-1800 (دووشەممە تا هەینی، 8:30ی بەیانی تا 5ی ئێوارە).\n\nسەرچاوە: ACCES Employment\n🔗 https://accesemployment.ca/programs/bridging-and-sector-specific-programs/cybersecurity-connections\n\n#کوردەماڵان #کوردانی_کەنەدا #هەلی_کار #تۆرۆنتۆ #ئاسایشی_سایبەری #Cybersecurity #Newcomers"
+  },
+  {
+   "slug": "montreal-grand-marche-de-noel-2026",
+   "category": "events",
+   "tag": "بۆنە و چالاکی",
+   "region": "qc",
+   "topic": 23,
+   "area": "B",
+   "kind": "place",
+   "layout": "poster",
+   "highlight": "مۆنتریاڵ",
+   "photo": {
+    "file": "photos/04.jpg",
+    "credit": "Photo: Jeangagnon / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marche_de_Noel_-_03.jpg"
+   },
+   "title": "بازاڕی گەورەی کریسمسی مۆنتریاڵ",
+   "points": [
+    "تا 3ی جانیوەری کراوە دەبێت"
+   ],
+   "source_name": "Grand Marché de Noël de Montréal",
+   "source_name_orig": "Grand Marché de Noël de Montréal",
+   "source_url": "https://noelmontreal.ca/grandmarchedenoel/",
+   "caption": "🎄.\nئەم کۆتایی هەفتەیە سەردانی بازاڕی گەورەی کریسمسی مۆنتریاڵ بکە\n\nبازاڕی گەورەی کریسمسی مۆنتریاڵ (Grand Marché de Noël de Montréal) لە گۆڕەپانی فێستیڤاڵەکان (Place des Festivals) لە ناوەندی شار ساز کراوە. لە 13ی نۆڤەمبەری 2026ەوە کراوەیە و تا 3ی جانیوەری 2027 بەردەوام دەبێت.\n\nچی تێدایە؟\n40 کۆخی دەستڕەنگینانی مۆنتریاڵ و هەرێمەکانی کێبێک، کە دیاری و بەرهەمی دەستکرد دەفرۆشن.\nخواردنی وەرزی زستان، وەک کرێپ، پرێتزڵ و چۆکلێتی گەرم.\nمۆسیقا و نمایشی شانۆیی. پارە بۆ بینینی نمایشی «Noël à Montréal» وەرناگیرێت.\nڕێستورانتێکی داپۆشراو و گەرم بە ناوی ئۆرانژری (l'Orangerie) کە مۆسیقای جازی تێدا لێ دەدرێت.\n\nکاتی کردنەوە تا 20ی دیسەمبەر:\nدووشەممە و سێشەممە داخراوە.\nچوارشەممە تا هەینی لە 3ی دوانیوەڕۆ تا 10ی شەو کراوەیە.\nشەممە لە 11ی بەیانی تا 10ی شەو کراوەیە.\nیەکشەممە لە 11ی بەیانی تا 8ی ئێوارە کراوەیە.\nدوای 21ی دیسەمبەر کاتەکان دەگۆڕێن. ڕۆژانی 24 و 25ی دیسەمبەر لە 11ی بەیانی تا 7ی ئێوارە کراوەیە.\n\nچۆن بچیت؟\nناونیشان: 1499 Rue Jeanne-Mance, Montréal\nبە مێترۆ: ویستگەی Place-des-Arts یان Saint-Laurent.\nبە ئۆتۆمبێل: پارکینگی پارەدار لە Complexe Desjardins و Place des Arts هەیە.\n\nئامۆژگاری: تەوالێت لە نهۆمی خوارەوەی Complexe Desjardins هەیە. شوێنەکە بۆ عەرەبانەی منداڵ و کەسانی خاوەن پێداویستیی تایبەت گونجاوە.\n\nسەرچاوە: Grand Marché de Noël de Montréal\n🔗 https://noelmontreal.ca/grandmarchedenoel/\n\n#کوردەماڵان #کوردانی_کەنەدا #مۆنتریاڵ #کێبێک #کریسمس #Montreal #MarcheDeNoel"
+  },
+  {
+   "slug": "hepatitis-b-bepirovirsen-hibsago",
+   "category": "health",
+   "tag": "تەندروستی",
+   "region": "ca",
+   "topic": 25,
+   "area": "A",
+   "kind": "health",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/05h.jpg",
+    "credit": "Photo: Wladyslaw / Wikimedia Commons / CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_Toronto_General_Hospital.jpg"
+   },
+   "title": "دەرمانێکی نوێ بۆ هەوکردنی جگەری B",
+   "points": [
+    "چارەسەرەکە نزیکەی 6 مانگ دەخایەنێت",
+    "لە سەرەتای 2027 بەردەست دەبێت",
+    "لەوانەیە نرخەکەی زۆر گران بێت"
+   ],
+   "source_name": "سی تی ڤی نیوز",
+   "source_name_orig": "CTV News",
+   "source_url": "https://www.ctvnews.ca/health/article/new-drug-could-change-how-hepatitis-b-is-treated-in-canada/",
+   "caption": "💊.\nدەرمانێکی نوێی هەوکردنی جگەری B لەوانەیە هەندێک نەخۆش لە دەرمانی هەمیشەیی ڕزگار بکات\n\nوەزارەتی تەندروستیی کەنەدا (Health Canada) لە ئۆکتۆبەری 2026دا ڕێگەی بە دەرمانی بێپیرۆڤیرسێن (bepirovirsen) دا. ناوی بازرگانیی دەرمانەکە هیبساگۆ (Hibsago)یە و چاوەڕێ دەکرێت لە سەرەتای ساڵی 2027دا لە کەنەدا بەردەست بێت.\n\nچی نوێیە؟\nدەرمانەکانی ئێستا تەنها ڤایرۆسەکە کپ دەکەن، بۆیە زۆر نەخۆش دەبێت ساڵانێکی زۆر و هەندێک جار بە درێژایی ژیان دەرمان بخۆن.\nدەرمانە نوێیەکە چارەسەرێکی کورتە و نزیکەی 6 مانگ دەخایەنێت. ئەگەر سەرکەوتوو بێت، نەخۆش دەتوانێت هەموو دەرمانەکانی ڕابگرێت.\n\nئەوەی ڕوونە و ئەوەی ڕوون نییە:\nپزیشکان ئەنجامەکە ناو دەنێن «چاکبوونەوەی کارەکی» (functional cure). ئەمە بەو مانایە نییە کە ڤایرۆسەکە بە تەواوی لە لەش نەماوە، بەڵام نیشانەکانی چیتر لە خوێندا نادۆزرێنەوە. ئەمەش مەترسیی ڕەقبوونی جگەر (cirrhosis) و شێرپەنجەی جگەر کەم دەکاتەوە.\nدەرمانەکە بۆ هەندێک لە نەخۆشانە، نەک هەموویان.\nدکتۆر جۆردن فێڵد (Jordan Feld)، سەرۆکی بەشی نەخۆشییەکانی جگەر لە تۆڕی نەخۆشخانەکانی UHN لە تۆرۆنتۆ، دەڵێت نرخی دەرمانەکە لەوانەیە ببێتە ڕێگر. هیوادارە سەرەتا بیمە تایبەتەکان و دواتر بیمەی گشتی پارەکەی بدەن.\n\nڤاکسین:\nلیژنەی ڕاوێژکاریی نیشتمانیی ڤاکسین (NACI) ڕاسپاردەیەکی نوێی بڵاو کردووەتەوە: ڤاکسینی هەوکردنی جگەری B بە شێوەی ئاسایی بۆ هەموو منداڵە ساواکانی کەنەدا.\n\nئەگەر هەوکردنی جگەری B-ت هەیە، لەبارەی ئەم دەرمانەوە لەگەڵ پزیشکەکەت قسە بکە.\n\nسەرچاوە: سی تی ڤی نیوز (CTV News)\n🔗 https://www.ctvnews.ca/health/article/new-drug-could-change-how-hepatitis-b-is-treated-in-canada/\n\n#کوردەماڵان #کوردانی_کەنەدا #تەندروستی #جگەر #HepatitisB #Health #Canada"
+  },
+  {
+   "slug": "ontario-osap-career-colleges-pause-2027",
+   "category": "canada",
+   "tag": "خوێندن",
+   "region": "on",
+   "topic": 5,
+   "area": "A",
+   "kind": "news",
+   "layout": "clean",
+   "sub": "تا ساڵی 2027",
+   "photo": {
+    "file": "photos/06.jpg",
+    "credit": "Photo: Spudgun67 / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Legislative_Assembly_of_Ontario_-_Queen%27s_Park,_Toronto.jpg"
+   },
+   "title": "پارەی OSAP بۆ کۆلێژی پیشەیی ڕاگیراوە",
+   "points": [],
+   "source_name": "سی تی ڤی نیوز",
+   "source_name_orig": "CTV News",
+   "source_url": "https://www.ctvnews.ca/toronto/article/osap-money-for-career-college-students-wont-flow-until-2027-minister-says/",
+   "caption": "🎓.\nپارەی OSAP تا ساڵی 2027 بە خوێندکارانی کۆلێژە پیشەییە تایبەتەکانی ئانتاریۆ نادرێت\n\nبەرنامەی OSAP یارمەتی و قەرزی خوێندنی حکوومەتی ئانتاریۆیە. پەرلەمانی ئانتاریۆ ڕۆژی پێنجشەممە 10ی دیسەمبەر یاسایەکی پەسەند کرد کە یاسای نوێ بۆ کۆلێژە پیشەییە تایبەتەکان (career colleges) دادەنێت.\nنۆلان کوین (Nolan Quinn) وەزیری کۆلێژ و زانکۆکان گوتی پارەی OSAP بۆ ئەم کۆلێژانە تا ساڵی 2027 دەست پێ ناکاتەوە، چونکە کۆمپانیای KPMG هێشتا وردبینی دەکات. حکوومەت ئەم وردبینییەی دوای زیادبوونێکی زۆری بەکارهێنانی OSAP و تۆمەتی خراپ بەکارهێنان لە هەندێک کۆلێژدا داوا کرد.\n\nیاسا نوێیەکە چی دەڵێت؟\nژمارەی ئەو خوێندکارانەی کۆلێژە پیشەییەکان کە پارەی OSAP وەردەگرن سنووردار دەکرێت. ئاستی سنوورەکە هێشتا دیاری نەکراوە.\nلەم کۆلێژانەدا پارەی OSAP تەنها بۆ بەرنامەی ڕووبەڕوو و تێکەڵ (hybrid) دەدرێت.\nهەر کۆلێژێک دەبێت شوێنێکی ڕاستەقینەی هەبێت.\nکۆلێژەکان بۆیان نییە کاری تری وەک نووسینگەی کۆچ یان کۆمپانیای هێنانی خوێندکار لە ناو کۆلێژدا بکەن.\n\nمارێت ستایڵز (Marit Stiles) سەرۆکی پارتی NDP دەڵێت زۆر خوێندکار پارەی OSAP بۆ کرێی خانوو و خەرجیی ژیانیش بەکار دەهێنن و ئێستا نیگەرانن.\nپەرلەمانی ئانتاریۆ تا 30ی مارچ پشوو دەدات.\n\nئەگەر لە کۆلێژێکی پیشەیی دەخوێنیت، لەگەڵ نووسینگەی یارمەتیی دارایی کۆلێژەکەت قسە بکە.\n\nسەرچاوە: سی تی ڤی نیوز (CTV News)\n🔗 https://www.ctvnews.ca/toronto/article/osap-money-for-career-college-students-wont-flow-until-2027-minister-says/\n\n#کوردەماڵان #کوردانی_کەنەدا #ئانتاریۆ #خوێندن #OSAP #Ontario #Students"
+  }
+ ]
+}
