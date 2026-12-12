@@ -392,11 +392,12 @@ BRANDS["ai4k-e"]["more_css"] = ".more{background:#c9a227;color:#2e4a2b}"
 # Dengikurd (@dengikurd.alman, owner 2026-12-12): news for Kurds in Germany, «the same style as Kurdemalan, in Germany's colours».
 # Kurdemalan's layouts and fonts, graphite instead of navy, the black-red-gold stripe, gold footer. posts.json "brand": "de".
 # Regions: the German states where most Kurds live, with their flags (bot/flags/de-*.svg, public domain, Wikimedia Commons).
-# Sorani names as on ckb.wikipedia (with Kurdish ه), Kurmanji names as the official German names (owner's rules).
-DE_REGIONS = {"de": ("هەموو ئەڵمانیا", "#dd0000"), "nw": ("ڕاینی باکوور-وێستفالیا", "#1b7a3a"),
-              "ni": ("ساکسۆنیی خواروو", "#c8102e"), "be": ("بەرلین", "#b3001b"), "hh": ("هامبورگ", "#a3001b"),
-              "hb": ("برێمن", "#c8102e"), "he": ("هێسن", "#d40f14"), "bw": ("بادن-ڤویرتمبێرگ", "#8a6d00"),
-              "by": ("باڤاریا", "#0a6cb0")}
+# State names are never translated (owner, 2026-12-12): Sorani = the German name written in Kurdish letters as it is said
+# («نیدەرزاکسن», not «ساکسۆنیی خواروو»); Kurmanji = the official German name.
+DE_REGIONS = {"de": ("هەموو ئەڵمانیا", "#dd0000"), "nw": ("نۆردڕاین-ڤێستفالن", "#1b7a3a"),
+              "ni": ("نیدەرزاکسن", "#c8102e"), "be": ("بەرلین", "#b3001b"), "hh": ("هامبورگ", "#a3001b"),
+              "hb": ("برێمن", "#c8102e"), "he": ("هێسن", "#d40f14"), "bw": ("بادن-ڤورتەمبێرگ", "#8a6d00"),
+              "by": ("بایەرن", "#0a6cb0")}
 DE_REGIONS_KMR = {"de": "Hemû Almanya", "nw": "Nordrhein-Westfalen", "ni": "Niedersachsen", "be": "Berlin", "hh": "Hamburg",
                   "hb": "Bremen", "he": "Hessen", "bw": "Baden-Württemberg", "by": "Bayern"}
 BRANDS["de"] = {"name": "دەنگی کورد", "name_kmr": "Dengikurd", "en": "DENGIKURD GERMANY", "en_kmr": "ALMANYA",

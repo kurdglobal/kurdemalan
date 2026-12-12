@@ -89,11 +89,13 @@ Same fields as PROMPT.md §3, plus at the top level `"brand": "de"`, `"account":
   On the card and at the first mention in the caption: a Kurdish word or short explanation, then the German term in
   brackets: «یارمەتیی منداڵ (Kindergeld)», «ڕەگەزنامەی ئەڵمانی (Einbürgerung)», «فەرمانگەی بیانییان (Ausländerbehörde)».
   Kurmanji the same: «alîkariya zarokan (Kindergeld)». Never build a Kurdish word from German.
-- **Places:** Sorani as on ckb.wikipedia, with the Kurdish «ه» (not «ھ»): ئەڵمانیا، بەرلین، هامبورگ، کۆلن، دوسلدۆرف،
-  بیلفێلد، هانۆفەر، فرانکفورت، شتوتگارت، میونشن، ئێسن، دۆرتموند، ڕاینی باکوور-وێستفالیا، ساکسۆنیی خواروو، هێسن، باڤاریا،
-  بادن-ڤویرتمبێرگ. A place not on ckb.wikipedia: as it is said in German, in Kurdish letters, with the German spelling in
-  brackets the first time. Kurmanji: the official German names as the source writes them (Köln, Nordrhein-Westfalen,
-  Niedersachsen), never translated.
+- **Places: never translate them (the owner, 2026-12-12: «ناوی پارێزگاکان وەرمەگێڕە، هەر بە کوردی ترانسلیترەیتیان بکە»).**
+  Sorani writes the German name in Kurdish letters as it is said in German, never a translated or English form:
+  نۆردڕاین-ڤێستفالن (not «ڕاینی باکوور-وێستفالیا»), نیدەرزاکسن (not «ساکسۆنیی خواروو»), بایەرن (not «باڤاریا»), هێسن،
+  بادن-ڤورتەمبێرگ، بەرلین، هامبورگ، برێمن، زاکسن، تورینگن؛ cities the same way: کۆلن، دوسلدۆرف، بیلفێلد، هانۆفەر، فرانکفورت،
+  شتوتگارت، میونشن، ئێسن، دۆرتموند، دویسبورگ، بۆن، ئۆلدنبورگ، تسێلە، ئۆسنابروک، نورنبێرگ. Use the Kurdish «ه» (not «ھ»). Add the
+  German spelling in brackets the first time in a caption when it helps: «نیدەرزاکسن (Niedersachsen)». Kurmanji: the
+  official German names as the source writes them (Köln, Nordrhein-Westfalen, Niedersachsen, Bayern).
 - Germany = «ئەڵمانیا» / «Almanya». Euro = «یۆرۆ» / «euro». Months: Sorani month names as in PROMPT.md; Kurmanji as on
   Kurdemalan Kurmanji (Kanûna Pêşîn…).
 
