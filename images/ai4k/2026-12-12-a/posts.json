@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-12",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "gpt-6-3-astra",
+   "category": "ai-news",
+   "look": "d",
+   "layout": "panel",
+   "lang": "ckb",
+   "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "source_name_orig": "OpenAI",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Jernej Furman from Slovenia / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_with_magnifying_glass_(52916339167).jpg"
+   },
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "جی پی تی 6.3 ئەسترا (GPT-⁠6.3 Astra) بڵاو کرایەوە",
+   "points": [
+    "لە کۆدنووسین و دیزایندا باشتر کار دەکات",
+    "دەنگ و ڤیدیۆ خێراتر شی دەکاتەوە",
+    "لە پلانە پارەدارەکاندا دابین دەکرێت"
+   ],
+   "source_name": "ئۆپن ئەی ئای",
+   "caption": "🤖.\nئۆپن ئەی ئای (OpenAI) لە 11ی دیسەمبەری 2026 مۆدێلی جی پی تی 6.3 ئەسترای (GPT-6.3 Astra) بڵاو کردەوە. کۆمپانیاکە دەڵێت ئەمە مۆدێلی سەرەکیی نوێیەتی بۆ قورسترین کارەکان.\n\nچی نوێیە؟\nلە کۆدنووسین و دیزاینی ماڵپەڕدا لە مۆدێلی پێشوو باشترە.\nدەنگ ڕاستەوخۆ دەخوێنێتەوە و ڤیدیۆ خێراتر و هەرزانتر شی دەکاتەوە.\nدەتوانێت زانیاری لە بەڵگەنامە، وێنە و ڤیدیۆ پێکەوە ببەستێتەوە.\n\nکێ دەتوانێت بەکاری بهێنێت؟\nلە چات جی پی تی (ChatGPT) و کۆدێکس (Codex) بۆ بەشداربووانی پلانەکانی Plus، Pro، Business، Edu و Enterprise دەکرێتەوە. لاپەڕەی ئۆپن ئەی ئای باسی پلانی بێ پارە ناکات.\nبۆ پلانەکانی Plus، Pro و Business، سنووری بەکارهێنان سێ هێندەی مۆدێلی پێشووە.\n\nبۆچی گرنگە؟\nمۆدێلی بەهێزتر واتە یارمەتیی باشتر لە کاری ڕۆژانە، وەک نووسین، کۆد و شیکردنەوەی بەڵگەنامە.\n\nئەوەی هێشتا ڕوون نییە:\nژمارەکانی توانای مۆدێلەکە ئۆپن ئەی ئای خۆی بڵاوی کردوونەتەوە.\nکۆمپانیاکە خۆی دەڵێت لە هەندێک تاقیکردنەوەدا مۆدێلەکە زیاتر لەوەی داوای لێ کرابوو کاری کردووە، بەڵام زۆربەیان کێشەی بچووک بوون.\nهەر مۆدێلێک بەکار دەهێنیت، خۆت وەڵامە گرنگەکان بپشکنە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "gpt-6-3-astra",
+   "category": "ai-news",
+   "look": "d",
+   "layout": "panel",
+   "lang": "kmr",
+   "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "source_name_orig": "OpenAI",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Jernej Furman from Slovenia / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_with_magnifying_glass_(52916339167).jpg"
+   },
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "GPT-6.3 Astra hat weşandin",
+   "points": [
+    "Di kodnivîsîn û sêwiranê de baştir dixebite",
+    "Deng û vîdyoyan zûtir analîz dike",
+    "Di planên bi pere de tê pêşkêşkirin"
+   ],
+   "source_name": "OpenAI",
+   "caption": "🤖 OpenAI di 11ê Kanûna Pêşîn a 2026an de modela GPT-6.3 Astra weşand. Şirket dibêje ev modela wê ya sereke ya nû ye ji bo karên herî dijwar.\n\nÇi nû ye?\nDi kodnivîsîn û sêwirana malperan de ji modela berê baştir e.\nDeng rasterast dixwîne û vîdyoyan zûtir û erzantir analîz dike.\nDikare agahiyên ji belge, wêne û vîdyoyan bi hev ve girê bide.\n\nKî dikare wê bi kar bîne?\nLi ChatGPT û Codexê ji bo endamên planên Plus, Pro, Business, Edu û Enterprise tê vekirin. Rûpela OpenAIyê behsa plana bê pere nake.\nJi bo planên Plus, Pro û Business, sînorê bikaranînê sê qatê modela berê ye.\n\nÇima girîng e?\nModeleke bihêztir tê wateya alîkariyeke baştir di karê rojane de, wek nivîsandin, kod û analîza belgeyan.\n\nTiştê hîn ne zelal:\nHejmarên şiyana modelê OpenAI bi xwe weşandine.\nŞirket bi xwe dibêje di hin ceribandinan de model ji daxwazê wêdetir çûye, lê piraniya wan pirsgirêkên biçûk bûn.\nKîjan modelê bi kar bînî jî, bersivên girîng bi xwe kontrol bike.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "chatgpt-voice",
+   "category": "learn",
+   "look": "e",
+   "layout": "panel",
+   "lang": "ckb",
+   "source_url": "https://help.openai.com/en/articles/8400625-voice-mode-faq",
+   "source_name_orig": "OpenAI",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Jernej Furman from Slovenia / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_ChatGPT_(52917076309).jpg"
+   },
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "بە دەنگ قسە لەگەڵ ژیریی دەستکرد بکە",
+   "points": [
+    "ئەپی چات جی پی تی (ChatGPT) بکەرەوە",
+    "نیشانەی دەنگ دابگرە و قسە بکە",
+    "خۆت دەقی قسەکانت بپشکنە"
+   ],
+   "source_name": "ئۆپن ئەی ئای",
+   "caption": "🎙️.\nئەگەر نووسین لەسەر مۆبایل بۆت قورسە، دەتوانیت بە دەنگ قسە لەگەڵ چات جی پی تی (ChatGPT) بکەیت و وەڵامەکەش ببیستیت. گفتوگۆکە لە ناو چاتەکەدا دەمێنێتەوە، بۆیە دەتوانیت دواتر بیخوێنیتەوە.\n\nلە مۆبایل:\nیەکەم، نیشانەی دەنگ (Voice) لە خوارەوەی شاشەکە دابگرە.\nدووەم، ئەگەر داوای کرد، ڕێگە بە مایکرۆفۆن بدە.\nسێیەم، جاری یەکەم دەنگێک بۆ وەڵامەکان هەڵبژێرە و دەست بە قسەکردن بکە.\n\nلە کۆمپیوتەر:\nبچۆ بۆ ChatGPT.com و Start Voice دابگرە.\n\nزمان:\nلە Settings، پاشان Voice، پاشان Language زمانی سەرەکیی خۆت دیاری بکە. لە ناو گفتوگۆشدا دەتوانیت داوای گۆڕینی زمان بکەیت. ڕێنماییەکە لیستی تەواوی زمانەکان نادات، بۆیە بە کوردی تاقی بکەرەوە.\n\nسنوورەکان:\nلە پلانی بێ پارەدا کاتی بەکارهێنان سنووردارە.\nدەقی نووسراوی قسەکان لە مێژووی چاتەکەدا هەڵدەگیرێت، و دەنگەکان تا 30 ڕۆژ دەمێننەوە.\nدەنگی دەوروبەر ڕەنگە قسەکەت ببڕێت؛ گوێگر (هێدفۆن) یان شوێنی بێدەنگ باشترە.\nدەقی نووسراو هەمیشە وەک قسەکەت نییە.\n\nهەوڵ بدە: بە دەنگ بپرسە: «بە کوردی، سێ خواردنی ساکار بۆ ئێوارە پێشنیار بکە.»\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "chatgpt-voice",
+   "category": "learn",
+   "look": "e",
+   "layout": "panel",
+   "lang": "kmr",
+   "source_url": "https://help.openai.com/en/articles/8400625-voice-mode-faq",
+   "source_name_orig": "OpenAI",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Jernej Furman from Slovenia / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_ChatGPT_(52917076309).jpg"
+   },
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Bi dengê xwe bi Jîriya Çêkirî re biaxive",
+   "points": [
+    "Sepana ChatGPT veke",
+    "Nîşana dengê bitikîne û biaxive",
+    "Nivîsa axaftina xwe bi xwe kontrol bike"
+   ],
+   "source_name": "OpenAI",
+   "caption": "🎙️ Heke nivîsandin li ser mobîlê ji te re zehmet e, tu dikarî bi dengê xwe bi ChatGPT re biaxivî û bersivê jî bibihîzî. Axaftin di nav chatê de dimîne, ji ber vê yekê tu dikarî paşê bixwînî.\n\nLi ser mobîlê:\nYekem, li jêrê ekranê nîşana dengê (Voice) bitikîne.\nDuyem, heke bixwaze, destûrê bide mîkrofonê.\nSêyem, cara yekem dengekî ji bo bersivan hilbijêre û dest bi axaftinê bike.\n\nLi ser komputerê:\nHere ChatGPT.com û Start Voice bitikîne.\n\nZiman:\nDi Settings, paşê Voice, paşê Language de zimanê xwe yê sereke diyar bike. Di nav axaftinê de jî tu dikarî bixwazî ku ziman biguhere. Rêber lîsteya hemû zimanan nade, ji ber vê yekê bi kurdî biceribîne.\n\nSînor:\nDi plana bê pere de dema bikaranînê sînorkirî ye.\nNivîsa axaftinê di dîroka chatê de tê hilanîn, û dengên te heta 30 rojan dimînin.\nDengê derdorê dikare axaftina te qut bike; guhlêk an cihekî bêdeng baştir e.\nNivîsa ku tê nivîsandin her tim wek gotina te nîne.\n\nBiceribîne: bi dengê xwe bipirse: «Bi kurmancî, sê xwarinên hêsan ji bo şîvê pêşniyar bike.»\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "ai-investment-scams",
+   "category": "safety",
+   "look": "d",
+   "layout": "panel",
+   "lang": "ckb",
+   "source_url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/artificial-intelligence-fraud",
+   "source_name_orig": "Investor.gov (SEC)",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Satheesh Sankaran / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bitcoin_on_Laptop_Keyboard.jpg"
+   },
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "title": "فێڵی وەبەرهێنان بە ناوی ژیریی دەستکرد",
+   "points": [
+    "باوەڕ بە قازانجی گەرەنتیکراو مەکە",
+    "خۆت مۆڵەتی کۆمپانیاکە بپشکنە",
+    "بە قسەی کەسێکی بەناوبانگ وەبەرهێنان مەکە"
+   ],
+   "source_name": "ئینڤێستەر دۆت گۆڤ",
+   "caption": "⚠️.\nفێڵبازان ناوبانگی ژیریی دەستکرد بەکار دەهێنن تا خەڵک بخەڵەتێنن و پارەیان لێ ببەن. دامەزراوە فەرمییەکانی چاودێریی بازاڕی پشکی ئەمریکا (SEC، NASAA و FINRA) پێکەوە ئاگادارییەکیان لەسەر ئەم فێڵانە بڵاو کردووەتەوە.\n\nفێڵەکان چۆنن؟\nپلاتفۆرمی بێ مۆڵەت ڕیکلام بۆ «بەرنامەی بازرگانیی ژیریی دەستکرد» دەکەن و دەڵێن هەرگیز زەرەر ناکات.\nدەنگ و ڤیدیۆی ساختە دروست دەکەن، بۆ نموونە دەنگی خزمێک کە داوای پارە دەکات، یان ڤیدیۆی بەڕێوەبەری کۆمپانیایەک کە هەواڵی درۆ دەدات.\nماڵپەڕ و ڕیکلامی زۆر ڕاستەقینە بە ژیریی دەستکرد دروست دەکەن.\n\nچی بکەیت؟\nقازانجی زۆر و گەرەنتیکراو بە بێ مەترسی، نیشانەیەکی ناسراوی فێڵە.\nپێش وەبەرهێنان، خۆت مۆڵەتی کۆمپانیا یان کەسەکە لە دامەزراوەی فەرمیی چاودێری بپشکنە.\nتەنیا لەبەر ئەوەی کەسێکی بەناوبانگ ڕیکلامی بۆ دەکات، وەبەرهێنان مەکە.\nئەگەر خزمێک بە پەلە داوای پارەی کرد و گوتی «بە کەس مەڵێ»، خۆت ڕاستەوخۆ پەیوەندیی پێوە بکە.\nلەگەڵ خێزانەکەت وشەیەکی نهێنی دابنێن بۆ کاتی تەنگانە.\nبڕیاری وەبەرهێنان تەنیا لەسەر وەڵامی چاتبۆت مەدە؛ ژیریی دەستکرد هەڵە دەکات و هەندێک جار زانیاری دروست دەکات.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "ai-investment-scams",
+   "category": "safety",
+   "look": "d",
+   "layout": "panel",
+   "lang": "kmr",
+   "source_url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/artificial-intelligence-fraud",
+   "source_name_orig": "Investor.gov (SEC)",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Satheesh Sankaran / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bitcoin_on_Laptop_Keyboard.jpg"
+   },
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "title": "Xapandina veberhênanê bi navê Jîriya Çêkirî",
+   "points": [
+    "Bawerî bi qezenca garantîkirî neke",
+    "Destûra şirketê bi xwe kontrol bike",
+    "Bi gotina kesekî navdar veberhênanê neke"
+   ],
+   "source_name": "Investor.gov",
+   "caption": "⚠️ Xapînok navê Jîriya Çêkirî bi kar tînin da ku mirovan bixapînin û pereyên wan bibin. Saziyên fermî yên çavdêriya borsaya Amerîkayê (SEC, NASAA û FINRA) bi hev re hişyariyek li ser van xapandinan belav kirine.\n\nXapandin çawa ne?\nPlatformên bê destûr reklamê ji bo «bernameyên bazirganiyê yên Jîriya Çêkirî» dikin û dibêjin qet zerarê nakin.\nDeng û vîdyoyên sexte çêdikin, wek dengê xizmekî ku pere dixwaze, an vîdyoya rêveberê şirketekê ku nûçeyên derew dide.\nBi Jîriya Çêkirî malper û reklamên pir rastîn çêdikin.\n\nÇi bikî?\nQezenca mezin û garantîkirî bê xetere nîşaneke naskirî ya xapandinê ye.\nBerî veberhênanê, destûra şirket an kesê ji saziya fermî ya çavdêriyê bi xwe kontrol bike.\nTenê ji ber ku kesekî navdar reklamê jê re dike, veberhênanê neke.\nHeke xizmek bi lez pere xwest û got «ji kesî re nebêje», bi xwe rasterast pê re têkilî dayne.\nBi malbata xwe re peyveke veşartî ji bo rewşên awarte diyar bikin.\nBiryara veberhênanê tenê li ser bersiva chatbotê nede; Jîriya Çêkirî şaşiyan dike û carinan agahiyan ji xwe çêdike.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  }
+ ]
+}
