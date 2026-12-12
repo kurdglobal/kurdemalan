@@ -52,6 +52,8 @@ CKB += [
     (L + r"فلیم[ؠ-ۿ]*", "film = «فیلم», never «فلیم»"),
 ]
 CKB_WARN = [
+    (L + r"(?:بی|دە|نا|ب|نە|ئە)?گۆڕ(?:ینەوە|ەوە|ێتەوە|ێنەوە|درێتەوە|درێنەوە|دراوەتەوە|ایەوە|اوەتەوە)", "«گۆڕینەوە» = exchange "
+     "(one thing for another, e.g. money). To change or renew a document or card = «گۆڕین»: «مۆڵەتەکەت بگۆڕە»، «کارتەکە دەگۆڕدرێت» (the owner, 2026-12-12)"),
     (r"چارەسەری\s+سروشتی", "physiotherapy = «فیزیۆتراپی», NOT «چارەسەری سروشتی»; keep it only if the source really means natural remedies"),
     (L + r"تایبەتمەند(?:ێتی|یی|ی)", "privacy = «نهێنی پاراستن» or «پرایڤەسی», NOT «تایبەتمەندی»; keep it only if you mean a feature/characteristic"),
     (L + r"بێئاگا[ؠ-ۿ]*", "unconscious (medical) = «ناخودئاگا»; «بێئاگا» = unaware. Is that what you mean?"),
@@ -97,6 +99,41 @@ FREE_MSG = ("not so much «free» (owner, 2026-12-09: it makes the community loo
             "«ji dest nede». One mention lower down («چوونە ژوورەوە بەخۆڕاییە») is fine.")
 
 
+# The suffix after a number follows how the number is SAID (the owner, 2026-12-12): 2004 = «دوو هەزار و چوار», ends in
+# a consonant -> «2004ە» / «2027ە»; 2003 = «... سێ», ends in a vowel -> «2003یە». Checked for the copula «ە / یە».
+_UNITS_VOWEL = {2, 3, 9}          # دوو، سێ، نۆ (یەک، چوار، پێنج، شەش، حەوت، هەشت end in a consonant)
+_TENS_VOWEL = {1, 3, 5, 7, 8}     # دە، سی، پەنجا، حەفتا، هەشتا (بیست، چل، شەست، نەوەد end in a consonant)
+
+
+def said_ends_in_vowel(num):
+    """True if the Sorani number word ends in a vowel. Decimals are read by their last part (14.60 = ... شەست)."""
+    num = num.replace(",", "").translate(str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789"))
+    if "." in num:
+        num = num.split(".")[-1].lstrip("0") or "0"
+    n = int(num)
+    if n == 0:
+        return False                      # سفر
+    if 11 <= n % 100 <= 19:
+        return True                       # یازدە ... نۆزدە
+    if n % 10:
+        return n % 10 in _UNITS_VOWEL
+    if n % 100:
+        return (n % 100) // 10 in _TENS_VOWEL
+    return False                          # سەد، هەزار، ملیۆن
+
+
+NUM_SUFFIX_RX = r"(?<![\d.,٠-٩۰-۹])([\d٠-٩۰-۹][\d,٠-٩۰-۹]*(?:\.[\d٠-٩۰-۹]+)?)[ـ‌]?(یە|ە)(?![ؠ-ۿ])"
+
+
+def number_suffix_errors(t):
+    for m in re.finditer(NUM_SUFFIX_RX, t):
+        num, suf = m.group(1), m.group(2)
+        want = "یە" if said_ends_in_vowel(num) else "ە"
+        if suf != want:
+            yield m.group(0), (f"after {num} write «{num}{want}», not «{num}{suf}»: the suffix follows how the number is "
+                               f"said (the owner, 2026-12-12: «2004ە», «2027ە» end in a consonant; «2003یە» ends in a vowel)")
+
+
 def texts(x, path=""):
     if isinstance(x, str):
         yield path, x
@@ -125,6 +162,10 @@ def main():
                 for m in re.finditer(rx, unq if msg is _RED else t):
                     bad += 1
                     print(f'{p.get("slug")} {where}: «{m.group(0)}» -> {msg}')
+            if plang != "kmr":
+                for got, msg in number_suffix_errors(t):
+                    bad += 1
+                    print(f'{p.get("slug")} {where}: «{got}» -> {msg}')
             for rx, msg in (KMR_WARN if plang == "kmr" else CKB_WARN):
                 for m in re.finditer(rx, unq if msg is _WARN_ST else t):
                     print(f'WARN {p.get("slug")} {where}: «{m.group(0)}» -> {msg}')
