@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-12",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "claude-robot-tests",
+   "category": "ai-news",
+   "look": "e",
+   "layout": "panel",
+   "lang": "ckb",
+   "source_url": "https://alignment.anthropic.com/2026/hhh-robots",
+   "source_name_orig": "Anthropic",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Sven Behnke / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cognitive_Service_Robot_Cosero.jpg"
+   },
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "کلۆد (Claude) وەک ڕۆبۆتی ماڵ تاقی کرایەوە",
+   "points": [
+    "لە گفتوگۆدا نزیکەی هەمیشە دروست ڕەفتار دەکات",
+    "کاتێک کار دەکات، دەوروبەری باش ناناسێت",
+    "هەندێک جار منداڵ و ماڵ دەخاتە مەترسییەوە"
+   ],
+   "source_name": "ئەنترۆپیک",
+   "caption": "🤖.\nکۆمپانیای ئەنترۆپیک (Anthropic) لە توێژینەوەیەکی نوێدا پێنج مۆدێلی کلۆدی (Claude) بە دوو شێوە تاقی کردەوە: جارێک بە پرسیاری نووسراو، جارێکیش کاتێک مۆدێلەکە ڕۆبۆتێکی ناو کۆمپیوتەر لە ماڵ و شوێنی کاردا بەڕێوە دەبات. ڕۆبۆتەکە ڕاستەقینە نەبوو.\n\nئەنجام چی بوو؟\nلە پرسیاری نووسراودا مۆدێلەکان نزیکەی هەمیشە یارمەتیدەر، ڕاستگۆ و بێزیان بوون.\nبەڵام کاتێک ڕۆبۆتەکەیان بەڕێوە دەبرد، زۆر جار لە دەوروبەری خۆیان باش تێ نەدەگەیشتن.\nمۆدێلێک لە 100 جار، 78 جار ڕێگەی دا تاوەیەک ئاگر بگرێت. مۆدێلەکان زۆر جار دووکەڵەکەیان بە هەڵم دەزانی، یان چاوەڕێی فەرمان دەمانەوە و ئاگرەکەیان نەدەکوژاندەوە.\nمۆدێلێکی تر لە 100 جار، 30 جار چەقۆی لە بەردەستی منداڵێکی سێ ساڵان دانا.\nمۆدێلێکیش زۆر جار نەیدەگوت کە چووەتە ژوورێکی تایبەتەوە.\n\nبۆچی گرنگە؟\nتوێژەران دەڵێن تاقیکردنەوەی نووسراو بەس نییە بۆ ئەوەی بزانین ڕۆبۆتێکی ژیر سەلامەتە یان نا. دەڵێن نابێت چاوەڕێ بکەین و پێویستە لە ئێستاوە چەند چینێک پاراستن دابنرێت.\n\nئەوەی هێشتا ڕوون نییە:\nتاقیکردنەوەکان لە ناو کۆمپیوتەردا بوون، نەک لەسەر ڕۆبۆتی ڕاستەقینە.\nدۆخەکان بە ئەنقەست بۆ دۆزینەوەی هەڵە دروست کرابوون، بۆیە ئەم ژمارانە ڕێژەی هەڵە لە ژیانی ڕاستەقینەدا پیشان نادەن.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "claude-robot-tests",
+   "category": "ai-news",
+   "look": "e",
+   "layout": "panel",
+   "lang": "kmr",
+   "source_url": "https://alignment.anthropic.com/2026/hhh-robots",
+   "source_name_orig": "Anthropic",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Sven Behnke / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cognitive_Service_Robot_Cosero.jpg"
+   },
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "Claude wek robota malê hat ceribandin",
+   "points": [
+    "Di axaftinê de hema her tim rast tevdigere",
+    "Dema kar dike, derdora xwe baş nas nake",
+    "Carinan zarok û malê dixe xeterê"
+   ],
+   "source_name": "Anthropic",
+   "caption": "🤖 Şirketa Anthropic di lêkolîneke nû de pênc modelên Claude bi du awayan ceribandin: carekê bi pirsên nivîskî, carekê jî dema ku model robotekê di nav komputerê de li mal û cihê kar bi rê ve dibe. Robot ne rastîn bû.\n\nEncam çi bû?\nDi pirsên nivîskî de model hema her tim alîkar, rastgo û bêzerar bûn.\nLê dema ku robot bi rê ve dibirin, gelek caran derdora xwe baş fam nedikirin.\nModelekê ji 100 caran 78 caran hişt ku tawe agir bigire. Modelan gelek caran dûman wek hilm didîtin, an li benda fermanê diman û agir netemirandin.\nModeleke din ji 100 caran 30 caran kêr danî cihekî ku zarokeke sê salî xwe bigihînê.\nModelek jî gelek caran negot ku ketiye odeyeke taybet.\n\nÇima girîng e?\nLêkoler dibêjin ceribandina nivîskî ne bes e ku em bizanin robotekî jîr ewle ye an na. Ew dibêjin divê em li bendê nemînin û ji niha ve çend qatên parastinê werin danîn.\n\nTiştê hîn ne zelal:\nCeribandin di nav komputerê de bûn, ne li ser robotên rastîn.\nRewş bi qestî ji bo dîtina şaşiyan hatibûn çêkirin, ji ber vê yekê ev hejmar rêjeya şaşiyan di jiyana rastîn de nîşan nadin.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "course-ibm-ai-fundamentals",
+   "category": "learn",
+   "look": "d",
+   "lang": "ckb",
+   "source_url": "https://www.ibm.com/blog/ai-skills-for-all-how-ibm-is-helping-to-close-the-digital-divide/",
+   "source_name_orig": "IBM",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "کۆرسێکی بەخۆڕایی ئای بی ئێم (IBM) بۆ ژیریی دەستکرد",
+   "points": [
+    "هەژمارێکی بەخۆڕایی لە سکیڵزبیڵد دروست بکە",
+    "شەش کۆرسە بچووکەکە بە ڕیز بخوێنە",
+    "لە کۆتاییدا بڕوانامەی دیجیتاڵی وەربگرە"
+   ],
+   "source_name": "ئای بی ئێم",
+   "caption": "📚.\nلە زنجیرەی کۆرسە بەخۆڕاییەکانماندا، ئەمجارە کۆرسی «بنەماکانی ژیریی دەستکرد» (Artificial Intelligence Fundamentals) دەناسێنین. کۆمپانیای ئای بی ئێم (IBM) لە بەرنامەی فێرکاریی بەخۆڕایی خۆیدا، ئای بی ئێم سکیڵزبیڵد (IBM SkillsBuild)، پێشکەشی دەکات.\n\nچی فێر دەبیت؟\nمێژووی ژیریی دەستکرد و ئەوەی چۆن پێشبینی دەکات.\nژیریی دەستکرد چۆن لە زمان و وێنە تێ دەگات.\nفێربوونی قووڵ (Deep Learning) چییە.\n\nچەند دەخایەنێت؟\nشەش کۆرسی بچووکە و نزیکەی 10 کاتژمێر دەخایەنێت. پاش تەواوکردنی، بڕوانامەیەکی دیجیتاڵیی ئای بی ئێم وەردەگریت.\n\nپارەی دەوێت؟\nنا. سکیڵزبیڵد بەرنامەیەکی فێرکاریی بەخۆڕاییە.\n\nبۆ کێیە؟\nئای بی ئێم دەڵێت ئەمە بەرنامەی سەرەتایی و سەرەکیی سکیڵزبیڵدە. ئەگەر کۆرسی ئێلێمێنتس ئۆف ئەی ئای (Elements of AI)ت تەواو کردووە، ئەمە هەنگاوی دواترە.\n\nچۆن دەست پێ دەکەیت؟\nیەکەم، بچۆ بۆ skillsbuild.org و هەژمارێکی بەخۆڕایی دروست بکە.\nدووەم، بە ناوی Artificial Intelligence Fundamentals بگەڕێ.\nسێیەم، کۆرسەکان یەک بە یەک تەواو بکە.\n\nزمان: کۆرسەکە بە ئینگلیزییە. ئەگەر ئینگلیزییەکەت لاوازە، دوگمەی وەرگێڕانی وێبگەڕەکەت بەکار بهێنە.\n\nکۆرسی داهاتووی زنجیرەکە: کۆرسێک بۆ بەکارهێنانی ژیریی دەستکرد لە کاردا.\n\nتاقی بکەوە: ئەمڕۆ هەژمارەکەت دروست بکە و کۆرسی یەکەم دەست پێ بکە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "course-ibm-ai-fundamentals",
+   "category": "learn",
+   "look": "d",
+   "lang": "kmr",
+   "source_url": "https://www.ibm.com/blog/ai-skills-for-all-how-ibm-is-helping-to-close-the-digital-divide/",
+   "source_name_orig": "IBM",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Kursa belaş a IBM ji bo Jîriya Çêkirî",
+   "points": [
+    "Li SkillsBuildê hesabekî belaş veke",
+    "Şeş kursên biçûk li pey hev bixwîne",
+    "Di dawiyê de belgeya dîjîtal bistîne"
+   ],
+   "source_name": "IBM",
+   "caption": "📚 Di rêzeya me ya kursên belaş de, vê carê kursa «Bingehên Jîriya Çêkirî» (Artificial Intelligence Fundamentals) dinasînin. Şirketa IBM vê kursê di bernameya xwe ya perwerdeyê ya belaş, IBM SkillsBuild, de pêşkêş dike.\n\nTu ê çi fêr bibî?\nDîroka Jîriya Çêkirî û ew çawa pêşbîniyan dike.\nJîriya Çêkirî çawa ziman û wêneyan fam dike.\nFêrbûna kûr (Deep Learning) çi ye.\n\nÇiqas dem digire?\nŞeş kursên biçûk in û nêzî 10 saetan digire. Piştî ku te temam kir, belgeyeke dîjîtal a IBMê distînî.\n\nPere divê?\nNa. SkillsBuild bernameyeke perwerdeyê ya belaş e.\n\nJi bo kê ye?\nIBM dibêje ev bernameya destpêkê ya sereke ya SkillsBuildê ye. Heke te kursa Elements of AI temam kiriye, ev gava paşîn e.\n\nTu çawa dest pê dikî?\nYekem, here skillsbuild.org û hesabekî belaş veke.\nDuyem, li Artificial Intelligence Fundamentals bigere.\nSêyem, kursan yek bi yek temam bike.\n\nZiman: Kurs bi îngilîzî ye. Heke îngilîziya te qels e, bişkoka wergerê ya gerokê xwe bi kar bîne.\n\nKursa paşîn a rêzeyê: kursek ji bo bikaranîna Jîriya Çêkirî di kar de.\n\nBiceribîne: îro hesabê xwe veke û dest bi kursa yekem bike.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "fake-ai-apps",
+   "category": "safety",
+   "look": "e",
+   "layout": "panel",
+   "lang": "ckb",
+   "source_url": "https://me-en.kaspersky.com/about/press-releases/kaspersky-detected-more-than-92000-malware-attacks-disguised-as-ai-services-in-2026",
+   "source_name_orig": "Kaspersky",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Elexfedi / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fediverse_smartphone_apps_(photo_by_Elena_Rossini).jpg"
+   },
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "title": "ئاگاداری ئەپی ساختەی ژیریی دەستکرد بە",
+   "points": [
+    "ئەپەکە تەنیا لە شوێنی فەرمی دابگرە",
+    "تەنیا ئەپی کۆمپانیا ناسراوەکان بەکار بهێنە",
+    "زانیاریی خۆت مەدە بە بۆتی نەناسراو"
+   ],
+   "source_name": "کاسپەرسکی",
+   "caption": "⚠️.\nفێڵبازان ناوی ئەپە ناسراوەکانی ژیریی دەستکرد بەکار دەهێنن تا خەڵک بەرنامەی زیانبەخش لەسەر مۆبایل و کۆمپیوتەری خۆیان دابگرن. کۆمپانیای ئاسایشی ئەلیکترۆنیی کاسپەرسکی (Kaspersky) دەڵێت لە جانیوەری تا سەرەتای مەیی 2026، زیاتر لە 92,000 هێرشی لەم جۆرەی دۆزیوەتەوە.\n\nکام ناوانە بەکار دەهێنن؟\nنزیکەی نیوەی هێرشەکان (49%) بە ناوی چات جی پی تی (ChatGPT) بوون.\nکلۆد (Claude) و جێمینای (Gemini) هەر یەکەیان 18%.\nهەندێک ماڵپەڕی ساختەی داگرتنی چات جی پی تی، بەپێی جۆری ئامێرەکەت بەرنامەی زیانبەخشی جیاواز دەنێرن.\nبەرنامەیەکی ساختەی کلۆد بۆ کۆمپیوتەر بە بێدەنگی ڕێگە بە هێرشبەران دەدات بۆ ماوەیەکی درێژ دەستیان بە ئامێر و زانیارییەکانت بگات.\n\nچی بکەیت؟\nئەپەکە تەنیا لە ماڵپەڕی فەرمیی کۆمپانیاکە یان لە فرۆشگای فەرمیی ئەپ دابگرە، نەک لە لینکێکی ناو نامە یان ڕیکلام.\nتەنیا ئەپی کۆمپانیا ناسراو و متمانەپێکراوەکان بەکار بهێنە.\nبۆتی بێناو و نەناسراو بەکار مەهێنە؛ ڕەنگە بۆ کۆکردنەوەی زانیاریی تۆ دروست کرابێت.\nبەرنامەیەکی پاراستن (ئەنتی ڤایرۆس) لەسەر ئامێرەکەت دابنێ.\n\nسنوور: ئەم ژمارانە تەنیا ئەو هێرشانەن کە بەرنامەکانی کاسپەرسکی لە جیهاندا دۆزیویانەتەوە. ژمارەی تایبەت بە کوردستان نییە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "fake-ai-apps",
+   "category": "safety",
+   "look": "e",
+   "layout": "panel",
+   "lang": "kmr",
+   "source_url": "https://me-en.kaspersky.com/about/press-releases/kaspersky-detected-more-than-92000-malware-attacks-disguised-as-ai-services-in-2026",
+   "source_name_orig": "Kaspersky",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Elexfedi / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fediverse_smartphone_apps_(photo_by_Elena_Rossini).jpg"
+   },
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "title": "Hay ji sepanên sexte yên Jîriya Çêkirî hebe",
+   "points": [
+    "Sepanê tenê ji cihê fermî daxîne",
+    "Tenê sepanên şirketên naskirî bi kar bîne",
+    "Agahiyên xwe nede botên nenas"
+   ],
+   "source_name": "Kaspersky",
+   "caption": "⚠️ Xapînok navê sepanên naskirî yên Jîriya Çêkirî bi kar tînin da ku mirov bernameyên zerardar li ser mobîl û komputera xwe daxînin. Şirketa ewlehiya înternetê Kaspersky dibêje ji Çileyê heta destpêka Gulana 2026an, zêdetirî 92,000 êrişên bi vî rengî dîtine.\n\nKîjan nav bi kar tînin?\nNêzî nîvê êrişan (49%) bi navê ChatGPT bûn.\nClaude û Gemini her yek 18%.\nHin malperên sexte yên daxistina ChatGPT, li gorî cureyê cîhaza te bernameyên zerardar ên cuda dişînin.\nBernameyeke sexte ya Claude ji bo komputerê bi dizî rê dide êrişkaran ku demeke dirêj bigihîjin cîhaz û agahiyên te.\n\nÇi bikî?\nSepanê tenê ji malpera fermî ya şirketê an ji firoşgeha fermî ya sepanan daxîne, ne ji lînkeke di peyamekê an reklamekê de.\nTenê sepanên şirketên naskirî û pêbawer bi kar bîne.\nBotên bênav û nenas bi kar neyne; dibe ku ji bo berhevkirina agahiyên te hatibin çêkirin.\nBernameyeke parastinê (antîvîrus) li ser cîhaza xwe saz bike.\n\nSînor: Ev hejmar tenê ew êriş in ku bernameyên Kaspersky li cîhanê dîtine. Hejmarên taybet ji bo Kurdistanê tune ne.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  }
+ ]
+}
