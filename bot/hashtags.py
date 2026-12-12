@@ -31,7 +31,9 @@ AI4K = {"ckb": "#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوع�
 
 
 def dialect(caption):
-    return "ckb" if any("\u0600" <= c <= "\u06ff" for c in (caption or "")) else "kmr"
+    # Ignore the hashtags: the Kurmanji line has Arabic-script tags too.
+    text = TAG.sub("", caption or "")
+    return "ckb" if any("\u0600" <= c <= "\u06ff" for c in text) else "kmr"
 
 
 def tags(caption):
