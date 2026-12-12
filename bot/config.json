@@ -12,6 +12,10 @@
    "note": "AI4Kurdistan (owner, 2026-12-10): every story is a Sorani post then its Kurmanji twin (\"lang\": \"kmr\"), one card each, no Latin Sorani; posts.json \"account\": \"ai4k\"",
    "ig_user_id": "17841413209655159",
    "telegram_channel": "@AI4Kurdistan"
+  },
+  "de": {
+   "instagram_username": "dengikurd.alman",
+   "note": "Dengikurd (owner, 2026-12-12): news for Kurds in Germany, Kurdemalan style in Germany's colours; every story a Sorani post then its Kurmanji twin; posts.json \"brand\": \"de\", \"account\": \"de\"; run instructions bot/DE_PROMPT.md"
   }
  },
  "telegram_channel": "@kurdemalan_ca",

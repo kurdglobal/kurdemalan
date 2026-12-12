@@ -389,6 +389,36 @@ body.clean{{background:#3d5636}} .clean .bgph:before{{background:linear-gradient
 BRANDS["ai4k-e"]["more_css"] = ".more{background:#c9a227;color:#2e4a2b}"
 
 
+# Dengikurd (@dengikurd.alman, owner 2026-12-12): news for Kurds in Germany, «the same style as Kurdemalan, in Germany's colours».
+# Kurdemalan's layouts and fonts, graphite instead of navy, the black-red-gold stripe, gold footer. posts.json "brand": "de".
+# Regions: the German states where most Kurds live, with their flags (bot/flags/de-*.svg, public domain, Wikimedia Commons).
+# Sorani names as on ckb.wikipedia (with Kurdish ه), Kurmanji names as the official German names (owner's rules).
+DE_REGIONS = {"de": ("هەموو ئەڵمانیا", "#dd0000"), "nw": ("ڕاینی باکوور-وێستفالیا", "#1b7a3a"),
+              "ni": ("ساکسۆنیی خواروو", "#c8102e"), "be": ("بەرلین", "#b3001b"), "hh": ("هامبورگ", "#a3001b"),
+              "hb": ("برێمن", "#c8102e"), "he": ("هێسن", "#d40f14"), "bw": ("بادن-ڤویرتمبێرگ", "#8a6d00"),
+              "by": ("باڤاریا", "#0a6cb0")}
+DE_REGIONS_KMR = {"de": "Hemû Almanya", "nw": "Nordrhein-Westfalen", "ni": "Niedersachsen", "be": "Berlin", "hh": "Hamburg",
+                  "hb": "Bremen", "he": "Hessen", "bw": "Baden-Württemberg", "by": "Bayern"}
+BRANDS["de"] = {"name": "دەنگی کورد", "name_kmr": "Dengikurd", "en": "DENGIKURD GERMANY", "en_kmr": "ALMANYA",
+    "handle": "@dengikurd.alman", "mark": None, "kurdemalan_logo": True, "flag_prefix": "de-",
+    "regions": DE_REGIONS, "regions_kmr": DE_REGIONS_KMR, "colors": {"germany": "#dd0000"}, "css": """
+body{{background:#111214}} .hero{{background:#1d1e22}}
+.hero:after,.stripe{{background:linear-gradient(180deg,#000 0 33.3%,#dd0000 33.3% 66.6%,#ffce00 66.6%)}}
+.hero:after{{height:15px}} .stripe{{height:15px}}
+.logo .en{{color:#ffce00}} .date{{color:#b9bcc4}}
+.row{{background:#26282d}} .row .new{{color:#ffce00}} .row .old{{color:#b9bcc4}}
+.foot{{background:#ffce00;color:#111214}} .foot b,.foot .h{{color:#111214}}
+.ph{{background-color:#1d1e22}} .badge{{background:rgba(17,18,20,.9)}}
+.panel li:before{{background:#ffce00;color:#111214}}
+.poster h1 .hi,.poster li{{color:#ffce00}}
+body.clean{{background:#1d1e22}}
+.clean .bgph:before{{background:linear-gradient(180deg,#1d1e22 0,rgba(29,30,34,.6) 14%,rgba(29,30,34,0) 32%)}}
+.clean .foot{{background:rgba(17,18,20,.85)}} .clean .foot .h{{color:#ffce00}}
+.split .sub{{background:#111214}}
+body.clean .reg{{font-size:32px}} body.clean .reg .flag{{width:50px;height:50px}}
+body.clean.has-reg .logo{{justify-content:flex-start;align-self:flex-start}}  /* logo to the side, so long state names never cover it */
+"""}
+
 # AI4Kurdistan uses all its looks, not one fixed format (owner, 2026-12-09: «keep the four and use them ... based on which one is
 # more fitting, or just for the diversity of the page»). posts.json "brand": "ai4k" + per post "look": "a".."e" picks one;
 # with no "look", pick_look() chooses one that fits the category and differs from the post before it.
@@ -462,21 +492,24 @@ def card_html(p, date_label, photo_uri=None, lang="ckb", brand=None):
     B = BRANDS.get(brand or "") or {}
     if B:
         en = B.get("en_latn", B["en"]) if lang == "ckb-latn" else B.get("en_kmr", B["en"]) if lang == "kmr" else B["en"]
-        L = dict(L, page=B["name"], en=e(en), handle=B["handle"])
+        L = dict(L, page=B.get("name_kmr", B["name"]) if lang in LTR else B["name"], en=e(en), handle=B["handle"])
+        if B.get("regions"):
+            L = dict(L, regions=B.get("regions_kmr") if lang in LTR else {k: v[0] for k, v in B["regions"].items()})
         color = B.get("colors", {}).get(p.get("category"), color)
     logo = (f'<div class="logo">{B.get("mark") or sun()}<div><div class="nm">{e(L["page"])}</div>'
             f'<div class="en">{L["en"]}</div></div></div>')
     tag = f'<div class="tag cat-{e(p.get("category", ""))}" style="background:{color}">{e(p["tag"])}</div>'
     reg = ""
     r = (p.get("region") or "").lower()
-    if r in REGIONS or p.get("region_name"):
-        rname, rcol = REGIONS.get(r, (p.get("region_name"), "#455a64"))
+    REG = B.get("regions") or REGIONS
+    if r in REG or p.get("region_name"):
+        rname, rcol = REG.get(r, (p.get("region_name"), "#455a64"))
         rname = L["regions"].get(r, rname)
         if p.get("region_name"):
             rname = p["region_name"]
         pin = ('<svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7z'
                'm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>')
-        fl = HERE / "flags" / f"{r}.svg"
+        fl = HERE / "flags" / f"{B.get('flag_prefix', '')}{r}.svg"
         if fl.exists():
             pin = f'<img class="flag" src="{fl.resolve().as_uri()}" style="object-position:{FLAG_POS.get(r, "50% 50%")}">'
         name = "" if (REG_STYLE == "flag" and fl.exists()) else f"<span>{e(rname)}</span>"
@@ -528,7 +561,7 @@ def card_html(p, date_label, photo_uri=None, lang="ckb", brand=None):
     css, d = (CSS + CSS_KMR, "ltr") if lang in LTR else (CSS, "rtl")
     if B:
         css += B["css"].replace("{{", "{").replace("}}", "}") + MORE_CSS + B.get("more_css", "")
-        if lang in LTR:  # the brand's Kurdish-letter line under the logo is Latin here
+        if lang in LTR and not B.get("kurdemalan_logo"):  # the brand's Kurdish-letter line under the logo is Latin here
             css += ".logo .en{font-family:Slab;direction:ltr;text-align:left;font-size:26px}.badge .logo .en{font-size:17px}"
             css += ".logo .nm{font-family:Slab;font-weight:700;font-size:62px}.badge .logo .nm{font-size:38px}.clean .logo .nm{font-size:46px}"
             css += ".badge .logo .nm{color:%s}" % B.get("badge_nm", "#fff")  # CSS_KMR makes it white; light badges need dark

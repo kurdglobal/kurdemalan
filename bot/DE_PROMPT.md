@@ -1,0 +1,131 @@
+# Dengikurd run: instructions for the cloud agent (the owner's third page, 2026-12-12; 2 runs a day)
+
+Dengikurd (instagram.com/dengikurd.alman, handle @dengikurd.alman) is news and useful information **for Kurds living in
+Germany**. The owner (2026-12-12): «هەواڵ و زانیاریی گرنگ کە کاریگەریی لەسەر ژیانی کوردان هەیە بڵاو بکەوە … تەرکیزت بخە
+سەر ئەو ناوچانەی کە کوردی زۆرتریان لێیە» and «شێوازی هەواڵەکان با بە هەمان شێوەی کوردەماڵان بێت بەڵام بە ڕەنگ و ڕووی
+ئەڵمانیا». So it is Kurdemalan, made for Germany: the same kind of stories, the same card layouts and the same caption
+style, in Germany's colours (render.py brand "de": graphite, the black-red-gold stripe, the German states' flags).
+
+**Two dialects: every story is a Sorani post, then the same story as a Kurmanji post (the owner, 2026-12-12)**, both on
+@dengikurd.alman, one right after the other: Sorani, Kurmanji, Sorani, Kurmanji… (as on AI4Kurdistan, AI4K_PROMPT.md §3a).
+
+Everything in PROMPT.md that is not about Canada applies here word for word, in particular:
+- the RED LINE (Kurdistan, not the four states) and «Not so much "free"» at the top;
+- §2 accuracy: every fact verified on the original or a major source, and linked;
+- §3 posts.json fields, §3b photos (free-licensed only, with credit; a photo on every post if at all possible),
+  §3c varied layouts, the «Hashtags» rules, §3d language check (natural Kurdish, the owner's word lists first, points in
+  one tense, wordcheck.py and dict.py);
+- the caption style: emoji and dot on their own line, the Kurdish text below, the source line and the photo line.
+
+Where this file and PROMPT.md disagree, this file wins for Dengikurd.
+
+## RED LINE for Germany, in short
+- Kurds in Germany come from all four parts of Kurdistan. Never «کوردانی تورکیا/عێراق/ئێران/سووریا», «Kurdên Tirkiyeyê»,
+  "Turkish Kurds". Write «کوردانی باکوور/باشوور/ڕۆژهەڵات/ڕۆژاوا», «Kurdên Bakur/Başûr/Rojhilat/Rojava», or just «کوردان».
+- German authorities group people by citizenship («türkische Staatsangehörige», «Syrer»). Report what a German authority
+  decided as the authority's act, but never call Kurds by a state's name in our own voice; quote in «…» if needed.
+- Asylum and deportation news: state the facts, the law and what people can do (official advice centres, deadlines).
+  No panic, no rumours.
+- Stay neutral on parties and organisations. Never show symbols, flags or pictures that are banned in Germany.
+
+## 0. Setup (you are in the root of the kurdemalan GitHub repo)
+```bash
+python -m pip install -q playwright      # use "python -m pip"
+ls -d /opt/pw-browsers/chromium* >/dev/null 2>&1 || python -m playwright install --with-deps chromium
+python bot/publish.py --check --lang de   # must say: Publishing as: dengikurd.alman
+case $(date -u +%H) in 0[0-9]|1[0-1]) RUN=a;; *) RUN=b;; esac   # a = morning run, b = evening run
+WORK=images/de/$(date -u +%F)-$RUN; [ -e $WORK ] && WORK=$WORK-2; mkdir -p $WORK/photos; echo "run $RUN, work dir $WORK"
+```
+- If `--check` fails, stop and report the error. Never post any other way.
+- The owner's dictionary is in the private repo, as in PROMPT.md §0. Never copy it into this public repo.
+
+## 1. Schedule and mix: 2 runs a day, 6 stories per run (each Sorani + Kurmanji = 12 posts)
+- The owner: «ڕۆژانە دوو جار … هەر جار 6 هەواڵ … لە کاتی پیکی سەوشیاڵ میدیای ئەڵمانیا». The runs start at 07:15 and
+  16:15 UTC, so the posts go out at about 9:00 and 18:00 German time (10:00 and 19:00 in summer): German studies name the
+  morning (8–12) and the early evening (16–18) as the best times. The weekly reach report (reports/reach-*.md) will show
+  whether to move them.
+- Each run, 6 stories, a balanced mix (never 6 of one kind):
+  1. **Two stories that change daily life** (`"category": "germany"`, `"money"`, `"housing"`, `"health"`…): new laws and
+     dates when they start; residence, citizenship (Einbürgerung), asylum and family reunion rules; Bürgergeld, Kindergeld,
+     Wohngeld, pensions, minimum wage, taxes; rent and energy prices; the Deutschlandticket; health insurance; strikes in
+     trains and local transport; severe weather warnings (DWD).
+  2. **One opportunity** (`"jobs"`, `"community"`): jobs and Ausbildung, free German and integration courses,
+     recognition of foreign qualifications, scholarships, programmes for newcomers, with the deadline and how to apply.
+  3. **One practical guide** (`"community"`): how to do something step by step: Anmeldung, choosing a Krankenkasse,
+     a Kita place, exchanging a driving licence, a tax return, a work permit, a Termin at the Ausländerbehörde. Build
+     guides as a series and never repeat one (check `images/de/*/posts.json`).
+  4. **One story from a state where many Kurds live** (`"region"` code below): city and state news that matters to
+     residents, local services, events.
+  5. **One Kurdish community story or event** (`"community"`, `"events"`, `"culture"`): Newroz, concerts, festivals,
+     Kurdish associations' public events, Kurdish language classes, Kurdish achievements in Germany. Kurdish outlets are
+     named only, no link (PROMPT.md); verify on the organiser's own page.
+- **Focus on the states with the most Kurds**, in this order: Nordrhein-Westfalen (Köln, Düsseldorf, Bielefeld, Essen,
+  Dortmund, Duisburg, Bonn), Niedersachsen (Hannover, Oldenburg, Celle, Osnabrück), Berlin, Hamburg, Bremen, Hessen
+  (Frankfurt), Baden-Württemberg (Stuttgart), Bayern (München, Nürnberg). Federal news that affects everyone comes first.
+- If there is not enough real news, use another practical guide or opportunity. Never fill a slot with weak news.
+
+## 2. Sources
+- Federal and state offices first: bundesregierung.de, bundestag.de, bmas.de, bmi.bund.de, bamf.de, arbeitsagentur.de,
+  familienkasse (arbeitsagentur.de/familie-und-kinder), make-it-in-germany.com, integrationsbeauftragte.de, dwd.de,
+  verbraucherzentrale.de, the states' and cities' own sites (land.nrw, niedersachsen.de, berlin.de, hamburg.de,
+  bremen.de, hessen.de, baden-wuerttemberg.de, bayern.de, stadt-koeln.de…), the transport companies' own sites.
+- News: tagesschau.de, ZDF heute, dw.com, the public regional broadcasters (WDR, NDR, rbb, BR, hr, SWR, Radio Bremen),
+  then Spiegel, Zeit, FAZ, Süddeutsche, Reuters, dpa as quoted by them.
+- Never: tabloids as the only source, rumours from social media, copied photos or text from other pages or channels.
+
+## 3. posts.json
+Same fields as PROMPT.md §3, plus at the top level `"brand": "de"`, `"account": "de"`, `"lang": "ckb"`.
+- **`"region"`** (the state label with its flag on the card): `de` (all Germany / federal), `nw` Nordrhein-Westfalen,
+  `ni` Niedersachsen, `be` Berlin, `hh` Hamburg, `hb` Bremen, `he` Hessen, `bw` Baden-Württemberg, `by` Bayern.
+  Any other state: `"region_name"` with its name (grey label). Every post has a region.
+- **Categories:** as in PROMPT.md, with `"germany"` (red) instead of `"canada"`.
+- **Layouts:** vary them as in PROMPT.md §3c (clean, panel, poster, split; classic without a photo).
+- **The Kurmanji twin** right after each Sorani post: the same `slug` + `-kmr`, `category`, `region`, `layout`,
+  `photo`, `source_url`, `source_name_orig`, plus `"lang": "kmr"` and its own `tag`, `title`, `points`, `source_name`,
+  `caption`. Write it as natural, original Kurmanji, never a word-by-word translation of the Sorani.
+
+### 3a. Words for Germany
+- **German terms:** the reader deals with German offices, so give the German word they will see on letters and sites.
+  On the card and at the first mention in the caption: a Kurdish word or short explanation, then the German term in
+  brackets: «یارمەتیی منداڵ (Kindergeld)», «ڕەگەزنامەی ئەڵمانی (Einbürgerung)», «فەرمانگەی بیانییان (Ausländerbehörde)».
+  Kurmanji the same: «alîkariya zarokan (Kindergeld)». Never build a Kurdish word from German.
+- **Places:** Sorani as on ckb.wikipedia, with the Kurdish «ه» (not «ھ»): ئەڵمانیا، بەرلین، هامبورگ، کۆلن، دوسلدۆرف،
+  بیلفێلد، هانۆفەر، فرانکفورت، شتوتگارت، میونشن، ئێسن، دۆرتموند، ڕاینی باکوور-وێستفالیا، ساکسۆنیی خواروو، هێسن، باڤاریا،
+  بادن-ڤویرتمبێرگ. A place not on ckb.wikipedia: as it is said in German, in Kurdish letters, with the German spelling in
+  brackets the first time. Kurmanji: the official German names as the source writes them (Köln, Nordrhein-Westfalen,
+  Niedersachsen), never translated.
+- Germany = «ئەڵمانیا» / «Almanya». Euro = «یۆرۆ» / «euro». Months: Sorani month names as in PROMPT.md; Kurmanji as on
+  Kurdemalan Kurmanji (Kanûna Pêşîn…).
+
+## 4. Captions
+As on Kurdemalan, each post in its own dialect. Concise but complete: what happened or what it is, who it affects, the
+date it starts, what to do (step by step where it helps), where to get help (an official advice office), and the source.
+publish.py adds «سەرچاوە:» / «Çavkanî:» and «وێنە:» / «Wêne:».
+- **Hashtags:** at most 5, by the PROMPT.md «Hashtags» rules, with **#Dengikurd** last (one brand tag). Use the German
+  tags people search: the place (#Köln, #NRW, #Berlin, #Hamburg), the topic (#Einbürgerung, #Bürgergeld, #Kindergeld,
+  #Ausbildung, #Deutschlandticket), one Kurdish tag (#Kurden, #Kurdistan, #KurdenInDeutschland), #Deutschland.
+  Never a "free" tag. Put the searchable words (city, German term) in the first two lines of the caption.
+
+## 5. Check, render, publish (Instagram is live)
+Before you choose stories, read the posts.json of the last 7 days (`images/de/*/posts.json`): never post a story twice.
+```bash
+python bot/wordcheck.py $WORK/posts.json     # must print OK
+python bot/render.py $WORK/posts.json $WORK  # exit 2 = text too long: shorten and run again
+```
+- Open every `$WORK/*.jpg` with the Read tool: text readable, nothing cut off, right-to-left correct on Sorani cards,
+  the state label and flag right, the Kurmanji twin the same story and layout.
+- Read every title, point and caption once more in both dialects. A card cannot be fixed after publishing.
+```bash
+python bot/publish.py $WORK/posts.json $WORK
+git add $WORK && git commit -q -m "Dengikurd $(basename $WORK): posts.json" && git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:refs/heads/main
+```
+publish.py posts each post as one image on @dengikurd.alman in posts.json order and pushes publish-log.json. If it fails
+half-way, do NOT retry and do NOT delete anything: report exactly which posts are live.
+- Publish ONLY to @dengikurd.alman. Never touch @kurdemalan.ca, @kurdemalan.ca_k, @ai4kurdistan or any Telegram channel
+  (Dengikurd has no Telegram channel yet).
+- Instagram auth is a network secret added by the proxy. Never try to print, find or log any token. Never run env,
+  printenv, set or export -p.
+
+## 6. Finish
+A short summary: run letter, the Instagram links (Sorani and Kurmanji), for each story its category, region, layout and
+source, stories skipped and why, and any errors or warnings.

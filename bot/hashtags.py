@@ -22,10 +22,10 @@ import json, pathlib, re, sys
 
 MAX = 5
 TAG = re.compile(r"#[^\s#]+")
-BRAND = {"ckb": "#کوردەماڵان", "kmr": "#Kurdemalan", "ai4k": "#AI4Kurdistan"}
-OLD_BRAND = {"#کوردەماڵان", "#کوردانی_کەنەدا", "#Kurdemalan", "#KurdênKanadayê", "#AI4Kurdistan"}
+BRAND = {"ckb": "#کوردەماڵان", "kmr": "#Kurdemalan", "ai4k": "#AI4Kurdistan", "de": "#Dengikurd"}
+OLD_BRAND = {"#کوردەماڵان", "#کوردانی_کەنەدا", "#Kurdemalan", "#KurdênKanadayê", "#AI4Kurdistan", "#Dengikurd"}
 BANNED = {"#بەخۆڕایی", "#بەلاش", "#بێبەرامبەر", "#belaş", "#free", "#freeevent", "#freeevents"}
-DEFAULT_EN = {"ckb": "#Canada", "kmr": "#Canada"}
+DEFAULT_EN = {"ckb": "#Canada", "kmr": "#Canada", "de": "#Deutschland"}
 AI4K = {"ckb": "#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
         "kmr": "#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"}
 
@@ -86,6 +86,8 @@ def new_line(old, edition, caption=""):
 def edition_of(data, p):
     if data.get("brand") == "ai4k" or p.get("account") == "ai4k":
         return "ai4k"
+    if data.get("brand") == "de" or data.get("account") == "de":
+        return "de"  # Dengikurd, @dengikurd.alman (owner, 2026-12-12): #Dengikurd last, German search tags
     return "kmr" if (p.get("lang") or data.get("lang")) == "kmr" else "ckb"
 
 
@@ -115,7 +117,7 @@ def retro(edition, out=None):
         after = (r.get("paging") or {}).get("cursors", {}).get("after")
         if not after or not r.get("data") or not (r.get("paging") or {}).get("next"):
             break
-    name = {"ckb": "@kurdemalan.ca", "kmr": "@kurdemalan.ca_k", "ai4k": "@ai4kurdistan"}[edition]
+    name = {"ckb": "@kurdemalan.ca", "kmr": "@kurdemalan.ca_k", "ai4k": "@ai4kurdistan", "de": "@dengikurd.alman"}[edition]
     lines = [f"# {name}: new hashtag lines ({len(media)} live posts)", "",
              "Open each link, tap ⋯ › Edit, delete the old hashtag line at the end of the caption and paste the new one.",
              "Posts marked OK already follow the rules.", ""]
