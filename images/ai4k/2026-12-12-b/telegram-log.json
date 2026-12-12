@@ -1,0 +1,23 @@
+[
+ {
+  "slug": "01-claude-robot-tests",
+  "source_url": "https://alignment.anthropic.com/2026/hhh-robots",
+  "message_id": 105,
+  "text_id": 107,
+  "link": "https://t.me/AI4Kurdistan/105"
+ },
+ {
+  "slug": "03-course-ibm-ai-fundamentals",
+  "source_url": "https://www.ibm.com/blog/ai-skills-for-all-how-ibm-is-helping-to-close-the-digital-divide/",
+  "message_id": 108,
+  "text_id": 110,
+  "link": "https://t.me/AI4Kurdistan/108"
+ },
+ {
+  "slug": "05-fake-ai-apps",
+  "source_url": "https://me-en.kaspersky.com/about/press-releases/kaspersky-detected-more-than-92000-malware-attacks-disguised-as-ai-services-in-2026",
+  "message_id": 111,
+  "text_id": 113,
+  "link": "https://t.me/AI4Kurdistan/111"
+ }
+]
