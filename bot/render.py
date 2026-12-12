@@ -394,13 +394,13 @@ BRANDS["ai4k-e"]["more_css"] = ".more{background:#c9a227;color:#2e4a2b}"
 # Regions: the German states where most Kurds live, with their flags (bot/flags/de-*.svg, public domain, Wikimedia Commons).
 # State names are never translated (owner, 2026-12-12): Sorani = the German name written in Kurdish letters as it is said
 # («نیدەرزاکسن», not «ساکسۆنیی خواروو»); Kurmanji = the official German name.
-DE_REGIONS = {"de": ("هەموو ئەڵمانیا", "#dd0000"), "nw": ("نۆردڕاین-ڤێستفالن", "#1b7a3a"),
+DE_REGIONS = {"de": ("هەموو ئاڵمان", "#dd0000"), "nw": ("نۆردڕاین-ڤێستفالن", "#1b7a3a"),
               "ni": ("نیدەرزاکسن", "#c8102e"), "be": ("بەرلین", "#b3001b"), "hh": ("هامبورگ", "#a3001b"),
               "hb": ("برێمن", "#c8102e"), "he": ("هێسن", "#d40f14"), "bw": ("بادن-ڤورتەمبێرگ", "#8a6d00"),
               "by": ("بایەرن", "#0a6cb0")}
-DE_REGIONS_KMR = {"de": "Hemû Almanya", "nw": "Nordrhein-Westfalen", "ni": "Niedersachsen", "be": "Berlin", "hh": "Hamburg",
+DE_REGIONS_KMR = {"de": "Hemû Alman", "nw": "Nordrhein-Westfalen", "ni": "Niedersachsen", "be": "Berlin", "hh": "Hamburg",
                   "hb": "Bremen", "he": "Hessen", "bw": "Baden-Württemberg", "by": "Bayern"}
-BRANDS["de"] = {"name": "دەنگی کورد", "name_kmr": "Dengikurd", "en": "DENGIKURD GERMANY", "en_kmr": "ALMANYA",
+BRANDS["de"] = {"name": "دەنگی کورد", "name_kmr": "Dengikurd", "en": "DENGIKURD ALMAN", "en_kmr": "ALMAN",
     "handle": "@dengikurd.alman", "mark": None, "kurdemalan_logo": True, "flag_prefix": "de-",
     "regions": DE_REGIONS, "regions_kmr": DE_REGIONS_KMR, "colors": {"germany": "#dd0000"}, "css": """
 body{{background:#111214}} .hero{{background:#1d1e22}}

@@ -96,7 +96,8 @@ Same fields as PROMPT.md §3, plus at the top level `"brand": "de"`, `"account":
   شتوتگارت، میونشن، ئێسن، دۆرتموند، دویسبورگ، بۆن، ئۆلدنبورگ، تسێلە، ئۆسنابروک، نورنبێرگ. Use the Kurdish «ه» (not «ھ»). Add the
   German spelling in brackets the first time in a caption when it helps: «نیدەرزاکسن (Niedersachsen)». Kurmanji: the
   official German names as the source writes them (Köln, Nordrhein-Westfalen, Niedersachsen, Bayern).
-- Germany = «ئەڵمانیا» / «Almanya». Euro = «یۆرۆ» / «euro». Months: Sorani month names as in PROMPT.md; Kurmanji as on
+- **Germany = «ئاڵمان» / «Alman»** (the owner, 2026-12-12: «مەنووسە Almanya. ئاڵمان. Alman»): never «ئەڵمانیا» or «Almanya»;
+  «لە ئاڵمان»، «کوردانی ئاڵمان»، «li Alman». The German tag #Deutschland stays as a search hashtag. Euro = «یۆرۆ» / «euro». Months: Sorani month names as in PROMPT.md; Kurmanji as on
   Kurdemalan Kurmanji (Kanûna Pêşîn…).
 
 ## 4. Captions
