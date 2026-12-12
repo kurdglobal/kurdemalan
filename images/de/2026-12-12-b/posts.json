@@ -1,0 +1,250 @@
+{
+ "date": "2026-12-12",
+ "brand": "de",
+ "account": "de",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "spritpreisdeckel-2027",
+   "category": "germany",
+   "region": "de",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Flocci Nivis / Wikimedia Commons / CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20220101_Petrol_station_Munich.jpg"
+   },
+   "source_url": "https://www.tagesschau.de/wirtschaft/verbraucher/tankpreisdeckel-faq-100.html",
+   "source_name_orig": "tagesschau",
+   "source_name": "تاگەسشاو",
+   "tag": "ئاڵمان",
+   "title": "لە سەری ساڵەوە سووتەمەنی گرانتر دەبێت",
+   "points": [
+    "داشکاندنی باجی سووتەمەنی کۆتایی دێت",
+    "سەقفێک بۆ نرخی سووتەمەنی دادەنرێت",
+    "بوندسرات لە 18ی دیسەمبەر بڕیار دەدات"
+   ],
+   "caption": "⛽.\nنرخی بەنزین و دیزڵ لە ئاڵمان لە سەری ساڵی 2027ەوە بەرز دەبێتەوە: داشکاندنی باجی سووتەمەنی (Tankrabatt) کۆتایی دێت\n\nبوندستاگ (Bundestag) لە 11ی دیسەمبەر یاسایەکی پەسەند کرد کە سێ شت دەگۆڕێت:\nیەکەم: داشکاندنی باجی سووتەمەنی لە نیوەشەوی 31ی دیسەمبەر کۆتایی دێت. ئەم داشکاندنە 16.7 سەنت بوو، بۆیە چاوەڕوان دەکرێت نرخەکان لە سەری ساڵەوە بەرز ببنەوە.\nدووەم: یاسای کاتژمێر 12 (12-Uhr-Regel) لە هەمان کاتدا نامێنێت. بەم یاسایە بەنزینخانەکان تەنها ڕۆژی جارێک دەیانتوانی نرخ بەرز بکەنەوە.\nسێیەم: سەقفێک بۆ نرخی سووتەمەنی (Spritpreisdeckel) دادەنرێت، واتە بەرزترین نرخێک کە بەنزینخانەکان نابێت لێی تێپەڕن. لەوانەیە یەکەم جار لە 6ی جانیوەری کار بکات.\n\nسەقفەکە لە نرخی کۆفرۆش، قازانجی بەنزینخانە و باجی بەهای زیادکراو (Mehrwertsteuer) هەژمار دەکرێت. حکوومەتی هەر ویلایەتێک دەتوانێت سەقفی جیاواز دابنێت. سەقفەکە بۆ 4 مانگ دادەنرێت و دەکرێت تا کۆتایی 2027 درێژ بکرێتەوە. سزای تێپەڕاندنی سەقفەکە تا 100 هەزار یۆرۆ دەبێت.\n\nپسپۆڕانی پەیمانگای RWI پێیان وایە سەقفەکە نرخی ناوەندی تەنها نزیکەی 1 سەنت کەم دەکاتەوە.\n\nئامۆژگاری: ئەگەر دەتەوێت هەرزانتر سووتەمەنی بکڕیت، پێش 31ی دیسەمبەر باکی ئۆتۆمبێلەکەت پڕ بکە و چاوەڕێی شەوی سەری ساڵ مەکە.\n\nیاساکە هێشتا پێویستی بە ڕەزامەندیی بوندسرات (Bundesrat) هەیە، کە لە 18ی دیسەمبەر کۆ دەبێتەوە.\n\n#Spritpreise #Tankrabatt #KurdenInDeutschland #Deutschland #Dengikurd"
+  },
+  {
+   "slug": "spritpreisdeckel-2027-kmr",
+   "category": "germany",
+   "region": "de",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Flocci Nivis / Wikimedia Commons / CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20220101_Petrol_station_Munich.jpg"
+   },
+   "source_url": "https://www.tagesschau.de/wirtschaft/verbraucher/tankpreisdeckel-faq-100.html",
+   "source_name_orig": "tagesschau",
+   "source_name": "tagesschau",
+   "lang": "kmr",
+   "tag": "Alman",
+   "title": "Ji serê salê sotemenî bihatir dibe",
+   "points": [
+    "Daxistina baca sotemeniyê bi dawî dibe",
+    "Ji bo bihayê sotemeniyê sînorek tê danîn",
+    "Bundesrat di 18ê Kanûna Pêşîn de biryar dide"
+   ],
+   "caption": "⛽ Li Alman ji serê sala 2027an bihayê benzîn û mazotê bilind dibe: daxistina baca sotemeniyê (Tankrabatt) bi dawî dibe\n\nBundestag di 11ê Kanûna Pêşîn de qanûnek pejirand ku sê tiştan diguherîne:\nYekem: daxistina baca sotemeniyê di nîvê şeva 31ê Kanûna Pêşîn de bi dawî dibe. Ev daxistin 16,7 sent bû, loma tê çaverêkirin ku biha ji serê salê bilind bibin.\nDuyem: qaîdeya saet 12an (12-Uhr-Regel) jî di heman demê de radibe. Li gorî vê qaîdeyê stasyonên benzînê rojê tenê carekê dikarîbûn bihayê bilind bikin.\nSêyem: ji bo bihayê sotemeniyê sînorek (Spritpreisdeckel) tê danîn, ango bihayekî herî bilind ku stasyon nikarin jê derbas bibin. Dibe ku cara yekem di 6ê Kanûna Paşîn de bikeve meriyetê.\n\nSînor ji bihayê firotina bi kom, qezenca stasyonê û baca nirxê zêdekirî (Mehrwertsteuer) tê hesabkirin. Hikûmeta her eyaletekê dikare sînorekî cuda deyne. Sînor ji bo 4 mehan tê danîn û dikare heta dawiya 2027an were dirêjkirin. Cezayê derbaskirina sînor heta 100 hezar euroyî ye.\n\nPisporên enstîtuya RWI dibêjin ku sînor dê bihayê navîn tenê nêzî 1 sentî kêm bike.\n\nŞîret: eger tu dixwazî erzantir sotemeniyê bikirî, berî 31ê Kanûna Pêşîn depoya otomobîla xwe tije bike û li şeva sersalê nesekine.\n\nQanûn hîn pêdivî bi erêkirina Bundesratê heye, ku di 18ê Kanûna Pêşîn de dicive.\n\n#Spritpreise #Tankrabatt #KurdenInDeutschland #Deutschland #Dengikurd"
+  },
+  {
+   "slug": "wohngeld-2027-keine-erhoehung",
+   "category": "housing",
+   "region": "de",
+   "layout": "clean",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Denis Apel / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alt-Blankenburg20-Wohnhaus-09040427-flyingpixel.de-Denis-Apel-8943.jpg"
+   },
+   "source_url": "https://www.tagesschau.de/inland/wohngeld-reform-bundestag-100.html",
+   "source_name_orig": "tagesschau",
+   "source_name": "تاگەسشاو",
+   "tag": "خانوو و کرێ",
+   "title": "یارمەتیی خانوو ساڵی داهاتوو زیاد ناکرێت",
+   "sub": "Wohngeld 2027",
+   "points": [],
+   "caption": "🏠.\nیارمەتیی خانوو (Wohngeld) لە ئاڵمان لە سەری ساڵی 2027 زیاد ناکرێت\n\nبوندستاگ (Bundestag) لە 11ی دیسەمبەر چاکسازییەکی یارمەتیی خانووی پەسەند کرد. ئەم یارمەتییە بە شێوەیەکی ئاسایی هەموو دوو ساڵ جارێک لەگەڵ گرانبوونی ژیان و کرێدا زیاد دەکرێت و بڕیار بوو لە 1ی جانیوەری 2027 زیاد بکرێت. بەڵام حکوومەت بۆ کەمکردنەوەی خەرجیی بودجە ئەم جارە زیادکردنەکەی ڕاگرت. بەم بڕیارە دەوڵەت ساڵی داهاتوو نزیکەی 331 ملیۆن یۆرۆ پاشەکەوت دەکات.\n\nئەمە بۆ تۆ چی دەگەیەنێت: بڕی یارمەتییەکەت وەک خۆی دەمێنێت. ئەگەر کرێ و خەرجیی ژیان بەرز ببنەوە، بودجەی ماڵەکەت تەسکتر دەبێت.\n\nهەواڵی باشیش هەیە: حکوومەت پێشتر نیازی هەبوو یارمەتییەکە کەم بکاتەوە، بەڵام دوای ناڕەزایی ڕێکخراوە کۆمەڵایەتییەکان لەو پلانە پاشگەز بووەوە. هەروەها هەژمارکردنی داهات و پێشکەشکردنی بەڵگەی کەمئەندامی یان پێویستی بە چاودێری (Pflege) ئاسانتر دەکرێت.\n\nیارمەتیی خانوو بۆ ئەو ماڵانەیە کە داهاتیان کەمە و یارمەتیی تری دەوڵەت وەرناگرن. لە کۆتایی 2025دا نزیکەی 1.3 ملیۆن ماڵ ئەم یارمەتییەیان وەردەگرت، و ناوەندی یارمەتییەکە مانگانە 296 یۆرۆ بوو.\n\nیاساکە هێشتا پێویستی بە ڕەزامەندیی بوندسرات (Bundesrat) هەیە، کە لە 18ی دیسەمبەر کۆ دەبێتەوە.\n\n#Wohngeld #Miete #KurdenInDeutschland #Deutschland #Dengikurd"
+  },
+  {
+   "slug": "wohngeld-2027-keine-erhoehung-kmr",
+   "category": "housing",
+   "region": "de",
+   "layout": "clean",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Denis Apel / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alt-Blankenburg20-Wohnhaus-09040427-flyingpixel.de-Denis-Apel-8943.jpg"
+   },
+   "source_url": "https://www.tagesschau.de/inland/wohngeld-reform-bundestag-100.html",
+   "source_name_orig": "tagesschau",
+   "source_name": "tagesschau",
+   "lang": "kmr",
+   "tag": "Xanî û kirê",
+   "title": "Alîkariya xanî sala bê zêde nabe",
+   "sub": "Wohngeld 2027",
+   "points": [],
+   "caption": "🏠 Li Alman alîkariya xanî (Wohngeld) di serê sala 2027an de zêde nabe\n\nBundestag di 11ê Kanûna Pêşîn de reformeke alîkariya xanî pejirand. Ev alîkarî bi gelemperî her du salan carekê li gorî bihabûna jiyanê û kirêyan tê zêdekirin û diviyabû di 1ê Kanûna Paşîn a 2027an de were zêdekirin. Lê hikûmetê ji bo kêmkirina lêçûnên budceyê vê carê zêdekirin rawestand. Bi vê biryarê dewlet sala bê nêzî 331 milyon euro teserûf dike.\n\nEv ji bo te tê çi wateyê: mîqdara alîkariya te wek xwe dimîne. Eger kirê û lêçûnên jiyanê bilind bibin, budceya mala te tengtir dibe.\n\nNûçeyeke baş jî heye: hikûmetê berê dixwest alîkariyê kêm bike, lê piştî nerazîbûna rêxistinên civakî ev plan betal kir. Herwiha hesabkirina dahatê û pêşkêşkirina belgeya seqetiyê an hewcedariya lênêrînê (Pflege) hêsantir dibe.\n\nAlîkariya xanî ji bo malên ku dahata wan kêm e û alîkariyên din ên dewletê nastînin. Di dawiya 2025an de nêzî 1,3 milyon malan ev alîkarî distand û navîniya wê mehê 296 euro bû.\n\nQanûn hîn pêdivî bi erêkirina Bundesratê heye, ku di 18ê Kanûna Pêşîn de dicive.\n\n#Wohngeld #Miete #KurdenInDeutschland #Deutschland #Dengikurd"
+  },
+  {
+   "slug": "hessenfonds-stipendium-marburg",
+   "category": "jobs",
+   "region": "he",
+   "layout": "split",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: LudwigSebastianMicheler / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marburg_H%C3%B6rsaalgeb%C3%A4ude_(Audimax)_2015-11-24_(1).JPG"
+   },
+   "source_url": "https://www.uni-marburg.de/de/international/kontakt/ausschreibungen/stipendien/hessenfonds-stipendien",
+   "source_name_orig": "Philipps-Universität Marburg",
+   "source_name": "زانکۆی ماربورگ",
+   "tag": "خوێندن",
+   "sub": "زانکۆی ماربورگ",
+   "title": "بورسی خوێندن بۆ پەنابەران لە هێسن",
+   "points": [],
+   "caption": "🎓.\nبورسی هێسن (HessenFonds) بۆ پەنابەرانی خوێندکار و توێژەر: لە زانکۆی ماربورگ (Universität Marburg) دوا ڕۆژی داواکاری 15ی جانیوەری 2027ە\n\nوەزارەتی زانست و هونەری ویلایەتی هێسن ئەم بورسە بۆ پەنابەرانی بەتوانا لە زانکۆ حکوومییەکانی هێسن دابین دەکات. بورسەکە بە زۆری یەک ساڵە و ئەم جارە لە 1ی ئەیپریڵی 2027 تا 31ی مارچی 2028 دەبێت. مەبەستی ئەوەیە پەنابەران خوێندن یان کاری زانستیی خۆیان درێژە پێ بدەن، بەتایبەتی لە سەرەتای خوێندندا.\n\nبڕی بورسەکە لە مانگێکدا:\nبۆ خوێندکاری دکتۆرا 1,200 یۆرۆ\nبۆ توێژەر 2,300 یۆرۆ\nپارەی زیادە بۆ خێزانیش دەکرێت.\n\nکێ دەتوانێت داوا بکات:\nئەوانەی مافی پەنابەری یان پەنای سیاسییان هەیە (Asylberechtigte، anerkannte Flüchtlinge)\nئەوانەی ماوەی تۆمارکردنیان لە ئاڵمان بە زۆری لە 4 ساڵ زیاتر نییە\nخوێندکاری زانکۆی ماربورگ، یان خوێندکاری دکتۆرا و توێژەرێک کە زانکۆکە وەری گرتبێت\nئەوانەی ئەنجامی خوێندن یان کاری زانستییان زۆر باشە\n\nچۆن داوا بکەیت:\nیەکەم: فۆرمەکە لە ماڵپەڕی زانکۆ دابگرە و بە ئاڵمانی یان ئینگلیزی پڕی بکەرەوە.\nدووەم: ژیاننامەیەک (Europass)، وێنەی مۆڵەتی مانەوە، بڕوانامەکانت بە وەرگێڕانی پشتڕاستکراوە و نامەی پشتگیریی مامۆستایەک ئامادە بکە.\nسێیەم: هەمووی لە یەک فایلی PDFدا بۆ نووسینگەی نێودەوڵەتیی زانکۆ (International Office) بنێرە.\n\nهەڵبژاردن تا 3 مانگ دەخایەنێت.\nپەیوەندی: viktoria.burkina@verwaltung.uni-marburg.de\n\n#Marburg #Stipendium #Hessen #KurdenInDeutschland #Dengikurd"
+  },
+  {
+   "slug": "hessenfonds-stipendium-marburg-kmr",
+   "category": "jobs",
+   "region": "he",
+   "layout": "split",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: LudwigSebastianMicheler / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marburg_H%C3%B6rsaalgeb%C3%A4ude_(Audimax)_2015-11-24_(1).JPG"
+   },
+   "source_url": "https://www.uni-marburg.de/de/international/kontakt/ausschreibungen/stipendien/hessenfonds-stipendien",
+   "source_name_orig": "Philipps-Universität Marburg",
+   "source_name": "Philipps-Universität Marburg",
+   "lang": "kmr",
+   "tag": "Xwendin",
+   "sub": "Universität Marburg",
+   "title": "Bûrsa xwendinê ji bo penaberan li Hessen",
+   "points": [],
+   "caption": "🎓 Bûrsa Hessenê (HessenFonds) ji bo xwendekar û lêkolînerên penaber: li Universität Marburg roja dawî ya serlêdanê 15ê Kanûna Paşîn a 2027an e\n\nWezareta Zanist û Hunerê ya eyaleta Hessen vê bûrsê ji bo penaberên jêhatî li zanîngehên dewletê yên Hessenê dabîn dike. Bûrs bi gelemperî salek e û vê carê ji 1ê Nîsana 2027an heta 31ê Adara 2028an e. Armanc ew e ku penaber xwendin an karê xwe yê zanistî bidomînin, bi taybetî di destpêka xwendinê de.\n\nMîqdara bûrsê di mehekê de:\nJi bo xwendekarên doktorayê 1.200 euro\nJi bo lêkolîneran 2.300 euro\nPereyê zêde ji bo malbatê jî dibe.\n\nKî dikare serlêdan bike:\nKesên ku mafê penaberiyê an penaberiya siyasî wan heye (Asylberechtigte, anerkannte Flüchtlinge)\nKesên ku bi gelemperî ne zêdetirî 4 salan li Alman hatine tomarkirin\nXwendekarên Universität Marburg, an xwendekarên doktorayê û lêkolînerên ku zanîngehê ew qebûl kirine\nKesên ku encamên wan ên xwendinê an karê zanistî pir baş in\n\nÇawa serlêdan bikî:\nYekem: formê ji malpera zanîngehê daxe û bi Almanî an Îngilîzî tije bike.\nDuyem: jînenîgariyekê (Europass), kopiyeke destûra mayînê, bawernameyên xwe bi wergera pejirandî û nameya piştgiriyê ya mamosteyekî amade bike.\nSêyem: hemûyan di yek pelê PDF de ji ofîsa navneteweyî ya zanîngehê (International Office) re bişîne.\n\nHilbijartin heta 3 mehan dikişîne.\nTêkilî: viktoria.burkina@verwaltung.uni-marburg.de\n\n#Marburg #Stipendium #Hessen #KurdenInDeutschland #Dengikurd"
+  },
+  {
+   "slug": "krankenkasse-wechseln-guide",
+   "category": "health",
+   "region": "de",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/04.jpg",
+    "credit": "Photo: Triplec85 / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wartezimmer_Praxis_im_%C3%84rztehaus_Tauberbischofsheim_10.jpg"
+   },
+   "source_url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/krankenversicherung/zusatzbeitrag-der-krankenkasse-sonderkuendigung-und-wechsel-moeglich-10581",
+   "source_name_orig": "Verbraucherzentrale",
+   "source_name": "ناوەندی پاراستنی بەکاربەران",
+   "tag": "ڕێنمایی",
+   "title": "بیمەی تەندروستییەکەت گران بوو؟ بیگۆڕە",
+   "points": [
+    "دوا ڕۆژ 31ی جانیوەری 2027ە",
+    "بیمە تازەکە کارەکانت بۆ دەکات",
+    "نامەی هەڵوەشاندنەوە پێویست ناکات"
+   ],
+   "caption": "🩺.\nگۆڕینی بیمەی تەندروستی (Krankenkasse): ئەگەر بیمەکەت لە 1ی جانیوەری 2027ەوە بەشداریی زیادە (Zusatzbeitrag) بەرز بکاتەوە، تا 31ی جانیوەری دەتوانیت بیگۆڕیت\n\nئەمە سێیەم بەشی زنجیرەی ڕێنماییەکانمانە.\n\nلە ئاڵمان هەر کۆمپانیایەکی بیمەی تەندروستی خۆی بڕی بەشداریی زیادە دیاری دەکات. وەزارەتی تەندروستی ناوەندی ئەم بەشدارییەی بۆ ساڵی 2027 بە 2.9% دیاری کردووە، بەڵام هەندێک کۆمپانیا زیاتر وەردەگرن.\n\nئاگادار بە: لە کۆتایی جوولای 2026ەوە کۆمپانیای بیمە ناچار نییە خۆی ئاگادارت بکاتەوە ئەگەر بەشدارییەکەی بەرز کردەوە. بۆیە خۆت لە ماڵپەڕی بیمەکەت یان لە لیستی یەکێتیی بیمەکان (GKV-Spitzenverband) بیپشکنە.\n\nمافی هەڵوەشاندنەوەی تایبەت (Sonderkündigungsrecht): ئەگەر بیمەکەت لە 1ی جانیوەری بەشدارییەکەی بەرز کردەوە، تا 31ی جانیوەری 2027 دەتوانیت بیگۆڕیت. ئەندامێتیی کۆنەکەت لە 31ی مارچ کۆتایی دێت و بیمە تازەکەت لە 1ی ئەیپریڵەوە دەست پێ دەکات. تا ئەو کاتە بەشدارییە بەرزەکە دەدەیت.\n\nهەنگاو بە هەنگاو:\nیەکەم: بزانە بیمەکەت بەشدارییەکەی بەرز کردووەتەوە و لە چ ڕۆژێکەوە.\nدووەم: بیمەیەکی تازە هەڵبژێرە کە لە ویلایەتەکەی خۆت کار دەکات.\nسێیەم: بە بیمە تازەکە بڵێ کە بەهۆی بەرزبوونەوەی بەشدارییەکە مافی هەڵوەشاندنەوەی تایبەت بەکار دەهێنیت.\nچوارەم: بیمە تازەکە بە شێوەی ئەلیکترۆنی کارەکان لەگەڵ بیمە کۆنەکەت ڕێک دەخات. پێویست ناکات خۆت نامەی هەڵوەشاندنەوە بنووسیت.\n\nبە شێوەیەکی ئاسایی دەبێت 12 مانگ لە بیمەیەکدا بمێنیتەوە، بەڵام ئەم مافە ئەو مەرجە لادەبات، بە مەرجێک لە کاتی خۆیدا بەکاری بهێنیت.\n\n#Krankenkasse #Zusatzbeitrag #KurdenInDeutschland #Deutschland #Dengikurd"
+  },
+  {
+   "slug": "krankenkasse-wechseln-guide-kmr",
+   "category": "health",
+   "region": "de",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/04.jpg",
+    "credit": "Photo: Triplec85 / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wartezimmer_Praxis_im_%C3%84rztehaus_Tauberbischofsheim_10.jpg"
+   },
+   "source_url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/krankenversicherung/zusatzbeitrag-der-krankenkasse-sonderkuendigung-und-wechsel-moeglich-10581",
+   "source_name_orig": "Verbraucherzentrale",
+   "source_name": "Verbraucherzentrale",
+   "lang": "kmr",
+   "tag": "Rêber",
+   "title": "Sîgorteya te ya tenduristiyê biha bû? Biguherîne",
+   "points": [
+    "Roja dawî 31ê Kanûna Paşîn a 2027an e",
+    "Sîgorteya nû karan ji bo te dike",
+    "Nameya betalkirinê ne pêwîst e"
+   ],
+   "caption": "🩺 Guhertina sîgorteya tenduristiyê (Krankenkasse): eger sîgorteya te ji 1ê Kanûna Paşîn a 2027an beşdariya zêde (Zusatzbeitrag) bilind bike, tu heta 31ê Kanûna Paşîn dikarî wê biguherînî\n\nEv beşa sêyem a rêzeya me ya rêberiyan e.\n\nLi Alman her şirketeke sîgorteya tenduristiyê bi xwe mîqdara beşdariya zêde diyar dike. Wezareta Tenduristiyê navîniya vê beşdariyê ji bo sala 2027an 2,9% diyar kiriye, lê hin şirket zêdetir distînin.\n\nHay jê hebe: ji dawiya Tîrmeha 2026an ve sîgorte ne mecbûr e ku te agahdar bike eger beşdariya xwe bilind kir. Loma tu bi xwe li malpera sîgorteya xwe an li lîsteya yekîtiya sîgorteyan (GKV-Spitzenverband) kontrol bike.\n\nMafê betalkirina taybet (Sonderkündigungsrecht): eger sîgorteya te di 1ê Kanûna Paşîn de beşdariya xwe bilind kir, tu heta 31ê Kanûna Paşîn a 2027an dikarî wê biguherînî. Endametiya te ya kevn di 31ê Adarê de bi dawî dibe û sîgorteya nû ji 1ê Nîsanê dest pê dike. Heta wê demê tu beşdariya bilind didî.\n\nGav bi gav:\nYekem: fêr bibe ka sîgorteya te beşdariya xwe bilind kiriye û ji kîjan rojê ve.\nDuyem: sîgorteyeke nû hilbijêre ku li eyaleta te dixebite.\nSêyem: ji sîgorteya nû re bêje ku tu ji ber bilindbûna beşdariyê mafê betalkirina taybet bi kar tînî.\nÇarem: sîgorteya nû bi awayekî elektronîk karan bi sîgorteya te ya kevn re pêk tîne. Ne pêwîst e tu bi xwe nameya betalkirinê binivîsî.\n\nBi gelemperî divê tu 12 mehan li sîgorteyekê bimînî, lê ev maf vê mercê radike, bi şertê ku tu wî di wextê xwe de bi kar bînî.\n\n#Krankenkasse #Zusatzbeitrag #KurdenInDeutschland #Deutschland #Dengikurd"
+  },
+  {
+   "slug": "hamburg-s1-fahrplan-2027",
+   "category": "travel",
+   "region": "hh",
+   "layout": "clean",
+   "photo": {
+    "file": "photos/05.jpg",
+    "credit": "Photo: Fresoh / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baureihe_474_auf_S_1_HH_Wandsbeker_Chaussee.jpg"
+   },
+   "source_url": "https://www.deutschebahn.com/de/presse/presse-regional/pr-hamburg-de/aktuell/presseinformationen-regional/S-Bahn-passt-Angebot-der-Linie-S1-an-Bauarbeiten-fuer-kuenftige-S4-an--14109862",
+   "source_name_orig": "Deutsche Bahn",
+   "source_name": "دۆیچە بان",
+   "tag": "هاتوچۆ",
+   "title": "هێڵی S1 لە هامبورگ دەگۆڕێت",
+   "sub": "S-Bahn Hamburg",
+   "points": [],
+   "caption": "🚆.\nهامبورگ (Hamburg): لە سبەینێ، یەکشەممە 13ی دیسەمبەرەوە، هاتوچۆی هێڵی S1ی شەمەندەفەری شار (S-Bahn) دەگۆڕێت\n\nهۆکارەکەی کاری بیناسازییە لە نێوان وێستگەکانی هاسێلبرووک (Hasselbrook) و ڤاندسبێکەر شۆسێ (Wandsbeker Chaussee) بۆ ئامادەکردنی هێڵی تازەی S4. لەم بەشەدا تەنها یەک هێڵی ئاسن بۆ S1 دەمێنێتەوە. قۆناغی یەکەمی کارەکە نزیکەی 15 مانگ دەخایەنێت.\n\nچی دەگۆڕێت:\nشەمەندەفەرەکانی S1 بە درێژایی ڕۆژ هەموو 10 یان 20 خولەک جارێک لە ڤێدێل (Wedel) و بلانکەنێزە (Blankenese) بە ئۆلسدۆرف (Ohlsdorf)دا بۆ فڕۆکەخانە (Airport) دەچن و دەگەڕێنەوە.\nبۆ پۆپنبوتل (Poppenbüttel) لە ئۆلسدۆرف شەمەندەفەر دەگۆڕیت. شەمەندەفەرێکی جیا لە نێوان ئۆلسدۆرف و پۆپنبوتل دەڕوات و بە زۆری ڕاستەوخۆ دوای گەیشتنت بەڕێ دەکەوێت.\nلە کاتە قەرەباڵغەکاندا شەمەندەفەری زیادە تەنها لە نێوان هاسێلبرووک و بلانکەنێزە دەڕۆن، بۆیە لەم بەشەدا هەموو 5 خولەک جارێک شەمەندەفەرێک هەیە.\n\nپێش سەفەر کاتی شەمەندەفەرەکان لە ئەپی DB Navigator یان hvv بپشکنە.\n\n#Hamburg #SBahnHamburg #hvv #KurdenInDeutschland #Dengikurd"
+  },
+  {
+   "slug": "hamburg-s1-fahrplan-2027-kmr",
+   "category": "travel",
+   "region": "hh",
+   "layout": "clean",
+   "photo": {
+    "file": "photos/05.jpg",
+    "credit": "Photo: Fresoh / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baureihe_474_auf_S_1_HH_Wandsbeker_Chaussee.jpg"
+   },
+   "source_url": "https://www.deutschebahn.com/de/presse/presse-regional/pr-hamburg-de/aktuell/presseinformationen-regional/S-Bahn-passt-Angebot-der-Linie-S1-an-Bauarbeiten-fuer-kuenftige-S4-an--14109862",
+   "source_name_orig": "Deutsche Bahn",
+   "source_name": "Deutsche Bahn",
+   "lang": "kmr",
+   "tag": "Hatin û çûn",
+   "title": "Xeta S1 li Hamburgê ji 13ê Kanûna Pêşîn diguhere",
+   "sub": "S-Bahn Hamburg",
+   "points": [],
+   "caption": "🚆 Hamburg: ji sibê, Yekşema 13ê Kanûna Pêşîn ve, seferên xeta S1 ya trêna bajêr (S-Bahn) diguherin\n\nSedem karên avakirinê ne di navbera stasyonên Hasselbrook û Wandsbeker Chaussee de, ji bo amadekirina xeta nû S4. Di vê beşê de ji bo S1 tenê yek rêhesin dimîne. Qonaxa yekem a karan nêzî 15 mehan dikişîne.\n\nÇi diguhere:\nTrênên S1 tevahiya rojê her 10 an 20 deqîqeyan carekê ji Wedel û Blankenese bi rêya Ohlsdorfê diçin balafirgehê (Airport) û vedigerin.\nJi bo Poppenbüttelê tu li Ohlsdorfê trênê diguherînî. Trêneke cuda di navbera Ohlsdorf û Poppenbüttelê de diçe û bi piranî yekser piştî gihîştina te bi rê dikeve.\nDi demên qelebalix de trênên zêde tenê di navbera Hasselbrook û Blankeneseyê de diçin, loma di vê beşê de her 5 deqîqeyan carekê trênek heye.\n\nBerî rêwîtiyê demên trênan di sepana DB Navigator an hvv de kontrol bike.\n\n#Hamburg #SBahnHamburg #hvv #KurdenInDeutschland #Dengikurd"
+  },
+  {
+   "slug": "sivan-perwer-bonn-konzert",
+   "category": "culture",
+   "region": "nw",
+   "source_url": "https://sivanperwer.com/tickets/?event=bonn-2026",
+   "source_name_orig": "Şivan Perwer",
+   "source_name": "ماڵپەڕی شڤان پەروەر",
+   "tag": "کولتوور",
+   "title": "شڤان پەروەر لە بۆن گۆرانی دەڵێت",
+   "points": [
+    "چوارشەممە 23ی دیسەمبەر کۆنسێرت دەبێت",
+    "کۆنسێرتەکە کاتژمێر 8ی ئێوارە دەست پێ دەکات",
+    "لە هۆڵی Brückenforum لە بۆن دەبێت",
+    "نرخی بلیت لە 50 تا 90 یۆرۆیە"
+   ],
+   "caption": "🎤.\nشڤان پەروەر لە بۆن (Bonn): کۆنسێرتێک لە 23ی دیسەمبەری 2026 لە هۆڵی Brückenforum\n\nهونەرمەندی ناسراوی کورد شڤان پەروەر چوارشەممە 23ی دیسەمبەر لە شاری بۆن لە ویلایەتی نۆردڕاین-ڤێستفالن کۆنسێرت ساز دەکات.\n\nکات و شوێن:\nکۆنسێرتەکە کاتژمێر 8ی ئێوارە دەست پێ دەکات و دەرگاکان کاتژمێر 7 دەکرێنەوە.\nهۆڵی Brückenforum Bonn، شەقامی Friedrich-Breuer-Straße 17، بۆن\n\nنرخی بلیت:\nئاسایی (Standard) 50 یۆرۆ\nپریمیۆم (Premium) 70 یۆرۆ\nڤی ئای پی (VIP) 90 یۆرۆ\n\nبلیتەکان لە ماڵپەڕی فەرمیی هونەرمەند دەفرۆشرێن و دەتوانیت شوێنی دانیشتنەکەت هەڵبژێریت. بلیتەکە بە ئیمەیڵ دەگات و لە دەرگا کۆدی QR دەپشکنرێت. ئەگەر فرۆشتن هێشتا دەستی پێ نەکردبێت، دەتوانیت ئیمەیڵەکەت لەوێ تۆمار بکەیت تا ئاگادارت بکەنەوە.\n\nلینک: sivanperwer.com/tickets\n\n#ŞivanPerwer #Bonn #NRW #Kurden #Dengikurd"
+  },
+  {
+   "slug": "sivan-perwer-bonn-konzert-kmr",
+   "category": "culture",
+   "region": "nw",
+   "source_url": "https://sivanperwer.com/tickets/?event=bonn-2026",
+   "source_name_orig": "Şivan Perwer",
+   "source_name": "Malpera Şivan Perwer",
+   "lang": "kmr",
+   "tag": "Çand",
+   "title": "Şivan Perwer li Bonnê distrê",
+   "points": [
+    "Konsert Çarşema 23ê Kanûna Pêşîn e",
+    "Konsert saet 20:00 dest pê dike",
+    "Li salona Brückenforum a Bonnê ye",
+    "Bihayê bilêtan 50 heta 90 euro ye"
+   ],
+   "caption": "🎤 Şivan Perwer li Bonnê: konsertek di 23ê Kanûna Pêşîn a 2026an de li salona Brückenforum\n\nHunermendê navdar ê kurd Şivan Perwer Çarşema 23ê Kanûna Pêşîn li bajarê Bonnê li eyaleta Nordrhein-Westfalen konsertekê li dar dixe.\n\nDem û cih:\nKonsert saet 20:00 dest pê dike û derî saet 19:00 vedibin.\nSalona Brückenforum Bonn, Friedrich-Breuer-Straße 17, Bonn\n\nBihayê bilêtan:\nStandard 50 euro\nPremium 70 euro\nVIP 90 euro\n\nBilêt li malpera fermî ya hunermend tên firotin û tu dikarî cihê rûniştina xwe hilbijêrî. Bilêt bi e-nameyê tê û li derî koda QR tê kontrolkirin. Eger firotin hîn dest pê nekiribe, tu dikarî e-nameya xwe li wir tomar bikî da ku te agahdar bikin.\n\nGirêdan: sivanperwer.com/tickets\n\n#ŞivanPerwer #Bonn #NRW #Kurden #Dengikurd"
+  }
+ ]
+}
