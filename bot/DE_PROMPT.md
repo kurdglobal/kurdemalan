@@ -32,7 +32,7 @@ Where this file and PROMPT.md disagree, this file wins for Dengikurd.
 ```bash
 python -m pip install -q playwright      # use "python -m pip"
 ls -d /opt/pw-browsers/chromium* >/dev/null 2>&1 || python -m playwright install --with-deps chromium
-python bot/publish.py --check --lang de   # must say: Publishing as: dengikurd.alman
+python bot/publish.py --check --lang de   # must say: Publishing as: dengikurd.alman 17841452567685912
 case $(date -u +%H) in 0[0-9]|1[0-1]) RUN=a;; *) RUN=b;; esac   # a = morning run, b = evening run
 WORK=images/de/$(date -u +%F)-$RUN; [ -e $WORK ] && WORK=$WORK-2; mkdir -p $WORK/photos; echo "run $RUN, work dir $WORK"
 ```

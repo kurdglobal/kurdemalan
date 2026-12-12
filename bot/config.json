@@ -15,7 +15,8 @@
   },
   "de": {
    "instagram_username": "dengikurd.alman",
-   "note": "Dengikurd (owner, 2026-12-12): news for Kurds in Germany, Kurdemalan style in Germany's colours; every story a Sorani post then its Kurmanji twin; posts.json \"brand\": \"de\", \"account\": \"de\"; run instructions bot/DE_PROMPT.md"
+   "note": "Dengikurd (owner, 2026-12-12): news for Kurds in Germany, Kurdemalan style in Germany's colours; every story a Sorani post then its Kurmanji twin; posts.json \"brand\": \"de\", \"account\": \"de\"; run instructions bot/DE_PROMPT.md",
+   "ig_user_id": "17841452567685912"
   }
  },
  "telegram_channel": "@kurdemalan_ca",
