@@ -30,7 +30,7 @@ CKB = [
      "e.g. «پلانێکی بەخۆڕایی هەیە», «بلیتی بەلاش»"),
     (r"(?i)\bbê[ ‌]?beramber\w*", "free = «bexořayî» or «belaş» (Sorani Latin; the owner, 2026-12-09): never «bêberamber»"),
     (L + r"خول(?:ەکان|ەکە|ێک)?(?:ی|یان|یش|دا|ەوە|ە)?" + R, "course = «کۆرس» (the owner, 2026-12-12), never «خول»: «کۆرسی زمانی ئاڵمانی»، «کۆرسێکی ئۆنلاین»"),
-    (L + r"هەوڵ\s*بدە\s*:", "the try-it line starts «تاقی بکەرەوە:» (the owner, 2026-12-12), never «هەوڵ بدە:»"),
+    (L + r"هەوڵ\s*بدە\s*:", "the try-it line starts «تاقی بکەوە:» (the owner, 2026-12-12), never «هەوڵ بدە:»"),
     (r"زیرەکیی?[ _‌]?دەستکرد", "intelligence in AI = «ژیری»: «ژیریی دەستکرد» (#ژیریی_دەستکرد), never «زیرەکیی دەستکرد»"),
 ]
 W = r"\b"
