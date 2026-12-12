@@ -29,6 +29,7 @@ CKB = [
     (L + r"بێ[ ‌]?بەرامبەر[ؠ-ۿ]*", "free = «بەخۆڕایی» or «بەلاش» (the owner, 2026-12-09): «بێبەرامبەر» is a meaningless calque, never use it. "
      "e.g. «پلانێکی بەخۆڕایی هەیە», «بلیتی بەلاش»"),
     (r"(?i)\bbê[ ‌]?beramber\w*", "free = «bexořayî» or «belaş» (Sorani Latin; the owner, 2026-12-09): never «bêberamber»"),
+    (L + r"خول(?:ەکان|ەکە|ێک)?(?:ی|یان|یش|دا|ەوە|ە)?" + R, "course = «کۆرس» (the owner, 2026-12-12), never «خول»: «کۆرسی زمانی ئاڵمانی»، «کۆرسێکی ئۆنلاین»"),
     (r"زیرەکیی?[ _‌]?دەستکرد", "intelligence in AI = «ژیری»: «ژیریی دەستکرد» (#ژیریی_دەستکرد), never «زیرەکیی دەستکرد»"),
 ]
 W = r"\b"
@@ -37,6 +38,7 @@ KMR = [
     (r"(?i)" + W + r"p[iî]rem[eê]r\w*", "«pîremêr» is only an old man: write «kal û pîr» / «kesên pîr»"),
     (r"(?i)" + W + r"pas(?:ê|a|ên|an|ek|eke|ekê|ekî)?" + W, "bus = «otobus», ticket/pass = «bilêt» or «kart»; never «pas»"),
     (r"(?i)" + W + r"t[iî]k[eê]t\w*", "ticket = «bilêt» or «kart»"),
+    (r"(?i)" + W + r"qurs\w*", "course = «Kurs» (the owner, 2026-12-12), never «Qurs»: «Kursa almanî», «kursek online»"),
     (r"(?i)xizmetguzar\w*", "use «xizmet», not «xizmetguzarî»"),
     (W + r"Santa" + W, "Santa Claus = «Baba Noel» (an official English event name may stay only in brackets after the Kurmanji words)"),
     (r"(?i)bav[êe]\s?noel\w*", "Santa Claus = «Baba Noel» (hashtag #BabaNoel)"),

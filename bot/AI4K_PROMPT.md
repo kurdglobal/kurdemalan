@@ -158,6 +158,7 @@ often, as **learn** posts (about one in every two or three learn slots), one cou
 ## 5. Captions
 As in PROMPT.md: the emoji and dot on their own line, the Kurdish text below, the source line and the photo line. For AI4Kurdistan:
 - End **learn** posts with one practical «هەوڵ بدە:» (try it) line.
+- Course (the owner, 2026-12-12): always «کۆرس» / «Kurs», NEVER «خول» / «Qurs» («کۆرسی ژیریی دەستکرد»، «Kursa jîriya çêkirî»). bot/wordcheck.py fails on them.
 - Hashtags (the owner, 2026-12-11): EXACTLY 5 hashtags, one line at the end of each caption: 2 Kurdish (both dialects)
   and the most-used AI hashtag in Farsi, Turkish and Arabic, so Kurds who follow Farsi, Turkish and Arabic pages see the
   Kurdish posts. No other hashtags (no #AI4Kurdistan, #کوردستان or topic tags).
