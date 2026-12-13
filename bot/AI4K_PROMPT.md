@@ -154,6 +154,7 @@ often, as **learn** posts (about one in every two or three learn slots), one cou
   - Never build a word from English.
   - If you can't find a word, keep the English term in brackets after a short Kurdish explanation.
 - Company and product names stay as they are (Claude, ChatGPT, Gemini…), written in Kurdish letters in Sorani text: «کلۆد»، «چەت جی‌پی‌تی»، «جێمینای».
+- **Paid = «پارەیی» or «بەپارە» (the owner, 2026-12-13):** «پلانی پارەیی» / «پلانی بەپارە», never «پارەدار». wordcheck.py fails on it.
 - **«چەت», not «چات»; acronyms joined by a short space (the owner, 2026-12-13).** "Chat" is «چەت» in Sorani: «چەت جی‌پی‌تی (ChatGPT)»،
   «چەتبۆت». The letters of an acronym in Kurdish letters are joined by a short space (ZWNJ, U+200C, «نیوە بۆشایی»), never a
   normal space: «جی‌پی‌تی»، «ئای‌بی‌ئێم»، «ئێف‌بی‌ئای»، «ئێم‌ئای‌تی»، «ئۆپن ئەی‌ئای (OpenAI)». Normal spaces stay between real words

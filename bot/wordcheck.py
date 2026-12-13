@@ -43,6 +43,9 @@ CKB = [
     (r"(?i)\bbê[ ‌]?beramber\w*", "free = «bexořayî» or «belaş» (Sorani Latin; the owner, 2026-12-09): never «bêberamber»"),
     (L + r"خول(?:ەکان|ەکە|ێک)?(?:ی|یان|یش|دا|ەوە|ە)?" + R, "course = «کۆرس» (the owner, 2026-12-12), never «خول»: «کۆرسی زمانی ئاڵمانی»، «کۆرسێکی ئۆنلاین»"),
     (L + r"هەوڵ\s*بدە\s*:", "the try-it line starts «تاقی بکەوە:» (the owner, 2026-12-12), never «هەوڵ بدە:»"),
+    # The owner, 2026-12-13: paid = «پارەیی» or «بەپارە», never «پارەدار» (that means wealthy).
+    (L + r"پارەدار[ؠ-ۿ]*", "paid = «پارەیی» or «بەپارە» (the owner, 2026-12-13), never «پارەدار»: «پلانی پارەیی» / «پلانی بەپارە», "
+     "«پارکینگی بەپارە», «پلانە پارەییەکانی کلۆد»"),
     # The owner, 2026-12-13: "chat" = «چەت», never «چات» («چەت جی‌پی‌تی»، «چەتبۆت»).
     (L + r"چات", "chat = «چەت», never «چات» (the owner, 2026-12-13): «چەت جی‌پی‌تی (ChatGPT)»، «چەتبۆت»"),
     # The owner, 2026-12-13: the letters of an acronym in Kurdish letters are joined by a short space (ZWNJ, U+200C),
