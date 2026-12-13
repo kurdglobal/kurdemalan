@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-13",
+ "brand": "de",
+ "account": "de",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "hamburg-fliegender-weihnachtsmann",
+   "category": "events",
+   "region": "hh",
+   "layout": "poster",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Vincent Seydel-Winter / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Der_Rathaus_Weihnachtsmarkt_von_der_St._Petrikirche.jpg"
+   },
+   "source_url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092",
+   "source_name_orig": "hamburg.de",
+   "source_name": "ماڵپەڕی شاری هامبورگ",
+   "tag": "بۆنە و چالاکی",
+   "title": "بابە نوئێل بەسەر هامبورگدا دەفڕێت",
+   "highlight": "بابە نوئێل",
+   "points": [
+    "ڕۆژانە سێ جار، تا 23ی دیسەمبەر"
+   ],
+   "caption": "🎅.\nهامبورگ (Hamburg): لە بازاڕی کریسمسی بەردەم شارەوانی، بابە نوئێل ڕۆژانە سێ جار بە گالیسکەکەیەوە بەسەر خەڵکدا دەفڕێت\n\nبازاڕی مێژوویی کریسمس لە مەیدانی شارەوانیی هامبورگ (Rathausmarkt) تا 23ی دیسەمبەر کراوەیە. دیارترین بەشی بازاڕەکە بابە نوئێلە: ڕۆژانە کاتژمێر 4، 6 و 8ی ئێوارە لەگەڵ گالیسکە و ئاسکەکانی بەسەر بازاڕەکەدا دەفڕێت و چیرۆکی ڕودۆڵفی ئاسک بۆ خەڵک دەڵێت.\n\nبازاڕەکە کاڕۆسێلێکی کۆن (Karussell)، گرووپێکی مۆسیقای ئامێری فوو و دووکانی دەستکرد و خواردنی کریسمسی تێدایە.\n\nشوێن: مەیدانی شارەوانی (Rathausmarkt)، ناوەندی هامبورگ\nڕۆژەکان: 23ی نۆڤەمبەر تا 23ی دیسەمبەری 2026\nکاتی کردنەوە: ڕۆژانە لە 11ی بەیانی تا 9ی شەو\nفڕینی بابە نوئێل: ڕۆژانە کاتژمێر 4، 6 و 8ی ئێوارە\n\n#Hamburg #Weihnachtsmarkt #بابەنوئێل #KurdenInDeutschland #Dengikurd"
+  },
+  {
+   "slug": "hamburg-fliegender-weihnachtsmann-kmr",
+   "category": "events",
+   "region": "hh",
+   "layout": "poster",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Vincent Seydel-Winter / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Der_Rathaus_Weihnachtsmarkt_von_der_St._Petrikirche.jpg"
+   },
+   "source_url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092",
+   "source_name_orig": "hamburg.de",
+   "lang": "kmr",
+   "source_name": "hamburg.de",
+   "tag": "Çalakî",
+   "title": "Baba Noel li ser Hamburgê difire",
+   "highlight": "Baba Noel",
+   "points": [
+    "Her roj sê caran, heta 23ê Kanûna Pêşîn"
+   ],
+   "caption": "🎅 Hamburg: li bazara Noelê ya li ber şaredariyê, Baba Noel her roj sê caran bi erebeya xwe ya berfê li ser serê mirovan difire\n\nBazara dîrokî ya Noelê li meydana şaredariya Hamburgê (Rathausmarkt) heta 23ê Kanûna Pêşîn vekirî ye. Beşa herî balkêş a bazarê Baba Noel e: her roj saet 16:00, 18:00 û 20:00 bi erebe û xezalên xwe ve li ser bazarê difire û çîroka xezala Rudolf vedibêje.\n\nDi bazarê de karuselek dîrokî (Karussell), koma muzîka bayê û firoşgehên destkar û xwarinên Noelê hene.\n\nCih: meydana şaredariyê (Rathausmarkt), navenda Hamburgê\nRoj: 23ê Mijdarê heta 23ê Kanûna Pêşîn a 2026an\nDemên vekirinê: her roj ji 11:00 heta 21:00\nFirîna Baba Noel: her roj saet 16:00, 18:00 û 20:00\n\n#Hamburg #Weihnachtsmarkt #BabaNoel #KurdenInDeutschland #Dengikurd"
+  }
+ ]
+}
