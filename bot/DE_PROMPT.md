@@ -53,7 +53,7 @@ WORK=images/de/$(date -u +%F)-$RUN; [ -e $WORK ] && WORK=$WORK-2; mkdir -p $WORK
 - If `--check` fails, stop and report the error. Never post any other way.
 - The owner's dictionary is in the private repo, as in PROMPT.md §0. Never copy it into this public repo.
 
-## 1. Schedule and mix: 2 runs a day, 6 stories per run (each Sorani + Kurmanji = 12 posts)
+## 1. Schedule and mix: 2 runs a day, 6 stories per run or more when needed (each Sorani + Kurmanji)
 - The owner: «ڕۆژانە دوو جار … هەر جار 6 هەواڵ … لە کاتی پیکی سەوشیاڵ میدیای ئەڵمانیا». The runs start at 07:15 and
   16:15 UTC, so the posts go out at about 9:00 and 18:00 German time (10:00 and 19:00 in summer): German studies name the
   morning (8–12) and the early evening (16–18) as the best times. The weekly reach report (reports/reach-*.md) will show
@@ -77,6 +77,14 @@ WORK=images/de/$(date -u +%F)-$RUN; [ -e $WORK ] && WORK=$WORK-2; mkdir -p $WORK
   Dortmund, Duisburg, Bonn), Niedersachsen (Hannover, Oldenburg, Celle, Osnabrück), Berlin, Hamburg, Bremen, Hessen
   (Frankfurt), Baden-Württemberg (Stuttgart), Bayern (München, Nürnberg). Federal news that affects everyone comes first.
 - If there is not enough real news, use another practical guide or opportunity. Never fill a slot with weak news.
+- **Big news too, not only services (the owner, 2026-12-13):** «ڕووداوە گرنگە سیاسیەکان ئابوووریەکان وەرزشیەکان لەبەرچاو
+  بگرە. و ئەو تاکە ڕووداوە زۆر گرنگە جیهانیانەی وەکو تەقینەوەکەی سربستان لەبەرچاو بگرە». Every run, look at the day's
+  important German political, economic and sports news (Bundestag and government decisions, elections, the economy and
+  prices, big companies, the national teams and the Bundesliga) and include what matters most, reported neutrally.
+  A rare, very important world event (like the Barič explosives-factory blast in Serbia, 12 Dec 2026) also gets a post
+  (`"category": "world"`, `"region_name"` with the country: «سربستان» / «Sirbistan»).
+- **More than 6 stories is allowed when the day needs it** (the owner, 2026-12-13): add stories rather than drop an
+  important one (each still a Sorani post and its Kurmanji twin). Keep within Instagram's 100 posts per 24 hours.
 
 ## 2. Sources
 - Federal and state offices first: bundesregierung.de, bundestag.de, bmas.de, bmi.bund.de, bamf.de, arbeitsagentur.de,
