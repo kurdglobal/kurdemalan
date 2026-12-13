@@ -26,12 +26,27 @@ Kurdish reader: if it is vague or sounds translated, rewrite it before rendering
 Everything in PROMPT.md that is not about Canada applies here word for word, in particular:
 - the RED LINE (Kurdistan, not the four states) and «Not so much "free"» at the top;
 - §2 accuracy: every fact verified on the original or a major source, and linked;
-- §3 posts.json fields, §3b photos (free-licensed only, with credit; a photo on every post if at all possible),
+- §3 posts.json fields, §3b photos (for Dengikurd: the wider photo sources in the next section, always with credit; a photo on every post if at all possible),
   §3c varied layouts, the «Hashtags» rules, §3d language check (natural Kurdish, the owner's word lists first, points in
   one tense, wordcheck.py and dict.py);
 - the caption style: emoji and dot on their own line, the Kurdish text below, the source line and the photo line.
 
 Where this file and PROMPT.md disagree, this file wins for Dengikurd.
+
+## Photos for Dengikurd: wider sources (the owner, 2026-12-13; this replaces «free-licensed only» for this page)
+The owner: «بە دوای وێنەی فری لایسنسدا مەگەڕێ. وێنەیەکی ڕێکوپێک لە شوێنێک وەربگرە و دایبنێ». Do not spend long on
+Wikimedia/Openverse. Take a good, sharp photo that shows the story, from a source that publishes it for reuse by the press:
+- official press and media photos of German federal, state and city governments, ministries, parliaments, police and
+  public bodies (their «Pressefotos», «Mediathek», «Bildergalerie» pages, e.g. bundesregierung.de/breg-de/mediathek);
+- press kits and press-photo pages of companies, transport operators, universities, hospitals, museums, theatres and
+  festivals («Pressebilder», «Presse-Downloads»);
+- the artist's or organiser's own official press photo for a concert or event;
+- free-licensed photos (Wikimedia Commons, Openverse) as before, when one fits quickly.
+Always give the credit the source asks for («Foto: … / Bundesregierung», «Foto: Theater Rüsselsheim»): put it in
+`photo.credit` and the source page in `photo.source`. Never take a photo from a news site, a news agency (dpa, Reuters,
+AP, AFP, Getty), Instagram, Facebook, TikTok or another page's post, and never a frame from a TV or video report: those are
+not released for reuse. Download the image with curl into $WORK/photos and open it with the Read tool before using it.
+If no usable photo is found quickly, use the classic card without a photo.
 
 ## RED LINE for Germany, in short
 - Kurds in Germany come from all four parts of Kurdistan. Never «کوردانی تورکیا/عێراق/ئێران/سووریا», «Kurdên Tirkiyeyê»,
