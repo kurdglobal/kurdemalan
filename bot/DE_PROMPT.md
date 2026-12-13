@@ -9,15 +9,19 @@ style, in Germany's colours (render.py brand "de": graphite, the black-red-gold 
 **Two dialects: every story is a Sorani post and the same story as a Kurmanji post (the owner, 2026-12-12)**, both on
 @dengikurd.alman.
 
-**Post order: blocks of three, one dialect per grid row (the owner, 2026-12-12, replaces «Sorani, Kurmanji, Sorani…»):**
-«هەر سێ پۆست کە لە ڕێزێکدان یەک شێوەزار بێت … سەرەتا سێ پۆستی کرمانجی بە شوێنیدا سێ پۆستی سۆرانی». The profile grid
-has 3 columns, so a reader must see ONE dialect in each row. Publish (and write posts.json) in this order: the Kurmanji
-posts of stories 1-3, then the Sorani posts of stories 1-3, then the Kurmanji posts of stories 4-6, then the Sorani posts
-of stories 4-6 (K1 K2 K3, S1 S2 S3, K4 K5 K6, S4 S5 S6). Never alternate Sorani and Kurmanji post by post.
-- The rows only stay clean while the number of live posts is a multiple of 3. Before publishing, count the live posts
-  (`python bot/list_live.py de`); if it is not a multiple of 3 (the owner deleted or added a post), do NOT publish and
-  report it in the summary, so the owner can decide.
-- If publishing fails half-way, report which block is incomplete (the grid rows are then out of line).
+**Post order: one Sorani post, then its Kurmanji twin (the owner, 2026-12-13):** S1 K1, S2 K2, S3 K3, S4 K4, S5 K5,
+S6 K6. Publish (and write posts.json) in this order. The «blocks of three» order (K1 K2 K3, S1 S2 S3…) of 2026-12-12 is
+CANCELLED for good: the owner deleted the posts made that way («ئەوەی کە سێ هەواڵ کرمانجی سێ هەواڵ سۆرانی بە تەواوی
+کەنسەڵە، نامانەوێت بەکاری بێنینی تر»). Never use it again, and there is no "multiple of 3" check before publishing.
+- If publishing fails half-way, report which posts are live and which twin is missing.
+
+**Headlines must be clear and mean something (the owner, 2026-12-13).** The owner deleted run 2026-12-13-b partly for
+its headlines: «زیادەی منداڵ» (a word-for-word «Kinderzuschlag», meaningless in Kurdish) and «شەمەندەفەری یەدەگ لە دژی
+دواکەوتن» (a phrase with no clear meaning). A headline is a complete Kurdish sentence that says WHO does WHAT, for WHOM,
+so a reader understands it without the caption: «بۆ منداڵی خێزانی کەمداهات مانگانە تا 297 یۆرۆ دەدرێت»،
+«شەمەندەفەری یەدەگ دادەنرێت تا گەشتەکان دوا نەکەون». Never coin a Kurdish name for a German programme by translating its
+German word; describe what it gives, and put the German name in brackets in the caption. Read every title aloud as a
+Kurdish reader: if it is vague or sounds translated, rewrite it before rendering.
 
 Everything in PROMPT.md that is not about Canada applies here word for word, in particular:
 - the RED LINE (Kurdistan, not the four states) and «Not so much "free"» at the top;
@@ -90,7 +94,7 @@ Same fields as PROMPT.md §3, plus at the top level `"brand": "de"`, `"account":
   Any other state: `"region_name"` with its name (grey label). Every post has a region.
 - **Categories:** as in PROMPT.md, with `"germany"` (red) instead of `"canada"`.
 - **Layouts:** vary them as in PROMPT.md §3c (clean, panel, poster, split; classic without a photo).
-- **The Kurmanji twin** of each Sorani post (order: blocks of three, see the top of this file): the same `slug` + `-kmr`, `category`, `region`, `layout`,
+- **The Kurmanji twin** of each Sorani post (order: the Sorani post, then its Kurmanji twin, see the top of this file): the same `slug` + `-kmr`, `category`, `region`, `layout`,
   `photo`, `source_url`, `source_name_orig`, plus `"lang": "kmr"` and its own `tag`, `title`, `points`, `source_name`,
   `caption`. Write it as natural, original Kurmanji, never a word-by-word translation of the Sorani.
 

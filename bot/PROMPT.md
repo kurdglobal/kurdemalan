@@ -476,6 +476,10 @@ their own line, then the text on the next line:
 Do not start a line with a Latin word or number either (write «بەپێی IRCC ...», not «IRCC ...»).
 
 ### 3d. Language check (the owner reads every word; spelling mistakes in names and common words are NOT acceptable)
+- **Headlines must be clear and mean something (the owner, 2026-12-13, every page).** A title is a complete sentence
+  that says who does what, for whom; never a word-for-word translation of a programme name or a vague slogan. Bad
+  (deleted by the owner): «زیادەی منداڵ»، «شەمەندەفەری یەدەگ لە دژی دواکەوتن». Good: «بۆ منداڵی خێزانی کەمداهات
+  مانگانە تا 297 یۆرۆ دەدرێت»، «شەمەندەفەری یەدەگ دادەنرێت تا گەشتەکان دوا نەکەون». The same in Kurmanji.
 The owner's words (2026-12-05): write naturally in Central Kurdish, **like a text originally written in Kurdish**; this is critical.
 Months always as in section 3 (جانیوەری … دیسەمبەر); names by the rules in section 3 ("Names"), with the correct pronunciation.
 - **Same tense in every point (the owner, 2026-12-09).** When a card or a caption lists short sentences (points, bullets),
