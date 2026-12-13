@@ -12,6 +12,18 @@ import json, os, re, sys
 
 L = r"(?<![ؠ-ۿ‌])"   # no Arabic-script letter before
 R = r"(?![ؠ-ۿ‌])"    # no Arabic-script letter after
+# Latin letter names in Sorani (A, B, C ... Z), used to spot acronyms written with normal spaces («جی پی تی»).
+_LETTERS = ["ئەی", "بی", "سی", "دی", "ئی", "ئێف", "جی", "ئێچ", "ئەیچ", "ئای", "جەی", "کەی", "ئێڵ", "ئێل", "ئێم", "ئێن",
+            "ئۆ", "پی", "کیو", "ئاڕ", "ئار", "ئێس", "تی", "یو", "ڤی", "دەبڵیو", "ئێکس", "وای", "زێد"]
+_ACR = "(?:" + "|".join(sorted(_LETTERS, key=len, reverse=True)) + ")"
+_ACR_RUN = re.compile(r"(?<![ؠ-ۿ‌])" + _ACR + r"(?:[ \u00a0]+" + _ACR + r")+" + r"(?![ؠ-ۿ‌])")
+
+
+def fix_acronyms(t):
+    """«جی پی تی» -> «جی‌پی‌تی»: join the letters of an acronym with a ZWNJ (the owner, 2026-12-13)."""
+    return _ACR_RUN.sub(lambda m: re.sub(r"[ \u00a0]+", "\u200c", m.group(0)), t)
+
+
 CKB = [
     (L + r"پاس(?:ەکە|ەکان|ەکانی|ەکەی|ێک|ێکی|ی|یش|ە|ەوە|دا)?" + R,
      "«پاس» never: a bus is «ئۆتۆبوس»; a pass/ticket is «بلیت» or «کارت»"),
@@ -31,6 +43,13 @@ CKB = [
     (r"(?i)\bbê[ ‌]?beramber\w*", "free = «bexořayî» or «belaş» (Sorani Latin; the owner, 2026-12-09): never «bêberamber»"),
     (L + r"خول(?:ەکان|ەکە|ێک)?(?:ی|یان|یش|دا|ەوە|ە)?" + R, "course = «کۆرس» (the owner, 2026-12-12), never «خول»: «کۆرسی زمانی ئاڵمانی»، «کۆرسێکی ئۆنلاین»"),
     (L + r"هەوڵ\s*بدە\s*:", "the try-it line starts «تاقی بکەوە:» (the owner, 2026-12-12), never «هەوڵ بدە:»"),
+    # The owner, 2026-12-13: "chat" = «چەت», never «چات» («چەت جی‌پی‌تی»، «چەتبۆت»).
+    (L + r"چات", "chat = «چەت», never «چات» (the owner, 2026-12-13): «چەت جی‌پی‌تی (ChatGPT)»، «چەتبۆت»"),
+    # The owner, 2026-12-13: the letters of an acronym in Kurdish letters are joined by a short space (ZWNJ, U+200C),
+    # not a normal space: «جی‌پی‌تی»، «ئای‌بی‌ئێم»، «ئێف‌بی‌ئای»، «ئۆپن ئەی‌ئای». Normal spaces stay between real words.
+    (L + _ACR + r"(?:[ \u00a0]+" + _ACR + r")+" + R,
+     "acronym letters are joined by a short space (ZWNJ, U+200C, «نیوە بۆشایی»), not a normal space (the owner, "
+     "2026-12-13): «چەت جی‌پی‌تی»، «ئای‌بی‌ئێم»، «ئێف‌بی‌ئای»، «ئۆپن ئەی‌ئای». Fix: python bot/wordcheck.py --fix-acronyms FILE"),
     (r"زیرەکیی?[ _‌]?دەستکرد", "intelligence in AI = «ژیری»: «ژیریی دەستکرد» (#ژیریی_دەستکرد), never «زیرەکیی دەستکرد»"),
 ]
 W = r"\b"
@@ -147,6 +166,20 @@ def texts(x, path=""):
 
 
 def main():
+    if sys.argv[1] == "--fix-acronyms":   # rewrite FILE: Sorani acronyms joined with ZWNJ, «چات» -> «چەت»
+        path = sys.argv[2]
+        d = json.loads(open(path, encoding="utf-8").read())
+        for p in d.get("posts", []):
+            if (p.get("lang") or d.get("lang")) == "kmr":
+                continue
+            for k in ("title", "caption", "source_name", "sub", "highlight", "note", "tag"):
+                if isinstance(p.get(k), str):
+                    p[k] = re.sub(L + "چات", "چەت", fix_acronyms(p[k]))
+            if isinstance(p.get("points"), list):
+                p["points"] = [re.sub(L + "چات", "چەت", fix_acronyms(x)) if isinstance(x, str) else x for x in p["points"]]
+        open(path, "w", encoding="utf-8").write(json.dumps(d, ensure_ascii=False, indent=1) + "\n")
+        print("fixed", path)
+        return
     data = json.loads(open(sys.argv[1], encoding="utf-8").read())
     bad = 0
     for p in data.get("posts", []):

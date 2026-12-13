@@ -120,7 +120,7 @@ The Sorani post has `"lang": "ckb"`.
   `source_name_orig` is the original name (Telegram uses it).
 - **English names in brackets (the owner, 2026-12-10):** whenever a post introduces an AI tool, model or company in Sorani,
   write its English name in brackets after the Kurdish one, on the card and on its first mention in the caption:
-  «کلۆد (Claude)», «جێمینای (Gemini)», «نانۆ بەنانا 3 (Nano Banana 3)», «ئای بی ئێم (IBM)». Kurmanji writes the names as they are.
+  «کلۆد (Claude)», «جێمینای (Gemini)», «نانۆ بەنانا 3 (Nano Banana 3)», «ئای‌بی‌ئێم (IBM)». Kurmanji writes the names as they are.
 
 ### 3a2. Free AI courses: a standing series (the owner, 2026-12-10)
 The owner: «من دەمەوێت کۆمەڵگای کوردستان هەرچی زووتر خۆیان فێری AI بکەن. زۆر گرنگە.» Introduce free online AI courses
@@ -153,7 +153,12 @@ often, as **learn** posts (about one in every two or three learn slots), one cou
   - Until then, take each term from Rudaw, Kurdistan24 or ckb.wikipedia.
   - Never build a word from English.
   - If you can't find a word, keep the English term in brackets after a short Kurdish explanation.
-- Company and product names stay as they are (Claude, ChatGPT, Gemini…), written in Kurdish letters in Sorani text: «کلۆد»، «چات جی پی تی»، «جێمینای».
+- Company and product names stay as they are (Claude, ChatGPT, Gemini…), written in Kurdish letters in Sorani text: «کلۆد»، «چەت جی‌پی‌تی»، «جێمینای».
+- **«چەت», not «چات»; acronyms joined by a short space (the owner, 2026-12-13).** "Chat" is «چەت» in Sorani: «چەت جی‌پی‌تی (ChatGPT)»،
+  «چەتبۆت». The letters of an acronym in Kurdish letters are joined by a short space (ZWNJ, U+200C, «نیوە بۆشایی»), never a
+  normal space: «جی‌پی‌تی»، «ئای‌بی‌ئێم»، «ئێف‌بی‌ئای»، «ئێم‌ئای‌تی»، «ئۆپن ئەی‌ئای (OpenAI)». Normal spaces stay between real words
+  («چەت» + «جی‌پی‌تی»، «ئۆپن» + «ئەی‌ئای»). `python bot/wordcheck.py` FAILS on «چات» and on acronym letters with normal
+  spaces; `python bot/wordcheck.py --fix-acronyms $WORK/posts.json` fixes both in the Sorani posts.
 
 ## 5. Captions
 As in PROMPT.md: the emoji and dot on their own line, the Kurdish text below, the source line and the photo line. For AI4Kurdistan:

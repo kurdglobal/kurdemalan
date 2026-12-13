@@ -528,6 +528,9 @@ Months always as in section 3 (جانیوەری … دیسەمبەر); names by 
     bot/wordcheck.py checks this.
   - Change vs exchange (the owner, 2026-12-12): to change or renew a document/card = «گۆڕین» («مۆڵەتەکەت بگۆڕە»،
     «کارتەکە دەگۆڕدرێت»); «گۆڕینەوە» / «بگۆڕەوە» = exchange one thing for another (e.g. money). wordcheck warns on it.
+  - Acronyms (the owner, 2026-12-13, every page): the letters of an acronym in Kurdish letters are joined by a short space
+    (ZWNJ, U+200C), never a normal space: «بی‌سی»، «سی‌بی‌سی»، «سی‌تی‌ڤی»، «جی‌پی‌تی»، «پی‌دی‌ئێف». "Chat" = «چەت», never «چات»
+    («چەت جی‌پی‌تی»). wordcheck.py fails on both; `python bot/wordcheck.py --fix-acronyms FILE` fixes them.
   - Course (the owner, 2026-12-12, every page): «کۆرس» / «Kurs», NEVER «خول» / «Qurs» («کۆرسی زمان»، «Kursa ziman»).
   - Fixed words (both dialects): bus = «ئۆتۆبوس» / «otobus», NEVER «پاس» / «pas». Ticket or pass = «بلیت» or «کارت» / «bilêt»
     or «kart» («بلیتی ئۆتۆبوس»، «کارتی مانگانە»). Service = always «خزمەت» («خزمەتی نیشتەجێبوون»، «خزمەتی تەندروستی»), NEVER
