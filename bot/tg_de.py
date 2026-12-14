@@ -154,7 +154,10 @@ def main():
                 ids = [old] + ([old + 1] if old + 1 not in logged_ids() else [])  # a 2-card album, or 1 card
                 print(f"{'DRY ' if dry else ''}DELETE old post {ids}")
                 if not dry:
-                    tg.api("deleteMessages", {"chat_id": CHANNEL, "message_ids": json.dumps(ids)})
+                    try:
+                        tg.api("deleteMessages", {"chat_id": CHANNEL, "message_ids": json.dumps(ids)})
+                    except (SystemExit, Exception) as ex:  # never stop the new post because a delete failed
+                        print(f"WARNING {slug}: could not delete old post {ids}: {ex}")
                     time.sleep(1)
             elif src in posted:
                 print(f"SKIP {slug}: already on Telegram."); continue
