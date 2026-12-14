@@ -48,7 +48,8 @@
     "highlight": "Roja Ala Kurdistanê",
     "source_name": "KUF Stockholm",
     "caption": "🎉 Komeleya Ciwanên Kurd li Stockholmê (Kurdiska Ungdomsföreningen, KUF Stockholm) bi boneya Roja Ala Kurdistanê (17ê Kanûna Pêşîn) şahiyekê bi navê «Roja Ala Kurdistanê» li dar dixe.\n\n🗓 Dem: Îniyê, 18ê Kanûna Pêşîn, ji saet 18:00 heta 01:00.\nCih: Rudsjöterrassen 2, Handen (şaredariya Haninge), li başûrê Stockholmê.\n\nŞahî ji bo ciwanên 18 heta 35 salî ye. Organîzator dibêjin ew ê şeveke tijî muzîk, dans û şahî be.\n\n🎟 Bilêt li ser luma.com tên firotin: ji bo endaman 300 kron, ji bo kesên ne endam 450 kron. Bilêta duyem endamtiya komeleyê heta 21ê Adara 2027an jî di nav xwe de digire. Cih sînordar in û pereyê bilêtan nayê vegerandin.\n\n#Stockholm #Haninge #ڕۆژی_ئاڵای_کوردستان #KurdênSwêd #KurdemalanSE"
-   }
+   },
+   "city": "Haninge"
   },
   {
    "slug": "sl-elsparkcyklar-pendeltag",
@@ -71,7 +72,8 @@
     "highlight": "qedexe ne",
     "source_name": "SVT Nyheter",
     "caption": "🚆 Şirketa veguhastina giştî ya Stockholmê (SL) ji 16ê Kanûna Pêşîn ve skûterên elektrîkê (elsparkcykel) di trênên herêmî (pendeltåg) de qedexe dike.\n\nSkûterên elektrîkê berê di metroyê (tunnelbana) de hatibûn qedexekirin. Li gorî SVTyê, bi vê biryara nû êdî ew di tu xeta trênê ya Stockholmê de nayên qebûlkirin.\n\n⚠️ SL dibêje ku xetera şewatê ya skûterên elektrîkê zêdetir e. Berê vê mehê skûterek li stasyona Älvsjöyê agir girtibû û ev yek bû sedema biryarê.\n\n📌 Heke tu bi skûtera elektrîkê û trênê diçî kar an dibistanê, ji 16ê Kanûna Pêşîn ve planeke din ji bo rêwîtiya xwe çêke.\n\n#Stockholm #SL #هەواڵی_ستۆکهۆڵم #Nûçe #KurdemalanSE"
-   }
+   },
+   "city": "Stockholm"
   },
   {
    "slug": "vasteras-sommarjobb-13-16-2027",
@@ -87,13 +89,14 @@
    "source_name": "شارەوانیی ڤێستەرۆس (Västerås stad)",
    "title": "ڤێستەرۆس کاری هاوینە بۆ تەمەن 13 تا 16 ساڵ دابین دەکات",
    "highlight": "کاری هاوینە",
-   "caption": "☀️.\nشارەوانیی ڤێستەرۆس (Västerås stad) بۆ هاوینی 2027 کاری هاوینە (sommarjobb) بۆ هەرزەکارانی تەمەن 13 تا 16 ساڵ دابین دەکات. دوا ڕۆژی داواکاری 21ی جانیوەری 2027ە.\n\n👥.\nکێ دەتوانێت داوا بکات؟\nئەوەی لە قوتابخانەی بنەڕەتی (grundskola) دەخوێنێت، یان تازە پۆلی نۆی تەواو کردووە.\nئەوەی لە ڤێستەرۆس تۆمار کراوە (folkbokförd) و ژمارەی کەسیی سویدی (personnummer یان samordningsnummer) هەیە.\nلە دەستپێکی کارەکەدا لانیکەم 13 ساڵی بێت.\n\n💼.\nهەر ماوەیەکی کار دوو هەفتەیە، ڕۆژانە 6 کاتژمێر. مووچە بۆ هەر کاتژمێرێک 63 کرۆنە و 12% پارەی پشووشی لەسەرە. ئەمە مووچەی 2026ە و لەوانەیە بۆ 2027 کەمێک بگۆڕدرێت.\n\n📝.\nداواکاری لە ماڵپەڕی vasteras.se دەکرێت و هەرزەکارەکە دەبێت BankIDی خۆی هەبێت. وەڵامی قبووڵکردن لە نێوان 1 تا 18ی مارچدا بە ئیمەیڵ دەنێردرێت.",
+   "caption": "☀️.\nشارەوانیی ڤێستەرۆس (Västerås stad) لە پارێزگای Västmanland بۆ هاوینی 2027 کاری هاوینە (sommarjobb) بۆ هەرزەکارانی تەمەن 13 تا 16 ساڵ دابین دەکات. دوا ڕۆژی داواکاری 21ی جانیوەری 2027ە.\n\n👥.\nکێ دەتوانێت داوا بکات؟\nئەوەی لە قوتابخانەی بنەڕەتی (grundskola) دەخوێنێت، یان تازە پۆلی نۆی تەواو کردووە.\nئەوەی لە ڤێستەرۆس تۆمار کراوە (folkbokförd) و ژمارەی کەسیی سویدی (personnummer یان samordningsnummer) هەیە.\nلە دەستپێکی کارەکەدا لانیکەم 13 ساڵی بێت.\n\n💼.\nهەر ماوەیەکی کار دوو هەفتەیە، ڕۆژانە 6 کاتژمێر. مووچە بۆ هەر کاتژمێرێک 63 کرۆنە و 12% پارەی پشووشی لەسەرە. ئەمە مووچەی 2026ە و لەوانەیە بۆ 2027 کەمێک بگۆڕدرێت.\n\n📝.\nداواکاری لە ماڵپەڕی vasteras.se دەکرێت و هەرزەکارەکە دەبێت BankIDی خۆی هەبێت. وەڵامی قبووڵکردن لە نێوان 1 تا 18ی مارچدا بە ئیمەیڵ دەنێردرێت.",
    "kmr": {
     "title": "Västerås ji bo temenê 13 heta 16 salî karê havînê dabîn dike",
     "highlight": "karê havînê",
     "source_name": "Västerås stad",
-    "caption": "☀️ Şaredariya Västeråsê (Västerås stad) ji bo havîna 2027an karê havînê (sommarjobb) ji bo ciwanên 13 heta 16 salî dabîn dike. Dawiya serlêdanê 21ê Kanûna Paşîn a 2027an e.\n\n👥 Kî dikare serlêdanê bike?\nYê ku li dibistana seretayî (grundskola) dixwîne, an jî nû pola nehan qedandiye.\nYê ku li Västeråsê qeydkirî ye (folkbokförd) û hejmara wî ya kesane ya Swêdî (personnummer an samordningsnummer) heye.\nYê ku di destpêka kar de herî kêm 13 salî be.\n\n💼 Her demeke kar du hefte ye, rojê 6 saet. Mûçe ji bo her saetekê 63 kron e û 12% pereyê betlaneyê jî li ser e. Ev mûçeya 2026an e û dibe ku ji bo 2027an hinekî were guhertin.\n\n📝 Serlêdan li ser malpera vasteras.se tê kirin û divê BankIDya ciwan bi xwe hebe. Bersiva qebûlkirinê di navbera 1 û 18ê Adarê de bi e-nameyê tê şandin.\n\n#Västerås #Sommarjobb #کاری_هاوینە #KurdênSwêd #KurdemalanSE"
-   }
+    "caption": "☀️ Şaredariya Västeråsê (Västerås stad) li herêma Västmanland ji bo havîna 2027an karê havînê (sommarjobb) ji bo ciwanên 13 heta 16 salî dabîn dike. Dawiya serlêdanê 21ê Kanûna Paşîn a 2027an e.\n\n👥 Kî dikare serlêdanê bike?\nYê ku li dibistana seretayî (grundskola) dixwîne, an jî nû pola nehan qedandiye.\nYê ku li Västeråsê qeydkirî ye (folkbokförd) û hejmara wî ya kesane ya Swêdî (personnummer an samordningsnummer) heye.\nYê ku di destpêka kar de herî kêm 13 salî be.\n\n💼 Her demeke kar du hefte ye, rojê 6 saet. Mûçe ji bo her saetekê 63 kron e û 12% pereyê betlaneyê jî li ser e. Ev mûçeya 2026an e û dibe ku ji bo 2027an hinekî were guhertin.\n\n📝 Serlêdan li ser malpera vasteras.se tê kirin û divê BankIDya ciwan bi xwe hebe. Bersiva qebûlkirinê di navbera 1 û 18ê Adarê de bi e-nameyê tê şandin.\n\n#Västerås #Sommarjobb #کاری_هاوینە #KurdênSwêd #KurdemalanSE"
+   },
+   "city": "Västerås"
   },
   {
    "slug": "bakircioglu-motion-demirtas-yuksekdag",
