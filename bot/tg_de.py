@@ -145,12 +145,20 @@ def main():
     if not dry:
         check()
     posted = already_posted() if (not dry or KM or "--replace" in sys.argv) else {}
+    live = None  # Kurdemalan DE/SE: only stories that are live on Instagram (publish-log.json has their media_id)
+    if not KM and "--replace" not in sys.argv:
+        try:
+            live = {e.get("slug") for e in json.loads((d / "publish-log.json").read_text(encoding="utf-8")) if e.get("media_id")}
+        except (ValueError, OSError):
+            live = set()
     log = []
     try:
         for i, p in enumerate(posts, 1):
             slug = f'{i:02d}-{p["slug"]}'
             if not isinstance(p.get("kmr"), dict):
                 print(f"SKIP {slug}: not a two-dialect post."); continue
+            if live is not None and slug not in live:
+                print(f"SKIP {slug}: not live on Instagram yet (publish-log.json)."); continue
             src = p.get("source_url", "")
             card = d / f"{slug}.jpg"
             if not card.exists():
