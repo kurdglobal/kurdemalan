@@ -52,7 +52,7 @@ def latin(t):
     return bool(re.search(r"[A-Za-z]", t))
 
 
-def problems(caption, edition):
+def problems(caption, edition, duo=False):
     """Errors that must stop publishing, and warnings."""
     ts, err, warn = tags(caption), [], []
     if edition == "ai4k":
@@ -84,6 +84,20 @@ def problems(caption, edition):
             err.append(f"{BRAND[edition]} comes last")
         if any("\u200c" in t for t in ck):
             err.append("no zero-width joiner inside a Sorani hashtag (Instagram cuts the tag there): use «_» between words")
+        return err, warn
+    if edition == "ckb" and duo:
+        # the owner, 2026-12-14: «Make sure to use different language hashtags … People search by hashtags.»
+        # Kurdemalan Canada two-dialect posts: English + one Sorani + one Kurmanji tag, #کوردەماڵان last
+        body = [t for t in ts if t not in OLD_BRAND]
+        ck = [t for t in body if re.search(r"[\u0600-\u06ff]", t)]
+        km = [t for t in body if re.search(r"[êîûçşÊÎÛÇŞ]", t)]
+        en = [t for t in body if latin(t) and t not in km]
+        for name, got in (("English (e.g. #Vancouver, #Toronto, #CanadaImmigration)", en),
+                          ("Sorani (e.g. #هەواڵی_کەنەدا, #تەندروستی)", ck), ("Kurmanji, with ê î û ç ş (e.g. #Nûçe, #Tenduristî)", km)):
+            if not got:
+                err.append(f"Kurdemalan mixes English, Sorani and Kurmanji hashtags: add a {name} tag")
+        if ts and ts[-1] != BRAND["ckb"]:
+            err.append(f"{BRAND['ckb']} comes last")
         return err, warn
     if ts and not any(latin(t) for t in ts if t not in OLD_BRAND):
         warn.append("no English hashtag: add the most searched English tag for the place or topic")
@@ -118,7 +132,7 @@ def check_file(path):
     bad = 0
     for p in data.get("posts", []):
         cap = p.get("caption", "") + "\n\n" + ((p.get("kmr") or {}).get("caption", "") if isinstance(p.get("kmr"), dict) else "")
-        err, warn = problems(cap, edition_of(data, p))  # duo post: the hashtags end the Kurmanji half
+        err, warn = problems(cap, edition_of(data, p), isinstance(p.get("kmr"), dict))  # duo post: the hashtags end the Kurmanji half
         for e in err:
             bad += 1; print(f'{p.get("slug")} hashtags: {e}')
         for w in warn:
