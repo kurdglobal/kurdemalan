@@ -293,6 +293,9 @@ def main():
         check(sys.argv[sys.argv.index("--lang") + 1] if "--lang" in sys.argv else "ckb"); return
     posts_file, img_dir = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
     dry = "--dry-run" in sys.argv
+    if "--repost" in sys.argv and (img_dir / "REPOSTED").exists():  # a repost is done ONCE; never post the same cards again
+        raise SystemExit(f"STOP: {img_dir} was already reposted ({(img_dir / 'REPOSTED').read_text(encoding='utf-8').strip()}). "
+                         "Publish nothing; report this line.")
     data = json.loads(posts_file.read_text(encoding="utf-8"))
     lang = data.get("lang", "ckb")
     if lang not in LABELS:
