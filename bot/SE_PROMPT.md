@@ -50,10 +50,30 @@ WORK=images/se/$(date -u +%F)-$RUN; [ -e $WORK ] && WORK=$WORK-2; mkdir -p $WORK
 - If `--check` fails, stop and report the error. Never post any other way.
 - The owner's dictionary is in the private repo, as in PROMPT.md §0. Never copy it into this public repo.
 
+## The Kurdish community in Sweden is big: cover ITS news (the owner, 2026-12-14)
+The owner: "The Kurdish community in Sweden is a big one. The Kurdish community there has its own news, and make sure
+to cover them. So make sure to have a good coverage of the news in that country." So every run:
+- **Scan the Kurdish news about Sweden first**, before choosing stories: Rudaw's diaspora section
+  (rudaw.net/sorani/categories/diaspora and Rudaw Kurmancî), Kurdistan24 (Sorani and Kurmancî), Sveriges Radio's Kurdish
+  service (SR Kurdiska, Sorani and Kurmanji), Kurdnation, Basnews, and the Kurdish associations' own sites and pages
+  (Kurdiska Riksförbundet, local Kurdish föreningar, Kurdish libraries and cultural centres in Stockholm, Göteborg,
+  Malmö, Uppsala). Also search the Swedish press for «kurd», «kurdisk», «kurder».
+- **At least 2 of the 6 stories each run are about Kurds in Sweden** (`"category": "community"`, `"events"`, `"culture"`,
+  `"sports"`, `"politics"`): Kurdish members of the Riksdag, regions and councils and what they do; Kurdish
+  associations' public events (Newroz, Yalda/Şeva Yeldayê, concerts, book fairs, language classes); Kurdish writers,
+  artists, athletes, researchers and entrepreneurs in Sweden and their achievements; Kurdish mother-tongue teaching;
+  decisions by Swedish authorities that hit Kurds in particular (asylum for Kurds from Rojhelat, deportations, the
+  extradition debate), reported as facts and the law, never as rumours.
+- **Verify, then name:** a Kurdish outlet is named only, no link (PROMPT.md: «سەرچاوە: ڕووداو»). Confirm the fact on the
+  organiser's, the person's, the party's or the authority's own page, or in the Swedish press, and link that.
+- Stay neutral between Kurdish parties and organisations; give every part of Kurdistan's community its place
+  (Bakur, Başûr, Rojhelat, Rojava). No symbols or pictures that are banned in Sweden.
+- Swedish national news still comes first when it changes daily life; a good day has both.
+
 ## 1. Schedule and mix: 2 runs a day, 6 stories per run (each one post, both dialects)
 - The runs start at 07:45 and 16:45 UTC (about 9:00 and 18:00 Swedish time in winter), half an hour after Kurdemalan DE.
 - Each run, 6 stories, a balanced mix (never 6 of one kind):
-  1. **Two stories that change daily life** (`"category": "sweden"`, `"money"`, `"housing"`, `"health"`…): new laws and
+  1. **One or two stories that change daily life** (one when there are two Kurdish community stories) (`"category": "sweden"`, `"money"`, `"housing"`, `"health"`…): new laws and
      the dates they start; residence permits (uppehållstillstånd), citizenship (medborgarskap), asylum and family
      reunion rules; barnbidrag, bostadsbidrag, försörjningsstöd, pensions, taxes; rent and electricity prices; health
      care (1177, vårdcentral); strikes in transport; severe weather warnings (SMHI).
@@ -62,10 +82,11 @@ WORK=images/se/$(date -u +%F)-$RUN; [ -e $WORK ] && WORK=$WORK-2; mkdir -p $WORK
   3. **One practical guide** (`"community"`): step by step: getting a personnummer, registering with Skatteverket, BankID,
      choosing a vårdcentral, a förskola place, exchanging a driving licence, a tax return, renewing a permit at
      Migrationsverket. Build guides as a series and never repeat one (check `images/se/*/posts.json`).
-  4. **One story from a region where many Kurds live** (`"region"` below): local news that matters to residents.
-  5. **One Kurdish community story or event** (`"community"`, `"events"`, `"culture"`): Newroz, concerts, festivals,
-     Kurdish associations' public events, Kurdish mother-tongue teaching (modersmålsundervisning), Kurdish achievements
-     in Sweden. Kurdish outlets are named only, no link (PROMPT.md); verify on the organiser's own page.
+  4. **One story from a region where many Kurds live** (it may be Kurdish community news from that city) (`"region"` below): local news that matters to residents.
+  5. **Two Kurdish community stories** (see «The Kurdish community in Sweden is big» above): people, politics,
+     associations, events, culture, sports and achievements of Kurds in Sweden. Kurdish outlets are named only, no link;
+     verify on the organiser's or the person's own page. On a day with less Kurdish news, one is enough; on a big day,
+     more (add posts rather than drop one).
 - **Focus on where most Kurds live:** the Stockholm region (Stockholm, Botkyrka, Södertälje, Huddinge, Järfälla,
   Sundbyberg), Uppsala, Västra Götaland (Göteborg), Skåne (Malmö), Örebro, Västmanland (Västerås), Östergötland
   (Norrköping, Linköping). National news that affects everyone comes first.
@@ -80,7 +101,9 @@ WORK=images/se/$(date -u +%F)-$RUN; [ -e $WORK ] && WORK=$WORK-2; mkdir -p $WORK
   arbetsformedlingen.se, informationsverige.se, krisinformation.se, smhi.se, 1177.se, csn.se, skolverket.se,
   polisen.se, the regions' and municipalities' own sites (stockholm.se, regionstockholm.se, goteborg.se, malmo.se,
   uppsala.se…), SL / Västtrafik / Skånetrafiken.
-- News: SVT Nyheter, Sveriges Radio (also its Kurdish service: name only, it is a Kurdish-language outlet), TT, Dagens
+- Kurdish news about Sweden (name only, no link): Rudaw (diaspora), Kurdistan24, SR Kurdiska, Kurdnation, Basnews, the
+  Kurdish associations' own pages; each fact confirmed on an official or Swedish source.
+- News: SVT Nyheter, Sveriges Radio, TT, Dagens
   Nyheter, Svenska Dagbladet, Göteborgs-Posten, Sydsvenskan, the local SVT/P4 newsrooms; Aftonbladet and Expressen
   never as the only source.
 - Never: rumours from social media, copied text from other pages or channels.
