@@ -149,13 +149,16 @@ def main():
                 print(f"SKIP {slug}: no rendered card."); continue
             head, text = messages(p)
             if "--replace" in sys.argv:
-                if dry or src not in posted:
-                    print(f"{'DRY ' if dry else 'SKIP '}{slug}: replace {'message ' + str(posted.get(src)) if src in posted else '(not on Telegram)'}")
+                mid = posted.get(src)
+                if KM:  # only a two-dialect post's card is swapped; an old 2-card album is never edited here
+                    mid = mid[0] if mid and mid[1] else None
+                if dry or not mid:
+                    print(f"{'DRY ' if dry else 'SKIP '}{slug}: replace {'message ' + str(mid) if mid else '(no two-dialect post on Telegram)'}")
                     continue
                 media = {"type": "photo", "media": "attach://photo", "caption": head, "parse_mode": "HTML"}
-                tg.api("editMessageMedia", {"chat_id": CHANNEL, "message_id": posted[src], "media": json.dumps(media)},
+                tg.api("editMessageMedia", {"chat_id": CHANNEL, "message_id": mid, "media": json.dumps(media)},
                        {"photo": card})
-                print(f"REPLACED {slug}: {msg_link(posted[src])}")
+                print(f"REPLACED {slug}: {msg_link(mid)}")
                 time.sleep(3)
                 continue
             if KM and src in posted and not posted[src][1]:
