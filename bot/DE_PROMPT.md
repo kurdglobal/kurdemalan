@@ -51,9 +51,17 @@ Commons/Openverse. Do not check licences. Search until there is a good, sharp ph
 - Not from Instagram, Facebook or TikTok posts (the bot cannot fetch them), never a frame from a video.
 - Still: no graphic photos, no photo where a child or a private person's face is the main subject, never an old photo as if it
   showed today's event, and the photo must fit the story.
-- **Faces never under the text** (owner, 2026-12-14: «وێنەکان جۆرێک بگونجێنە کە دەموچاوەکان نەبنە ژێرەوە … مەرج نیە
-  تێکستەکە هەمیشە لە خوارەوە بێت»). Open every card: if a face would sit under the headlines, set `"text_pos": "top"` on
-  the post (the headlines go to the top and the photo gets its own space below them), or `photo.pos` to move the photo.
+- **Fit the photo to the text: the photo must be clearly seen, never a face under the text** (owner, 2026-12-14:
+  «وێنەکان جۆرێک بگونجێنە کە دەموچاوەکان نەبنە ژێرەوە», «هەوڵ بدە وێنەکان جۆرێک بچنیت کە جوان دیار بێت … خۆت باشتر
+  ئەزانیت», «ئەولەوێت با ئەوە بێ پێکەوە بن»). You decide this yourself for every card; the owner does not want to be asked.
+  Open every rendered card with the Read tool and choose, in this order:
+  1. DEFAULT: both headlines TOGETHER at the bottom (no `text_pos`). Keep this whenever the photo's subject is in the top half.
+  2. `photo.pos` (CSS background-position, e.g. «50% 20%») to move the photo so its subject sits above the text.
+  3. `"text_pos": "top"`: both headlines TOGETHER at the top, under the logo, and the photo in its own space below them.
+     Use it when a face, person or the main subject would sit under the bottom text (people photos, a speaker, a crowd).
+  4. `"text_pos": "split"`: Sorani at the top, Kurmanji at the bottom, photo free in the middle. ONLY when 1–3 all hide the
+     subject; the owner prefers the two headlines together.
+  Never publish a card where the text covers a face, and never a card whose photo is mostly hidden.
 - A wide photo: `photo.pos` picks the part the card keeps («25% 50%» = left part), so a logo or face is not cut off.
 Download the image with curl (`-A "Mozilla/5.0"`) into $WORK/photos, convert webp/png to jpg, and open it with the Read
 tool before using it.

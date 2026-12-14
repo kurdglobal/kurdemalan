@@ -427,6 +427,30 @@ python bot/photos.py get "openverse:<id>" $WORK/photos/03.jpg            # same,
   clear subject; skip dark, blurry, tiny or cluttered photos. Find such a photo of the SAME place or subject with photos.py
   (search the exact place name first, then the landmark or city, then the kind of thing).
 
+### 3b-2. Two-dialect cards for @kurdemalan.ca (the owner, 2026-12-14)
+On 2026-12-14 the owner had the day's stories made as two-dialect posts for @kurdemalan.ca ONLY (never @kurdemalan.ca_k), in the
+Dengikurd style: one card with the Sorani headline (Rudaw Bold) on top and the Kurmanji headline under it, the SAME fact
+highlighted red in both, a red-white-red bar between them, the footer in the province colour, the province label with its
+official name (Québec, Ontario, British Columbia; none for Canada-wide news); the caption = the Sorani text, «— — —», the
+Kurmanji text, both fitting together in 2200 characters; Telegram gets the card plus the full text of both
+(`python bot/tg_de.py <dir> --km`, which replaces the story's old 2-card album). A post gets this card when it has a `"kmr"` dict
+(title, highlight, caption, source_name); see images/2026-12-14-duo/posts.json. Use it only when the owner asks for it; the daily
+run keeps steps 5, 5b and 5c until the owner says otherwise.
+**Fit the photo to the text: the photo must be clearly seen, never a face under the text** (owner, 2026-12-14:
+  «وێنەکان جۆرێک بگونجێنە کە دەموچاوەکان نەبنە ژێرەوە», «هەوڵ بدە وێنەکان جۆرێک بچنیت کە جوان دیار بێت … خۆت باشتر
+  ئەزانیت», «ئەولەوێت با ئەوە بێ پێکەوە بن»). You decide this yourself for every card; the owner does not want to be asked.
+  Open every rendered card with the Read tool and choose, in this order:
+  1. DEFAULT: both headlines TOGETHER at the bottom (no `text_pos`). Keep this whenever the photo's subject is in the top half.
+  2. `photo.pos` (CSS background-position, e.g. «50% 20%») to move the photo so its subject sits above the text.
+  3. `"text_pos": "top"`: both headlines TOGETHER at the top, under the logo, and the photo in its own space below them.
+     Use it when a face, person or the main subject would sit under the bottom text (people photos, a speaker, a crowd).
+  4. `"text_pos": "split"`: Sorani at the top, Kurmanji at the bottom, photo free in the middle. ONLY when 1–3 all hide the
+     subject; the owner prefers the two headlines together.
+  Never publish a card where the text covers a face, and never a card whose photo is mostly hidden.
+
+For the other card layouts below the same idea holds: move the photo with `photo.pos`, or pick a layout that keeps faces clear
+of the text.
+
 ### 3c. Card layouts: VARY them (the owner wants high contrast and posts that don't all look the same)
 Add `"layout"` to a photo post. Use at least 3 different layouts per run. All are 1080x1350 (4:5) with white text on dark.
 - `"clean"` (DEFAULT, the owner's favourite, like the page @hawlatinews): solid navy top with the logo centred and a BIG

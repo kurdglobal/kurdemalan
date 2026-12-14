@@ -636,6 +636,11 @@ KM_REGION_EN = {"bc": "British Columbia", "on": "Ontario", "qc": "Québec"}  # o
 DUO_TOP_CSS = """
 body.texttop{background:radial-gradient(circle at 75% 10%,#23262d 0,#0a0a0c 65%)}
 body.texttop .fade{display:none}
+body.textsplit .fade{background:linear-gradient(180deg,rgba(10,10,12,.92) 0,rgba(10,10,12,.78) 22%,rgba(10,10,12,0) 40%,
+  rgba(10,10,12,0) 58%,rgba(10,10,12,.8) 76%,#0a0a0c 100%)}
+body.textsplit .block.b1{top:150px;bottom:auto}
+body.textsplit.has-st .block.b1{top:190px}
+body.textsplit .block.b2 .bar{margin-top:0}
 .tph{position:absolute;left:0;right:0;bottom:84px;top:700px;background:#0a0a0c center/cover no-repeat}
 .tph:before{content:"";position:absolute;left:0;right:0;top:0;height:90px;background:linear-gradient(180deg,#0a0a0c,rgba(10,10,12,0))}
 body.texttop .block{top:150px;bottom:auto}
@@ -646,7 +651,9 @@ body.texttop .cr{top:auto;bottom:108px;left:18px}
 DUO_FIT_JS = """(() => {
   const b = document.querySelector('.block'), tt = document.body.classList.contains('texttop'),
         top = document.body.classList.contains('nophoto') ? 150 : 400;
-  const over = () => (tt ? b.getBoundingClientRect().bottom > 760 : b.firstElementChild.getBoundingClientRect().top < top)
+  const sp = document.body.classList.contains('textsplit'), b2 = document.querySelector('.block.b2');
+  const over = () => (sp ? (b.getBoundingClientRect().bottom > 560 || b2.getBoundingClientRect().top < 820 || b2.scrollWidth > b2.clientWidth + 1)
+                      : tt ? b.getBoundingClientRect().bottom > 760 : b.firstElementChild.getBoundingClientRect().top < top)
                      || b.scrollWidth > b.clientWidth + 1;
   const fit = (() => {
     if (!over()) return 1;
@@ -697,7 +704,7 @@ def _duo_page(p, km, B, st, photo_uri, extra_css="", body_vars=""):
     logo = (f'<div class="badge">{sun()}<div><div class="nm">{e(B["name"])}</div><div class="en">{e(B["en"])}</div></div></div>')
     src_ck, src_km = p.get("source_name_orig") or p.get("source_name", ""), ""
     credit = e((p.get("photo") or {}).get("credit", ""))
-    body_cls = ("texttop" if p.get("text_pos") == "top" else "") if photo_uri else "nophoto"
+    body_cls = ({"top": "texttop", "split": "textsplit"}.get(p.get("text_pos"), "")) if photo_uri else "nophoto"
     pos = (p.get("photo") or {}).get("pos")  # e.g. "25% 50%": which part of a wide photo the card keeps
     bg = (f' style="background-image:url(&quot;{photo_uri}&quot;){";background-position:" + e(pos) if pos else ""}"'
           if photo_uri else "")
@@ -711,9 +718,12 @@ def _duo_page(p, km, B, st, photo_uri, extra_css="", body_vars=""):
     return (f'<!DOCTYPE html><html lang="und"><head><meta charset="utf-8"><style>{DUO_CSS}{DUO_TOP_CSS}{extra_css}</style></head>'
             f'<body class="{body_cls}{" has-st" if st else ""}"{bg}>{tph}<div class="fade"></div>{big}{logo}{st}'
             + (f'<div class="cr">{credit}</div>' if photo_uri and credit else "")
-            + f'<div class="block"><h1>{_hi(p["title"], p.get("highlight"))}</h1><div class="bar"></div>'
-              f'<h2>{_hi(km["title"], km.get("highlight"))}</h2></div>'
-              f'<div class="stripe"></div><div class="foot"><span class="src">Çavkanî/<bdi>سەرچاوە</bdi>: <b>{e(src_ck)}</b></span>'
+            + (f'<div class="block b1"><h1>{_hi(p["title"], p.get("highlight"))}</h1></div>'
+               f'<div class="block b2"><div class="bar"></div><h2>{_hi(km["title"], km.get("highlight"))}</h2></div>'
+               if "textsplit" in body_cls else
+               f'<div class="block"><h1>{_hi(p["title"], p.get("highlight"))}</h1><div class="bar"></div>'
+               f'<h2>{_hi(km["title"], km.get("highlight"))}</h2></div>')
+            + f'<div class="stripe"></div><div class="foot"><span class="src">Çavkanî/<bdi>سەرچاوە</bdi>: <b>{e(src_ck)}</b></span>'
               f'<span class="h">{e(B["handle"])}</span></div></body></html>')
 
 

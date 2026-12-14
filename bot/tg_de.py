@@ -3,6 +3,8 @@
     python bot/tg_de.py --check                 # the bot can post to the channel?
     python bot/tg_de.py $WORK --dry-run         # print every message, post nothing
     python bot/tg_de.py $WORK                   # post
+    python bot/tg_de.py $WORK --km              # Kurdemalan two-dialect run on t.me/kurdemalan_ca: deletes the story's old
+                                                #   album (Sorani + Kurmanji card) and posts the two-dialect version
     python bot/tg_de.py $WORK --replace         # a story already on the channel: swap in this run's card (same message,
                                                 #   editMessageMedia), e.g. a card re-made with a photo; posts nothing new
 
@@ -24,8 +26,10 @@ from publish import CONFIG, repo_root   # shared helpers
 import telegram as tg                   # api() (token-safe errors)
 from tg_ai4k import body, foot, visible, E
 
-ED = CONFIG.get("editions", {}).get("de", {})
-CHANNEL = ED.get("telegram_channel", "")
+KM = "--km" in sys.argv  # Kurdemalan two-dialect posts (owner, 2026-12-14) on t.me/kurdemalan_ca
+ED = {} if KM else CONFIG.get("editions", {}).get("de", {})
+CHANNEL = tg.CHANNEL if KM else ED.get("telegram_channel", "")
+LOGS = "images/*/telegram-log.json" if KM else "images/de/*/telegram-log.json"
 
 
 def msg_link(mid):
@@ -66,13 +70,29 @@ def already_posted():
     found = {}
     root = repo_root()
     if root:
-        for f in pathlib.Path(root).glob("images/de/*/telegram-log.json"):
+        for f in pathlib.Path(root).glob(LOGS):
             try:
-                found.update({e["source_url"]: e["message_id"] for e in json.loads(f.read_text(encoding="utf-8"))
-                              if e.get("message_id")})
+                for e in json.loads(f.read_text(encoding="utf-8")):
+                    if not e.get("message_id"):
+                        continue
+                    if not KM:
+                        found[e["source_url"]] = e["message_id"]
+                    elif not found.get(e["source_url"], (0, False))[1]:  # a two-dialect post wins over the old album
+                        found[e["source_url"]] = (e["message_id"], bool(e.get("duo")))
             except (ValueError, OSError, KeyError):
                 pass
     return found
+
+
+def logged_ids():
+    """Every Telegram message id any run logged (so deleting an old album never touches the next story)."""
+    ids, root = set(), repo_root()
+    for f in pathlib.Path(root or ".").glob(LOGS):
+        try:
+            ids |= {e[k] for e in json.loads(f.read_text(encoding="utf-8")) for k in ("message_id", "text_id") if e.get(k)}
+        except (ValueError, OSError):
+            pass
+    return ids
 
 
 def save(d, log):
@@ -89,7 +109,7 @@ def save(d, log):
         return
     g = lambda *a: subprocess.run(["git", "-C", root, *a], capture_output=True, text=True)
     g("add", str(f.resolve()))
-    g("-c", "user.name=kurdemalan-bot", "-c", "user.email=bot@kurdemalan.ca", "commit", "-m", f"de telegram log {f.parent.name}")
+    g("-c", "user.name=kurdemalan-bot", "-c", "user.email=bot@kurdemalan.ca", "commit", "-m", f"{'km' if KM else 'de'} telegram log {f.parent.name}")
     g("fetch", "-q", "origin", "main"); g("rebase", "-q", "origin/main")
     print("Pushed telegram log." if g("push", "-q", "origin", "HEAD:refs/heads/main").returncode == 0
           else "Could not push the telegram log (saved locally).")
@@ -106,7 +126,7 @@ def main():
     posts = json.loads((d / "posts.json").read_text(encoding="utf-8"))["posts"]
     if not dry:
         check()
-    posted = already_posted() if (not dry or "--replace" in sys.argv) else {}
+    posted = already_posted() if (not dry or KM or "--replace" in sys.argv) else {}
     log = []
     try:
         for i, p in enumerate(posts, 1):
@@ -128,7 +148,15 @@ def main():
                 print(f"REPLACED {slug}: {msg_link(posted[src])}")
                 time.sleep(3)
                 continue
-            if src in posted:
+            if KM and src in posted and not posted[src][1]:
+                # the owner (2026-12-14): the old album (Sorani card + Kurmanji card) is replaced by the two-dialect post
+                old = posted[src][0]
+                ids = [old] + ([old + 1] if old + 1 not in logged_ids() else [])  # a 2-card album, or 1 card
+                print(f"{'DRY ' if dry else ''}DELETE old post {ids}")
+                if not dry:
+                    tg.api("deleteMessages", {"chat_id": CHANNEL, "message_ids": json.dumps(ids)})
+                    time.sleep(1)
+            elif src in posted:
                 print(f"SKIP {slug}: already on Telegram."); continue
             if visible(head) > 1024 or visible(text) > 4096:
                 raise SystemExit(f"{slug}: too long for Telegram ({visible(head)}/1024, {visible(text)}/4096).")
@@ -142,8 +170,8 @@ def main():
             link = msg_link(r["message_id"])
             print(f"PUBLISHED {slug}: {link}")
             log.append({"slug": slug, "source_url": src, "message_id": r["message_id"], "text_id": t["message_id"],
-                        "link": link})
-            posted[src] = r["message_id"]
+                        "link": link, **({"duo": True} if KM else {})})
+            posted[src] = (r["message_id"], True) if KM else r["message_id"]
             time.sleep(4)
     finally:
         if not dry and "--replace" not in sys.argv:
