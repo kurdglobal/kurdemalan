@@ -1,5 +1,7 @@
 """Post a Kurdemalan DE run (formerly Dengikurd) to its Telegram channel «Kurdemalan - Alman * کوردەماڵان - ئاڵمان» (owner, 2026-12-14).
 
+    python bot/tg_de.py --edition se ...        # Kurdemalan SE: the same, on t.me/kurdemalan_se (owner, 2026-12-14);
+                                                #   every command below takes it (default: de)
     python bot/tg_de.py --check                 # the bot can post to the channel?
     python bot/tg_de.py $WORK --dry-run         # print every message, post nothing
     python bot/tg_de.py $WORK                   # post
@@ -28,9 +30,10 @@ import telegram as tg                   # api() (token-safe errors)
 from tg_ai4k import body, foot, visible, E
 
 KM = "--km" in sys.argv  # Kurdemalan two-dialect posts (owner, 2026-12-14) on t.me/kurdemalan_ca
-ED = {} if KM else CONFIG.get("editions", {}).get("de", {})
+EDN = sys.argv[sys.argv.index("--edition") + 1] if "--edition" in sys.argv else "de"  # de | se
+ED = {} if KM else CONFIG.get("editions", {}).get(EDN, {})
 CHANNEL = tg.CHANNEL if KM else ED.get("telegram_channel", "")
-LOGS = "images/*/telegram-log.json" if KM else "images/de/*/telegram-log.json"
+LOGS = "images/*/telegram-log.json" if KM else f"images/{EDN}/*/telegram-log.json"
 
 
 def msg_link(mid):
@@ -120,7 +123,7 @@ def save(d, log):
         f = g
     g = lambda *a: subprocess.run(["git", "-C", root, *a], capture_output=True, text=True)
     g("add", str(f.resolve()))
-    g("-c", "user.name=kurdemalan-bot", "-c", "user.email=bot@kurdemalan.ca", "commit", "-m", f"{'km' if KM else 'de'} telegram log {f.parent.name}")
+    g("-c", "user.name=kurdemalan-bot", "-c", "user.email=bot@kurdemalan.ca", "commit", "-m", f"{'km' if KM else EDN} telegram log {f.parent.name}")
     g("fetch", "-q", "origin", "main"); g("rebase", "-q", "origin/main")
     print("Pushed telegram log." if g("push", "-q", "origin", "HEAD:refs/heads/main").returncode == 0
           else "Could not push the telegram log (saved locally).")
@@ -128,14 +131,14 @@ def save(d, log):
 
 def main():
     if not CHANNEL:
-        raise SystemExit("config.json editions.de.telegram_channel is not set.")
+        raise SystemExit(f"config.json editions.{EDN}.telegram_channel is not set.")
     if "--check" in sys.argv:
         check(); return
     if "--set-title" in sys.argv:  # the owner, 2026-12-14: the channel is renamed with the page (Kurdemalan DE)
         title = sys.argv[sys.argv.index("--set-title") + 1]
         tg.api("setChatTitle", {"chat_id": CHANNEL, "title": title})
         print("Channel title now:", tg.api("getChat", {"chat_id": CHANNEL}).get("title")); return
-    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    args = [a for a in sys.argv[1:] if not a.startswith("--") and a != EDN]
     dry = "--dry-run" in sys.argv
     d = pathlib.Path(args[0])
     posts = json.loads((d / "posts.json").read_text(encoding="utf-8"))["posts"]

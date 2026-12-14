@@ -21,8 +21,9 @@ Kurdemalan DE keeps its red box; this page does not. If the colour render.py pic
   No points, no tag, no sub.
 - **The Instagram caption** = the Sorani details, «— — —», the Kurmanji details (publish.py joins them and adds the source
   and photo lines).
-- **No Telegram channel yet.** Do not run tg_de.py for this page. Until the owner adds a channel, the caption carries all
-  the details that matter (see §4) and never says «more on Telegram».
+- **Telegram: t.me/kurdemalan_se** (the owner, 2026-12-14; channel «Kurdemalan - Swêd * کوردەماڵان - سوید»): the card,
+  then the full details in both dialects (`"telegram"` and `kmr.telegram`), posted by `bot/tg_de.py --edition se`
+  right after Instagram, exactly as Kurdemalan DE does.
 - Never a separate Kurmanji post, never a story twice.
 
 Headlines: a complete Kurdish sentence that says WHO does WHAT for WHOM (DE_PROMPT.md «Headlines must be clear»). Never
@@ -127,7 +128,7 @@ Same fields as DE_PROMPT.md §3, with at the top level `"brand": "se"`, `"accoun
   Sorani spelling on ckb.wikipedia first, as PROMPT.md says.
 - **Categories:** as in PROMPT.md, with `"sweden"` instead of `"canada"`.
 - One post per story, the same JSON shape as DE_PROMPT.md §3 (`title`, `highlight`, `caption`, `kmr` with `title`,
-  `highlight`, `source_name`, `caption`). No `telegram` fields while there is no channel.
+  `highlight`, `source_name`, `caption`, `telegram`), and `telegram` for Sorani.
 
 ### 3a. Words for Sweden
 - **Sweden = «سوید» / «Swêd»** (the owner's page name, 2026-12-14): «لە سوید»، «کوردانی سوید»، «li Swêdê», «Kurdên Swêd».
@@ -143,11 +144,15 @@ Same fields as DE_PROMPT.md §3, with at the top level `"brand": "se"`, `"accoun
 - All the owner's word rules in PROMPT.md and the memory of Kurdemalan DE apply (میتر/کیلۆمیتر, «distirê», no «بێبەرامبەر»).
 
 ## 4. Captions
-- **`caption` / `kmr.caption`:** the key facts in 3–6 short paragraphs: what it is, who it affects, the date, what to do,
-  where to get help. About 700–900 characters per dialect (no Telegram yet, so the caption holds the details);
-  the whole caption must stay under Instagram's 2200 characters, publish.py stops if it is longer. Emoji and dot on
-  their own line. Hashtags only at the end of `kmr.caption`.
-- publish.py adds «سەرچاوە:» with the link, «Çavkanî:», and «وێنە:» once. Do not write these yourself.
+Two texts per dialect, as on Kurdemalan DE (DE_PROMPT.md §4):
+- **`caption` / `kmr.caption` (Instagram):** the key facts in 3–5 short paragraphs: what it is, who it affects, the date,
+  what to do. About 500–700 characters per dialect; the whole caption must stay under Instagram's 2200 characters,
+  publish.py stops if it is longer. Emoji and dot on their own line. Hashtags only at the end of `kmr.caption`.
+- **`telegram` / `kmr.telegram` (Telegram):** the full story: everything in the caption plus the background, every
+  condition and step, deadlines, where to get help. Up to about 1800 characters per dialect. No hashtags.
+- publish.py adds, in each half, «📲 وردەکاریی زیاتر لە کەناڵی تێلێگرامەکەماندایە: t.me/kurdemalan_se» /
+  «📲 Hûrguliyên zêdetir…» (config.json editions.se), «سەرچاوە:» with the link, «Çavkanî:», and «وێنە:» once. Do not
+  write these yourself.
 - **Hashtags: a mix of Sorani, Kurmanji and Swedish.** At most 5, at the end of `kmr.caption`, in this order:
   1–2. Swedish tags people search: the topic or authority (#Migrationsverket, #Försäkringskassan, #SFI, #Barnbidrag)
        and/or the place (#Stockholm, #Göteborg, #Malmö, #Sverige);
@@ -166,18 +171,26 @@ python bot/render.py $WORK/posts.json $WORK  # exit 2 = text too long: shorten a
 - Open every `$WORK/*.jpg` with the Read tool: both headlines readable, nothing cut off, the coloured words on the right
   words (one colour, yellow or blue, the same in both headlines) and easy to read on the photo (if not, move the photo with `photo.pos`
   or use `"text_pos": "top"`), right-to-left correct in Sorani, the region pill right, the photo fitted (DE_PROMPT.md «Photos»).
-- `python bot/publish.py $WORK/posts.json $WORK --dry-run`: read every finished caption, both dialects.
+- `python bot/publish.py $WORK/posts.json $WORK --dry-run` and `python bot/tg_de.py --edition se $WORK --dry-run` print
+  every finished caption and Telegram text without posting: read them, both dialects, before the real run.
 ```bash
 python bot/publish.py $WORK/posts.json $WORK
 git add $WORK && git commit -q -m "Kurdemalan SE $(basename $WORK): posts.json" && git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:refs/heads/main
 ```
 publish.py posts each post as one image on @kurdemalan.se in posts.json order and pushes publish-log.json. If it fails
 half-way, do NOT retry and do NOT delete anything: report exactly which posts are live.
-- Publish ONLY to @kurdemalan.se. Never touch @kurdemalan.ca, @kurdemalan.ca_k, @kurdemalan.de, @ai4kurdistan or any
-  Telegram channel.
+Then Telegram, only for the posts that went live on Instagram:
+```bash
+python bot/tg_de.py --edition se --check    # the bot can post to t.me/kurdemalan_se
+python bot/tg_de.py --edition se $WORK      # card + full text per story, pushes telegram-log.json
+```
+If Telegram fails, Instagram stays as it is; report the error.
+- Publish ONLY to @kurdemalan.se and t.me/kurdemalan_se (config.json editions.se.telegram_channel). Never touch
+  @kurdemalan.ca, @kurdemalan.ca_k, @kurdemalan.de, @ai4kurdistan or any other Telegram channel
+  (t.me/kurdemalan_ca, t.me/AI4Kurdistan, the Kurdemalan DE channel). Always pass `--edition se` to tg_de.py.
 - Instagram auth is a network secret added by the proxy. Never try to print, find or log any token. Never run env,
   printenv, set or export -p.
 
 ## 6. Finish
-A short summary: run letter, the Instagram links, for each story its category, region and source, stories skipped and
+A short summary: run letter, the Instagram links and the Telegram links, for each story its category, region and source, stories skipped and
 why, and any errors or warnings.
