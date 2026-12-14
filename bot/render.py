@@ -631,7 +631,9 @@ h1 .hi,h2 .hi{background:#d52b1e}
 .badge{background:rgba(13,27,52,.9)} .badge .en{color:#f2b705}
 """
 # Kurdemalan SE (owner, 2026-12-14: a fourth page, @kurdemalan.se, for Kurds in Sweden): the same duo card as Kurdemalan DE
-# in Sweden's colours: a yellow box on the key words, the blue-yellow bar and stripe, a blue footer.
+# in Sweden's colours: the blue-yellow bar and stripe, a blue footer. The key words are COLOURED, not boxed (owner,
+# 2026-12-14: «use different colors for the font as instructed before»): auto_hi_color picks the colour per photo; the
+# yellow box below is only the fallback for a card without a photo.
 DUO_SE_CSS = """
 h1 .hi,h2 .hi{background:#fecc00;color:#0b2545}
 .bar{background:linear-gradient(90deg,#006aa7 0 35%,#fecc00 35% 65%,#006aa7 65%)}
@@ -867,7 +869,8 @@ def main():
                 brand = "ai4k-" + p["look"]
             if isinstance(p.get("kmr"), dict) and not str(brand or "").startswith("ai4k"):
                 # two-dialect card: Dengikurd, and Kurdemalan Sorani page (owner, 2026-12-14)
-                if brand not in COUNTRY_BRANDS and photo_uri and not p.get("hi_color"):
+                # coloured words per photo: Kurdemalan Canada and Kurdemalan SE (owner, 2026-12-14); Kurdemalan DE keeps the red box
+                if brand != "de" and photo_uri and not p.get("hi_color"):
                     p["_hic"] = auto_hi_color(ph, p.get("text_pos"), (p.get("photo") or {}).get("pos"))
                 h.write_text(duo_html(p, data["date"], photo_uri, brand if brand in COUNTRY_BRANDS else "km"), encoding="utf-8")
                 pg.goto(h.as_uri()); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(300)

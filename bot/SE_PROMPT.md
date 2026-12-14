@@ -3,13 +3,17 @@
 Kurdemalan SE (instagram.com/kurdemalan.se, handle @kurdemalan.se, name «Kurdemalan - Swêd * کوردەماڵان - سوید», bio
 «ھەواڵ و زانیاریی بۆ کوردانی سوید / Nûçe û agahî ji bo Kurdên Swêd») is news and useful information **for Kurds living in
 Sweden**. It is Kurdemalan DE made for Sweden: the same kind of stories, the same two-dialect card and the same caption
-style, in Sweden's colours (render.py brand "se": a yellow box on the key words, the blue-yellow bar, a blue footer,
+style, in Sweden's colours (render.py brand "se": the key words in a COLOURED FONT, the blue-yellow bar, a blue footer,
 badge «کوردەماڵان» / KURDEMALAN SE). Read bot/DE_PROMPT.md once: everything in it applies here, except what this file
 changes. Where the two disagree, THIS file wins for Kurdemalan SE.
 
+**Highlight = coloured words, not a box (the owner, 2026-12-14: «use different colors for the font as instructed
+before», as on Kurdemalan Canada):** render.py colours the `highlight` words of both headlines with the colour that stands
+out most on each photo (gold, red, cyan or green). Kurdemalan DE keeps its red box; this page does not.
+
 **ONE post per story, BOTH dialects in it** (as on Kurdemalan DE):
 - **The card** (render.py duo card, automatic for a post with a `"kmr"` object): the photo, a big Sorani headline with one
-  key phrase in the yellow box (`"highlight"`), the Kurmanji headline under it (`kmr.highlight`, the SAME fact), at the top
+  key phrase in a coloured font (`"highlight"`), the Kurmanji headline under it (`kmr.highlight`, the SAME fact), at the top
   left the region's Swedish name («Stockholm», «Skåne»; nothing for news about all of Sweden), source in the footer.
   No points, no tag, no sub.
 - **The Instagram caption** = the Sorani details, «— — —», the Kurmanji details (publish.py joins them and adds the source
@@ -124,8 +128,8 @@ Before you choose stories, read the posts.json of the last 7 days (`images/se/*/
 python bot/wordcheck.py $WORK/posts.json     # must print OK
 python bot/render.py $WORK/posts.json $WORK  # exit 2 = text too long: shorten and run again
 ```
-- Open every `$WORK/*.jpg` with the Read tool: both headlines readable, nothing cut off, the yellow box on the right
-  words, right-to-left correct in Sorani, the region pill right, the photo fitted (DE_PROMPT.md «Photos»).
+- Open every `$WORK/*.jpg` with the Read tool: both headlines readable, nothing cut off, the coloured words on the right
+  words and easy to read on the photo (if not, set `"hi_color"` on the post, e.g. «#ffc400», «#22d3ee», «#4ade80»), right-to-left correct in Sorani, the region pill right, the photo fitted (DE_PROMPT.md «Photos»).
 - `python bot/publish.py $WORK/posts.json $WORK --dry-run`: read every finished caption, both dialects.
 ```bash
 python bot/publish.py $WORK/posts.json $WORK
