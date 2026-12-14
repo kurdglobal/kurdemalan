@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-14",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "course-building-ai",
+   "category": "learn",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Htm / Wikimedia Commons / CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Suomi100_University_of_Helsinki_main_building_2.jpg"
+   },
+   "source_url": "https://buildingai.elementsofai.com/",
+   "source_name_orig": "Building AI (University of Helsinki & MinnaLearn)",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "کۆرسی بیلدینگ ئەی‌ئای (Building AI) بناسە",
+   "points": [
+    "فێربوونی ئامێر و تۆڕی دەماری فێر دەکات",
+    "نزیکەی 50 کاتژمێر خوێندنی دەوێت",
+    "ئاستی سەرەتایی بەرنامەسازیی ناوێت"
+   ],
+   "source_name": "بیلدینگ ئەی‌ئای",
+   "caption": "🎓.\nکۆرسی بیلدینگ ئەی‌ئای (Building AI) هەنگاوی دووەمی کۆرسی ئێلێمێنتس ئۆف ئەی‌ئای (Elements of AI)یە. زانکۆی هێلسینکی و کۆمپانیای مینالێرن (MinnaLearn) دروستیان کردووە. لەم کۆرسەدا فێر دەبیت ژیریی دەستکرد لە ناوەوە چۆن کار دەکات.\n\nچی فێر دەبیت؟\nژیریی دەستکرد چۆن باشترین ڕێگا دەدۆزێتەوە.\nچۆن لەگەڵ ئەگەر و نادڵنیاییدا مامەڵە دەکات.\nفێربوونی ئامێر (machine learning) و کارکردن لەگەڵ دەق.\nتۆڕی دەماری (neural networks) و فێربوونی قووڵ (deep learning).\nلە کۆتاییدا بیرۆکەیەکی خۆت بۆ پرۆژەیەکی ژیریی دەستکرد دادەڕێژیت و پیشانی بەشداربووانی تری دەدەیت.\n\nبۆ کێیە؟\nهەر ڕاهێنانێک 3 ئاستی هەیە. ئاستی سەرەتایی تەنها پرسیاری هەڵبژاردنە و بەرنامەسازیی ناوێت. ئاستی ناوەند و پێشکەوتوو زمانی پایتۆن (Python)یان دەوێت. باشترە پێشتر ئێلێمێنتس ئۆف ئەی‌ئای تەواو بکەیت، بەڵام مەرج نییە.\n\nچەند دەخایەنێت و چی پارەییە؟\nنزیکەی 50 کاتژمێر خوێندنی دەوێت و بە خێرایی خۆت دەیخوێنیت. خوێندن و هەموو ڕاهێنانەکان پارەیان لێ وەرناگیرێت. تەنها بڕوانامە ئەلیکترۆنییەکە بە 50 یۆرۆیە، ئەویش ناچاری نییە.\n\nچۆن دەست پێ دەکەیت؟\nماڵپەڕی buildingai.elementsofai.com بکەرەوە و هەژمارێک دروست بکە (Create account).\nزمانی کۆرسەکە ئینگلیزییە؛ دەتوانیت دوگمەی وەرگێڕانی وێبگەڕەکەت (Translate) بەکار بهێنیت.\n\nتاقی بکەوە: ئەمڕۆ بەشی یەکەم (Why AI matters) بکەرەوە و بیخوێنە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
+   "lang": "ckb",
+   "layout": "panel",
+   "look": "d"
+  },
+  {
+   "slug": "course-building-ai",
+   "category": "learn",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Htm / Wikimedia Commons / CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Suomi100_University_of_Helsinki_main_building_2.jpg"
+   },
+   "source_url": "https://buildingai.elementsofai.com/",
+   "source_name_orig": "Building AI (University of Helsinki & MinnaLearn)",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Kursa Building AI nas bike",
+   "points": [
+    "Fêrbûna makîneyê û torên neuralî hîn dike",
+    "Nêzîkî 50 saet xwendin dixwaze",
+    "Asta destpêkê bernamesaziyê naxwaze"
+   ],
+   "source_name": "Building AI",
+   "caption": "🎓 Kursa Building AI gava duyem a kursa Elements of AI ye. Zanîngeha Helsînkiyê û şirketa MinnaLearn ew çêkirine. Di vê kursê de tu fêr dibî ka Jîriya Çêkirî ji hundir ve çawa dixebite.\n\nTu çi fêr dibî?\nJîriya Çêkirî çawa riya herî baş dibîne.\nEw çawa bi îhtîmal û nediyariyê re mijûl dibe.\nFêrbûna makîneyê (machine learning) û xebata bi nivîsê re.\nTorên neuralî (neural networks) û fêrbûna kûr (deep learning).\nDi dawiyê de tu ji bo projeyeke Jîriya Çêkirî ramaneke xwe amade dikî û nîşanî beşdarên din didî.\n\nJi bo kê ye?\nHer rahênanek 3 astên wê hene. Asta destpêkê tenê pirsên hilbijartinê ne û bernamesazî naxwaze. Asta navîn û ya pêşketî zimanê Python dixwazin. Baştir e ku tu berê Elements of AI biqedînî, lê ne şert e.\n\nÇiqas dem digire û çi bi pere ye?\nNêzîkî 50 saet xwendin dixwaze û tu bi leza xwe dixwînî. Ji bo xwendin û hemû rahênanan pere nayê standin. Tenê belgeya elektronîk bi 50 euroyî ye, ew jî ne mecbûrî ye.\n\nTu çawa dest pê dikî?\nMalpera buildingai.elementsofai.com veke û hesabekî çêke (Create account).\nZimanê kursê îngilîzî ye; tu dikarî bişkoka wergerê ya geroka xwe (Translate) bi kar bînî.\n\nBiceribîne: îro beşa yekem (Why AI matters) veke û bixwîne.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
+   "lang": "kmr",
+   "layout": "panel",
+   "look": "d"
+  },
+  {
+   "slug": "cv-with-gemini",
+   "category": "learn",
+   "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/",
+   "source_name_orig": "Google Blog",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "سی‌ڤییەکەت بە جێمینای (Gemini) نوێ بکەوە",
+   "points": [
+    "کارە کۆنەکانت بە ئازادی بۆی بنووسە",
+    "داوای 4 خاڵی کورت بۆ کارە نوێیەکە بکە",
+    "خۆت هەموو خاڵەکان بپشکنە"
+   ],
+   "source_name": "بلۆگی گووگڵ",
+   "caption": "💼.\nنووسینی سی‌ڤی (CV) بۆ زۆر کەس کارێکی قورسە. گووگڵ (Google) لە بلۆگەکەیدا ڕێگایەکی سادەی پیشان داوە کە بە جێمینای (Gemini) سی‌ڤییەکەت نوێ بکەیتەوە.\n\nهەنگاوەکان:\nیەکەم، جێمینای بکەرەوە و هەموو ئەو کارانەی پێشتر کردووتن بە ئازادی و بێ ڕێکخستن بۆی بنووسە.\nدووەم، ئەم داوایەی بۆ بنووسە: «وەک نووسەرێکی پسپۆڕی سی‌ڤی کار بکە. ئەم تێبینییانەم بکە بە 4 خاڵی بەهێز بۆ کاری [ناوی کارەکە]. هەر خاڵێک بە کردارێکی بەهێز دەست پێ بکات. دەقەکە ڕوون بێت و بۆ سیستەمی ATS گونجاو بێت.»\nسێیەم، بە گفتوگۆ وردەکاری و شێوازی خاڵەکان ڕێک بخە.\nچوارەم، خاڵەکان کۆپی بکە و لە سی‌ڤییەکەتدا دایانبنێ.\n\nسیستەمی ATS ئەو بەرنامەیەیە کە کۆمپانیاکان بۆ ڕێکخستنی داواکارییەکانی کار بەکاری دەهێنن.\n\nئاگادار بە:\nژیریی دەستکرد هەندێک جار شت زیاد دەکات. خۆت هەموو خاڵێک بپشکنە و هیچ کار، ژمارە یان بڕوانامەیەک مەنووسە کە ڕاست نییە.\nژمارەی ناسنامە، ناونیشانی ماڵ و زانیاریی بانکی مەدە بە چەتبۆت.\n\nتاقی بکەوە: یەک کاری پێشووت هەڵبژێرە و تەنها خاڵەکانی ئەو کارە بەم ڕێگایە بنووسەوە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
+   "lang": "ckb",
+   "look": "e"
+  },
+  {
+   "slug": "cv-with-gemini",
+   "category": "learn",
+   "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/",
+   "source_name_orig": "Google Blog",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "CVya xwe bi Gemini nû bike",
+   "points": [
+    "Karên xwe yên berê bi azadî jê re binivîse",
+    "4 xalên kurt ji bo karê nû bixwaze",
+    "Hemû xalan bi xwe kontrol bike"
+   ],
+   "source_name": "Google Blog",
+   "caption": "💼 Nivîsandina CVyê ji bo gelek kesan karekî zehmet e. Google di bloga xwe de rêyeke hêsan nîşan daye ku tu bi Gemini CVya xwe nû bikî.\n\nGav:\nYekem, Gemini veke û hemû karên ku te berê kirine bi azadî û bê rêkxistin jê re binivîse.\nDuyem, vê daxwazê jê re binivîse: «Wek nivîskarekî pispor ê CVyê kar bike. Van notên min bike 4 xalên xurt ji bo karê [navê karî]. Her xal bi lêkereke xurt dest pê bike. Nivîs zelal be û ji bo pergala ATS guncav be.»\nSêyem, bi axaftinê hûrgulî û şêwaza xalan rast bike.\nÇarem, xalan kopî bike û têxe CVya xwe.\n\nPergala ATS ew bernameye ku şirket ji bo rêkxistina daxwazên karî bi kar tînin.\n\nHaydar be:\nJîriya Çêkirî carinan tiştan zêde dike. Hemû xalan bi xwe kontrol bike û tu kar, hejmar an belgeyeke ku ne rast e nenivîse.\nHejmara nasnameyê, navnîşana malê û agahiyên bankê nede çetbotê.\n\nBiceribîne: karekî xwe yê berê hilbijêre û tenê xalên wî karî bi vê rêyê ji nû ve binivîse.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
+   "lang": "kmr",
+   "look": "e"
+  },
+  {
+   "slug": "ai-fake-online-shops",
+   "category": "safety",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Bogdan Hoyaux / European Commission / Wikimedia Commons / CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shopping_online_with_bank_card.jpg"
+   },
+   "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/",
+   "source_name_orig": "Google Blog",
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "title": "فرۆشگای ساختە بە ژیریی دەستکرد دروست دەکرێت",
+   "points": [
+    "ڕاستەوخۆ بچۆ ماڵپەڕی فەرمیی فرۆشگاکە",
+    "کۆدی یەکجاری بە هیچ کەسێک مەدە",
+    "لینکی نامەی نەناسراو مەکەرەوە"
+   ],
+   "source_name": "بلۆگی گووگڵ",
+   "caption": "🛒.\nلە وەرزی کڕینی کۆتایی ساڵدا، فێڵبازان بە ژیریی دەستکرد فرۆشگای ساختەی ئۆنلاین دروست دەکەن کە لە فرۆشگا ناسراوەکان دەچن. گووگڵ (Google) لە ڕاپۆرتی 10ی دیسەمبەری 2026دا لەم بارەیەوە ئاگاداریی داوە.\n\nفێڵەکان چین؟\nفرۆشگای ساختە کە بە ژیریی دەستکرد لاسایی فرۆشگای ناسراو دەکەنەوە و دیاریی بەناوبانگ دەفرۆشن.\nنامەی ساختە دەربارەی گەیاندنی پاکەت کە کۆدی QRی مەترسیداریان تێدایە.\nماڵپەڕی ساختەی پۆستە کە زانیاریی کارتی بانکی و کۆدی پشتڕاستکردنەوەت لێ وەردەگرن. دواتر فێڵبازەکان کارتەکەت دەخەنە سەر مۆبایلی خۆیان و لە فرۆشگاکاندا پێی دەکڕن.\n\nچی بکەیت؟\nڕاستەوخۆ بچۆ ماڵپەڕ یان ئەپی فەرمیی فرۆشگاکە، نەک لە ڕێگەی لینکی نامەیەکی چاوەڕواننەکراو.\nکۆدی یەکجاری (OTP) بە هیچ کەسێک مەدە و لە لینکی هیچ نامەیەکدا مەینووسە.\nکۆدی QRی نامەیەکی چاوەڕواننەکراو سکان مەکە. بانک و کۆمپانیای تەلەفۆنی ڕاستەقینە داوای ئەمە ناکەن.\n\nگووگڵ دەڵێت ئامرازەکانی وەک سەیف براوزینگ (Safe Browsing) ئاگادارت دەکەنەوە و لینکی فێڵ دادەخەن. بەڵام باشترین پاراستن وریایی خۆتە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
+   "lang": "ckb",
+   "layout": "panel",
+   "look": "d"
+  },
+  {
+   "slug": "ai-fake-online-shops",
+   "category": "safety",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Bogdan Hoyaux / European Commission / Wikimedia Commons / CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shopping_online_with_bank_card.jpg"
+   },
+   "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/",
+   "source_name_orig": "Google Blog",
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "title": "Dikanên sexte bi Jîriya Çêkirî têne çêkirin",
+   "points": [
+    "Rasterast here malpera fermî ya dikanê",
+    "Koda yekcarî nede tu kesî",
+    "Lînkên peyamên nenas venke"
+   ],
+   "source_name": "Google Blog",
+   "caption": "🛒 Di demsala kirînên dawiya salê de, xapînok bi Jîriya Çêkirî dikanên sexte yên online çêdikin ku dişibin dikanên naskirî. Google di rapora xwe ya 10ê Kanûna Pêşîn a 2026an de li ser vê yekê hişyarî daye.\n\nXapandin çi ne?\nDikanên sexte ku bi Jîriya Çêkirî dikanên naskirî teqlîd dikin û diyariyên navdar difroşin.\nPeyamên sexte yên derbarê gihandina pakêtan de ku kodên QR yên xeternak tê de ne.\nMalperên sexte yên postê ku agahiyên karta bankê û koda piştrastkirinê ji te digirin. Paşê xapînok karta te li ser mobîla xwe zêde dikin û pê li dikanan dikirin.\n\nÇi bikî?\nRasterast here malper an sepana fermî ya dikanê, ne bi lînka peyameke ku tu li bendê nebûyî.\nKoda yekcarî (OTP) nede tu kesî û di lînka tu peyamê de nenivîse.\nKoda QR ya peyameke ku tu li bendê nebûyî skan neke. Bank û şirketên telefonê yên rastîn vê yekê naxwazin.\n\nGoogle dibêje amûrên wek Safe Browsing te hişyar dikin û lînkên xapandinê asteng dikin. Lê parastina herî baş hişyariya te bi xwe ye.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
+   "lang": "kmr",
+   "layout": "panel",
+   "look": "d"
+  }
+ ]
+}
