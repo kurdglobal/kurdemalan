@@ -704,6 +704,43 @@ def duo_html(p, iso_date, photo_uri=None, brand="de"):
 
 HI_STYLE = ""  # posts.json top-level "hi_style" sets it for the whole run
 
+# Coloured highlight words (owner, 2026-12-14: «the color of the words should change, not the background … It depends on
+# your background … see where which color fits more»). Kurdemalan cards pick, per card, the colour that clashes least with
+# the photo behind the headlines; "hi_color": "#hex" on a post overrides it.
+HI_COLORS = [("#ffc400", 46, 0.0), ("#ff3b30", 3, 0.04), ("#22d3ee", 188, 0.07), ("#4ade80", 142, 0.10)]
+
+
+def auto_hi_color(photo, text_pos=None, pos=None):
+    """The highlight colour that stands out most from the photo under the text (gold when the photo has little colour)."""
+    if text_pos == "top":  # the text sits on the plain dark top, not on the photo
+        return HI_COLORS[0][0]
+    try:
+        from PIL import Image
+        import colorsys
+        im = Image.open(photo).convert("RGB")
+    except Exception:
+        return HI_COLORS[0][0]
+    w, h = im.size
+    if w / h > 0.8:  # cover-crop to the card's 4:5, honouring photo.pos ("25% 50%")
+        nw = int(h * 0.8)
+        fx = float((pos or "50%").split()[0].rstrip("%") or 50) / 100 if pos else 0.5
+        x0 = int((w - nw) * fx); im = im.crop((x0, 0, x0 + nw, h))
+    else:
+        nh = int(w / 0.8); y0 = (h - nh) // 2; im = im.crop((0, y0, w, y0 + nh))
+    im = im.resize((90, 112))
+    rows = [(0, 50), (62, 106)] if text_pos == "split" else [(56, 106)]
+    px = [im.getpixel((x, y)) for a, b in rows for y in range(a, b) for x in range(90)]
+    hues = []
+    for r, g, b in px:
+        hh, ss, vv = colorsys.rgb_to_hsv(r / 255, g / 255, b / 255)
+        if ss > 0.25 and vv > 0.18:
+            hues.append(hh * 360)
+    if len(hues) < len(px) * 0.04:
+        return HI_COLORS[0][0]
+    def clash(c):
+        return sum(1 for x in hues if min(abs(x - c), 360 - abs(x - c)) < 35) / len(px)
+    return min(HI_COLORS, key=lambda c: clash(c[1]) + c[2])[0]
+
 
 def _duo_page(p, km, B, st, photo_uri, extra_css="", body_vars=""):
     e = html.escape
@@ -715,6 +752,9 @@ def _duo_page(p, km, B, st, photo_uri, extra_css="", body_vars=""):
     hs = p.get("hi_style") or HI_STYLE
     if hs in ("red", "gold"):
         body_cls = (body_cls + f" hitext hi-{hs}").strip()
+    elif hs != "box" and (p.get("hi_color") or p.get("_hic")):
+        body_cls = (body_cls + " hitext").strip()
+        body_vars = (body_vars + ";" if body_vars else "") + f"--hic:{p.get('hi_color') or p['_hic']}"
     pos = (p.get("photo") or {}).get("pos")  # e.g. "25% 50%": which part of a wide photo the card keeps
     bg = (f' style="background-image:url(&quot;{photo_uri}&quot;){";background-position:" + e(pos) if pos else ""}"'
           if photo_uri else "")
@@ -808,6 +848,8 @@ def main():
                 brand = "ai4k-" + p["look"]
             if isinstance(p.get("kmr"), dict) and not str(brand or "").startswith("ai4k"):
                 # two-dialect card: Dengikurd, and Kurdemalan Sorani page (owner, 2026-12-14)
+                if brand != "de" and photo_uri and not p.get("hi_color"):
+                    p["_hic"] = auto_hi_color(ph, p.get("text_pos"), (p.get("photo") or {}).get("pos"))
                 h.write_text(duo_html(p, data["date"], photo_uri, "de" if brand == "de" else "km"), encoding="utf-8")
                 pg.goto(h.as_uri()); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(300)
                 fit = pg.evaluate(DUO_FIT_JS)
