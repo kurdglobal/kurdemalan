@@ -335,7 +335,7 @@ def publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log):
             raise SystemExit(f"{slug}: every post needs source_name and source_url.")
         plang = p.get("lang") or lang  # AI4Kurdistan (owner, 2026-12-10): a Sorani post, then its Kurmanji twin, same account
         plab = LABELS[plang]
-        if (src, plang) in posted:
+        if (src, plang) in posted and "--repost" not in sys.argv:  # --repost: a re-made card (the owner deletes the old post)
             print(f"SKIP {slug}: already posted (this source is in a live {plang} post).")
             continue
         caption = p["caption"].strip()
