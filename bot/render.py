@@ -640,7 +640,10 @@ h1 .hi,h2 .hi{background:#fecc00;color:#0b2545}
 .stripe{background:linear-gradient(180deg,#006aa7 0 38%,#fecc00 38% 62%,#006aa7 62%);height:12px;bottom:84px}
 .foot{background:#006aa7;color:#fff}
 .badge{background:rgba(0,38,77,.9)} .badge .en{color:#fecc00}
+body.hitext h1 .hi{color:#fecc00!important} body.hitext h2 .hi{color:#3ea6ff!important}
 """
+# Both Swedish colours on every card (owner, 2026-12-14: «لە هەردوو ڕەنگەکە بۆ تێکست کەڵک وەربگرە»): the Sorani key
+# words in Swedish yellow, the Kurmanji key words in Swedish blue (a brighter shade, so it reads on a dark photo).
 # region pill: the Swedish name only (as the German page shows the state's German name); "se" = all Sweden, no pill
 SE_REGIONS = {"se": ("هەموو سوید", "#006aa7"), "ab": ("", "#1f5fa8"), "o": ("", "#2e7d32"), "m": ("", "#c62828"),
               "c": ("", "#6a1b9a"), "t": ("", "#ad5a00"), "u": ("", "#00838f"), "e": ("", "#455a64")}

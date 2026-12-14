@@ -8,8 +8,9 @@ badge «کوردەماڵان» / KURDEMALAN SE). Read bot/DE_PROMPT.md once: eve
 changes. Where the two disagree, THIS file wins for Kurdemalan SE.
 
 **Highlight = coloured words, not a box (the owner, 2026-12-14: «use different colors for the font as instructed
-before», as on Kurdemalan Canada):** render.py colours the `highlight` words of both headlines with the colour that stands
-out most on each photo (gold, red, cyan or green). Kurdemalan DE keeps its red box; this page does not.
+before», as on Kurdemalan Canada):** render.py colours the `highlight` words in BOTH Swedish colours (the owner,
+2026-12-14: «لە هەردوو ڕەنگەکە بۆ تێکست کەڵک وەربگرە»): the Sorani key words yellow, the Kurmanji key words blue.
+Kurdemalan DE keeps its red box; this page does not. Do not set `hi_color` on these posts.
 
 **ONE post per story, BOTH dialects in it** (as on Kurdemalan DE):
 - **The card** (render.py duo card, automatic for a post with a `"kmr"` object): the photo, a big Sorani headline with one
@@ -152,7 +153,8 @@ python bot/wordcheck.py $WORK/posts.json     # must print OK
 python bot/render.py $WORK/posts.json $WORK  # exit 2 = text too long: shorten and run again
 ```
 - Open every `$WORK/*.jpg` with the Read tool: both headlines readable, nothing cut off, the coloured words on the right
-  words and easy to read on the photo (if not, set `"hi_color"` on the post, e.g. «#ffc400», «#22d3ee», «#4ade80»), right-to-left correct in Sorani, the region pill right, the photo fitted (DE_PROMPT.md «Photos»).
+  words (yellow in Sorani, blue in Kurmanji) and easy to read on the photo (if not, move the photo with `photo.pos`
+  or use `"text_pos": "top"`), right-to-left correct in Sorani, the region pill right, the photo fitted (DE_PROMPT.md «Photos»).
 - `python bot/publish.py $WORK/posts.json $WORK --dry-run`: read every finished caption, both dialects.
 ```bash
 python bot/publish.py $WORK/posts.json $WORK
