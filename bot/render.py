@@ -390,7 +390,7 @@ body.clean{{background:#3d5636}} .clean .bgph:before{{background:linear-gradient
 BRANDS["ai4k-e"]["more_css"] = ".more{background:#c9a227;color:#2e4a2b}"
 
 
-# Dengikurd (@dengikurd.alman, owner 2026-12-12): news for Kurds in Germany, «the same style as Kurdemalan, in Germany's colours».
+# Dengikurd (@kurdemalan.de, owner 2026-12-12): news for Kurds in Germany, «the same style as Kurdemalan, in Germany's colours».
 # Kurdemalan's layouts and fonts, graphite instead of navy, the black-red-gold stripe, gold footer. posts.json "brand": "de".
 # Regions: the German states where most Kurds live, with their flags (bot/flags/de-*.svg, public domain, Wikimedia Commons).
 # State names are never translated (owner, 2026-12-12): Sorani = the German name written in Kurdish letters as it is said
@@ -402,7 +402,7 @@ DE_REGIONS = {"de": ("هەموو ئاڵمان", "#dd0000"), "nw": ("نۆردڕا
 DE_REGIONS_KMR = {"de": "Hemû Alman", "nw": "Nordrhein-Westfalen", "ni": "Niedersachsen", "be": "Berlin", "hh": "Hamburg",
                   "hb": "Bremen", "he": "Hessen", "bw": "Baden-Württemberg", "by": "Bayern"}
 BRANDS["de"] = {"name": "دەنگی کورد", "name_kmr": "Dengikurd", "en": "DENGIKURD ALMAN", "en_kmr": "ALMAN",
-    "handle": "@dengikurd.alman", "mark": None, "kurdemalan_logo": True, "flag_prefix": "de-",
+    "handle": "@kurdemalan.de", "mark": None, "kurdemalan_logo": True, "flag_prefix": "de-",
     "regions": DE_REGIONS, "regions_kmr": DE_REGIONS_KMR, "colors": {"germany": "#dd0000"}, "css": """
 body{{background:#111214}} .hero{{background:#1d1e22}}
 .hero:after,.stripe{{background:linear-gradient(180deg,#000 0 33.3%,#dd0000 33.3% 66.6%,#ffce00 66.6%)}}

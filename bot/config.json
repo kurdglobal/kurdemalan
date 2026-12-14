@@ -14,7 +14,7 @@
    "telegram_channel": "@AI4Kurdistan"
   },
   "de": {
-   "instagram_username": "dengikurd.alman",
+   "instagram_username": "kurdemalan.de",
    "note": "Dengikurd (owner, 2026-12-12): news for Kurds in Germany. Since 2026-12-14 ONE post per story with both dialects (duo card: Sorani headline, Kurmanji headline; caption Sorani, — — —, Kurmanji), details in the caption, more on Telegram; posts.json \"brand\": \"de\", \"account\": \"de\", each post has a \"kmr\" object; run instructions bot/DE_PROMPT.md",
    "ig_user_id": "17841452567685912",
    "telegram_channel": "-1005997028609",

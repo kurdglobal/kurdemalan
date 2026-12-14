@@ -1,6 +1,6 @@
 # Dengikurd run: instructions for the cloud agent (the owner's third page, 2026-12-12; 2 runs a day)
 
-Dengikurd (instagram.com/dengikurd.alman, handle @dengikurd.alman) is news and useful information **for Kurds living in
+Dengikurd (instagram.com/kurdemalan.de, handle @kurdemalan.de; renamed from @dengikurd.alman on 2026-12-14, same account id) is news and useful information **for Kurds living in
 Germany**. The owner (2026-12-12): «هەواڵ و زانیاریی گرنگ کە کاریگەریی لەسەر ژیانی کوردان هەیە بڵاو بکەوە … تەرکیزت بخە
 سەر ئەو ناوچانەی کە کوردی زۆرتریان لێیە» and «شێوازی هەواڵەکان با بە هەمان شێوەی کوردەماڵان بێت بەڵام بە ڕەنگ و ڕووی
 ئەڵمانیا». So it is Kurdemalan, made for Germany: the same kind of stories, the same card layouts and the same caption
@@ -79,7 +79,7 @@ tool before using it.
 ```bash
 python -m pip install -q playwright      # use "python -m pip"
 ls -d /opt/pw-browsers/chromium* >/dev/null 2>&1 || python -m playwright install --with-deps chromium
-python bot/publish.py --check --lang de   # must say: Publishing as: dengikurd.alman 17841452567685912
+python bot/publish.py --check --lang de   # must say: Publishing as: kurdemalan.de 17841452567685912
 case $(date -u +%H) in 0[0-9]|1[0-1]) RUN=a;; *) RUN=b;; esac   # a = morning run, b = evening run
 WORK=images/de/$(date -u +%F)-$RUN; [ -e $WORK ] && WORK=$WORK-2; mkdir -p $WORK/photos; echo "run $RUN, work dir $WORK"
 ```
@@ -213,7 +213,7 @@ python bot/render.py $WORK/posts.json $WORK  # exit 2 = text too long: shorten a
 python bot/publish.py $WORK/posts.json $WORK
 git add $WORK && git commit -q -m "Dengikurd $(basename $WORK): posts.json" && git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:refs/heads/main
 ```
-publish.py posts each post as one image on @dengikurd.alman in posts.json order and pushes publish-log.json. If it fails
+publish.py posts each post as one image on @kurdemalan.de in posts.json order and pushes publish-log.json. If it fails
 half-way, do NOT retry and do NOT delete anything: report exactly which posts are live.
 Then Telegram (the owner, 2026-12-14), only for the posts that went live on Instagram:
 ```bash
@@ -221,7 +221,7 @@ python bot/tg_de.py --check            # the bot can post to «دەنگی کور
 python bot/tg_de.py $WORK              # card + full text per story, pushes telegram-log.json
 ```
 If Telegram fails, Instagram stays as it is; report the error.
-- Publish ONLY to @dengikurd.alman and its own Telegram channel (config.json editions.de.telegram_channel). Never touch
+- Publish ONLY to @kurdemalan.de and its own Telegram channel (config.json editions.de.telegram_channel). Never touch
   @kurdemalan.ca, @kurdemalan.ca_k, @ai4kurdistan, t.me/kurdemalan_ca or t.me/AI4Kurdistan.
 - Instagram auth is a network secret added by the proxy. Never try to print, find or log any token. Never run env,
   printenv, set or export -p.

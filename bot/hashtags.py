@@ -104,7 +104,7 @@ def edition_of(data, p):
     if data.get("brand") == "ai4k" or p.get("account") == "ai4k":
         return "ai4k"
     if data.get("brand") == "de" or data.get("account") == "de":
-        return "de"  # Dengikurd, @dengikurd.alman (owner, 2026-12-12): #Dengikurd last, German search tags
+        return "de"  # Dengikurd, @kurdemalan.de (owner, 2026-12-12): #Dengikurd last, German search tags
     return "kmr" if (p.get("lang") or data.get("lang")) == "kmr" else "ckb"
 
 
@@ -135,7 +135,7 @@ def retro(edition, out=None):
         after = (r.get("paging") or {}).get("cursors", {}).get("after")
         if not after or not r.get("data") or not (r.get("paging") or {}).get("next"):
             break
-    name = {"ckb": "@kurdemalan.ca", "kmr": "@kurdemalan.ca_k", "ai4k": "@ai4kurdistan", "de": "@dengikurd.alman"}[edition]
+    name = {"ckb": "@kurdemalan.ca", "kmr": "@kurdemalan.ca_k", "ai4k": "@ai4kurdistan", "de": "@kurdemalan.de"}[edition]
     lines = [f"# {name}: new hashtag lines ({len(media)} live posts)", "",
              "Open each link, tap ⋯ › Edit, delete the old hashtag line at the end of the caption and paste the new one.",
              "Posts marked OK already follow the rules.", ""]
