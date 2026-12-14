@@ -640,10 +640,11 @@ h1 .hi,h2 .hi{background:#fecc00;color:#0b2545}
 .stripe{background:linear-gradient(180deg,#006aa7 0 38%,#fecc00 38% 62%,#006aa7 62%);height:12px;bottom:84px}
 .foot{background:#006aa7;color:#fff}
 .badge{background:rgba(0,38,77,.9)} .badge .en{color:#fecc00}
-body.hitext h1 .hi{color:#fecc00!important} body.hitext h2 .hi{color:#3ea6ff!important}
 """
-# Both Swedish colours on every card (owner, 2026-12-14: «لە هەردوو ڕەنگەکە بۆ تێکست کەڵک وەربگرە»): the Sorani key
-# words in Swedish yellow, the Kurmanji key words in Swedish blue (a brighter shade, so it reads on a dark photo).
+# ONE highlight colour per card, Swedish yellow OR Swedish blue, whichever suits the photo (owner, 2026-12-14: «لە یەک
+# پۆستدا دوو ڕەنگ بۆ هایلایتی تێکست بەکار مەهێنە … هەر پۆستێک و ڕەنگێک بۆ هایلایت بە پێی وێنەکەی»); the blue is a
+# brighter shade of the flag's, so it reads on a dark photo. Both headlines use the same colour.
+SE_HI_COLORS = [("#fecc00", 48, 0.0), ("#3ea6ff", 210, 0.03)]
 # region pill: the Swedish name only (as the German page shows the state's German name); "se" = all Sweden, no pill
 # all 21 Swedish counties (län) by their official letter codes; the pill shows the Swedish name, never translated
 # (owner, 2026-12-14: «لە هەواڵەکانی سوێدیشدا ناوچە و پارێزگاکان بنووسە»); "city" adds the town: «Malmö · Skåne»
@@ -743,8 +744,9 @@ HI_STYLE = ""  # posts.json top-level "hi_style" sets it for the whole run
 HI_COLORS = [("#ffc400", 46, 0.0), ("#ff3b30", 3, 0.04), ("#22d3ee", 188, 0.07), ("#4ade80", 142, 0.10)]
 
 
-def auto_hi_color(photo, text_pos=None, pos=None):
+def auto_hi_color(photo, text_pos=None, pos=None, colors=None):
     """The highlight colour that stands out most from the photo under the text (gold when the photo has little colour)."""
+    HI_COLORS = colors or globals()["HI_COLORS"]
     if text_pos == "top":  # the text sits on the plain dark top, not on the photo
         return HI_COLORS[0][0]
     try:
@@ -883,7 +885,8 @@ def main():
                 # two-dialect card: Dengikurd, and Kurdemalan Sorani page (owner, 2026-12-14)
                 # coloured words per photo: Kurdemalan Canada and Kurdemalan SE (owner, 2026-12-14); Kurdemalan DE keeps the red box
                 if brand != "de" and photo_uri and not p.get("hi_color"):
-                    p["_hic"] = auto_hi_color(ph, p.get("text_pos"), (p.get("photo") or {}).get("pos"))
+                    p["_hic"] = auto_hi_color(ph, p.get("text_pos"), (p.get("photo") or {}).get("pos"),
+                                              SE_HI_COLORS if brand == "se" else None)
                 h.write_text(duo_html(p, data["date"], photo_uri, brand if brand in COUNTRY_BRANDS else "km"), encoding="utf-8")
                 pg.goto(h.as_uri()); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(300)
                 fit = pg.evaluate(DUO_FIT_JS)
