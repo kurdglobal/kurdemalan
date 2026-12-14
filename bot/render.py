@@ -645,10 +645,15 @@ body.hitext h1 .hi{color:#fecc00!important} body.hitext h2 .hi{color:#3ea6ff!imp
 # Both Swedish colours on every card (owner, 2026-12-14: «لە هەردوو ڕەنگەکە بۆ تێکست کەڵک وەربگرە»): the Sorani key
 # words in Swedish yellow, the Kurmanji key words in Swedish blue (a brighter shade, so it reads on a dark photo).
 # region pill: the Swedish name only (as the German page shows the state's German name); "se" = all Sweden, no pill
-SE_REGIONS = {"se": ("هەموو سوید", "#006aa7"), "ab": ("", "#1f5fa8"), "o": ("", "#2e7d32"), "m": ("", "#c62828"),
-              "c": ("", "#6a1b9a"), "t": ("", "#ad5a00"), "u": ("", "#00838f"), "e": ("", "#455a64")}
-SE_REGIONS_KMR = {"se": "Hemû Swêd", "ab": "Stockholm", "o": "Västra Götaland", "m": "Skåne", "c": "Uppsala",
-                  "t": "Örebro", "u": "Västmanland", "e": "Östergötland"}
+# all 21 Swedish counties (län) by their official letter codes; the pill shows the Swedish name, never translated
+# (owner, 2026-12-14: «لە هەواڵەکانی سوێدیشدا ناوچە و پارێزگاکان بنووسە»); "city" adds the town: «Malmö · Skåne»
+SE_REGIONS_KMR = {"se": "Hemû Swêd", "ab": "Stockholm", "c": "Uppsala", "d": "Södermanland", "e": "Östergötland",
+                  "f": "Jönköping", "g": "Kronoberg", "h": "Kalmar", "i": "Gotland", "k": "Blekinge", "m": "Skåne",
+                  "n": "Halland", "o": "Västra Götaland", "s": "Värmland", "t": "Örebro", "u": "Västmanland",
+                  "w": "Dalarna", "x": "Gävleborg", "y": "Västernorrland", "z": "Jämtland", "ac": "Västerbotten",
+                  "bd": "Norrbotten"}
+_SE_COL = ["#1f5fa8", "#00838f", "#2e7d32", "#c62828", "#6a1b9a", "#ad5a00", "#455a64"]
+SE_REGIONS = {k: ("", "#006aa7" if k == "se" else _SE_COL[i % len(_SE_COL)]) for i, k in enumerate(SE_REGIONS_KMR)}
 BRANDS["se"] = dict(BRANDS["de"], **{"en": "KURDEMALAN SE", "en_kmr": "SWÊD", "handle": "@kurdemalan.se",
     "flag_prefix": "se-", "colors": {"sweden": "#006aa7"}, "regions": SE_REGIONS, "regions_kmr": SE_REGIONS_KMR, "duo_css": DUO_SE_CSS})
 COUNTRY_BRANDS = ("de", "se")  # duo pages for one country (Kurdemalan DE, Kurdemalan SE)
@@ -718,6 +723,10 @@ def duo_html(p, iso_date, photo_uri=None, brand="de"):
     st = ""
     if r != brand:  # the state's own German name (Nordrhein-Westfalen), never translated; other places: "region_de"
         name = p.get("region_de") or p.get("region_local") or B["regions_kmr"].get(r) or km.get("region_name") or p.get("region_name") or ""
+        if p.get("city") and name and p["city"] != name:  # Kurdemalan SE: «Botkyrka · Stockholm», «Malmö · Skåne»
+            name = f'{p["city"]} · {name}'
+        elif p.get("city"):
+            name = p["city"]
         col = B["regions"].get(r, ("", "#455a64"))[1]
         fl = HERE / "flags" / f"{B['flag_prefix']}{r}.svg"
         flag = f'<img src="{fl.resolve().as_uri()}">' if fl.exists() else ""

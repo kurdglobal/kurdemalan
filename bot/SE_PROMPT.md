@@ -111,9 +111,18 @@ to cover them. So make sure to have a good coverage of the news in that country.
 
 ## 3. posts.json
 Same fields as DE_PROMPT.md §3, with at the top level `"brand": "se"`, `"account": "se"`, `"lang": "ckb"`.
-- **`"region"`** (the pill on the card): `se` (all Sweden / national: no pill), `ab` Stockholm, `o` Västra Götaland,
-  `m` Skåne, `c` Uppsala, `t` Örebro, `u` Västmanland, `e` Östergötland (the official county letters). Any other
-  region or a place abroad: `"region_local"` with its Swedish name («Dalarna», «Norge»).
+- **Always write the place: the province (län) and the city (the owner, 2026-12-14: «لە هەواڵەکانی سوێدیشدا ناوچە و
+  پارێزگاکان بنووسە»).** Every story that happens in or is about a place gets `"region"` (the county code) and `"city"`
+  (the town or municipality, its Swedish name: «Botkyrka», «Göteborg», «Malmö»); the card's pill then reads
+  «Botkyrka · Stockholm», «Malmö · Skåne». Kurdish community stories too: where is the event, the association, the person.
+  Only news for the whole country (a national law, Migrationsverket's rules) uses `"region": "se"` (no pill).
+  County codes: `ab` Stockholm, `c` Uppsala, `d` Södermanland, `e` Östergötland, `f` Jönköping, `g` Kronoberg, `h` Kalmar,
+  `i` Gotland, `k` Blekinge, `m` Skåne, `n` Halland, `o` Västra Götaland, `s` Värmland, `t` Örebro, `u` Västmanland,
+  `w` Dalarna, `x` Gävleborg, `y` Västernorrland, `z` Jämtland, `ac` Västerbotten, `bd` Norrbotten. A place abroad:
+  `"region_local"` with its name.
+- In the caption too, name the city and the county in the first lines, in Kurdish letters with the Swedish name in
+  brackets the first time: «لە مالمۆ (Malmö)، لە پارێزگای Skåne», «li Malmö, li herêma Skåne». Check the
+  Sorani spelling on ckb.wikipedia first, as PROMPT.md says.
 - **Categories:** as in PROMPT.md, with `"sweden"` instead of `"canada"`.
 - One post per story, the same JSON shape as DE_PROMPT.md §3 (`title`, `highlight`, `caption`, `kmr` with `title`,
   `highlight`, `source_name`, `caption`). No `telegram` fields while there is no channel.
