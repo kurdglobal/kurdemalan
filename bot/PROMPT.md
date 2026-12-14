@@ -448,8 +448,9 @@ Example: images/2026-12-14-duo/posts.json (the first 12 two-dialect posts, appro
   the Kurmanji headline under it; the SAME fact highlighted in both (`highlight` and `kmr.highlight`, each an exact part of
   its own title: a number, a name, the key words). The highlight is COLOURED WORDS, no box (owner, 2026-12-14: «the color
   of the words should change, not the background … It depends on your background … see where which color fits more»):
-  render.py picks per card the colour that stands out most from the photo (gold, red, cyan or green). Look at every card; if
-  another colour reads better there, set `"hi_color": "#ffc400"` (or any colour) on that post; the footer in the province colour; the province label with its official name
+  render.py picks per card the colour that stands out most from the photo. The colour is free (the owner, 2026-12-14:
+  «ئیتر خۆت بە پێی بەکگراوندەکە بزانە کامە ڕەنگ گونجاوە … دەتوانیت بۆ هایلایتی هەر پۆستێک ڕەنگێک بەکاربهێنیت»): look at every card; if another colour reads better or suits the photo more, set `"hi_color"` to ANY
+  colour on that post; the footer in the province colour; the province label with its official name
   (Québec, Ontario, British Columbia; none for Canada-wide news, `"region": "ca"`). Both headlines short: Sorani ≤ ~45, Kurmanji
   ≤ ~50 characters; render.py shrinks the type if needed.
 - **Kurmanji** = the same story written in Kurmanji FROM THE SOURCE PAGE, with the same verified facts (never a word-by-word

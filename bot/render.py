@@ -644,10 +644,15 @@ h1 .hi,h2 .hi{background:#fecc00;color:#0b2545}
 # ONE highlight colour per card, Swedish yellow OR Swedish blue, whichever suits the photo (owner, 2026-12-14: «لە یەک
 # پۆستدا دوو ڕەنگ بۆ هایلایتی تێکست بەکار مەهێنە … هەر پۆستێک و ڕەنگێک بۆ هایلایت بە پێی وێنەکەی»); the blue is a
 # brighter shade of the flag's, so it reads on a dark photo. Both headlines use the same colour.
-SE_HI_COLORS = [("#fecc00", 48, 0.0), ("#3ea6ff", 210, 0.03)]
+# owner, 2026-12-14 (later): ANY colour that suits the photo, on every page («ئیتر خۆت بە پێی بەکگراوندەکە بزانە کامە ڕەنگ
+# گونجاوە … دەستت ئاوەڵایە»). Each page lists its own flag colours first (a small preference), then the full palette.
+FREE_HI_COLORS = [("#ffc400", 46, 0.02), ("#ff4d4d", 2, 0.04), ("#3ea6ff", 210, 0.04), ("#22d3ee", 188, 0.05),
+                  ("#4ade80", 142, 0.05), ("#ff8a3d", 24, 0.06), ("#ff6fae", 330, 0.06), ("#c084fc", 275, 0.07),
+                  ("#a3e635", 84, 0.07)]
+SE_HI_COLORS = [("#fecc00", 48, 0.0), ("#3ea6ff", 210, 0.01)] + FREE_HI_COLORS
 # Kurdemalan DE (owner, 2026-12-14: «هایلایتەکانی بگۆڕە لە ئەو هایلایتە پانەوە بۆ ڕەنگی فۆنت»): no more red box; ONE
 # coloured-word colour per card, German gold or a bright German red, whichever suits the photo.
-DE_HI_COLORS = [("#ffce00", 48, 0.0), ("#ff4d4d", 2, 0.03)]
+DE_HI_COLORS = [("#ffce00", 48, 0.0), ("#ff4d4d", 2, 0.01)] + FREE_HI_COLORS
 # region pill: the Swedish name only (as the German page shows the state's German name); "se" = all Sweden, no pill
 # all 21 Swedish counties (län) by their official letter codes; the pill shows the Swedish name, never translated
 # (owner, 2026-12-14: «لە هەواڵەکانی سوێدیشدا ناوچە و پارێزگاکان بنووسە»); "city" adds the town: «Malmö · Skåne»
@@ -744,7 +749,7 @@ HI_STYLE = ""  # posts.json top-level "hi_style" sets it for the whole run
 # Coloured highlight words (owner, 2026-12-14: «the color of the words should change, not the background … It depends on
 # your background … see where which color fits more»). Kurdemalan cards pick, per card, the colour that clashes least with
 # the photo behind the headlines; "hi_color": "#hex" on a post overrides it.
-HI_COLORS = [("#ffc400", 46, 0.0), ("#ff3b30", 3, 0.04), ("#22d3ee", 188, 0.07), ("#4ade80", 142, 0.10)]
+HI_COLORS = [("#ffc400", 46, 0.0)] + FREE_HI_COLORS[1:]  # Kurdemalan Canada: any colour that suits the photo
 
 
 def auto_hi_color(photo, text_pos=None, pos=None, colors=None):

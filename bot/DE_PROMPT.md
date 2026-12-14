@@ -13,9 +13,10 @@ style, in Germany's colours (render.py brand "de": graphite, the black-red-gold 
 - **The card** (render.py "duo" card, automatic for a post with a `"kmr"` object): the photo full-bleed, a big Sorani
   headline with one key phrase in colour (`"highlight"`), the Kurmanji headline under it (its key phrase in the same
   colour, `kmr.highlight`). Since 2026-12-14 the key words are coloured TEXT, never a box (the owner: «هایلایتەکانی بگۆڕە
-  لە ئەو هایلایتە پانەوە بۆ ڕەنگی فۆنت»): ONE colour per card, German gold or bright red, which render.py picks to suit
-  the photo (DE_HI_COLORS); if it is hard to read, set `"hi_color"` to the other one («#ffce00» or «#ff4d4d»), never any
-  other colour; at the top left the state's flag and its German name only («Nordrhein-Westfalen»; nothing for news
+  لە ئەو هایلایتە پانەوە بۆ ڕەنگی فۆنت»): ONE colour per card. Since 2026-12-14 (later the same day) the colour is FREE (the owner: «ئیتر خۆت بە پێی بەکگراوندەکە بزانە کامە ڕەنگ گونجاوە … دەتوانیت بۆ هایلایتی هەر پۆستێک ڕەنگێک بەکاربهێنیت»): render.py
+  suggests the colour that stands out most from the photo; open the card and, if another colour reads better or suits the
+  photo more, set `"hi_color"` to ANY colour (e.g. «#ff8a3d», «#4ade80», «#ff6fae»). One colour per card, the same in both
+  headlines, always easy to read.; at the top left the state's flag and its German name only («Nordrhein-Westfalen»; nothing for news
   about all of Germany, the owner 2026-12-14: the page is only about Germany), source in the footer. No points, no tag, no sub on this card:
   the headline carries the story.
 - **The Instagram caption** = the Sorani details, «— — —», the Kurmanji details (publish.py joins them and adds

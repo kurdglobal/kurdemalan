@@ -11,8 +11,10 @@ changes. Where the two disagree, THIS file wins for Kurdemalan SE.
 before», as on Kurdemalan Canada):** render.py colours the `highlight` words of BOTH headlines in ONE colour per post,
 Swedish yellow or Swedish blue, whichever suits the photo (the owner, 2026-12-14: «لە یەک پۆستدا دوو ڕەنگ بۆ هایلایتی
 تێکست بەکار مەهێنە … هەر پۆستێک و ڕەنگێک بۆ هایلایت بە پێی وێنەکەی»). Never two colours on one card.
-Kurdemalan DE keeps its red box; this page does not. If the colour render.py picked is hard to read on the photo, set
-`"hi_color"` to the other one («#fecc00» yellow or «#3ea6ff» blue), never any other colour.
+Since 2026-12-14 (later the same day) the colour is FREE (the owner: «ئیتر خۆت بە پێی بەکگراوندەکە بزانە کامە ڕەنگ گونجاوە … دەتوانیت بۆ هایلایتی هەر پۆستێک ڕەنگێک بەکاربهێنیت»): render.py
+suggests the colour that stands out most from the photo; open the card and, if another colour reads better or suits the
+photo more, set `"hi_color"` to ANY colour (e.g. «#ff8a3d», «#4ade80», «#ff6fae»). One colour per card, the same in both
+headlines, always easy to read.
 
 **ONE post per story, BOTH dialects in it** (as on Kurdemalan DE):
 - **The card** (render.py duo card, automatic for a post with a `"kmr"` object): the photo, a big Sorani headline with one
