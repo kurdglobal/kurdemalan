@@ -1,49 +1,55 @@
 [
  {
   "slug": "01-db-familienticket-9999",
-  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/9429091416ae21e40bae119d03b4c740047ff68f/images/de/2026-12-14-colours/01-db-familienticket-9999.jpg",
+  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/8a1e3e398581c0e68dec89881b17bcdba659c34e/images/de/2026-12-14-colours/01-db-familienticket-9999.jpg",
   "image_url_2": null,
   "published": false
  },
  {
   "slug": "02-katretter-bonn-rhein-sieg",
-  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/9429091416ae21e40bae119d03b4c740047ff68f/images/de/2026-12-14-colours/02-katretter-bonn-rhein-sieg.jpg",
+  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/8a1e3e398581c0e68dec89881b17bcdba659c34e/images/de/2026-12-14-colours/02-katretter-bonn-rhein-sieg.jpg",
   "image_url_2": null,
   "published": false
  },
  {
   "slug": "03-handball-em-frauen-frankreich",
-  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/9429091416ae21e40bae119d03b4c740047ff68f/images/de/2026-12-14-colours/03-handball-em-frauen-frankreich.jpg",
+  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/8a1e3e398581c0e68dec89881b17bcdba659c34e/images/de/2026-12-14-colours/03-handball-em-frauen-frankreich.jpg",
   "image_url_2": null,
   "published": false
  },
  {
   "slug": "04-mietrecht-expertenkommission-mietwucher",
-  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/9429091416ae21e40bae119d03b4c740047ff68f/images/de/2026-12-14-colours/04-mietrecht-expertenkommission-mietwucher.jpg",
+  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/8a1e3e398581c0e68dec89881b17bcdba659c34e/images/de/2026-12-14-colours/04-mietrecht-expertenkommission-mietwucher.jpg",
   "image_url_2": null,
   "published": false
  },
  {
   "slug": "05-ifo-prognose-winter-2026",
-  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/9429091416ae21e40bae119d03b4c740047ff68f/images/de/2026-12-14-colours/05-ifo-prognose-winter-2026.jpg",
+  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/8a1e3e398581c0e68dec89881b17bcdba659c34e/images/de/2026-12-14-colours/05-ifo-prognose-winter-2026.jpg",
   "image_url_2": null,
   "published": false
  },
  {
   "slug": "06-siegstrecke-sperrung-koeln-siegen",
-  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/9429091416ae21e40bae119d03b4c740047ff68f/images/de/2026-12-14-colours/06-siegstrecke-sperrung-koeln-siegen.jpg",
+  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/8a1e3e398581c0e68dec89881b17bcdba659c34e/images/de/2026-12-14-colours/06-siegstrecke-sperrung-koeln-siegen.jpg",
   "image_url_2": null,
   "published": false
  },
  {
   "slug": "07-schufa-datenkopie-guide",
-  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/9429091416ae21e40bae119d03b4c740047ff68f/images/de/2026-12-14-colours/07-schufa-datenkopie-guide.jpg",
+  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/8a1e3e398581c0e68dec89881b17bcdba659c34e/images/de/2026-12-14-colours/07-schufa-datenkopie-guide.jpg",
   "image_url_2": null,
   "published": false
  },
  {
   "slug": "08-aufstiegs-bafoeg-meister-foerderung",
-  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/9429091416ae21e40bae119d03b4c740047ff68f/images/de/2026-12-14-colours/08-aufstiegs-bafoeg-meister-foerderung.jpg",
+  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/8a1e3e398581c0e68dec89881b17bcdba659c34e/images/de/2026-12-14-colours/08-aufstiegs-bafoeg-meister-foerderung.jpg",
+  "image_url_2": null,
+  "published": false
+ },
+ {
+  "slug": "09-ciwan-haco-hannover-2026",
+  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/8a1e3e398581c0e68dec89881b17bcdba659c34e/images/de/2026-12-14-colours/09-ciwan-haco-hannover-2026.jpg",
   "image_url_2": null,
   "published": false
  }
