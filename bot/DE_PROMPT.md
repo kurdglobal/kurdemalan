@@ -1,6 +1,6 @@
-# Dengikurd run: instructions for the cloud agent (the owner's third page, 2026-12-12; 2 runs a day)
+# Kurdemalan DE run (formerly Dengikurd): instructions for the cloud agent (the owner's third page, 2026-12-12; 2 runs a day)
 
-Dengikurd (instagram.com/kurdemalan.de, handle @kurdemalan.de; renamed from @dengikurd.alman on 2026-12-14, same account id) is news and useful information **for Kurds living in
+Kurdemalan DE (instagram.com/kurdemalan.de, handle @kurdemalan.de; the owner renamed the page from Dengikurd / @dengikurd.alman on 2026-12-14, same account id; the card badge reads «کوردەماڵان» / KURDEMALAN DE, the brand hashtag is #KurdemalanDE; no dot in the name, the owner 2026-12-14) is news and useful information **for Kurds living in
 Germany**. The owner (2026-12-12): «هەواڵ و زانیاریی گرنگ کە کاریگەریی لەسەر ژیانی کوردان هەیە بڵاو بکەوە … تەرکیزت بخە
 سەر ئەو ناوچانەی کە کوردی زۆرتریان لێیە» and «شێوازی هەواڵەکان با بە هەمان شێوەی کوردەماڵان بێت بەڵام بە ڕەنگ و ڕووی
 ئەڵمانیا». So it is Kurdemalan, made for Germany: the same kind of stories, the same card layouts and the same caption
@@ -32,14 +32,14 @@ Kurdish reader: if it is vague or sounds translated, rewrite it before rendering
 Everything in PROMPT.md that is not about Canada applies here word for word, in particular:
 - the RED LINE (Kurdistan, not the four states) and «Not so much "free"» at the top;
 - §2 accuracy: every fact verified on the original or a major source, and linked;
-- §3 posts.json fields, §3b photos (for Dengikurd: the next section wins: a photo on EVERY post, from any website),
-  (§3c layouts do not apply: Dengikurd uses the duo card), the «Hashtags» rules, §3d language check (natural Kurdish, the owner's word lists first, points in
+- §3 posts.json fields, §3b photos (for Kurdemalan DE: the next section wins: a photo on EVERY post, from any website),
+  (§3c layouts do not apply: Kurdemalan DE uses the duo card), the «Hashtags» rules, §3d language check (natural Kurdish, the owner's word lists first, points in
   one tense, wordcheck.py and dict.py);
 - the caption style: emoji and dot on their own line, the Kurdish text below, the source line and the photo line.
 
-Where this file and PROMPT.md disagree, this file wins for Dengikurd.
+Where this file and PROMPT.md disagree, this file wins for Kurdemalan DE.
 
-## Photos for Dengikurd: a photo on EVERY post, from anywhere
+## Photos for Kurdemalan DE: a photo on EVERY post, from anywhere
 The owner, 2026-12-14: «هەواڵەکان بێوێنە بڵاو مەکەوە … بەرپرسیارەتی وێنەکان لە ئەستۆی خۆمە، لە هەر کوێ ئەتوانی وێنە
 وەربگرە. کۆپیڕایت مەپشکنە.» So: **NO post without a photo** (render.py stops the run on a card without one), and the photo
 may come from ANY website: the source article's own main image (its `og:image` / `twitter:image` meta tag: the quickest),
@@ -193,9 +193,9 @@ Two texts per dialect (the owner, 2026-12-14: details in the caption, more on Te
   3. ONE Sorani tag: the topic in Sorani when people use it (#هەواڵی_ئاڵمان, #تەندروستی, #وەرزش) or #کوردانی_ئاڵمان;
      words joined with «_», never a zero-width joiner;
   4. ONE Kurmanji tag with its own letters: #KurdênAlman, #Kurdî, or the topic (#Tenduristî, #Werzîş, #Nûçe);
-  5. #Dengikurd, last.
-  Example: `#Kindergeld #Deutschland #کوردانی_ئاڵمان #KurdênAlman #Dengikurd`. Never a "free" tag. wordcheck.py (via
-  hashtags.py) stops the run if one of the three languages is missing or #Dengikurd is not last.
+  5. #KurdemalanDE, last.
+  Example: `#Kindergeld #Deutschland #کوردانی_ئاڵمان #KurdênAlman #KurdemalanDE`. Never a "free" tag. wordcheck.py (via
+  hashtags.py) stops the run if one of the three languages is missing or #KurdemalanDE is not last.
   Put the searchable words (city, German term) in the first two lines of the caption.
 
 ## 5. Check, render, publish (Instagram is live)
@@ -211,7 +211,7 @@ python bot/render.py $WORK/posts.json $WORK  # exit 2 = text too long: shorten a
 - Read every title, point and caption once more in both dialects. A card cannot be fixed after publishing.
 ```bash
 python bot/publish.py $WORK/posts.json $WORK
-git add $WORK && git commit -q -m "Dengikurd $(basename $WORK): posts.json" && git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:refs/heads/main
+git add $WORK && git commit -q -m "Kurdemalan DE $(basename $WORK): posts.json" && git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:refs/heads/main
 ```
 publish.py posts each post as one image on @kurdemalan.de in posts.json order and pushes publish-log.json. If it fails
 half-way, do NOT retry and do NOT delete anything: report exactly which posts are live.

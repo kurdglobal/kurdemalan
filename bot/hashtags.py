@@ -12,8 +12,8 @@ AI4Kurdistan has the owner's own fixed line (AI4K_PROMPT.md §5, 2026-12-11): ex
   Sorani post   #ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي
   Kurmanji post #JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي
 Dengikurd (owner, 2026-12-14): a mix of the three languages, exactly like
-  #Kindergeld #Deutschland #کوردانی_ئاڵمان #KurdênAlman #Dengikurd
-  (German topic or place tags first, then one Sorani tag, one Kurmanji tag, #Dengikurd last).
+  #Kindergeld #Deutschland #کوردانی_ئاڵمان #KurdênAlman #KurdemalanDE
+  (German topic or place tags first, then one Sorani tag, one Kurmanji tag, #KurdemalanDE last (Kurdemalan DE, renamed from Dengikurd 2026-12-14)).
 Never a "free" hashtag (#بەخۆڕایی, #بەلاش, #Belaş, #Free), never two brand tags.
 
     python bot/hashtags.py check posts.json      # what wordcheck.py runs
@@ -25,8 +25,8 @@ import json, pathlib, re, sys
 
 MAX = 5
 TAG = re.compile(r"#[^\s#]+")
-BRAND = {"ckb": "#کوردەماڵان", "kmr": "#Kurdemalan", "ai4k": "#AI4Kurdistan", "de": "#Dengikurd"}
-OLD_BRAND = {"#کوردەماڵان", "#کوردانی_کەنەدا", "#Kurdemalan", "#KurdênKanadayê", "#AI4Kurdistan", "#Dengikurd"}
+BRAND = {"ckb": "#کوردەماڵان", "kmr": "#Kurdemalan", "ai4k": "#AI4Kurdistan", "de": "#KurdemalanDE"}
+OLD_BRAND = {"#کوردەماڵان", "#کوردانی_کەنەدا", "#Kurdemalan", "#KurdênKanadayê", "#AI4Kurdistan", "#Dengikurd", "#KurdemalanDE"}
 BANNED = {"#بەخۆڕایی", "#بەلاش", "#بێبەرامبەر", "#belaş", "#free", "#freeevent", "#freeevents"}
 DEFAULT_EN = {"ckb": "#Canada", "kmr": "#Canada", "de": "#Deutschland"}
 AI4K = {"ckb": "#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
@@ -76,9 +76,9 @@ def problems(caption, edition):
         for name, got in (("Sorani (e.g. #کوردانی_ئاڵمان)", ck), ("Kurmanji, with ê î û ç ş (e.g. #KurdênAlman)", km),
                           ("German (e.g. #Kindergeld, #Köln, #Deutschland)", de)):
             if not got:
-                err.append(f"Dengikurd mixes Sorani, Kurmanji and German hashtags: add a {name} tag")
+                err.append(f"Kurdemalan DE mixes Sorani, Kurmanji and German hashtags: add a {name} tag")
         if ts and ts[-1] != BRAND["de"]:
-            err.append("#Dengikurd comes last")
+            err.append("#KurdemalanDE comes last (the page is Kurdemalan DE since 2026-12-14)")
         if any("\u200c" in t for t in ck):
             err.append("no zero-width joiner inside a Sorani hashtag (Instagram cuts the tag there): use «_» between words")
         return err, warn
@@ -104,7 +104,7 @@ def edition_of(data, p):
     if data.get("brand") == "ai4k" or p.get("account") == "ai4k":
         return "ai4k"
     if data.get("brand") == "de" or data.get("account") == "de":
-        return "de"  # Dengikurd, @kurdemalan.de (owner, 2026-12-12): #Dengikurd last, German search tags
+        return "de"  # Dengikurd, @kurdemalan.de (owner, 2026-12-12): #KurdemalanDE last, German search tags
     return "kmr" if (p.get("lang") or data.get("lang")) == "kmr" else "ckb"
 
 

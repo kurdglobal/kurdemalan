@@ -401,7 +401,8 @@ DE_REGIONS = {"de": ("هەموو ئاڵمان", "#dd0000"), "nw": ("نۆردڕا
               "by": ("بایەرن", "#0a6cb0")}
 DE_REGIONS_KMR = {"de": "Hemû Alman", "nw": "Nordrhein-Westfalen", "ni": "Niedersachsen", "be": "Berlin", "hh": "Hamburg",
                   "hb": "Bremen", "he": "Hessen", "bw": "Baden-Württemberg", "by": "Bayern"}
-BRANDS["de"] = {"name": "دەنگی کورد", "name_kmr": "Dengikurd", "en": "DENGIKURD ALMAN", "en_kmr": "ALMAN",
+# renamed by the owner, 2026-12-14: Dengikurd -> Kurdemalan DE (Instagram @kurdemalan.de, no dot in the name)
+BRANDS["de"] = {"name": "کوردەماڵان", "name_kmr": "Kurdemalan", "en": "KURDEMALAN DE", "en_kmr": "ALMAN",
     "handle": "@kurdemalan.de", "mark": None, "kurdemalan_logo": True, "flag_prefix": "de-",
     "regions": DE_REGIONS, "regions_kmr": DE_REGIONS_KMR, "colors": {"germany": "#dd0000"}, "css": """
 body{{background:#111214}} .hero{{background:#1d1e22}}
