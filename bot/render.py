@@ -600,13 +600,12 @@ body.nophoto .fade{{background:radial-gradient(circle at 75% 20%,#2c2e34 0,#1617
   padding:4px 10px;border-radius:4px;max-width:560px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 .block{{position:absolute;left:56px;right:56px;bottom:118px;display:flex;flex-direction:column;align-items:center;text-align:center}}
 body.nophoto .block{{top:0;bottom:118px;justify-content:center}}
-.pill{{display:inline-flex;align-items:center;gap:14px;background:rgba(17,18,20,.85);border:2px solid rgba(255,255,255,.22);
-  border-radius:40px;padding:6px 24px 8px 10px;margin-bottom:30px;direction:rtl}}
-.pill img{{width:46px;height:46px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #fff}}
-.pill .ck{{font-family:Head;font-size:32px;margin-top:-4px}}
-.pill .sep{{width:2px;height:30px;background:rgba(255,255,255,.35)}}
-.pill .km{{font-family:Slab;font-size:24px;letter-spacing:1px;color:#ffce00;direction:ltr}}
-.pill .dt{{font-family:Logo;font-size:28px;color:#c9ccd3;-webkit-text-stroke:.8px currentColor}}
+/* state label top-left, German name only (owner, 2026-12-14: «هی پارێزگاکە هەر وەکوو جاران لە سەرەوە بنووسە تەنیا بە
+   ئەڵمانی»); none for news about all of Germany: the page is only about Germany */
+.st{{position:absolute;top:40px;left:36px;display:flex;align-items:center;gap:12px;background:var(--r);color:#fff;
+  font-family:Slab;font-size:30px;padding:6px 24px 8px 8px;border-radius:40px;border:4px solid #fff;box-shadow:0 4px 14px rgba(0,0,0,.4)}}
+.st img{{width:50px;height:50px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px rgba(255,255,255,.9)}}
+body.has-st .cr{{top:128px;left:36px}}
 h1{{direction:rtl;font-weight:normal;font-size:var(--hs,78px);line-height:1.36;text-shadow:0 3px 18px rgba(0,0,0,.55)}}
 h1 .hi{{white-space:nowrap;background:#dd0000;color:#fff;padding:0 18px 6px;border-radius:12px;box-decoration-break:clone;-webkit-box-decoration-break:clone;text-shadow:none}}
 .bar{{width:150px;height:9px;margin:26px 0 22px;border-radius:5px;background:linear-gradient(90deg,#000 0 33.3%,#dd0000 33.3% 66.6%,#ffce00 66.6%);
@@ -640,16 +639,14 @@ def duo_html(p, iso_date, photo_uri=None):
     B = BRANDS["de"]
     km = p["kmr"]
     r = (p.get("region") or "de").lower()
-    ck_name = p.get("region_name") or B["regions"].get(r, ("ئاڵمان", ""))[0]
-    km_name = km.get("region_name") or B["regions_kmr"].get(r, "Alman")
-    if r == "de":
-        ck_name, km_name = "ئاڵمان", "ALMAN"
-    fl = HERE / "flags" / f"de-{r}.svg"
-    flag = f'<img src="{fl.resolve().as_uri()}">' if fl.exists() else ""
-    d = datetime.date.fromisoformat(iso_date)
-    date = f"{d.day}.{d.month}".translate(KU_DIGITS)
-    pill = (f'<div class="pill">{flag}<span class="ck">{e(ck_name)}</span><span class="sep"></span>'
-            f'<span class="km">{e(km_name.upper())}</span><span class="sep"></span><span class="dt">{date}</span></div>')
+    st = ""
+    if r != "de":  # the state's own German name (Nordrhein-Westfalen), never translated; other places: "region_de"
+        name = p.get("region_de") or B["regions_kmr"].get(r) or km.get("region_name") or p.get("region_name") or ""
+        col = B["regions"].get(r, ("", "#455a64"))[1]
+        fl = HERE / "flags" / f"de-{r}.svg"
+        flag = f'<img src="{fl.resolve().as_uri()}">' if fl.exists() else ""
+        if name:
+            st = f'<div class="st" style="--r:{col}">{flag}<span>{e(name)}</span></div>'
     logo = (f'<div class="badge">{sun()}<div><div class="nm">{e(B["name"])}</div><div class="en">{e(B["en"])}</div></div></div>')
     src_ck, src_km = p.get("source_name_orig") or p.get("source_name", ""), ""
     credit = e((p.get("photo") or {}).get("credit", ""))
@@ -657,9 +654,9 @@ def duo_html(p, iso_date, photo_uri=None):
     bg = f' style="background-image:url(&quot;{photo_uri}&quot;)"' if photo_uri else ""
     big = "" if photo_uri else sun("#ffffff").replace("<svg ", '<svg class="sunbg" ')
     return (f'<!DOCTYPE html><html lang="und"><head><meta charset="utf-8"><style>{DUO_CSS}</style></head>'
-            f'<body class="{body_cls}"{bg}><div class="fade"></div>{big}{logo}'
+            f'<body class="{body_cls}{" has-st" if st else ""}"{bg}><div class="fade"></div>{big}{logo}{st}'
             + (f'<div class="cr">{credit}</div>' if photo_uri else "")
-            + f'<div class="block">{pill}<h1>{_hi(p["title"], p.get("highlight"))}</h1><div class="bar"></div>'
+            + f'<div class="block"><h1>{_hi(p["title"], p.get("highlight"))}</h1><div class="bar"></div>'
               f'<h2>{_hi(km["title"], km.get("highlight"))}</h2></div>'
               f'<div class="stripe"></div><div class="foot"><span class="src">Çavkanî/<bdi>سەرچاوە</bdi>: <b>{e(src_ck)}</b></span>'
               f'<span class="h">{e(B["handle"])}</span></div></body></html>')

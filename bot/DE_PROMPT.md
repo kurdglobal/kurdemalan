@@ -12,7 +12,8 @@ style, in Germany's colours (render.py brand "de": graphite, the black-red-gold 
 بڵێ وردەکاریی زیاتر لە تلگرامە». So:
 - **The card** (render.py "duo" card, automatic for a post with a `"kmr"` object): the photo full-bleed, a big Sorani
   headline with one key phrase in a red box (`"highlight"`), the Kurmanji headline under it (its key phrase in gold,
-  `kmr.highlight`), the state pill with flag and date, source in the footer. No points, no tag, no sub on this card:
+  `kmr.highlight`), at the top left the state's flag and its German name only («Nordrhein-Westfalen»; nothing for news
+  about all of Germany, the owner 2026-12-14: the page is only about Germany), source in the footer. No points, no tag, no sub on this card:
   the headline carries the story.
 - **The Instagram caption** = the Sorani details, «— — —», the Kurmanji details (publish.py joins them and adds
   the «more on Telegram» line, source and photo lines). Concise: the key facts only.
@@ -119,7 +120,8 @@ WORK=images/de/$(date -u +%F)-$RUN; [ -e $WORK ] && WORK=$WORK-2; mkdir -p $WORK
 Same fields as PROMPT.md §3, plus at the top level `"brand": "de"`, `"account": "de"`, `"lang": "ckb"`.
 - **`"region"`** (the state label with its flag on the card): `de` (all Germany / federal), `nw` Nordrhein-Westfalen,
   `ni` Niedersachsen, `be` Berlin, `hh` Hamburg, `hb` Bremen, `he` Hessen, `bw` Baden-Württemberg, `by` Bayern.
-  Any other state: `"region_name"` with its name (grey label). Every post has a region.
+  Any other state or a place abroad: `"region_de"` with its German name («Sachsen», «Serbien»; grey label). Every post
+  has a region; `de` shows no label on the card.
 - **Categories:** as in PROMPT.md, with `"germany"` (red) instead of `"canada"`.
 - **One post per story** (the duo card, see the top of this file). Fields:
 ```json
