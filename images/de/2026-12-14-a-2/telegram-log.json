@@ -1,0 +1,23 @@
+[
+ {
+  "slug": "01-db-familienticket-9999",
+  "source_url": "https://www.bahn.de/angebot/kinder/familienticket",
+  "message_id": 3,
+  "text_id": 4,
+  "link": "https://t.me/c/5997028609/3"
+ },
+ {
+  "slug": "02-katretter-bonn-rhein-sieg",
+  "source_url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-schneller-als-die-112-eine-app-in-bonnrhein-sieg-wird-zum-lebensretter-100.html",
+  "message_id": 5,
+  "text_id": 6,
+  "link": "https://t.me/c/5997028609/5"
+ },
+ {
+  "slug": "03-handball-em-frauen-frankreich",
+  "source_url": "https://www.sportschau.de/handball/frauen-em/deutschland-ringt-frankreich-im-em-krimi-nieder,spielbericht-frankreich-deutschland-100.html",
+  "message_id": 7,
+  "text_id": 8,
+  "link": "https://t.me/c/5997028609/7"
+ }
+]
