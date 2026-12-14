@@ -576,7 +576,7 @@ def card_html(p, date_label, photo_uri=None, lang="ckb", brand=None):
 # ---------------------------------------------------------------------------------------------------------------------
 # Dengikurd "duo" card (owner, 2026-12-14): ONE post per story with BOTH dialects on the card, like @rudaw.diaspora:
 # full-bleed photo, dark fade, a big Sorani headline (one key word in a red box), the Kurmanji headline under it,
-# details in the caption, more on Telegram. Sorani headline in Rudaw Bold (owner, 2026-12-14: «فۆنتی دیار ... ڕووداو»). posts.json: a post with "kmr": {"title", "highlight", "caption", "telegram",
+# details in the caption, more on Telegram. Both headlines the same size (owner, 2026-12-14). Sorani headline in Rudaw Bold (owner, 2026-12-14: «فۆنتی دیار ... ڕووداو»). posts.json: a post with "kmr": {"title", "highlight", "caption", "telegram",
 # "source_name"} next to the Sorani fields. Own look, own colours (black-red-gold), our logo; nothing of Rudaw's branding.
 DUO_CSS = f"""
 @font-face{{font-family:Head;src:url('{fu("56_Sarchia_Kurdish_Bold.ttf")}')}}
@@ -607,11 +607,11 @@ body.nophoto .block{{top:0;bottom:118px;justify-content:center}}
 .pill .sep{{width:2px;height:30px;background:rgba(255,255,255,.35)}}
 .pill .km{{font-family:Slab;font-size:24px;letter-spacing:1px;color:#ffce00;direction:ltr}}
 .pill .dt{{font-family:Logo;font-size:28px;color:#c9ccd3;-webkit-text-stroke:.8px currentColor}}
-h1{{direction:rtl;font-weight:normal;font-size:96px;line-height:1.34;text-shadow:0 3px 18px rgba(0,0,0,.55)}}
+h1{{direction:rtl;font-weight:normal;font-size:var(--hs,78px);line-height:1.36;text-shadow:0 3px 18px rgba(0,0,0,.55)}}
 h1 .hi{{white-space:nowrap;background:#dd0000;color:#fff;padding:0 18px 6px;border-radius:12px;box-decoration-break:clone;-webkit-box-decoration-break:clone;text-shadow:none}}
-.bar{{width:150px;height:9px;margin:30px 0 26px;border-radius:5px;background:linear-gradient(90deg,#000 0 33.3%,#dd0000 33.3% 66.6%,#ffce00 66.6%);
+.bar{{width:150px;height:9px;margin:26px 0 22px;border-radius:5px;background:linear-gradient(90deg,#000 0 33.3%,#dd0000 33.3% 66.6%,#ffce00 66.6%);
   box-shadow:0 0 0 2px rgba(255,255,255,.25)}}
-h2{{direction:ltr;font-family:Slab;font-weight:500;font-size:56px;line-height:1.28;color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.55)}}
+h2{{direction:ltr;font-family:Slab;font-weight:500;font-size:calc(var(--hs,78px) * .9);line-height:1.3;color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.55)}}
 h2 .hi{{color:#ffce00;white-space:nowrap}}
 .stripe{{position:absolute;left:0;right:0;bottom:84px;height:12px;background:linear-gradient(180deg,#000 0 33.3%,#dd0000 33.3% 66.6%,#ffce00 66.6%)}}
 .foot{{position:absolute;left:0;right:0;bottom:0;height:84px;background:#ffce00;color:#111214;display:flex;align-items:center;
