@@ -32,27 +32,28 @@ Kurdish reader: if it is vague or sounds translated, rewrite it before rendering
 Everything in PROMPT.md that is not about Canada applies here word for word, in particular:
 - the RED LINE (Kurdistan, not the four states) and «Not so much "free"» at the top;
 - §2 accuracy: every fact verified on the original or a major source, and linked;
-- §3 posts.json fields, §3b photos (for Dengikurd: the wider photo sources in the next section, always with credit; a photo on every post if at all possible),
+- §3 posts.json fields, §3b photos (for Dengikurd: the next section wins: a photo on EVERY post, from any website),
   (§3c layouts do not apply: Dengikurd uses the duo card), the «Hashtags» rules, §3d language check (natural Kurdish, the owner's word lists first, points in
   one tense, wordcheck.py and dict.py);
 - the caption style: emoji and dot on their own line, the Kurdish text below, the source line and the photo line.
 
 Where this file and PROMPT.md disagree, this file wins for Dengikurd.
 
-## Photos for Dengikurd: wider sources (the owner, 2026-12-13; this replaces «free-licensed only» for this page)
-The owner: «بە دوای وێنەی فری لایسنسدا مەگەڕێ. وێنەیەکی ڕێکوپێک لە شوێنێک وەربگرە و دایبنێ». Do not spend long on
-Wikimedia/Openverse. Take a good, sharp photo that shows the story, from a source that publishes it for reuse by the press:
-- official press and media photos of German federal, state and city governments, ministries, parliaments, police and
-  public bodies (their «Pressefotos», «Mediathek», «Bildergalerie» pages, e.g. bundesregierung.de/breg-de/mediathek);
-- press kits and press-photo pages of companies, transport operators, universities, hospitals, museums, theatres and
-  festivals («Pressebilder», «Presse-Downloads»);
-- the artist's or organiser's own official press photo for a concert or event;
-- free-licensed photos (Wikimedia Commons, Openverse) as before, when one fits quickly.
-Always give the credit the source asks for («Foto: … / Bundesregierung», «Foto: Theater Rüsselsheim»): put it in
-`photo.credit` and the source page in `photo.source`. Never take a photo from a news site, a news agency (dpa, Reuters,
-AP, AFP, Getty), Instagram, Facebook, TikTok or another page's post, and never a frame from a TV or video report: those are
-not released for reuse. Download the image with curl into $WORK/photos and open it with the Read tool before using it.
-If no usable photo is found quickly, use the classic card without a photo.
+## Photos for Dengikurd: a photo on EVERY post, from anywhere
+The owner, 2026-12-14: «هەواڵەکان بێوێنە بڵاو مەکەوە … بەرپرسیارەتی وێنەکان لە ئەستۆی خۆمە، لە هەر کوێ ئەتوانی وێنە
+وەربگرە. کۆپیڕایت مەپشکنە.» So: **NO post without a photo** (render.py stops the run on a card without one), and the photo
+may come from ANY website: the source article's own main image (its `og:image` / `twitter:image` meta tag: the quickest),
+news sites and agencies, the organiser's or artist's poster, official press photos, Google/Bing image results, Wikimedia
+Commons/Openverse. Do not check licences. Search until there is a good, sharp photo that shows the story.
+- Credit: `photo.credit` = «Photo: <the site or agency it came from>» (e.g. «Photo: tagesschau.de», «Photo: dpa / tagesschau.de»,
+  «Photo: kurdevents.com»), and `photo.source` = the page. A Kurdish news outlet: its name only. A photo the owner sent:
+  `"owner": true`, no credit needed.
+- Not from Instagram, Facebook or TikTok posts (the bot cannot fetch them), never a frame from a video.
+- Still: no graphic photos, no photo where a child or a private person's face is the main subject, never an old photo as if it
+  showed today's event, and the photo must fit the story.
+- A wide photo: `photo.pos` picks the part the card keeps («25% 50%» = left part), so a logo or face is not cut off.
+Download the image with curl (`-A "Mozilla/5.0"`) into $WORK/photos, convert webp/png to jpg, and open it with the Read
+tool before using it.
 
 ## RED LINE for Germany, in short
 - Kurds in Germany come from all four parts of Kurdistan. Never «کوردانی تورکیا/عێراق/ئێران/سووریا», «Kurdên Tirkiyeyê»,

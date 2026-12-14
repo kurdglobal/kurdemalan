@@ -651,11 +651,13 @@ def duo_html(p, iso_date, photo_uri=None):
     src_ck, src_km = p.get("source_name_orig") or p.get("source_name", ""), ""
     credit = e((p.get("photo") or {}).get("credit", ""))
     body_cls = "" if photo_uri else "nophoto"
-    bg = f' style="background-image:url(&quot;{photo_uri}&quot;)"' if photo_uri else ""
+    pos = (p.get("photo") or {}).get("pos")  # e.g. "25% 50%": which part of a wide photo the card keeps
+    bg = (f' style="background-image:url(&quot;{photo_uri}&quot;){";background-position:" + e(pos) if pos else ""}"'
+          if photo_uri else "")
     big = "" if photo_uri else sun("#ffffff").replace("<svg ", '<svg class="sunbg" ')
     return (f'<!DOCTYPE html><html lang="und"><head><meta charset="utf-8"><style>{DUO_CSS}</style></head>'
             f'<body class="{body_cls}{" has-st" if st else ""}"{bg}><div class="fade"></div>{big}{logo}{st}'
-            + (f'<div class="cr">{credit}</div>' if photo_uri else "")
+            + (f'<div class="cr">{credit}</div>' if photo_uri and credit else "")
             + f'<div class="block"><h1>{_hi(p["title"], p.get("highlight"))}</h1><div class="bar"></div>'
               f'<h2>{_hi(km["title"], km.get("highlight"))}</h2></div>'
               f'<div class="stripe"></div><div class="foot"><span class="src">Çavkanî/<bdi>سەرچاوە</bdi>: <b>{e(src_ck)}</b></span>'
@@ -719,10 +721,14 @@ def main():
                 ph = ph if ph.is_absolute() else posts_file.parent / ph
                 if not ph.exists():
                     raise SystemExit(f"{slug}: photo file not found: {ph}")
-                if not p["photo"].get("credit"):
+                if not p["photo"].get("credit") and not p["photo"].get("owner"):  # owner-supplied photo: no credit needed
                     raise SystemExit(f"{slug}: photo needs a credit (author / licence)")
                 photo_uri = ph.resolve().as_uri()
             brand = p.get("brand") or data.get("brand")
+            if not photo_uri and not str(brand or "").startswith("ai4k"):
+                # the owner, 2026-12-14: «هەواڵەکان بێوێنە بڵاو مەکەوە»; a photo from any website is fine (PROMPT.md §3b)
+                raise SystemExit(f"{slug}: no photo. Every post needs one (owner, 2026-12-14): take the source article's "
+                                 "og:image or any good photo from the web, see PROMPT.md §3b / DE_PROMPT.md «Photos»")
             if brand == "ai4k":
                 brand = "ai4k-" + p["look"]
             if p.get("kmr") and brand == "de":  # Dengikurd duo card: both dialects on one card (owner, 2026-12-14)

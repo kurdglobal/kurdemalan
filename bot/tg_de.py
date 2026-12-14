@@ -3,6 +3,8 @@
     python bot/tg_de.py --check                 # the bot can post to the channel?
     python bot/tg_de.py $WORK --dry-run         # print every message, post nothing
     python bot/tg_de.py $WORK                   # post
+    python bot/tg_de.py $WORK --replace         # a story already on the channel: swap in this run's card (same message,
+                                                #   editMessageMedia), e.g. a card re-made with a photo; posts nothing new
 
 The owner (2026-12-14): one post per story with both dialects, details in the Instagram caption, «more details on
 Telegram». So every story becomes two Telegram messages:
@@ -104,7 +106,7 @@ def main():
     posts = json.loads((d / "posts.json").read_text(encoding="utf-8"))["posts"]
     if not dry:
         check()
-    posted = {} if dry else already_posted()
+    posted = already_posted() if (not dry or "--replace" in sys.argv) else {}
     log = []
     try:
         for i, p in enumerate(posts, 1):
@@ -112,12 +114,22 @@ def main():
             if not isinstance(p.get("kmr"), dict):
                 print(f"SKIP {slug}: not a two-dialect post."); continue
             src = p.get("source_url", "")
-            if src in posted:
-                print(f"SKIP {slug}: already on Telegram."); continue
             card = d / f"{slug}.jpg"
             if not card.exists():
                 print(f"SKIP {slug}: no rendered card."); continue
             head, text = messages(p)
+            if "--replace" in sys.argv:
+                if dry or src not in posted:
+                    print(f"{'DRY ' if dry else 'SKIP '}{slug}: replace {'message ' + str(posted.get(src)) if src in posted else '(not on Telegram)'}")
+                    continue
+                media = {"type": "photo", "media": "attach://photo", "caption": head, "parse_mode": "HTML"}
+                tg.api("editMessageMedia", {"chat_id": CHANNEL, "message_id": posted[src], "media": json.dumps(media)},
+                       {"photo": card})
+                print(f"REPLACED {slug}: {msg_link(posted[src])}")
+                time.sleep(3)
+                continue
+            if src in posted:
+                print(f"SKIP {slug}: already on Telegram."); continue
             if visible(head) > 1024 or visible(text) > 4096:
                 raise SystemExit(f"{slug}: too long for Telegram ({visible(head)}/1024, {visible(text)}/4096).")
             print(f"--- {slug} (photo caption {visible(head)}, text {visible(text)} chars)\n{head}\n\n{text}\n")
@@ -134,7 +146,7 @@ def main():
             posted[src] = r["message_id"]
             time.sleep(4)
     finally:
-        if not dry:
+        if not dry and "--replace" not in sys.argv:
             save(d, log)
 
 
