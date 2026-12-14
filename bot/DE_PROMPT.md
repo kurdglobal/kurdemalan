@@ -11,8 +11,8 @@ style, in Germany's colours (render.py brand "de": graphite, the black-red-gold 
 زمانەکە و لە وێنەی پۆستەکەدا هەردوو شێوەزارەکە. سەردێڕی گەورە بۆ هەردوو شێوەزارەکە دابنێ و وردەکاری لە کەپشن بنووسە و
 بڵێ وردەکاریی زیاتر لە تلگرامە». So:
 - **The card** (render.py "duo" card, automatic for a post with a `"kmr"` object): the photo full-bleed, a big Sorani
-  headline with one key phrase in a red box (`"highlight"`), the Kurmanji headline under it (its key phrase in gold,
-  `kmr.highlight`), at the top left the state's flag and its German name only («Nordrhein-Westfalen»; nothing for news
+  headline with one key phrase in a red box (`"highlight"`), the Kurmanji headline under it (its key phrase in the same red
+  box, `kmr.highlight`), at the top left the state's flag and its German name only («Nordrhein-Westfalen»; nothing for news
   about all of Germany, the owner 2026-12-14: the page is only about Germany), source in the footer. No points, no tag, no sub on this card:
   the headline carries the story.
 - **The Instagram caption** = the Sorani details, «— — —», the Kurmanji details (publish.py joins them and adds
@@ -140,6 +140,7 @@ Same fields as PROMPT.md §3, plus at the top level `"brand": "de"`, `"account":
 - **Headlines:** Sorani about 6–9 words (at most ~55 characters), Kurmanji about the same; render.py shrinks them a little
   if needed and exits 2 if they still do not fit. `highlight` / `kmr.highlight`: 1–3 words copied exactly from the title
   (the key fact: the amount, the date, «بێ داواکاری»); leave it out if nothing stands out.
+  Both dialects highlight THE SAME fact, in the same red box (the owner, 2026-12-14): «14.60 یۆرۆ» / «14.60 euro».
 - Write the Kurmanji as natural, original Kurmanji, never a word-by-word translation of the Sorani.
 - No `layout`, `tag`, `sub` or `points` for these posts.
 

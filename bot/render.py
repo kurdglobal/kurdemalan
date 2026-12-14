@@ -611,7 +611,7 @@ h1 .hi{{white-space:nowrap;background:#dd0000;color:#fff;padding:0 18px 6px;bord
 .bar{{width:150px;height:9px;margin:26px 0 22px;border-radius:5px;background:linear-gradient(90deg,#000 0 33.3%,#dd0000 33.3% 66.6%,#ffce00 66.6%);
   box-shadow:0 0 0 2px rgba(255,255,255,.25)}}
 h2{{direction:ltr;font-family:Slab;font-weight:500;font-size:calc(var(--hs,78px) * .9);line-height:1.3;color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.55)}}
-h2 .hi{{color:#ffce00;white-space:nowrap}}
+h2 .hi{{white-space:nowrap;background:#dd0000;color:#fff;padding:0 16px 4px;border-radius:12px;box-decoration-break:clone;-webkit-box-decoration-break:clone;text-shadow:none}}  /* the same red box as Sorani (owner, 2026-12-14) */
 .stripe{{position:absolute;left:0;right:0;bottom:84px;height:12px;background:linear-gradient(180deg,#000 0 33.3%,#dd0000 33.3% 66.6%,#ffce00 66.6%)}}
 .foot{{position:absolute;left:0;right:0;bottom:0;height:84px;background:#ffce00;color:#111214;display:flex;align-items:center;
   justify-content:space-between;padding:0 44px;direction:ltr}}
