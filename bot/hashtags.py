@@ -11,6 +11,9 @@ So every caption ends with at most 5 hashtags, most useful first:
 AI4Kurdistan has the owner's own fixed line (AI4K_PROMPT.md §5, 2026-12-11): exactly these 5, nothing else:
   Sorani post   #ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي
   Kurmanji post #JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي
+Dengikurd (owner, 2026-12-14): a mix of the three languages, exactly like
+  #Kindergeld #Deutschland #کوردانی_ئاڵمان #KurdênAlman #Dengikurd
+  (German topic or place tags first, then one Sorani tag, one Kurmanji tag, #Dengikurd last).
 Never a "free" hashtag (#بەخۆڕایی, #بەلاش, #Belaş, #Free), never two brand tags.
 
     python bot/hashtags.py check posts.json      # what wordcheck.py runs
@@ -65,6 +68,20 @@ def problems(caption, edition):
     brands = [t for t in ts if t in OLD_BRAND]
     if len(brands) > 1:
         err.append(f"one brand tag only ({BRAND.get(edition, brands[0])}), not {' '.join(brands)}")
+    if edition == "de":  # Dengikurd (owner, 2026-12-14): «تێکەڵێک لە هەشتەگی سۆرانی و کرمانجی و ئەڵمانی»
+        body = [t for t in ts if t not in OLD_BRAND]
+        ck = [t for t in body if re.search(r"[\u0600-\u06ff]", t)]
+        km = [t for t in body if re.search(r"[êîûçşÊÎÛÇŞ]", t)]
+        de = [t for t in body if latin(t) and t not in km]
+        for name, got in (("Sorani (e.g. #کوردانی_ئاڵمان)", ck), ("Kurmanji, with ê î û ç ş (e.g. #KurdênAlman)", km),
+                          ("German (e.g. #Kindergeld, #Köln, #Deutschland)", de)):
+            if not got:
+                err.append(f"Dengikurd mixes Sorani, Kurmanji and German hashtags: add a {name} tag")
+        if ts and ts[-1] != BRAND["de"]:
+            err.append("#Dengikurd comes last")
+        if any("\u200c" in t for t in ck):
+            err.append("no zero-width joiner inside a Sorani hashtag (Instagram cuts the tag there): use «_» between words")
+        return err, warn
     if ts and not any(latin(t) for t in ts if t not in OLD_BRAND):
         warn.append("no English hashtag: add the most searched English tag for the place or topic")
     return err, warn

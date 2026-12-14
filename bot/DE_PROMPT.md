@@ -173,10 +173,17 @@ Two texts per dialect (the owner, 2026-12-14: details in the caption, more on Te
   for both). No hashtags.
 - publish.py adds, in each half, the line «📲 وردەکاریی زیاتر لە کەناڵی تێلێگرامەکەماندایە…» / «📲 Hûrguliyên zêdetir…»
   (config.json editions.de), «سەرچاوە:» with the link, «Çavkanî:», and «وێنە:» once. Do not write these yourself.
-- **Hashtags:** at most 5, by the PROMPT.md «Hashtags» rules, with **#Dengikurd** last (one brand tag). Use the German
-  tags people search: the place (#Köln, #NRW, #Berlin, #Hamburg), the topic (#Einbürgerung, #Bürgergeld, #Kindergeld,
-  #Ausbildung, #Deutschlandticket), one Kurdish tag (#Kurden, #Kurdistan, #KurdenInDeutschland), #Deutschland.
-  Never a "free" tag. Put the searchable words (city, German term) in the first two lines of the caption.
+- **Hashtags: a mix of Sorani, Kurmanji and German (the owner, 2026-12-14: «بۆ هەشتەگەکان تێکەڵێک لە هەشتەگی سۆرانی و
+  کرمانجی و ئەڵمانی بەکاربهێنە»).** At most 5, at the end of `kmr.caption`, in this order:
+  1–2. German tags people search: the topic or programme (#Kindergeld, #Einbürgerung, #Deutschlandticket, #Ausbildung)
+       and/or the place (#Köln, #NRW, #Berlin, #Hamburg, #Deutschland);
+  3. ONE Sorani tag: the topic in Sorani when people use it (#هەواڵی_ئاڵمان, #تەندروستی, #وەرزش) or #کوردانی_ئاڵمان;
+     words joined with «_», never a zero-width joiner;
+  4. ONE Kurmanji tag with its own letters: #KurdênAlman, #Kurdî, or the topic (#Tenduristî, #Werzîş, #Nûçe);
+  5. #Dengikurd, last.
+  Example: `#Kindergeld #Deutschland #کوردانی_ئاڵمان #KurdênAlman #Dengikurd`. Never a "free" tag. wordcheck.py (via
+  hashtags.py) stops the run if one of the three languages is missing or #Dengikurd is not last.
+  Put the searchable words (city, German term) in the first two lines of the caption.
 
 ## 5. Check, render, publish (Instagram is live)
 Before you choose stories, read the posts.json of the last 7 days (`images/de/*/posts.json`): never post a story twice.
