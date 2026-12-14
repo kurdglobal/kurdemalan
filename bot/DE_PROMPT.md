@@ -51,6 +51,9 @@ Commons/Openverse. Do not check licences. Search until there is a good, sharp ph
 - Not from Instagram, Facebook or TikTok posts (the bot cannot fetch them), never a frame from a video.
 - Still: no graphic photos, no photo where a child or a private person's face is the main subject, never an old photo as if it
   showed today's event, and the photo must fit the story.
+- **Faces never under the text** (owner, 2026-12-14: «وێنەکان جۆرێک بگونجێنە کە دەموچاوەکان نەبنە ژێرەوە … مەرج نیە
+  تێکستەکە هەمیشە لە خوارەوە بێت»). Open every card: if a face would sit under the headlines, set `"text_pos": "top"` on
+  the post (the headlines go to the top and the photo gets its own space below them), or `photo.pos` to move the photo.
 - A wide photo: `photo.pos` picks the part the card keeps («25% 50%» = left part), so a logo or face is not cut off.
 Download the image with curl (`-A "Mozilla/5.0"`) into $WORK/photos, convert webp/png to jpg, and open it with the Read
 tool before using it.

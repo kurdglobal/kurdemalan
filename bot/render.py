@@ -1,3 +1,4 @@
+import re
 """Render Kurdemalan news cards (1080x1350 JPEG) from a posts.json file.
 
 Usage: python render.py posts.json OUT_DIR
@@ -619,25 +620,66 @@ h2 .hi{{white-space:nowrap;background:#dd0000;color:#fff;padding:0 16px 4px;bord
 .foot .src b{{font-weight:normal;font-size:28px}}
 .foot .h{{font-family:Slab;font-size:26px;font-weight:bold;direction:ltr}}
 """
+# Kurdemalan two-dialect card (owner, 2026-12-14: «بە هەمان شێوەی ئاڵمان بە شێوەی دوو زمانە», only @kurdemalan.ca):
+# the same card in Canada's colours: red highlight, red-white-red bar and stripe, the footer in the province colour.
+DUO_KM_CSS = """
+h1 .hi,h2 .hi{background:#d52b1e}
+.bar{background:linear-gradient(90deg,#d52b1e 0 30%,#fff 30% 70%,#d52b1e 70%)}
+.stripe{background:linear-gradient(90deg,#d52b1e 0 30%,#fff 30% 70%,#d52b1e 70%);height:10px;bottom:84px}
+.foot{background:var(--foot,#c8102e);color:#fff}
+.badge{background:rgba(13,27,52,.9)} .badge .en{color:#f2b705}
+"""
+KM_REGION_EN = {"bc": "British Columbia", "on": "Ontario", "qc": "Québec"}  # official names, never translated
+
+# "text_pos": "top" (owner, 2026-12-14: «مەرج نیە تێکستەکە هەمیشە لە خوارەوە بێت», faces must never be under the text):
+# the headlines sit at the top, under the logo, and the photo shows below them.
+DUO_TOP_CSS = """
+body.texttop{background:radial-gradient(circle at 75% 10%,#23262d 0,#0a0a0c 65%)}
+body.texttop .fade{display:none}
+.tph{position:absolute;left:0;right:0;bottom:84px;top:700px;background:#0a0a0c center/cover no-repeat}
+.tph:before{content:"";position:absolute;left:0;right:0;top:0;height:90px;background:linear-gradient(180deg,#0a0a0c,rgba(10,10,12,0))}
+body.texttop .block{top:150px;bottom:auto}
+body.texttop.has-st .block{top:190px}
+body.texttop .cr{top:auto;bottom:108px;left:18px}
+"""
+
 DUO_FIT_JS = """(() => {
-  const b = document.querySelector('.block'), top = document.body.classList.contains('nophoto') ? 150 : 400;
-  const over = () => b.firstElementChild.getBoundingClientRect().top < top || b.scrollWidth > b.clientWidth + 1;
-  if (!over()) return 1;
-  const els = [...document.querySelectorAll('h1, h2')].map(e => [e, parseFloat(getComputedStyle(e).fontSize)]);
-  for (let s = 0.95; s >= 0.66; s -= 0.035) { els.forEach(([e, f]) => e.style.fontSize = (f * s) + 'px'); if (!over()) return s; }
-  return 0; })()"""
+  const b = document.querySelector('.block'), tt = document.body.classList.contains('texttop'),
+        top = document.body.classList.contains('nophoto') ? 150 : 400;
+  const over = () => (tt ? b.getBoundingClientRect().bottom > 760 : b.firstElementChild.getBoundingClientRect().top < top)
+                     || b.scrollWidth > b.clientWidth + 1;
+  const fit = (() => {
+    if (!over()) return 1;
+    const els = [...document.querySelectorAll('h1, h2')].map(e => [e, parseFloat(getComputedStyle(e).fontSize)]);
+    for (let s = 0.95; s >= 0.66; s -= 0.035) { els.forEach(([e, f]) => e.style.fontSize = (f * s) + 'px'); if (!over()) return s; }
+    return 0; })();
+  const ph = document.querySelector('.tph');  // text at the top: the photo fills the space under the text, never behind it
+  if (ph) ph.style.top = (b.getBoundingClientRect().bottom + 28) + 'px';
+  return fit; })()"""
 
 
 def _hi(text, word):
     t = html.escape(text)
     w = html.escape(word or "")
-    return t.replace(w, f'<span class="hi">{w}</span>', 1) if w and w in t else t
+    t = t.replace(w, f'<span class="hi">{w}</span>', 1) if w and w in t else t
+    # numbers with % or a currency sign stay left-to-right inside a Sorani line («2.4%», not «%2.4»)
+    return re.sub(r"(?<![\w.,])(\$?\d[\d.,]*(?:\s?[%٪€])?)", r'<bdi dir="ltr">\1</bdi>', t)
 
 
-def duo_html(p, iso_date, photo_uri=None):
+def duo_html(p, iso_date, photo_uri=None, brand="de"):
     e = html.escape
     B = BRANDS["de"]
     km = p["kmr"]
+    if brand != "de":  # Kurdemalan (Canada)
+        B = {"name": "کوردەماڵان", "en": "KURDEMALAN CANADA", "handle": "@kurdemalan.ca"}
+        r = (p.get("region") or "ca").lower()
+        col = REGIONS.get(r, ("", "#c8102e"))[1]
+        st = ""
+        if r != "ca" and r in KM_REGION_EN:  # the province's official name; none for news about all of Canada
+            fl = HERE / "flags" / f"{r}.svg"
+            flag = f'<img src="{fl.resolve().as_uri()}" style="object-position:{FLAG_POS.get(r, "50% 50%")}">' if fl.exists() else ""
+            st = f'<div class="st" style="--r:{col}">{flag}<span>{e(KM_REGION_EN[r])}</span></div>'
+        return _duo_page(p, km, B, st, photo_uri, DUO_KM_CSS, f"--foot:{col}")
     r = (p.get("region") or "de").lower()
     st = ""
     if r != "de":  # the state's own German name (Nordrhein-Westfalen), never translated; other places: "region_de"
@@ -647,16 +689,27 @@ def duo_html(p, iso_date, photo_uri=None):
         flag = f'<img src="{fl.resolve().as_uri()}">' if fl.exists() else ""
         if name:
             st = f'<div class="st" style="--r:{col}">{flag}<span>{e(name)}</span></div>'
+    return _duo_page(p, km, B, st, photo_uri)
+
+
+def _duo_page(p, km, B, st, photo_uri, extra_css="", body_vars=""):
+    e = html.escape
     logo = (f'<div class="badge">{sun()}<div><div class="nm">{e(B["name"])}</div><div class="en">{e(B["en"])}</div></div></div>')
     src_ck, src_km = p.get("source_name_orig") or p.get("source_name", ""), ""
     credit = e((p.get("photo") or {}).get("credit", ""))
-    body_cls = "" if photo_uri else "nophoto"
+    body_cls = ("texttop" if p.get("text_pos") == "top" else "") if photo_uri else "nophoto"
     pos = (p.get("photo") or {}).get("pos")  # e.g. "25% 50%": which part of a wide photo the card keeps
     bg = (f' style="background-image:url(&quot;{photo_uri}&quot;){";background-position:" + e(pos) if pos else ""}"'
           if photo_uri else "")
     big = "" if photo_uri else sun("#ffffff").replace("<svg ", '<svg class="sunbg" ')
-    return (f'<!DOCTYPE html><html lang="und"><head><meta charset="utf-8"><style>{DUO_CSS}</style></head>'
-            f'<body class="{body_cls}{" has-st" if st else ""}"{bg}><div class="fade"></div>{big}{logo}{st}'
+    tph = ""
+    if body_cls == "texttop":  # the photo goes in its own box under the headlines
+        tph = f'<div class="tph"{bg}></div>'
+        bg = ""
+    if body_vars:
+        bg = (bg[:-1] + ";" + body_vars + '"') if bg else f' style="{body_vars}"'
+    return (f'<!DOCTYPE html><html lang="und"><head><meta charset="utf-8"><style>{DUO_CSS}{DUO_TOP_CSS}{extra_css}</style></head>'
+            f'<body class="{body_cls}{" has-st" if st else ""}"{bg}>{tph}<div class="fade"></div>{big}{logo}{st}'
             + (f'<div class="cr">{credit}</div>' if photo_uri and credit else "")
             + f'<div class="block"><h1>{_hi(p["title"], p.get("highlight"))}</h1><div class="bar"></div>'
               f'<h2>{_hi(km["title"], km.get("highlight"))}</h2></div>'
@@ -731,8 +784,9 @@ def main():
                                  "og:image or any good photo from the web, see PROMPT.md §3b / DE_PROMPT.md «Photos»")
             if brand == "ai4k":
                 brand = "ai4k-" + p["look"]
-            if p.get("kmr") and brand == "de":  # Dengikurd duo card: both dialects on one card (owner, 2026-12-14)
-                h.write_text(duo_html(p, data["date"], photo_uri), encoding="utf-8")
+            if isinstance(p.get("kmr"), dict) and not str(brand or "").startswith("ai4k"):
+                # two-dialect card: Dengikurd, and Kurdemalan Sorani page (owner, 2026-12-14)
+                h.write_text(duo_html(p, data["date"], photo_uri, "de" if brand == "de" else "km"), encoding="utf-8")
                 pg.goto(h.as_uri()); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(300)
                 fit = pg.evaluate(DUO_FIT_JS)
                 pg.screenshot(path=str(out / f"{slug}.jpg"), type="jpeg", quality=92)
