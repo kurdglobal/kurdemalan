@@ -1,0 +1,23 @@
+[
+ {
+  "slug": "01-chatgpt-web-search",
+  "source_url": "https://help.openai.com/en/articles/9237897-chatgpt-search",
+  "message_id": 135,
+  "text_id": 137,
+  "link": "https://t.me/AI4Kurdistan/135"
+ },
+ {
+  "slug": "03-what-is-neural-network",
+  "source_url": "https://course.elementsofai.com/5/1",
+  "message_id": 138,
+  "text_id": 140,
+  "link": "https://t.me/AI4Kurdistan/138"
+ },
+ {
+  "slug": "05-ai-fake-job-sites",
+  "source_url": "https://www.bitdefender.com/en-au/blog/hotforsecurity/fake-job-boards-ai-job-scams",
+  "message_id": 141,
+  "text_id": 143,
+  "link": "https://t.me/AI4Kurdistan/141"
+ }
+]
