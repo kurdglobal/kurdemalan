@@ -15,8 +15,12 @@
   },
   "de": {
    "instagram_username": "dengikurd.alman",
-   "note": "Dengikurd (owner, 2026-12-12): news for Kurds in Germany, Kurdemalan style in Germany's colours; every story a Sorani post then its Kurmanji twin; posts.json \"brand\": \"de\", \"account\": \"de\"; run instructions bot/DE_PROMPT.md",
-   "ig_user_id": "17841452567685912"
+   "note": "Dengikurd (owner, 2026-12-12): news for Kurds in Germany. Since 2026-12-14 ONE post per story with both dialects (duo card: Sorani headline, Kurmanji headline; caption Sorani, — — —, Kurmanji), details in the caption, more on Telegram; posts.json \"brand\": \"de\", \"account\": \"de\", each post has a \"kmr\" object; run instructions bot/DE_PROMPT.md",
+   "ig_user_id": "17841452567685912",
+   "telegram_channel": "-1005997028609",
+   "telegram_link": "https://t.me/+YBHb6hCmYIs1ZTU0",
+   "telegram_note_ckb": "📲 وردەکاریی زیاتر لە کەناڵی تێلێگرامەکەماندایە، لینکەکەی لە بایۆی پەیجەکەدایە.",
+   "telegram_note_kmr": "📲 Hûrguliyên zêdetir di kanala me ya Telegramê de ne, girêdan di bioya rûpelê de ye."
   }
  },
  "telegram_channel": "@kurdemalan_ca",

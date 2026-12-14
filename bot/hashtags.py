@@ -95,7 +95,8 @@ def check_file(path):
     data = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
     bad = 0
     for p in data.get("posts", []):
-        err, warn = problems(p.get("caption", ""), edition_of(data, p))
+        cap = p.get("caption", "") + "\n\n" + ((p.get("kmr") or {}).get("caption", "") if isinstance(p.get("kmr"), dict) else "")
+        err, warn = problems(cap, edition_of(data, p))  # duo post: the hashtags end the Kurmanji half
         for e in err:
             bad += 1; print(f'{p.get("slug")} hashtags: {e}')
         for w in warn:

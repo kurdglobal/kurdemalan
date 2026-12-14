@@ -339,6 +339,10 @@ def publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log):
             print(f"SKIP {slug}: already posted (this source is in a live {plang} post).")
             continue
         caption = p["caption"].strip()
+        duo = p.get("kmr") if isinstance(p.get("kmr"), dict) else None  # Dengikurd: both dialects in one post (owner, 2026-12-14)
+        tg_note = CONFIG.get("editions", {}).get(data.get("account") or "", {})
+        if duo and tg_note.get("telegram_note_ckb") and tg_note["telegram_note_ckb"] not in caption:
+            caption = add_block(caption, tg_note["telegram_note_ckb"])  # «more on Telegram», before the source lines
         if name_only(src):  # Kurdish news outlet: name only, no link
             caption = strip_news_links(caption)
             if plab["src"] not in caption:
@@ -358,7 +362,17 @@ def publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log):
             if credit and credit not in lc:
                 lc = add_block(lc, f"Wêne: {credit}")
             caption = caption.rstrip() + "\n\n— — —\n\n" + lc
-        if plang == "ckb":  # right-to-left alignment fix; Kurmanji (Latin, left-to-right) needs none
+        if duo:  # Sorani part (with the link), «— — —», then the Kurmanji part, which ends with the hashtags
+            kc = (duo.get("caption") or "").strip()
+            if not kc:
+                raise SystemExit(f"{slug}: kmr.caption is missing.")
+            if tg_note.get("telegram_note_kmr") and tg_note["telegram_note_kmr"] not in kc:
+                kc = add_block(kc, tg_note["telegram_note_kmr"])
+            if "Çavkanî" not in kc:
+                kc = add_block(kc, f"Çavkanî: {duo.get('source_name') or p.get('source_name_orig') or p['source_name']}")
+            # the photo credit is already in the Sorani half: once is enough in one caption
+            caption = rtl_fix(caption) + "\n\n— — —\n\n" + kc
+        elif plang == "ckb":  # right-to-left alignment fix; Kurmanji (Latin, left-to-right) needs none
             caption = rtl_fix(caption)
         if len(caption) > 2200:
             raise SystemExit(f"{slug}: caption is {len(caption)} chars (Instagram max 2200).")
@@ -372,6 +386,7 @@ def publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log):
         if url2:
             print(f"{slug}: slide 2 hosted at {url2}")
         if dry:
+            print(f"--- caption ({len(caption)} of 2200 characters)\n{caption}\n---")
             log.append({"slug": slug, "image_url": url, "image_url_2": url2, "published": False}); continue
 
         def ready(cid):

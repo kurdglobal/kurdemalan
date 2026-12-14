@@ -1,0 +1,142 @@
+"""Post a Dengikurd run to its Telegram channel «دەنگی کوردانی ئاڵمان - Dengê Kurdên Alman» (owner, 2026-12-14).
+
+    python bot/tg_de.py --check                 # the bot can post to the channel?
+    python bot/tg_de.py $WORK --dry-run         # print every message, post nothing
+    python bot/tg_de.py $WORK                   # post
+
+The owner (2026-12-14): one post per story with both dialects, details in the Instagram caption, «more details on
+Telegram». So every story becomes two Telegram messages:
+  1. the card (both headlines on it) with the two headlines in bold under it;
+  2. right after it, the full text: the post's "telegram" text (fuller than the Instagram caption; the caption if there
+     is none), its source and photo lines small (italic quote block), «— — —», then the same in Kurmanji (kmr.telegram).
+No hashtags. Telegram's limits: 1024 characters under a photo, 4096 in a text message.
+
+A source already in any images/de/*/telegram-log.json is skipped, so a run never posts twice.
+Auth: env TELEGRAM_BOT_TOKEN, the same bot as t.me/kurdemalan_ca (never print it, never commit it).
+Channel: config.json editions.de.telegram_channel (a private channel: its id). The bot is an admin with "Post messages".
+"""
+import json, pathlib, sys, time
+
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from publish import CONFIG, repo_root   # shared helpers
+import telegram as tg                   # api() (token-safe errors)
+from tg_ai4k import body, foot, visible, E
+
+ED = CONFIG.get("editions", {}).get("de", {})
+CHANNEL = ED.get("telegram_channel", "")
+
+
+def msg_link(mid):
+    c = str(CHANNEL)
+    return f"https://t.me/c/{c[4:]}/{mid}" if c.startswith("-100") else f"https://t.me/{c.lstrip('@')}/{mid}"
+
+
+def check():
+    me = tg.api("getMe")
+    print("Bot:", "@" + me.get("username", "?"))
+    chat = tg.api("getChat", {"chat_id": CHANNEL})
+    print("Channel:", chat.get("title"), "|", ("t.me/" + chat["username"]) if chat.get("username") else "private")
+    m = tg.api("getChatMember", {"chat_id": CHANNEL, "user_id": me["id"]})
+    ok = m.get("status") == "creator" or (m.get("status") == "administrator" and m.get("can_post_messages"))
+    print("Bot can post:", bool(ok))
+    if not ok:
+        raise SystemExit("The bot is not an admin of the channel with 'Post messages'.")
+
+
+def messages(p):
+    """(photo caption, full text), both HTML, for one duo post."""
+    km = p["kmr"]
+    src = p.get("source_url", "")
+    credit = ((p.get("photo") or {}).get("credit") or "").removeprefix("Photo:").strip()
+    orig = (p.get("source_name_orig") or p.get("source_name", "")).strip()
+    head = f"<b>{E(p['title'])}</b>\n\n<b>{E(km['title'])}</b>"
+    ck = body(p.get("telegram") or p["caption"])
+    kc = body(km.get("telegram") or km["caption"])
+    for note in (ED.get("telegram_note_ckb"), ED.get("telegram_note_kmr")):  # «more on Telegram» makes no sense here
+        if note:
+            ck, kc = ck.replace(note, "").strip(), kc.replace(note, "").strip()
+    parts = [E(ck), foot("سەرچاوە", "وێنە", orig, src, credit, "سەرچاوە:" in ck), "— — —",
+             E(kc), foot("Çavkanî", "Wêne", orig, src, credit, "Çavkanî:" in kc)]
+    return head, "\n\n".join(x for x in parts if x)
+
+
+def already_posted():
+    found = {}
+    root = repo_root()
+    if root:
+        for f in pathlib.Path(root).glob("images/de/*/telegram-log.json"):
+            try:
+                found.update({e["source_url"]: e["message_id"] for e in json.loads(f.read_text(encoding="utf-8"))
+                              if e.get("message_id")})
+            except (ValueError, OSError, KeyError):
+                pass
+    return found
+
+
+def save(d, log):
+    import subprocess
+    f = pathlib.Path(d) / "telegram-log.json"
+    old = []
+    try:
+        old = json.loads(f.read_text(encoding="utf-8"))
+    except (ValueError, OSError):
+        pass
+    f.write_text(json.dumps(old + log, ensure_ascii=False, indent=1), encoding="utf-8")
+    root = repo_root()
+    if not root or not any(e.get("message_id") for e in log):
+        return
+    g = lambda *a: subprocess.run(["git", "-C", root, *a], capture_output=True, text=True)
+    g("add", str(f.resolve()))
+    g("-c", "user.name=kurdemalan-bot", "-c", "user.email=bot@kurdemalan.ca", "commit", "-m", f"de telegram log {f.parent.name}")
+    g("fetch", "-q", "origin", "main"); g("rebase", "-q", "origin/main")
+    print("Pushed telegram log." if g("push", "-q", "origin", "HEAD:refs/heads/main").returncode == 0
+          else "Could not push the telegram log (saved locally).")
+
+
+def main():
+    if not CHANNEL:
+        raise SystemExit("config.json editions.de.telegram_channel is not set.")
+    if "--check" in sys.argv:
+        check(); return
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    dry = "--dry-run" in sys.argv
+    d = pathlib.Path(args[0])
+    posts = json.loads((d / "posts.json").read_text(encoding="utf-8"))["posts"]
+    if not dry:
+        check()
+    posted = {} if dry else already_posted()
+    log = []
+    try:
+        for i, p in enumerate(posts, 1):
+            slug = f'{i:02d}-{p["slug"]}'
+            if not isinstance(p.get("kmr"), dict):
+                print(f"SKIP {slug}: not a two-dialect post."); continue
+            src = p.get("source_url", "")
+            if src in posted:
+                print(f"SKIP {slug}: already on Telegram."); continue
+            card = d / f"{slug}.jpg"
+            if not card.exists():
+                print(f"SKIP {slug}: no rendered card."); continue
+            head, text = messages(p)
+            if visible(head) > 1024 or visible(text) > 4096:
+                raise SystemExit(f"{slug}: too long for Telegram ({visible(head)}/1024, {visible(text)}/4096).")
+            print(f"--- {slug} (photo caption {visible(head)}, text {visible(text)} chars)\n{head}\n\n{text}\n")
+            if dry:
+                continue
+            r = tg.api("sendPhoto", {"chat_id": CHANNEL, "caption": head, "parse_mode": "HTML"}, {"photo": card})
+            time.sleep(2)
+            t = tg.api("sendMessage", {"chat_id": CHANNEL, "text": text, "parse_mode": "HTML",
+                                       "link_preview_options": {"is_disabled": True}})
+            link = msg_link(r["message_id"])
+            print(f"PUBLISHED {slug}: {link}")
+            log.append({"slug": slug, "source_url": src, "message_id": r["message_id"], "text_id": t["message_id"],
+                        "link": link})
+            posted[src] = r["message_id"]
+            time.sleep(4)
+    finally:
+        if not dry:
+            save(d, log)
+
+
+if __name__ == "__main__":
+    main()

@@ -573,6 +573,98 @@ def card_html(p, date_label, photo_uri=None, lang="ckb", brand=None):
             f'<body class="{lay}{" has-reg" if reg else ""}{" flagonly" if " only" in reg else ""}" style="{style}">{b}</body></html>')
 
 
+# ---------------------------------------------------------------------------------------------------------------------
+# Dengikurd "duo" card (owner, 2026-12-14): ONE post per story with BOTH dialects on the card, like @rudaw.diaspora:
+# full-bleed photo, dark fade, a big Sorani headline (one key word in a red box), the Kurmanji headline under it,
+# details in the caption, more on Telegram. posts.json: a post with "kmr": {"title", "highlight", "caption", "telegram",
+# "source_name"} next to the Sorani fields. Own look, own colours (black-red-gold), our logo; nothing of Rudaw's branding.
+DUO_CSS = f"""
+@font-face{{font-family:Head;src:url('{fu("RobotoSlab-Medium.ttf")}');unicode-range:{LAT}}}
+@font-face{{font-family:Head;src:url('{fu(CKB_FONT)}');unicode-range:{ARAB}}}
+@font-face{{font-family:Head;src:url('{fu("56_Sarchia_Kurdish_Bold.ttf")}')}}
+@font-face{{font-family:Logo;src:url('{fu("57_Sarchia_Kurdistan.ttf")}')}}
+@font-face{{font-family:Slab;src:url('{fu("RobotoSlab-Medium.ttf")}')}}
+*{{margin:0;padding:0;box-sizing:border-box}}
+html,body{{width:1080px;height:1350px;overflow:hidden}}
+body{{position:relative;background:#1d1e22 center/cover no-repeat;color:#fff;font-family:Head,sans-serif}}
+.fade{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,12,.55) 0,rgba(10,10,12,0) 17%,rgba(10,10,12,0) 34%,
+  rgba(10,10,12,.72) 52%,rgba(10,10,12,.94) 70%,#0a0a0c 100%)}}
+body.nophoto .fade{{background:radial-gradient(circle at 75% 20%,#2c2e34 0,#16171a 60%)}}
+.sunbg{{position:absolute;right:-160px;top:-160px;width:720px;height:720px;opacity:.07}}
+.badge{{position:absolute;top:34px;right:36px;display:flex;align-items:center;gap:16px;direction:rtl;
+  background:rgba(17,18,20,.88);padding:12px 22px 12px 26px;border-radius:16px}}
+.badge svg{{width:54px;height:54px}}
+.badge .nm{{font-family:Logo;font-size:44px;line-height:1.05;-webkit-text-stroke:1.6px #fff;paint-order:stroke fill}}
+.badge .en{{font-family:Slab;font-size:15px;letter-spacing:3px;color:#ffce00;direction:ltr;text-align:right;margin-top:3px}}
+.cr{{position:absolute;left:18px;top:16px;font-family:Slab;font-size:16px;color:rgba(255,255,255,.92);background:rgba(0,0,0,.55);
+  padding:4px 10px;border-radius:4px;max-width:560px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+.block{{position:absolute;left:56px;right:56px;bottom:118px;display:flex;flex-direction:column;align-items:center;text-align:center}}
+body.nophoto .block{{top:0;bottom:118px;justify-content:center}}
+.pill{{display:inline-flex;align-items:center;gap:14px;background:rgba(17,18,20,.85);border:2px solid rgba(255,255,255,.22);
+  border-radius:40px;padding:6px 24px 8px 10px;margin-bottom:30px;direction:rtl}}
+.pill img{{width:46px;height:46px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #fff}}
+.pill .ck{{font-family:Head;font-size:32px;margin-top:-4px}}
+.pill .sep{{width:2px;height:30px;background:rgba(255,255,255,.35)}}
+.pill .km{{font-family:Slab;font-size:24px;letter-spacing:1px;color:#ffce00;direction:ltr}}
+.pill .dt{{font-family:Logo;font-size:28px;color:#c9ccd3;-webkit-text-stroke:.8px currentColor}}
+h1{{direction:rtl;font-weight:normal;font-size:96px;line-height:1.34;text-shadow:0 3px 18px rgba(0,0,0,.55)}}
+h1 .hi{{white-space:nowrap;background:#dd0000;color:#fff;padding:0 18px 6px;border-radius:12px;box-decoration-break:clone;-webkit-box-decoration-break:clone;text-shadow:none}}
+.bar{{width:150px;height:9px;margin:30px 0 26px;border-radius:5px;background:linear-gradient(90deg,#000 0 33.3%,#dd0000 33.3% 66.6%,#ffce00 66.6%);
+  box-shadow:0 0 0 2px rgba(255,255,255,.25)}}
+h2{{direction:ltr;font-family:Slab;font-weight:500;font-size:56px;line-height:1.28;color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.55)}}
+h2 .hi{{color:#ffce00;white-space:nowrap}}
+.stripe{{position:absolute;left:0;right:0;bottom:84px;height:12px;background:linear-gradient(180deg,#000 0 33.3%,#dd0000 33.3% 66.6%,#ffce00 66.6%)}}
+.foot{{position:absolute;left:0;right:0;bottom:0;height:84px;background:#ffce00;color:#111214;display:flex;align-items:center;
+  justify-content:space-between;padding:0 44px;direction:ltr}}
+.foot .src{{font-family:Slab;font-size:26px}} .foot .src bdi{{font-family:Head;font-size:30px}}
+.foot .src b{{font-weight:normal;font-size:28px}}
+.foot .h{{font-family:Slab;font-size:26px;font-weight:bold;direction:ltr}}
+"""
+DUO_FIT_JS = """(() => {
+  const b = document.querySelector('.block'), top = document.body.classList.contains('nophoto') ? 150 : 400;
+  const over = () => b.firstElementChild.getBoundingClientRect().top < top || b.scrollWidth > b.clientWidth + 1;
+  if (!over()) return 1;
+  const els = [...document.querySelectorAll('h1, h2')].map(e => [e, parseFloat(getComputedStyle(e).fontSize)]);
+  for (let s = 0.95; s >= 0.66; s -= 0.035) { els.forEach(([e, f]) => e.style.fontSize = (f * s) + 'px'); if (!over()) return s; }
+  return 0; })()"""
+
+
+def _hi(text, word):
+    t = html.escape(text)
+    w = html.escape(word or "")
+    return t.replace(w, f'<span class="hi">{w}</span>', 1) if w and w in t else t
+
+
+def duo_html(p, iso_date, photo_uri=None):
+    e = html.escape
+    B = BRANDS["de"]
+    km = p["kmr"]
+    r = (p.get("region") or "de").lower()
+    ck_name = p.get("region_name") or B["regions"].get(r, ("ئاڵمان", ""))[0]
+    km_name = km.get("region_name") or B["regions_kmr"].get(r, "Alman")
+    if r == "de":
+        ck_name, km_name = "ئاڵمان", "ALMAN"
+    fl = HERE / "flags" / f"de-{r}.svg"
+    flag = f'<img src="{fl.resolve().as_uri()}">' if fl.exists() else ""
+    d = datetime.date.fromisoformat(iso_date)
+    date = f"{d.day}.{d.month}".translate(KU_DIGITS)
+    pill = (f'<div class="pill">{flag}<span class="ck">{e(ck_name)}</span><span class="sep"></span>'
+            f'<span class="km">{e(km_name.upper())}</span><span class="sep"></span><span class="dt">{date}</span></div>')
+    logo = (f'<div class="badge">{sun()}<div><div class="nm">{e(B["name"])}</div><div class="en">{e(B["en"])}</div></div></div>')
+    src_ck, src_km = p.get("source_name_orig") or p.get("source_name", ""), ""
+    credit = e((p.get("photo") or {}).get("credit", ""))
+    body_cls = "" if photo_uri else "nophoto"
+    bg = f' style="background-image:url(&quot;{photo_uri}&quot;)"' if photo_uri else ""
+    big = "" if photo_uri else sun("#ffffff").replace("<svg ", '<svg class="sunbg" ')
+    return (f'<!DOCTYPE html><html lang="und"><head><meta charset="utf-8"><style>{DUO_CSS}</style></head>'
+            f'<body class="{body_cls}"{bg}><div class="fade"></div>{big}{logo}'
+            + (f'<div class="cr">{credit}</div>' if photo_uri else "")
+            + f'<div class="block">{pill}<h1>{_hi(p["title"], p.get("highlight"))}</h1><div class="bar"></div>'
+              f'<h2>{_hi(km["title"], km.get("highlight"))}</h2></div>'
+              f'<div class="stripe"></div><div class="foot"><span class="src">Çavkanî/<bdi>سەرچاوە</bdi>: <b>{e(src_ck)}</b></span>'
+              f'<span class="h">{e(B["handle"])}</span></div></body></html>')
+
+
 def launch_chromium(pw):
     """Launch Chromium. If the browser build that this Playwright version expects is not
     installed (e.g. pip installed a newer Playwright than the pre-installed browser), fall
@@ -636,6 +728,15 @@ def main():
             brand = p.get("brand") or data.get("brand")
             if brand == "ai4k":
                 brand = "ai4k-" + p["look"]
+            if p.get("kmr") and brand == "de":  # Dengikurd duo card: both dialects on one card (owner, 2026-12-14)
+                h.write_text(duo_html(p, data["date"], photo_uri), encoding="utf-8")
+                pg.goto(h.as_uri()); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(300)
+                fit = pg.evaluate(DUO_FIT_JS)
+                pg.screenshot(path=str(out / f"{slug}.jpg"), type="jpeg", quality=92)
+                print(("OVERFLOW " if not fit else "ok ") + str(out / f"{slug}.jpg"))
+                if not fit:
+                    bad.append(slug)
+                continue
             h.write_text(card_html(p, date_label, photo_uri, lang, brand), encoding="utf-8")
             pg.goto(h.as_uri()); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(300)
             if lang == "ckb" and CKB_SCALE != 1:

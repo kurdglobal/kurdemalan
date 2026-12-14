@@ -185,8 +185,16 @@ def main():
         return
     data = json.loads(open(sys.argv[1], encoding="utf-8").read())
     bad = 0
+    # Dengikurd duo posts (owner, 2026-12-14): the Sorani fields and a "kmr" object with the Kurmanji ones, in ONE post.
+    # Check each half with its own dialect's rules.
+    halves = []
     for p in data.get("posts", []):
-        plang = p.get("lang") or data.get("lang")  # AI4Kurdistan: Sorani and Kurmanji posts in one file
+        if isinstance(p.get("kmr"), dict):
+            halves.append(({k: v for k, v in p.items() if k != "kmr"}, "ckb"))
+            halves.append(({"slug": p.get("slug", "") + " (kmr)", **p["kmr"]}, "kmr"))
+        else:
+            halves.append((p, p.get("lang") or data.get("lang")))
+    for p, plang in halves:
         rules = KMR if plang == "kmr" else CKB
         for where, t in texts(p):
             if plang == "kmr":

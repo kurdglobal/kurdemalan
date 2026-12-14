@@ -6,14 +6,19 @@ Germany**. The owner (2026-12-12): «هەواڵ و زانیاریی گرنگ ک�
 ئەڵمانیا». So it is Kurdemalan, made for Germany: the same kind of stories, the same card layouts and the same caption
 style, in Germany's colours (render.py brand "de": graphite, the black-red-gold stripe, the German states' flags).
 
-**Two dialects: every story is a Sorani post and the same story as a Kurmanji post (the owner, 2026-12-12)**, both on
-@dengikurd.alman.
-
-**Post order: one Sorani post, then its Kurmanji twin (the owner, 2026-12-13):** S1 K1, S2 K2, S3 K3, S4 K4, S5 K5,
-S6 K6. Publish (and write posts.json) in this order. The «blocks of three» order (K1 K2 K3, S1 S2 S3…) of 2026-12-12 is
-CANCELLED for good: the owner deleted the posts made that way («ئەوەی کە سێ هەواڵ کرمانجی سێ هەواڵ سۆرانی بە تەواوی
-کەنسەڵە، نامانەوێت بەکاری بێنینی تر»). Never use it again, and there is no "multiple of 3" check before publishing.
-- If publishing fails half-way, report which posts are live and which twin is missing.
+**ONE post per story, BOTH dialects in it (the owner, 2026-12-14; replaces the Sorani post + Kurmanji twin of
+2026-12-12/13):** «لەمەبەدوا هەواڵەکانی ئەڵمانیا بە ستایلی ئەم پەیجە دابنێ [rudaw.diaspora]. واتە یەک پۆست بۆ هەردوو
+زمانەکە و لە وێنەی پۆستەکەدا هەردوو شێوەزارەکە. سەردێڕی گەورە بۆ هەردوو شێوەزارەکە دابنێ و وردەکاری لە کەپشن بنووسە و
+بڵێ وردەکاریی زیاتر لە تلگرامە». So:
+- **The card** (render.py "duo" card, automatic for a post with a `"kmr"` object): the photo full-bleed, a big Sorani
+  headline with one key phrase in a red box (`"highlight"`), the Kurmanji headline under it (its key phrase in gold,
+  `kmr.highlight`), the state pill with flag and date, source in the footer. No points, no tag, no sub on this card:
+  the headline carries the story.
+- **The Instagram caption** = the Sorani details, «— — —», the Kurmanji details (publish.py joins them and adds
+  the «more on Telegram» line, source and photo lines). Concise: the key facts only.
+- **Telegram** (channel «دەنگی کوردانی ئاڵمان - Dengê Kurdên Alman»): the card, then the full details in both dialects
+  (`"telegram"` and `kmr.telegram`), posted by bot/tg_de.py right after Instagram.
+- Never publish a separate Kurmanji post again, and never a story twice.
 
 **Headlines must be clear and mean something (the owner, 2026-12-13).** The owner deleted run 2026-12-13-b partly for
 its headlines: «زیادەی منداڵ» (a word-for-word «Kinderzuschlag», meaningless in Kurdish) and «شەمەندەفەری یەدەگ لە دژی
@@ -27,7 +32,7 @@ Everything in PROMPT.md that is not about Canada applies here word for word, in 
 - the RED LINE (Kurdistan, not the four states) and «Not so much "free"» at the top;
 - §2 accuracy: every fact verified on the original or a major source, and linked;
 - §3 posts.json fields, §3b photos (for Dengikurd: the wider photo sources in the next section, always with credit; a photo on every post if at all possible),
-  §3c varied layouts, the «Hashtags» rules, §3d language check (natural Kurdish, the owner's word lists first, points in
+  (§3c layouts do not apply: Dengikurd uses the duo card), the «Hashtags» rules, §3d language check (natural Kurdish, the owner's word lists first, points in
   one tense, wordcheck.py and dict.py);
 - the caption style: emoji and dot on their own line, the Kurdish text below, the source line and the photo line.
 
@@ -68,7 +73,7 @@ WORK=images/de/$(date -u +%F)-$RUN; [ -e $WORK ] && WORK=$WORK-2; mkdir -p $WORK
 - If `--check` fails, stop and report the error. Never post any other way.
 - The owner's dictionary is in the private repo, as in PROMPT.md §0. Never copy it into this public repo.
 
-## 1. Schedule and mix: 2 runs a day, 6 stories per run or more when needed (each Sorani + Kurmanji)
+## 1. Schedule and mix: 2 runs a day, 6 stories per run or more when needed (each one post, both dialects)
 - The owner: «ڕۆژانە دوو جار … هەر جار 6 هەواڵ … لە کاتی پیکی سەوشیاڵ میدیای ئەڵمانیا». The runs start at 07:15 and
   16:15 UTC, so the posts go out at about 9:00 and 18:00 German time (10:00 and 19:00 in summer): German studies name the
   morning (8–12) and the early evening (16–18) as the best times. The weekly reach report (reports/reach-*.md) will show
@@ -99,7 +104,7 @@ WORK=images/de/$(date -u +%F)-$RUN; [ -e $WORK ] && WORK=$WORK-2; mkdir -p $WORK
   A rare, very important world event (like the Barič explosives-factory blast in Serbia, 12 Dec 2026) also gets a post
   (`"category": "world"`, `"region_name"` with the country: «سربستان» / «Sirbistan»).
 - **More than 6 stories is allowed when the day needs it** (the owner, 2026-12-13): add stories rather than drop an
-  important one (each still a Sorani post and its Kurmanji twin). Keep within Instagram's 100 posts per 24 hours.
+  important one (each one post with both dialects). Keep within Instagram's 100 posts per 24 hours.
 
 ## 2. Sources
 - Federal and state offices first: bundesregierung.de, bundestag.de, bmas.de, bmi.bund.de, bamf.de, arbeitsagentur.de,
@@ -116,10 +121,25 @@ Same fields as PROMPT.md §3, plus at the top level `"brand": "de"`, `"account":
   `ni` Niedersachsen, `be` Berlin, `hh` Hamburg, `hb` Bremen, `he` Hessen, `bw` Baden-Württemberg, `by` Bayern.
   Any other state: `"region_name"` with its name (grey label). Every post has a region.
 - **Categories:** as in PROMPT.md, with `"germany"` (red) instead of `"canada"`.
-- **Layouts:** vary them as in PROMPT.md §3c (clean, panel, poster, split; classic without a photo).
-- **The Kurmanji twin** of each Sorani post (order: the Sorani post, then its Kurmanji twin, see the top of this file): the same `slug` + `-kmr`, `category`, `region`, `layout`,
-  `photo`, `source_url`, `source_name_orig`, plus `"lang": "kmr"` and its own `tag`, `title`, `points`, `source_name`,
-  `caption`. Write it as natural, original Kurmanji, never a word-by-word translation of the Sorani.
+- **One post per story** (the duo card, see the top of this file). Fields:
+```json
+{"slug": "kindergeld-ohne-antrag", "category": "money", "region": "de",
+ "photo": {"file": "photos/01.jpg", "credit": "Photo: … / Wikimedia Commons / CC BY 2.0", "source": "https://…"},
+ "source_url": "https://www.bundesregierung.de/…", "source_name_orig": "Die Bundesregierung",
+ "source_name": "حکوومەتی فیدراڵی ئاڵمان",
+ "title": "یارمەتیی منداڵ لە 2027ەوە بێ داواکاری دەدرێت", "highlight": "بێ داواکاری",
+ "caption": "Sorani details for Instagram (no hashtags here)",
+ "telegram": "Sorani full text for Telegram",
+ "kmr": {"title": "Ji 2027an ve Kindergeld bê serlêdan tê dayîn", "highlight": "bê serlêdan",
+         "source_name": "Hikûmeta Federal a Alman",
+         "caption": "Kurmanji details for Instagram, ending with the hashtag line",
+         "telegram": "Kurmanji full text for Telegram"}}
+```
+- **Headlines:** Sorani about 6–9 words (at most ~55 characters), Kurmanji about the same; render.py shrinks them a little
+  if needed and exits 2 if they still do not fit. `highlight` / `kmr.highlight`: 1–3 words copied exactly from the title
+  (the key fact: the amount, the date, «بێ داواکاری»); leave it out if nothing stands out.
+- Write the Kurmanji as natural, original Kurmanji, never a word-by-word translation of the Sorani.
+- No `layout`, `tag`, `sub` or `points` for these posts.
 
 ### 3a. Words for Germany
 - **German terms:** the reader deals with German offices, so give the German word they will see on letters and sites.
@@ -140,9 +160,16 @@ Same fields as PROMPT.md §3, plus at the top level `"brand": "de"`, `"account":
   Kurdemalan Kurmanji (Kanûna Pêşîn…).
 
 ## 4. Captions
-As on Kurdemalan, each post in its own dialect. Concise but complete: what happened or what it is, who it affects, the
-date it starts, what to do (step by step where it helps), where to get help (an official advice office), and the source.
-publish.py adds «سەرچاوە:» / «Çavkanî:» and «وێنە:» / «Wêne:».
+Two texts per dialect (the owner, 2026-12-14: details in the caption, more on Telegram):
+- **`caption` / `kmr.caption` (Instagram):** the key facts in 3–5 short paragraphs: what it is, who it affects, the date,
+  what to do. About 500–700 characters per dialect: Instagram allows 2200 for the whole caption (both dialects, the
+  Telegram lines, sources, hashtags); publish.py stops if it is longer. Emoji and dot on their own line as on Kurdemalan.
+  Hashtags only at the end of `kmr.caption`.
+- **`telegram` / `kmr.telegram` (Telegram):** the full story: everything in the caption plus the background, every
+  condition and step, deadlines, where to get help. Up to about 1800 characters per dialect (Telegram's limit is 4096
+  for both). No hashtags.
+- publish.py adds, in each half, the line «📲 وردەکاریی زیاتر لە کەناڵی تێلێگرامەکەماندایە…» / «📲 Hûrguliyên zêdetir…»
+  (config.json editions.de), «سەرچاوە:» with the link, «Çavkanî:», and «وێنە:» once. Do not write these yourself.
 - **Hashtags:** at most 5, by the PROMPT.md «Hashtags» rules, with **#Dengikurd** last (one brand tag). Use the German
   tags people search: the place (#Köln, #NRW, #Berlin, #Hamburg), the topic (#Einbürgerung, #Bürgergeld, #Kindergeld,
   #Ausbildung, #Deutschlandticket), one Kurdish tag (#Kurden, #Kurdistan, #KurdenInDeutschland), #Deutschland.
@@ -154,8 +181,10 @@ Before you choose stories, read the posts.json of the last 7 days (`images/de/*/
 python bot/wordcheck.py $WORK/posts.json     # must print OK
 python bot/render.py $WORK/posts.json $WORK  # exit 2 = text too long: shorten and run again
 ```
-- Open every `$WORK/*.jpg` with the Read tool: text readable, nothing cut off, right-to-left correct on Sorani cards,
-  the state label and flag right, the Kurmanji twin the same story and layout.
+- Open every `$WORK/*.jpg` with the Read tool: both headlines readable, nothing cut off, the red box on the right words,
+  right-to-left correct in Sorani, the state pill and flag right.
+- `python bot/publish.py $WORK/posts.json $WORK --dry-run` and `python bot/tg_de.py $WORK --dry-run` print every
+  finished caption and Telegram text without posting: read them, both dialects, before the real run.
 - Read every title, point and caption once more in both dialects. A card cannot be fixed after publishing.
 ```bash
 python bot/publish.py $WORK/posts.json $WORK
@@ -163,11 +192,17 @@ git add $WORK && git commit -q -m "Dengikurd $(basename $WORK): posts.json" && g
 ```
 publish.py posts each post as one image on @dengikurd.alman in posts.json order and pushes publish-log.json. If it fails
 half-way, do NOT retry and do NOT delete anything: report exactly which posts are live.
-- Publish ONLY to @dengikurd.alman. Never touch @kurdemalan.ca, @kurdemalan.ca_k, @ai4kurdistan or any Telegram channel
-  (Dengikurd has no Telegram channel yet).
+Then Telegram (the owner, 2026-12-14), only for the posts that went live on Instagram:
+```bash
+python bot/tg_de.py --check            # the bot can post to «دەنگی کوردانی ئاڵمان - Dengê Kurdên Alman»
+python bot/tg_de.py $WORK              # card + full text per story, pushes telegram-log.json
+```
+If Telegram fails, Instagram stays as it is; report the error.
+- Publish ONLY to @dengikurd.alman and its own Telegram channel (config.json editions.de.telegram_channel). Never touch
+  @kurdemalan.ca, @kurdemalan.ca_k, @ai4kurdistan, t.me/kurdemalan_ca or t.me/AI4Kurdistan.
 - Instagram auth is a network secret added by the proxy. Never try to print, find or log any token. Never run env,
   printenv, set or export -p.
 
 ## 6. Finish
-A short summary: run letter, the Instagram links (Sorani and Kurmanji), for each story its category, region, layout and
+A short summary: run letter, the Instagram links and the Telegram links, for each story its category, region, layout and
 source, stories skipped and why, and any errors or warnings.
