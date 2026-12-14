@@ -1,0 +1,143 @@
+# Kurdemalan SE run: instructions for the cloud agent (the owner's fourth page, 2026-12-14; 2 runs a day)
+
+Kurdemalan SE (instagram.com/kurdemalan.se, handle @kurdemalan.se, name «Kurdemalan - Swêd * کوردەماڵان - سوید», bio
+«ھەواڵ و زانیاریی بۆ کوردانی سوید / Nûçe û agahî ji bo Kurdên Swêd») is news and useful information **for Kurds living in
+Sweden**. It is Kurdemalan DE made for Sweden: the same kind of stories, the same two-dialect card and the same caption
+style, in Sweden's colours (render.py brand "se": a yellow box on the key words, the blue-yellow bar, a blue footer,
+badge «کوردەماڵان» / KURDEMALAN SE). Read bot/DE_PROMPT.md once: everything in it applies here, except what this file
+changes. Where the two disagree, THIS file wins for Kurdemalan SE.
+
+**ONE post per story, BOTH dialects in it** (as on Kurdemalan DE):
+- **The card** (render.py duo card, automatic for a post with a `"kmr"` object): the photo, a big Sorani headline with one
+  key phrase in the yellow box (`"highlight"`), the Kurmanji headline under it (`kmr.highlight`, the SAME fact), at the top
+  left the region's Swedish name («Stockholm», «Skåne»; nothing for news about all of Sweden), source in the footer.
+  No points, no tag, no sub.
+- **The Instagram caption** = the Sorani details, «— — —», the Kurmanji details (publish.py joins them and adds the source
+  and photo lines).
+- **No Telegram channel yet.** Do not run tg_de.py for this page. Until the owner adds a channel, the caption carries all
+  the details that matter (see §4) and never says «more on Telegram».
+- Never a separate Kurmanji post, never a story twice.
+
+Headlines: a complete Kurdish sentence that says WHO does WHAT for WHOM (DE_PROMPT.md «Headlines must be clear»). Never
+coin a Kurdish name for a Swedish programme by translating its Swedish word; describe what it gives and put the Swedish
+name in brackets in the caption.
+
+PROMPT.md applies as DE_PROMPT.md says: the RED LINE, «Not so much "free"», §2 accuracy (every fact verified and linked),
+§3 fields, §3d language check, the caption style. DE_PROMPT.md «Photos» applies word for word: a photo on EVERY post, from
+any website, credit «Photo: <site>», and the photo-fit order (both headlines together at the bottom → `photo.pos` →
+`"text_pos": "top"` → `"split"` last; never text over a face).
+
+## RED LINE for Sweden, in short
+- Kurds in Sweden come from all four parts of Kurdistan. Never «کوردانی تورکیا/عێراق/ئێران/سووریا», «Kurdên Tirkiyeyê»,
+  "Turkish Kurds". Write «کوردانی باکوور/باشوور/ڕۆژهەڵات/ڕۆژاوا», «Kurdên Bakur/Başûr/Rojhilat/Rojava», or just «کوردان».
+- Swedish authorities group people by citizenship. Report what an authority decided as the authority's act, but never
+  call Kurds by a state's name in our own voice; quote in «…» if needed.
+- Asylum, residence permit and deportation news: the facts, the law and what people can do (deadlines, official help).
+  No panic, no rumours. Stay neutral on parties and organisations.
+
+## 0. Setup (you are in the root of the kurdemalan GitHub repo)
+```bash
+python -m pip install -q playwright
+ls -d /opt/pw-browsers/chromium* >/dev/null 2>&1 || python -m playwright install --with-deps chromium
+python bot/publish.py --check --lang se   # must say: Publishing as: kurdemalan.se 17841480887023617
+case $(date -u +%H) in 0[0-9]|1[0-1]) RUN=a;; *) RUN=b;; esac   # a = morning run, b = evening run
+WORK=images/se/$(date -u +%F)-$RUN; [ -e $WORK ] && WORK=$WORK-2; mkdir -p $WORK/photos; echo "run $RUN, work dir $WORK"
+```
+- If `--check` fails, stop and report the error. Never post any other way.
+- The owner's dictionary is in the private repo, as in PROMPT.md §0. Never copy it into this public repo.
+
+## 1. Schedule and mix: 2 runs a day, 6 stories per run (each one post, both dialects)
+- The runs start at 07:45 and 16:45 UTC (about 9:00 and 18:00 Swedish time in winter), half an hour after Kurdemalan DE.
+- Each run, 6 stories, a balanced mix (never 6 of one kind):
+  1. **Two stories that change daily life** (`"category": "sweden"`, `"money"`, `"housing"`, `"health"`…): new laws and
+     the dates they start; residence permits (uppehållstillstånd), citizenship (medborgarskap), asylum and family
+     reunion rules; barnbidrag, bostadsbidrag, försörjningsstöd, pensions, taxes; rent and electricity prices; health
+     care (1177, vårdcentral); strikes in transport; severe weather warnings (SMHI).
+  2. **One opportunity** (`"jobs"`, `"community"`): jobs, SFI and Swedish courses, validation of foreign qualifications
+     and diplomas, CSN study support, programmes for newcomers, with the deadline and how to apply.
+  3. **One practical guide** (`"community"`): step by step: getting a personnummer, registering with Skatteverket, BankID,
+     choosing a vårdcentral, a förskola place, exchanging a driving licence, a tax return, renewing a permit at
+     Migrationsverket. Build guides as a series and never repeat one (check `images/se/*/posts.json`).
+  4. **One story from a region where many Kurds live** (`"region"` below): local news that matters to residents.
+  5. **One Kurdish community story or event** (`"community"`, `"events"`, `"culture"`): Newroz, concerts, festivals,
+     Kurdish associations' public events, Kurdish mother-tongue teaching (modersmålsundervisning), Kurdish achievements
+     in Sweden. Kurdish outlets are named only, no link (PROMPT.md); verify on the organiser's own page.
+- **Focus on where most Kurds live:** the Stockholm region (Stockholm, Botkyrka, Södertälje, Huddinge, Järfälla,
+  Sundbyberg), Uppsala, Västra Götaland (Göteborg), Skåne (Malmö), Örebro, Västmanland (Västerås), Östergötland
+  (Norrköping, Linköping). National news that affects everyone comes first.
+- Big news too, not only services: the day's important Swedish political, economic and sports news (Riksdag and
+  government decisions, the economy and prices, the national teams), reported neutrally; a rare, very important world
+  event gets a post (`"category": "world"`).
+- If there is not enough real news, use another practical guide or opportunity. Never fill a slot with weak news.
+  More than 6 stories is allowed when the day needs it.
+
+## 2. Sources
+- Authorities first: regeringen.se, riksdagen.se, migrationsverket.se, forsakringskassan.se, skatteverket.se,
+  arbetsformedlingen.se, informationsverige.se, krisinformation.se, smhi.se, 1177.se, csn.se, skolverket.se,
+  polisen.se, the regions' and municipalities' own sites (stockholm.se, regionstockholm.se, goteborg.se, malmo.se,
+  uppsala.se…), SL / Västtrafik / Skånetrafiken.
+- News: SVT Nyheter, Sveriges Radio (also its Kurdish service: name only, it is a Kurdish-language outlet), TT, Dagens
+  Nyheter, Svenska Dagbladet, Göteborgs-Posten, Sydsvenskan, the local SVT/P4 newsrooms; Aftonbladet and Expressen
+  never as the only source.
+- Never: rumours from social media, copied text from other pages or channels.
+
+## 3. posts.json
+Same fields as DE_PROMPT.md §3, with at the top level `"brand": "se"`, `"account": "se"`, `"lang": "ckb"`.
+- **`"region"`** (the pill on the card): `se` (all Sweden / national: no pill), `ab` Stockholm, `o` Västra Götaland,
+  `m` Skåne, `c` Uppsala, `t` Örebro, `u` Västmanland, `e` Östergötland (the official county letters). Any other
+  region or a place abroad: `"region_local"` with its Swedish name («Dalarna», «Norge»).
+- **Categories:** as in PROMPT.md, with `"sweden"` instead of `"canada"`.
+- One post per story, the same JSON shape as DE_PROMPT.md §3 (`title`, `highlight`, `caption`, `kmr` with `title`,
+  `highlight`, `source_name`, `caption`). No `telegram` fields while there is no channel.
+
+### 3a. Words for Sweden
+- **Sweden = «سوید» / «Swêd»** (the owner's page name, 2026-12-14): «لە سوید»، «کوردانی سوید»، «li Swêdê», «Kurdên Swêd».
+  The Swedish tag #Sverige stays as a search hashtag.
+- **Swedish terms:** give the Swedish word the reader will see on letters and sites, in brackets after a Kurdish
+  explanation: «مۆڵەتی نیشتەجێبوون (uppehållstillstånd)», «یارمەتیی منداڵ (barnbidrag)», «فەرمانگەی کۆچ
+  (Migrationsverket)»; Kurmanji the same: «destûra rûniştinê (uppehållstillstånd)». Never build a Kurdish word from Swedish.
+- **Places: never translate them.** Sorani: the ckb.wikipedia spelling, else the Swedish pronunciation in Kurdish letters
+  (ستۆکهۆڵم، مالمۆ، ئوپسالا), with the Kurdish «ه» (not «ھ»); add the Swedish spelling in brackets the first time when it
+  helps. Kurmanji and the region pill: the official Swedish names as the source writes them (Göteborg, Skåne, Västerås).
+- **Money:** Swedish krona = «کرۆن» / «kron» («500 کرۆن», «500 kron»). Sweden has no legal minimum wage: never write one.
+- **Course = «کۆرس» / «Kurs»**, never «خول» / «Qurs»: «کۆرسی SFI (Svenska för invandrare)», «Kursa SFI».
+- All the owner's word rules in PROMPT.md and the memory of Kurdemalan DE apply (میتر/کیلۆمیتر, «distirê», no «بێبەرامبەر»).
+
+## 4. Captions
+- **`caption` / `kmr.caption`:** the key facts in 3–6 short paragraphs: what it is, who it affects, the date, what to do,
+  where to get help. About 700–900 characters per dialect (no Telegram yet, so the caption holds the details);
+  the whole caption must stay under Instagram's 2200 characters, publish.py stops if it is longer. Emoji and dot on
+  their own line. Hashtags only at the end of `kmr.caption`.
+- publish.py adds «سەرچاوە:» with the link, «Çavkanî:», and «وێنە:» once. Do not write these yourself.
+- **Hashtags: a mix of Sorani, Kurmanji and Swedish.** At most 5, at the end of `kmr.caption`, in this order:
+  1–2. Swedish tags people search: the topic or authority (#Migrationsverket, #Försäkringskassan, #SFI, #Barnbidrag)
+       and/or the place (#Stockholm, #Göteborg, #Malmö, #Sverige);
+  3. ONE Sorani tag (#کوردانی_سوید, #هەواڵی_سوید, or the topic), words joined with «_»;
+  4. ONE Kurmanji tag with its own letters (#KurdênSwêd, #Kurdî, #Nûçe);
+  5. #KurdemalanSE, last.
+  Example: `#Migrationsverket #Sverige #کوردانی_سوید #KurdênSwêd #KurdemalanSE`. wordcheck.py (via hashtags.py) stops the
+  run if one of the three languages is missing or #KurdemalanSE is not last.
+
+## 5. Check, render, publish (Instagram is live)
+Before you choose stories, read the posts.json of the last 7 days (`images/se/*/posts.json`): never post a story twice.
+```bash
+python bot/wordcheck.py $WORK/posts.json     # must print OK
+python bot/render.py $WORK/posts.json $WORK  # exit 2 = text too long: shorten and run again
+```
+- Open every `$WORK/*.jpg` with the Read tool: both headlines readable, nothing cut off, the yellow box on the right
+  words, right-to-left correct in Sorani, the region pill right, the photo fitted (DE_PROMPT.md «Photos»).
+- `python bot/publish.py $WORK/posts.json $WORK --dry-run`: read every finished caption, both dialects.
+```bash
+python bot/publish.py $WORK/posts.json $WORK
+git add $WORK && git commit -q -m "Kurdemalan SE $(basename $WORK): posts.json" && git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:refs/heads/main
+```
+publish.py posts each post as one image on @kurdemalan.se in posts.json order and pushes publish-log.json. If it fails
+half-way, do NOT retry and do NOT delete anything: report exactly which posts are live.
+- Publish ONLY to @kurdemalan.se. Never touch @kurdemalan.ca, @kurdemalan.ca_k, @kurdemalan.de, @ai4kurdistan or any
+  Telegram channel.
+- Instagram auth is a network secret added by the proxy. Never try to print, find or log any token. Never run env,
+  printenv, set or export -p.
+
+## 6. Finish
+A short summary: run letter, the Instagram links, for each story its category, region and source, stories skipped and
+why, and any errors or warnings.

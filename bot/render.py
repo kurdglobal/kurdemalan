@@ -630,6 +630,24 @@ h1 .hi,h2 .hi{background:#d52b1e}
 .foot{background:var(--foot,#c8102e);color:#fff}
 .badge{background:rgba(13,27,52,.9)} .badge .en{color:#f2b705}
 """
+# Kurdemalan SE (owner, 2026-12-14: a fourth page, @kurdemalan.se, for Kurds in Sweden): the same duo card as Kurdemalan DE
+# in Sweden's colours: a yellow box on the key words, the blue-yellow bar and stripe, a blue footer.
+DUO_SE_CSS = """
+h1 .hi,h2 .hi{background:#fecc00;color:#0b2545}
+.bar{background:linear-gradient(90deg,#006aa7 0 35%,#fecc00 35% 65%,#006aa7 65%)}
+.stripe{background:linear-gradient(180deg,#006aa7 0 38%,#fecc00 38% 62%,#006aa7 62%);height:12px;bottom:84px}
+.foot{background:#006aa7;color:#fff}
+.badge{background:rgba(0,38,77,.9)} .badge .en{color:#fecc00}
+"""
+# region pill: the Swedish name only (as the German page shows the state's German name); "se" = all Sweden, no pill
+SE_REGIONS = {"se": ("هەموو سوید", "#006aa7"), "ab": ("", "#1f5fa8"), "o": ("", "#2e7d32"), "m": ("", "#c62828"),
+              "c": ("", "#6a1b9a"), "t": ("", "#ad5a00"), "u": ("", "#00838f"), "e": ("", "#455a64")}
+SE_REGIONS_KMR = {"se": "Hemû Swêd", "ab": "Stockholm", "o": "Västra Götaland", "m": "Skåne", "c": "Uppsala",
+                  "t": "Örebro", "u": "Västmanland", "e": "Östergötland"}
+BRANDS["se"] = dict(BRANDS["de"], **{"en": "KURDEMALAN SE", "en_kmr": "SWÊD", "handle": "@kurdemalan.se",
+    "flag_prefix": "se-", "colors": {"sweden": "#006aa7"}, "regions": SE_REGIONS, "regions_kmr": SE_REGIONS_KMR, "duo_css": DUO_SE_CSS})
+COUNTRY_BRANDS = ("de", "se")  # duo pages for one country (Kurdemalan DE, Kurdemalan SE)
+
 KM_REGION_EN = {"bc": "British Columbia", "on": "Ontario", "qc": "Québec"}  # official names, never translated
 
 # "text_pos": "top" (owner, 2026-12-14: «مەرج نیە تێکستەکە هەمیشە لە خوارەوە بێت», faces must never be under the text):
@@ -679,9 +697,9 @@ def _hi(text, word):
 
 def duo_html(p, iso_date, photo_uri=None, brand="de"):
     e = html.escape
-    B = BRANDS["de"]
+    B = BRANDS.get(brand) if brand in COUNTRY_BRANDS else BRANDS["de"]
     km = p["kmr"]
-    if brand != "de":  # Kurdemalan (Canada)
+    if brand not in COUNTRY_BRANDS:  # Kurdemalan (Canada)
         B = {"name": "کوردەماڵان", "en": "KURDEMALAN CANADA", "handle": "@kurdemalan.ca"}
         r = (p.get("region") or "ca").lower()
         col = REGIONS.get(r, ("", "#c8102e"))[1]
@@ -691,16 +709,16 @@ def duo_html(p, iso_date, photo_uri=None, brand="de"):
             flag = f'<img src="{fl.resolve().as_uri()}" style="object-position:{FLAG_POS.get(r, "50% 50%")}">' if fl.exists() else ""
             st = f'<div class="st" style="--r:{col}">{flag}<span>{e(KM_REGION_EN[r])}</span></div>'
         return _duo_page(p, km, B, st, photo_uri, DUO_KM_CSS, f"--foot:{col}")
-    r = (p.get("region") or "de").lower()
+    r = (p.get("region") or brand).lower()
     st = ""
-    if r != "de":  # the state's own German name (Nordrhein-Westfalen), never translated; other places: "region_de"
-        name = p.get("region_de") or B["regions_kmr"].get(r) or km.get("region_name") or p.get("region_name") or ""
+    if r != brand:  # the state's own German name (Nordrhein-Westfalen), never translated; other places: "region_de"
+        name = p.get("region_de") or p.get("region_local") or B["regions_kmr"].get(r) or km.get("region_name") or p.get("region_name") or ""
         col = B["regions"].get(r, ("", "#455a64"))[1]
-        fl = HERE / "flags" / f"de-{r}.svg"
+        fl = HERE / "flags" / f"{B['flag_prefix']}{r}.svg"
         flag = f'<img src="{fl.resolve().as_uri()}">' if fl.exists() else ""
         if name:
             st = f'<div class="st" style="--r:{col}">{flag}<span>{e(name)}</span></div>'
-    return _duo_page(p, km, B, st, photo_uri)
+    return _duo_page(p, km, B, st, photo_uri, B.get("duo_css", ""))
 
 
 HI_STYLE = ""  # posts.json top-level "hi_style" sets it for the whole run
@@ -849,9 +867,9 @@ def main():
                 brand = "ai4k-" + p["look"]
             if isinstance(p.get("kmr"), dict) and not str(brand or "").startswith("ai4k"):
                 # two-dialect card: Dengikurd, and Kurdemalan Sorani page (owner, 2026-12-14)
-                if brand != "de" and photo_uri and not p.get("hi_color"):
+                if brand not in COUNTRY_BRANDS and photo_uri and not p.get("hi_color"):
                     p["_hic"] = auto_hi_color(ph, p.get("text_pos"), (p.get("photo") or {}).get("pos"))
-                h.write_text(duo_html(p, data["date"], photo_uri, "de" if brand == "de" else "km"), encoding="utf-8")
+                h.write_text(duo_html(p, data["date"], photo_uri, brand if brand in COUNTRY_BRANDS else "km"), encoding="utf-8")
                 pg.goto(h.as_uri()); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(300)
                 fit = pg.evaluate(DUO_FIT_JS)
                 pg.screenshot(path=str(out / f"{slug}.jpg"), type="jpeg", quality=92)

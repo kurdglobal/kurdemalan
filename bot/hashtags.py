@@ -25,10 +25,10 @@ import json, pathlib, re, sys
 
 MAX = 5
 TAG = re.compile(r"#[^\s#]+")
-BRAND = {"ckb": "#کوردەماڵان", "kmr": "#Kurdemalan", "ai4k": "#AI4Kurdistan", "de": "#KurdemalanDE"}
-OLD_BRAND = {"#کوردەماڵان", "#کوردانی_کەنەدا", "#Kurdemalan", "#KurdênKanadayê", "#AI4Kurdistan", "#Dengikurd", "#KurdemalanDE"}
+BRAND = {"ckb": "#کوردەماڵان", "kmr": "#Kurdemalan", "ai4k": "#AI4Kurdistan", "de": "#KurdemalanDE", "se": "#KurdemalanSE"}
+OLD_BRAND = {"#کوردەماڵان", "#کوردانی_کەنەدا", "#Kurdemalan", "#KurdênKanadayê", "#AI4Kurdistan", "#Dengikurd", "#KurdemalanDE", "#KurdemalanSE"}
 BANNED = {"#بەخۆڕایی", "#بەلاش", "#بێبەرامبەر", "#belaş", "#free", "#freeevent", "#freeevents"}
-DEFAULT_EN = {"ckb": "#Canada", "kmr": "#Canada", "de": "#Deutschland"}
+DEFAULT_EN = {"ckb": "#Canada", "kmr": "#Canada", "de": "#Deutschland", "se": "#Sverige"}
 AI4K = {"ckb": "#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
         "kmr": "#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"}
 
@@ -68,17 +68,20 @@ def problems(caption, edition):
     brands = [t for t in ts if t in OLD_BRAND]
     if len(brands) > 1:
         err.append(f"one brand tag only ({BRAND.get(edition, brands[0])}), not {' '.join(brands)}")
-    if edition == "de":  # Dengikurd (owner, 2026-12-14): «تێکەڵێک لە هەشتەگی سۆرانی و کرمانجی و ئەڵمانی»
+    if edition in ("de", "se"):  # Kurdemalan SE (2026-12-14): the same mix with Swedish tags. Dengikurd (owner, 2026-12-14): «تێکەڵێک لە هەشتەگی سۆرانی و کرمانجی و ئەڵمانی»
         body = [t for t in ts if t not in OLD_BRAND]
         ck = [t for t in body if re.search(r"[\u0600-\u06ff]", t)]
         km = [t for t in body if re.search(r"[êîûçşÊÎÛÇŞ]", t)]
         de = [t for t in body if latin(t) and t not in km]
+        local = ("German (e.g. #Kindergeld, #Köln, #Deutschland)" if edition == "de" else
+                 "Swedish (e.g. #Sverige, #Stockholm, #Migrationsverket)")
         for name, got in (("Sorani (e.g. #کوردانی_ئاڵمان)", ck), ("Kurmanji, with ê î û ç ş (e.g. #KurdênAlman)", km),
-                          ("German (e.g. #Kindergeld, #Köln, #Deutschland)", de)):
+                          (local, de)):
             if not got:
-                err.append(f"Kurdemalan DE mixes Sorani, Kurmanji and German hashtags: add a {name} tag")
-        if ts and ts[-1] != BRAND["de"]:
-            err.append("#KurdemalanDE comes last (the page is Kurdemalan DE since 2026-12-14)")
+                err.append(f"{'Kurdemalan DE' if edition == 'de' else 'Kurdemalan SE'} mixes Sorani, Kurmanji and "
+                           f"{'German' if edition == 'de' else 'Swedish'} hashtags: add a {name} tag")
+        if ts and ts[-1] != BRAND[edition]:
+            err.append(f"{BRAND[edition]} comes last")
         if any("\u200c" in t for t in ck):
             err.append("no zero-width joiner inside a Sorani hashtag (Instagram cuts the tag there): use «_» between words")
         return err, warn
@@ -103,6 +106,8 @@ def new_line(old, edition, caption=""):
 def edition_of(data, p):
     if data.get("brand") == "ai4k" or p.get("account") == "ai4k":
         return "ai4k"
+    if data.get("brand") == "se" or data.get("account") == "se":
+        return "se"  # Kurdemalan SE, @kurdemalan.se (owner, 2026-12-14): #KurdemalanSE last, Swedish search tags
     if data.get("brand") == "de" or data.get("account") == "de":
         return "de"  # Dengikurd, @kurdemalan.de (owner, 2026-12-12): #KurdemalanDE last, German search tags
     return "kmr" if (p.get("lang") or data.get("lang")) == "kmr" else "ckb"
@@ -135,7 +140,7 @@ def retro(edition, out=None):
         after = (r.get("paging") or {}).get("cursors", {}).get("after")
         if not after or not r.get("data") or not (r.get("paging") or {}).get("next"):
             break
-    name = {"ckb": "@kurdemalan.ca", "kmr": "@kurdemalan.ca_k", "ai4k": "@ai4kurdistan", "de": "@kurdemalan.de"}[edition]
+    name = {"ckb": "@kurdemalan.ca", "kmr": "@kurdemalan.ca_k", "ai4k": "@ai4kurdistan", "de": "@kurdemalan.de", "se": "@kurdemalan.se"}[edition]
     lines = [f"# {name}: new hashtag lines ({len(media)} live posts)", "",
              "Open each link, tap ⋯ › Edit, delete the old hashtag line at the end of the caption and paste the new one.",
              "Posts marked OK already follow the rules.", ""]

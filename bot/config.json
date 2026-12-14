@@ -21,6 +21,11 @@
    "telegram_link": "https://t.me/+YBHb6hCmYIs1ZTU0",
    "telegram_note_ckb": "📲 وردەکاریی زیاتر لە کەناڵی تێلێگرامەکەماندایە، لینکەکەی لە بایۆی پەیجەکەدایە.",
    "telegram_note_kmr": "📲 Hûrguliyên zêdetir di kanala me ya Telegramê de ne, girêdan di bioya rûpelê de ye."
+  },
+  "se": {
+   "instagram_username": "kurdemalan.se",
+   "note": "Kurdemalan SE (owner, 2026-12-14): news and useful information for Kurds in Sweden, the same format as Kurdemalan DE (one duo post per story, Sorani + Kurmanji); posts.json \"brand\": \"se\", \"account\": \"se\"; run instructions bot/SE_PROMPT.md. No Telegram channel yet.",
+   "ig_user_id": "17841480887023617"
   }
  },
  "telegram_channel": "@kurdemalan_ca",
