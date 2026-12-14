@@ -576,12 +576,12 @@ def card_html(p, date_label, photo_uri=None, lang="ckb", brand=None):
 # ---------------------------------------------------------------------------------------------------------------------
 # Dengikurd "duo" card (owner, 2026-12-14): ONE post per story with BOTH dialects on the card, like @rudaw.diaspora:
 # full-bleed photo, dark fade, a big Sorani headline (one key word in a red box), the Kurmanji headline under it,
-# details in the caption, more on Telegram. posts.json: a post with "kmr": {"title", "highlight", "caption", "telegram",
+# details in the caption, more on Telegram. Sorani headline in Rudaw Bold (owner, 2026-12-14: «فۆنتی دیار ... ڕووداو»). posts.json: a post with "kmr": {"title", "highlight", "caption", "telegram",
 # "source_name"} next to the Sorani fields. Own look, own colours (black-red-gold), our logo; nothing of Rudaw's branding.
 DUO_CSS = f"""
+@font-face{{font-family:Head;src:url('{fu("56_Sarchia_Kurdish_Bold.ttf")}')}}
 @font-face{{font-family:Head;src:url('{fu("RobotoSlab-Medium.ttf")}');unicode-range:{LAT}}}
 @font-face{{font-family:Head;src:url('{fu(CKB_FONT)}');unicode-range:{ARAB}}}
-@font-face{{font-family:Head;src:url('{fu("56_Sarchia_Kurdish_Bold.ttf")}')}}
 @font-face{{font-family:Logo;src:url('{fu("57_Sarchia_Kurdistan.ttf")}')}}
 @font-face{{font-family:Slab;src:url('{fu("RobotoSlab-Medium.ttf")}')}}
 *{{margin:0;padding:0;box-sizing:border-box}}
