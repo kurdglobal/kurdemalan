@@ -40,7 +40,13 @@ def account(lang):
     a = CONFIG.get("editions", {}).get(lang)
     if not a:
         raise SystemExit(f"No Instagram account for lang {lang!r} in config.json editions.")
+    if a["instagram_username"].lower() in STOPPED:
+        raise SystemExit(f"STOP: the owner stopped posting on @{a['instagram_username']} (2026-12-14). Publish nothing there; "
+                         "the Kurmanji text goes in the two-dialect posts on @kurdemalan.ca.")
     return a["instagram_username"], a.get("ig_user_id")
+
+
+STOPPED = {"kurdemalan.ca_k"}  # the owner, 2026-12-14: «stop posting on instagram.com/kurdemalan.ca_k»
 
 
 def api(method, path, **params):

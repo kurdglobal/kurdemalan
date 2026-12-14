@@ -107,6 +107,16 @@ def save(d, log):
     root = repo_root()
     if not root or not any(e.get("message_id") for e in log):
         return
+    try:  # a work dir outside the repo (the daily Kurdemalan run uses /tmp): keep the log in images/<run>/ too
+        pathlib.Path(d).resolve().relative_to(pathlib.Path(root).resolve())
+    except ValueError:
+        g = pathlib.Path(root) / "images" / pathlib.Path(d).name / "telegram-log.json"
+        g.parent.mkdir(parents=True, exist_ok=True)
+        prev = json.loads(g.read_text(encoding="utf-8")) if g.exists() else []
+        seen = {e.get("source_url") for e in prev}
+        g.write_text(json.dumps(prev + [e for e in old + log if e.get("source_url") not in seen], ensure_ascii=False,
+                                indent=1), encoding="utf-8")
+        f = g
     g = lambda *a: subprocess.run(["git", "-C", root, *a], capture_output=True, text=True)
     g("add", str(f.resolve()))
     g("-c", "user.name=kurdemalan-bot", "-c", "user.email=bot@kurdemalan.ca", "commit", "-m", f"{'km' if KM else 'de'} telegram log {f.parent.name}")

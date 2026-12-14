@@ -646,6 +646,9 @@ body.textsplit .block.b2 .bar{margin-top:0}
 body.texttop .block{top:150px;bottom:auto}
 body.texttop.has-st .block{top:190px}
 body.texttop .cr{top:auto;bottom:108px;left:18px}
+body.hitext h1 .hi,body.hitext h2 .hi{background:none!important;padding:0;color:var(--hic,#ff3b30);
+  text-shadow:0 2px 3px rgba(0,0,0,.9),0 3px 18px rgba(0,0,0,.7)}
+body.hitext.hi-gold{--hic:#ffc400} body.hitext.hi-red{--hic:#ff3b30}
 """
 
 DUO_FIT_JS = """(() => {
@@ -699,18 +702,25 @@ def duo_html(p, iso_date, photo_uri=None, brand="de"):
     return _duo_page(p, km, B, st, photo_uri)
 
 
+HI_STYLE = ""  # posts.json top-level "hi_style" sets it for the whole run
+
+
 def _duo_page(p, km, B, st, photo_uri, extra_css="", body_vars=""):
     e = html.escape
     logo = (f'<div class="badge">{sun()}<div><div class="nm">{e(B["name"])}</div><div class="en">{e(B["en"])}</div></div></div>')
     src_ck, src_km = p.get("source_name_orig") or p.get("source_name", ""), ""
     credit = e((p.get("photo") or {}).get("credit", ""))
     body_cls = ({"top": "texttop", "split": "textsplit"}.get(p.get("text_pos"), "")) if photo_uri else "nophoto"
+    # owner, 2026-12-14: «the color of the words should change, not the background» -> "hi_style": "red" | "gold"
+    hs = p.get("hi_style") or HI_STYLE
+    if hs in ("red", "gold"):
+        body_cls = (body_cls + f" hitext hi-{hs}").strip()
     pos = (p.get("photo") or {}).get("pos")  # e.g. "25% 50%": which part of a wide photo the card keeps
     bg = (f' style="background-image:url(&quot;{photo_uri}&quot;){";background-position:" + e(pos) if pos else ""}"'
           if photo_uri else "")
     big = "" if photo_uri else sun("#ffffff").replace("<svg ", '<svg class="sunbg" ')
     tph = ""
-    if body_cls == "texttop":  # the photo goes in its own box under the headlines
+    if "texttop" in body_cls.split():  # the photo goes in its own box under the headlines
         tph = f'<div class="tph"{bg}></div>'
         bg = ""
     if body_vars:
@@ -757,6 +767,8 @@ def main():
     from playwright.sync_api import sync_playwright
     posts_file = pathlib.Path(sys.argv[1]).resolve()
     data = json.loads(posts_file.read_text(encoding="utf-8"))
+    global HI_STYLE
+    HI_STYLE = data.get("hi_style", "")
     out = pathlib.Path(sys.argv[2]).resolve(); out.mkdir(parents=True, exist_ok=True)
     lang = data.get("lang", "ckb")
     if lang not in LANGS:

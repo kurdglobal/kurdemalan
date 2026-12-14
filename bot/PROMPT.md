@@ -3,6 +3,13 @@
 You run the Instagram page **@kurdemalan.ca** ("Kurdemalan Canada"): Sorani Kurdish news for Kurds living in Canada.
 Every run: find the most important and interesting stories, make **6 posts**, all about Canada, publish them. Work alone; nobody will answer questions.
 
+## EVERY POST IS TWO-DIALECT; NOTHING ON @kurdemalan.ca_k (the owner, 2026-12-14)
+- «Yes, two-dialect»: every @kurdemalan.ca post is ONE card with the Sorani headline on top and the Kurmanji headline under it,
+  and ONE caption with the Sorani text, «— — —», then the Kurmanji text. How to write it: section 3b-2.
+- «Stop posting on instagram.com/kurdemalan.ca_k»: never publish anything on @kurdemalan.ca_k (publish.py refuses it). No
+  separate Kurmanji run, no `$WORK-kmr`, no parity.py, no catch-up. The Kurmanji text lives only in the two-dialect posts and on
+  Telegram.
+
 ## RED LINE: Kurdistan, not the four states (the owner, 2026-12-09) — applies to EVERY Kurdish text (Sorani, Kurmanji, Latin, Telegram, AI4Kurdistan)
 
 The owner's words, in short: the Kurdish homeland was divided among Iraq, Iran, Turkey and Syria by Sykes–Picot; those borders are colonial borders to us; a Kurd is never Iraqi, Iranian, Turkish or Syrian; Kurdish land, Kurdish identity and the Kurdish language are the red lines of the Kurdish nation. «ئێمە بە هیچ شێوەیەک خۆمان بە عێراقی، ئێرانی، سووریایی، تورکیایی نازانین».
@@ -289,7 +296,7 @@ Ask of every Canada story: does it make life easier for a Kurdish family here, o
   little-known city services, community grants.
 - Kurdish community in Canada: events, achievements, Kurdish organisations, businesses, artists, athletes, students.
 Before choosing, read today's and yesterday's `images/*/posts.json` and never repeat a story another run already posted.
-Use different `category` colours and different layouts within a run.
+Use different `category` colours within a run.
 
 **Kurdish & Canadian calendar** (post on/just before the day): Kurdish Flag Day 17 December; Newroz 21 March; Halabja remembrance 16 March;
 Anfal remembrance 14 April; Kurdish Language Day 15 May; Kurdish Journalism Day 22 April; Christmas 25 December; New Year 1 January;
@@ -344,9 +351,17 @@ Skip a story if it was already posted (publish.py also skips a source that is in
    "source_name_orig": "Rudaw",                    // the source's own name exactly as it writes itself (CTV News, City of Toronto,
                                                     // HealthLink BC, Ville de Montréal); the Telegram source line uses it
    "source_url": "https://...exact article URL...",
-   "caption": "full caption (see below)"}
+   "caption": "Sorani caption (see below and 3b-2): NO source line, NO hashtags",
+   "highlight": "...",                              // REQUIRED: an exact part of "title", shown red (3b-2)
+   "telegram": "optional: the longer Sorani text for Telegram",
+   "text_pos": "top",                               // optional: photo fit (3b-2)
+   "kmr": {"title": "Kurmanji headline", "highlight": "an exact part of it, the SAME fact",
+           "caption": "Kurmanji caption, ending with the 5 hashtags",
+           "source_name": "CTV News",               // the source's own name
+           "telegram": "optional: the longer Kurmanji text for Telegram"}}
  ]}
 ```
+`tag`, `points`, `table`, `note`, `layout` and `sub` are not shown on the two-dialect card: leave them out.
 Card text limits (big bold text — keep it SHORT):
 - title: max ~45 characters (2 lines)
 - points: 3–4 items, each max ~38 characters, no full stop needed. Each point is a short COMPLETE sentence with a verb
@@ -427,15 +442,23 @@ python bot/photos.py get "openverse:<id>" $WORK/photos/03.jpg            # same,
   clear subject; skip dark, blurry, tiny or cluttered photos. Find such a photo of the SAME place or subject with photos.py
   (search the exact place name first, then the landmark or city, then the kind of thing).
 
-### 3b-2. Two-dialect cards for @kurdemalan.ca (the owner, 2026-12-14)
-On 2026-12-14 the owner had the day's stories made as two-dialect posts for @kurdemalan.ca ONLY (never @kurdemalan.ca_k), in the
-Dengikurd style: one card with the Sorani headline (Rudaw Bold) on top and the Kurmanji headline under it, the SAME fact
-highlighted red in both, a red-white-red bar between them, the footer in the province colour, the province label with its
-official name (Québec, Ontario, British Columbia; none for Canada-wide news); the caption = the Sorani text, «— — —», the
-Kurmanji text, both fitting together in 2200 characters; Telegram gets the card plus the full text of both
-(`python bot/tg_de.py <dir> --km`, which replaces the story's old 2-card album). A post gets this card when it has a `"kmr"` dict
-(title, highlight, caption, source_name); see images/2026-12-14-duo/posts.json. Use it only when the owner asks for it; the daily
-run keeps steps 5, 5b and 5c until the owner says otherwise.
+### 3b-2. The two-dialect post (EVERY post, the owner 2026-12-14)
+Example: images/2026-12-14-duo/posts.json (the first 12 two-dialect posts, approved by the owner).
+- **Card** (render.py makes it from any post with a `"kmr"` dict): the Sorani headline (Rudaw Bold) on top, a red-white-red bar,
+  the Kurmanji headline under it; the SAME fact highlighted red in both (`highlight` and `kmr.highlight`, each an exact part of
+  its own title: a number, a name, the key words); the footer in the province colour; the province label with its official name
+  (Québec, Ontario, British Columbia; none for Canada-wide news, `"region": "ca"`). Both headlines short: Sorani ≤ ~45, Kurmanji
+  ≤ ~50 characters; render.py shrinks the type if needed.
+- **Kurmanji** = the same story written in Kurmanji FROM THE SOURCE PAGE, with the same verified facts (never a word-by-word
+  translation of the Sorani). The Kurmanji language rules below (after section 5) apply to `kmr.title` and `kmr.caption`.
+- **Caption**: `caption` (Sorani) + `kmr.caption` (Kurmanji). publish.py adds the Sorani source line («سەرچاوە: … 🔗 url»), the
+  photo credit, «— — —», then the Kurmanji part with «Çavkanî: …». Together they must fit in Instagram's 2200 characters: about
+  900 characters of Sorani and 850 of Kurmanji. Write the opening (what happened, for whom, when) in full and leave out the least
+  important paragraph; the longer text may go in `telegram` / `kmr.telegram` (Telegram has room for it).
+- **Hashtags**: only at the very end of `kmr.caption` (the end of the whole caption), at most 5 (rules below), with ONE brand tag
+  last: #کوردەماڵان. No hashtags in the Sorani `caption`.
+- **Telegram**: the card plus the full text of both dialects (section 5c).
+
 **Fit the photo to the text: the photo must be clearly seen, never a face under the text** (owner, 2026-12-14:
   «وێنەکان جۆرێک بگونجێنە کە دەموچاوەکان نەبنە ژێرەوە», «هەوڵ بدە وێنەکان جۆرێک بچنیت کە جوان دیار بێت … خۆت باشتر
   ئەزانیت», «ئەولەوێت با ئەوە بێ پێکەوە بن»). You decide this yourself for every card; the owner does not want to be asked.
@@ -448,10 +471,7 @@ run keeps steps 5, 5b and 5c until the owner says otherwise.
      subject; the owner prefers the two headlines together.
   Never publish a card where the text covers a face, and never a card whose photo is mostly hidden.
 
-For the other card layouts below the same idea holds: move the photo with `photo.pos`, or pick a layout that keeps faces clear
-of the text.
-
-### 3c. Card layouts: VARY them (the owner wants high contrast and posts that don't all look the same)
+### 3c. (OLD) Single-dialect card layouts: NOT used any more (every post is two-dialect, 3b-2). Kept for reference.
 Add `"layout"` to a photo post. Use at least 3 different layouts per run. All are 1080x1350 (4:5) with white text on dark.
 - `"clean"` (DEFAULT, the owner's favourite, like the page @hawlatinews): solid navy top with the logo centred and a BIG
   white headline, with the photo filling the lower part. Title only (points are NOT shown). Optional `"sub"`: a short coloured label
@@ -488,8 +508,8 @@ crowded and bury the post: use tags people really search or follow. At the end o
 3. A Kurdish-community or topic tag people use: #Kurdish, #KurdishCanadian, #KurdishCulture, #Kurdistan; or a Kurdish
    tag for the topic (#تەندروستی, #Tenduristî).
 4. A seasonal tag only in its season: #ŞewÇile and #YaldaNight (December), #Newroz (March), #Christmas, #CanadaDay.
-5. ONE brand tag, last: #کوردەماڵان on @kurdemalan.ca, #Kurdemalan on @kurdemalan.ca_k (no more #کوردانی_کەنەدا /
-   #KurdênKanadayê next to it).
+5. ONE brand tag, last: #کوردەماڵان (no more #کوردانی_کەنەدا / #KurdênKanadayê next to it; #Kurdemalan belonged to the
+   stopped page @kurdemalan.ca_k).
 Never a "free" tag (#بەخۆڕایی, #بەلاش, #Belaş, #Free). Also put the searchable words in the first two lines of the
 caption: the city, the topic and, where it helps, the English name in brackets («لە ڤانکووڤەر (Vancouver)»).
 Before choosing, read the newest reports/reach-*.md if there is one, and prefer the tags and topics that reached most people.
@@ -612,7 +632,9 @@ Months always as in section 3 (جانیوەری … دیسەمبەر); names by 
 python bot/wordcheck.py $WORK/posts.json   # must print OK (exit 0); exit 1 = a banned word: fix it as the message says, run again
 python bot/render.py $WORK/posts.json $WORK
 ```
-- Exit code 2 = text too long on a card: shorten that post's title/points and run again.
+- Exit code 2 = text too long on a card: shorten that post's headline(s) and run again.
+- Every card is two-dialect: check BOTH headlines, the red highlight on the same fact in both, and the photo fit (3b-2:
+  never a face under the text).
 - Open every `$WORK/*.jpg` with the Read tool and look at it: text readable, nothing cut off, right-to-left correct, numbers right. Fix and re-render if not.
 - Then read every title, point and caption ONE MORE TIME only for spelling and natural Sorani (section 3d). A card image cannot be fixed
   after publishing.
@@ -622,42 +644,16 @@ python bot/render.py $WORK/posts.json $WORK
 cp $WORK/posts.json $WORK/posts.json.bak
 python bot/publish.py $WORK/posts.json $WORK
 ```
-It commits the JPEGs to `images/$TODAY-$RUN/` in this repo and pushes (so Instagram can fetch them from raw.githubusercontent.com), publishes each one with its caption, and prints each post's Instagram link.
+It commits the JPEGs to `images/$TODAY-$RUN/` in this repo and pushes (so Instagram can fetch them from raw.githubusercontent.com), publishes each one with its caption, and prints each post's Instagram link. A caption over 2200 characters stops the post:
+shorten `caption` / `kmr.caption` (whole paragraphs) and run it again (posts already live are skipped).
 Also commit `$WORK/posts.json` to `images/$TODAY-$RUN/posts.json` and push, so there is a record of every caption and source.
 If `images/$TODAY-$RUN/` already exists (a re-run), add `-2` to the work dir name so files are not overwritten.
 
-## 5b. Kurmanji edition → @kurdemalan.ca_k (the owner, 2026-12-07)
-The owner wants every story ALSO on the Kurmanji page @kurdemalan.ca_k, in the same run. Do this after the Sorani posts are
-published (Sorani never waits for Kurmanji; if anything here fails, the Sorani posts still count, report the error).
-```bash
-python bot/publish.py --check --lang kmr     # if this fails: skip 5b and report the error
-mkdir -p $WORK-kmr
-```
-0. CATCH-UP FIRST (the owner, 2026-12-09: «The Kurmanji part has not uploaded in parallel»): `python bot/parity.py --recent`.
-   For every `CATCH-UP images/<run>-kmr` line it prints, run the command it gives
-   (`python bot/publish.py images/<run>-kmr/posts.json images/<run>-kmr`): it posts only the Kurmanji twins still missing from
-   an earlier run of today or yesterday (the posts.json and cards are already in the repo; do not rewrite them). Report it.
-   **BLOCKED:** if publish.py stops with `BLOCKED` (Instagram 403 "action is blocked", subcode 2207051), publish NOTHING more
-   on @kurdemalan.ca_k in this run: no retry, no step 5 re-run (retrying makes the block longer). Still write
-   `$WORK-kmr/posts.json`, render it and commit it with the cards (`images/$TODAY-$RUN-kmr/`: copy the JPEGs and posts.json
-   there, commit and push), so the next run's catch-up posts them. Telegram (5c) still runs. Tell the owner in the summary.
-1. Take ONLY the stories that were really published on @kurdemalan.ca in this run (same order, same slug, category, region,
-   layout, sub/highlight, photo and photo credit; copy the photo files: `cp -r $WORK/photos $WORK-kmr/`).
-2. Write `$WORK-kmr/posts.json` with `"lang": "kmr"` at the top: `{"date": "YYYY-MM-DD", "lang": "kmr", "posts": [...]}`.
-   Write the Kurmanji text FROM THE ORIGINAL SOURCE PAGE (English/French), with the same verified facts. Do not translate the Sorani
-   text word by word, and add no fact that is not in the Sorani post and on the source page.
-3. Check words, then render and look: `python bot/wordcheck.py $WORK-kmr/posts.json` (must print OK; the word rules of
-   section 3d apply to Kurmanji too: otobus, bilêt/kart, xizmet, kal û pîr), then `python bot/render.py $WORK-kmr/posts.json $WORK-kmr`, then open every `$WORK-kmr/*.jpg` with the Read tool.
-   The card is left-to-right, with the "Kurdemalan" logo, Kurmanji province names and "Çavkanî:" in the footer (all automatic).
-4. Publish: `python bot/publish.py $WORK-kmr/posts.json $WORK-kmr` (`"lang": "kmr"` sends it to @kurdemalan.ca_k and adds
-   «Çavkanî: …» / «Wêne: …» to the captions). Commit `$WORK-kmr/posts.json` to `images/$TODAY-$RUN-kmr/posts.json` and push.
-5. PARALLEL CHECK (the owner, 2026-12-07: the two pages must always carry the same stories):
-   `python bot/parity.py $WORK $WORK-kmr`. Exit 0 = parallel. Exit 1 = a story is on one page only: if it is missing on
-   Kurmanji, run `python bot/publish.py $WORK-kmr/posts.json $WORK-kmr` once more (it skips what is already live and posts
-   only what is missing; never after BLOCKED), then run parity.py again. If a Kurmanji post is there but its Sorani twin failed, report it (never
-   delete anything yourself). Put the parity.py result in the final summary.
+## 5b. (STOPPED) The Kurmanji page @kurdemalan.ca_k
+The owner stopped it on 2026-12-14. Publish nothing there; publish.py refuses it. The rules below are for the Kurmanji half
+of every two-dialect post.
 
-**Kurmanji language rules (the owner reads every word):**
+**Kurmanji language rules for `kmr` (the owner reads every word):**
 - Standard Kurmanji in the Latin (Hawar) alphabet with ç ê î ş û (never c/e/i/s/u instead, never Turkish ı ğ ö ü). Write it the
   way Rudaw Kurmancî (rudaw.net/kurmanci) and Kurdistan24 Kurmancî (kurdistan24.net/kmr) write: simple, clear, natural Kurmanji,
   like a text originally written in Kurmanji, never translated Kurmanji. Complete sentences, verb at the end, correct izafe
@@ -671,31 +667,28 @@ mkdir -p $WORK-kmr
   Toronto, Vancouver, Surrey, Mark Carney. Kurmanji case endings may be added after the name (li British Columbiayê, li Torontoyê).
   If a reader may not know what the name is, explain it with ordinary Kurmanji words around it (Posta Kanadayê → «şirketa postê
   Canada Post»), but the name itself stays as it is. Only names Kurmanji already has stay in Kurmanji: Kanada, Amerîka,
-  Kurdistan, Hewlêr, Silêmanî. Province names on the card come from render.py: Hemû Kanada, Ontario, Quebec, British Columbia.
+  Kurdistan, Hewlêr, Silêmanî.
 - Months: Kanûna Paşîn, Sibat, Adar, Nîsan, Gulan, Hezîran, Tîrmeh, Tebax, Îlon, Cotmeh, Mijdar, Kanûna Pêşîn
   («7ê Kanûna Pêşîn», «heta 15ê Sibatê»). Western digits, $ amounts like the Sorani posts (7,500 dolar).
-- Card limits: title max ~50 characters (photo cards ~45), points 3–4 items of max ~42 characters, each a short complete
-  sentence with a verb («Sînor dibe 7,500 dolar»). `tag` in Kurmanji: Pere û bac, Koç û penaberî, Kar, Xwendin û kar, Tenduristî,
-  Xanî û kirê, Malbat û zarok, Çalakî, Civak, Fêrbûna ziman, Ewlehî, Hatin û çûn, Kurdên Kanadayê.
-- Caption: same structure as the Sorani caption (headline, 2–4 short paragraphs: who it is for, what they get, how to get it,
-  deadline, cost, official link), then «Çavkanî: <name>» + «🔗 <url>» (Kurdish news outlets: name only, no link), then at most 5
-  hashtags by the «Hashtags» rules in section 3, with #Kurdemalan last. No right-to-left alignment rule is needed.
+- Card: `kmr.title` max ~50 characters, a short complete sentence with a verb («Sînor dibe 7,500 dolar»).
+- Caption: same structure as the Sorani caption (2–4 short paragraphs: who it is for, what they get, how to get it,
+  deadline, cost, official link), then the 5 hashtags (3b-2). «Çavkanî: …» is added by publish.py.
 - Before publishing, read every Kurmanji title, point and caption once more only for spelling (ç ê î ş û), izafe and natural
   Kurmanji. If you are not sure of a Kurmanji word, use the word Rudaw/Kurdistan24 Kurmancî use (search their site), or a simpler one.
 
-## 5c. Telegram channel t.me/kurdemalan_ca (the owner, 2026-12-07): ONE channel, both dialects together
-Run this after 5 and 5b, also when 5b was skipped (then the Sorani card is posted alone):
+## 5c. Telegram channel t.me/kurdemalan_ca (the owner, 2026-12-07 / 2026-12-14)
+Run this after 5:
 ```bash
-python bot/telegram.py --check && python bot/telegram.py $WORK $WORK-kmr
+python bot/tg_de.py --check --km && python bot/tg_de.py $WORK --km
 ```
-- Each story becomes one album: the Sorani card, then the Kurmanji card, with one short caption under it (the opening of the
-  Sorani caption, the opening of the Kurmanji caption, then, small in an italic quote block, «Çavkanî/سەرچاوە: <source name as a link>» and «وێنە: <photo credit>»). telegram.py builds it
-  from the posts.json captions you already wrote; do not write separate Telegram text.
-- It skips any story already on the channel (images/*/telegram-log.json), so a re-run never posts twice, and it commits
-  `images/$TODAY-$RUN/telegram-log.json`.
+- Each story becomes one photo post (the two-dialect card with both headlines in bold) and one text message under it with the
+  full text: `telegram` (or `caption`) in Sorani, «— — —», `kmr.telegram` (or `kmr.caption`) in Kurmanji, each with its source
+  link and photo credit. Write no other Telegram text.
+- It skips any story already on the channel as a two-dialect post (images/*/telegram-log.json), so a re-run never posts twice,
+  and it commits `images/$TODAY-$RUN/telegram-log.json`.
 - If `--check` fails (no TELEGRAM_BOT_TOKEN, the bot is not a channel admin, or api.telegram.org is not reachable), skip 5c and
   report the error. Never print, echo or log the token, and never try another way of posting.
 
 ## 6. Log
 If the Google Drive connector is available: create a Google Doc named `Kurdemalan log YYYY-MM-DD` with, for each post, the title, the Instagram link and the source link (folder: "Kurdemalan" in My Drive if you can find it).
-Finish with a short summary: posts published (links) on @kurdemalan.ca AND on @kurdemalan.ca_k (Kurmanji) AND on Telegram t.me/kurdemalan_ca, stories skipped and why, any warnings (e.g. token expiry).
+Finish with a short summary: posts published (links) on @kurdemalan.ca AND on Telegram t.me/kurdemalan_ca, stories skipped and why, any warnings (e.g. token expiry).
