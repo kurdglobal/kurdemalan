@@ -174,6 +174,7 @@ Two texts per dialect (the owner, 2026-12-14: details in the caption, more on Te
   for both). No hashtags.
 - publish.py adds, in each half, the line «📲 وردەکاریی زیاتر لە کەناڵی تێلێگرامەکەماندایە…» / «📲 Hûrguliyên zêdetir…»
   (config.json editions.de), «سەرچاوە:» with the link, «Çavkanî:», and «وێنە:» once. Do not write these yourself.
+- **Words the owner fixed:** «sings» in Kurmanji = «distirê» (Ciwan Haco … distirê), never «distrê» (owner, 2026-12-14).
 - **Hashtags: a mix of Sorani, Kurmanji and German (the owner, 2026-12-14: «بۆ هەشتەگەکان تێکەڵێک لە هەشتەگی سۆرانی و
   کرمانجی و ئەڵمانی بەکاربهێنە»).** At most 5, at the end of `kmr.caption`, in this order:
   1–2. German tags people search: the topic or programme (#Kindergeld, #Einbürgerung, #Deutschlandticket, #Ausbildung)

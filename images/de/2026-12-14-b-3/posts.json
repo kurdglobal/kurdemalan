@@ -27,6 +27,30 @@
     "credit": "",
     "owner": true
    }
+  },
+  {
+   "slug": "ciwan-haco-hannover-2026",
+   "category": "culture",
+   "region": "ni",
+   "source_url": "https://kurdevents.com/de/etkinlik/8b426024-11a9-4e8a-a1ed-d528442fe290/",
+   "source_name_orig": "KurdEvents",
+   "source_name": "کورد ئیڤێنتس (KurdEvents)",
+   "title": "جوان حاجۆ یەکشەممە لە هانۆفەر گۆرانی دەڵێت",
+   "highlight": "هانۆفەر",
+   "caption": "🎤.\nکۆنسێرتی جوان حاجۆ لە هانۆفەر (Hannover)\n\nهونەرمەندی ناسراوی کورد جوان حاجۆ یەکشەممە، 20ی دیسەمبەر، کاتژمێر 7ی ئێوارە لە هۆڵی کوپڵزاڵی ناوەندی کۆنگرەی هانۆفەر (Kuppelsaal, Hannover Congress Centrum) کۆنسێرت ساز دەکات.\n\nجوان حاجۆ لە تربەسپی لەدایک بووە و چەندین ساڵە لە سوید دەژی. بە دەیان ساڵە دەنگی ئەو گۆرانیی کوردیی کۆن و نوێ پێکەوە دەبەستێت.\n\nبلیتەکان کە لە 50 یۆرۆوە دەست پێ دەکردن، هەموویان فرۆشراون. ئەگەر ڕێکخەر بلیتی نوێ بخاتە بازاڕەوە، فرۆشتن دیسان دەست پێ دەکاتەوە.",
+   "telegram": "🎤.\nهونەرمەندی ناسراوی کورد جوان حاجۆ یەکشەممە، 20ی دیسەمبەری 2026، کاتژمێر 7ی ئێوارە لە هۆڵی کوپڵزاڵی ناوەندی کۆنگرەی هانۆفەر (Kuppelsaal, Hannover Congress Centrum) کۆنسێرت ساز دەکات.\n\nجوان حاجۆ یەکێکە لە ناسراوترین هونەرمەندانی مێژووی مۆسیقای کوردی. لە تربەسپی لەدایک بووە و چەندین ساڵە لە سوید دەژی. ئاوازی کوردیی کۆن و مۆسیقای نوێ پێکەوە دەبەستێت و گۆرانییەکانی چەند نەوەیەکی کورد لە کوردستان و دەرەوەی وڵات گوێیان لێ گرتووە.\n\nبلیت:\nنرخی بلیتەکان لە 50 یۆرۆوە دەست پێ دەکرد و ئێستا هەموویان فرۆشراون.\nبەپێی کورد ئیڤێنتس، ئەگەر ڕێکخەر بلیتی نوێ بخاتە بازاڕەوە، فرۆشتن دیسان دەست پێ دەکاتەوە.\nبلیت تەنیا لە ڕێگای فرۆشیاری فەرمییەوە بکڕە.",
+   "kmr": {
+    "title": "Ciwan Haco roja Yekşemê li Hannoverê distirê",
+    "highlight": "Hannoverê",
+    "source_name": "KurdEvents",
+    "caption": "🎤 Konsera Ciwan Haco li Hannoverê\n\nHunermendê navdar ê Kurd Ciwan Haco roja Yekşemê, 20ê Kanûna Pêşîn, saet 19:00 li salona Kuppelsaal a Navenda Kongreyê ya Hannoverê (Hannover Congress Centrum) konserekê dide.\n\nCiwan Haco li Tirbespiyê ji dayik bûye û bi salan e li Swêdê dijî. Bi dehan salan e dengê wî strana Kurdî ya kevn û nû bi hev ve girê dide.\n\nBilêtên ku ji 50 euroyan dest pê dikirin, hemû hatine firotin. Heke organîzator bilêtên nû bide firotin, firotin dîsa dest pê dike.\n\n#Hannover #CiwanHaco #هونەری_کوردی #KurdênAlman #Dengikurd",
+    "telegram": "Hunermendê navdar ê Kurd Ciwan Haco roja Yekşemê, 20ê Kanûna Pêşîna 2026an, saet 19:00 li salona Kuppelsaal a Navenda Kongreyê ya Hannoverê (Hannover Congress Centrum) konserekê dide.\n\nCiwan Haco yek ji hunermendên herî navdar ên dîroka muzîka Kurdî ye. Li Tirbespiyê ji dayik bûye û bi salan e li Swêdê dijî. Awazên Kurdî yên kevn û muzîka nû bi hev re dike yek û gelek nifşên Kurdan li Kurdistanê û li derveyî welat guh dane stranên wî.\n\nBilêt:\nBihayê bilêtan ji 50 euroyan dest pê dikir û niha hemû hatine firotin.\nLi gorî KurdEvents, heke organîzator bilêtên nû bide firotin, firotin dîsa dest pê dike.\nBilêtan tenê ji firoşkarên fermî bikire."
+   },
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: kurdevents.com",
+    "source": "https://kurdevents.com/de/etkinlik/8b426024-11a9-4e8a-a1ed-d528442fe290/"
+   }
   }
  ]
 }
