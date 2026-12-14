@@ -1,4 +1,4 @@
-"""Post a Kurdemalan DE run (formerly Dengikurd) to its Telegram channel «Kurdemalan DE - کوردەماڵان» (owner, 2026-12-14).
+"""Post a Kurdemalan DE run (formerly Dengikurd) to its Telegram channel «Kurdemalan - Alman * کوردەماڵان - ئاڵمان» (owner, 2026-12-14).
 
     python bot/tg_de.py --check                 # the bot can post to the channel?
     python bot/tg_de.py $WORK --dry-run         # print every message, post nothing

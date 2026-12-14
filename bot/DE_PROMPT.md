@@ -17,7 +17,7 @@ style, in Germany's colours (render.py brand "de": graphite, the black-red-gold 
   the headline carries the story.
 - **The Instagram caption** = the Sorani details, «— — —», the Kurmanji details (publish.py joins them and adds
   the «more on Telegram» line, source and photo lines). Concise: the key facts only.
-- **Telegram** (channel «Kurdemalan DE - کوردەماڵان»): the card, then the full details in both dialects
+- **Telegram** (channel «Kurdemalan - Alman * کوردەماڵان - ئاڵمان»): the card, then the full details in both dialects
   (`"telegram"` and `kmr.telegram`), posted by bot/tg_de.py right after Instagram.
 - Never publish a separate Kurmanji post again, and never a story twice.
 
@@ -217,7 +217,7 @@ publish.py posts each post as one image on @kurdemalan.de in posts.json order an
 half-way, do NOT retry and do NOT delete anything: report exactly which posts are live.
 Then Telegram (the owner, 2026-12-14), only for the posts that went live on Instagram:
 ```bash
-python bot/tg_de.py --check            # the bot can post to «Kurdemalan DE - کوردەماڵان»
+python bot/tg_de.py --check            # the bot can post to «Kurdemalan - Alman * کوردەماڵان - ئاڵمان»
 python bot/tg_de.py $WORK              # card + full text per story, pushes telegram-log.json
 ```
 If Telegram fails, Instagram stays as it is; report the error.
