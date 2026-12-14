@@ -11,8 +11,11 @@ style, in Germany's colours (render.py brand "de": graphite, the black-red-gold 
 زمانەکە و لە وێنەی پۆستەکەدا هەردوو شێوەزارەکە. سەردێڕی گەورە بۆ هەردوو شێوەزارەکە دابنێ و وردەکاری لە کەپشن بنووسە و
 بڵێ وردەکاریی زیاتر لە تلگرامە». So:
 - **The card** (render.py "duo" card, automatic for a post with a `"kmr"` object): the photo full-bleed, a big Sorani
-  headline with one key phrase in a red box (`"highlight"`), the Kurmanji headline under it (its key phrase in the same red
-  box, `kmr.highlight`), at the top left the state's flag and its German name only («Nordrhein-Westfalen»; nothing for news
+  headline with one key phrase in colour (`"highlight"`), the Kurmanji headline under it (its key phrase in the same
+  colour, `kmr.highlight`). Since 2026-12-14 the key words are coloured TEXT, never a box (the owner: «هایلایتەکانی بگۆڕە
+  لە ئەو هایلایتە پانەوە بۆ ڕەنگی فۆنت»): ONE colour per card, German gold or bright red, which render.py picks to suit
+  the photo (DE_HI_COLORS); if it is hard to read, set `"hi_color"` to the other one («#ffce00» or «#ff4d4d»), never any
+  other colour; at the top left the state's flag and its German name only («Nordrhein-Westfalen»; nothing for news
   about all of Germany, the owner 2026-12-14: the page is only about Germany), source in the footer. No points, no tag, no sub on this card:
   the headline carries the story.
 - **The Instagram caption** = the Sorani details, «— — —», the Kurmanji details (publish.py joins them and adds
@@ -152,7 +155,7 @@ Same fields as PROMPT.md §3, plus at the top level `"brand": "de"`, `"account":
 - **Headlines:** Sorani about 6–9 words (at most ~55 characters), Kurmanji about the same; render.py shrinks them a little
   if needed and exits 2 if they still do not fit. `highlight` / `kmr.highlight`: 1–3 words copied exactly from the title
   (the key fact: the amount, the date, «بێ داواکاری»); leave it out if nothing stands out.
-  Both dialects highlight THE SAME fact, in the same red box (the owner, 2026-12-14): «14.60 یۆرۆ» / «14.60 euro».
+  Both dialects highlight THE SAME fact, in the same colour (the owner, 2026-12-14): «14.60 یۆرۆ» / «14.60 euro».
 - Write the Kurmanji as natural, original Kurmanji, never a word-by-word translation of the Sorani.
 - No `layout`, `tag`, `sub` or `points` for these posts.
 
@@ -204,7 +207,7 @@ Before you choose stories, read the posts.json of the last 7 days (`images/de/*/
 python bot/wordcheck.py $WORK/posts.json     # must print OK
 python bot/render.py $WORK/posts.json $WORK  # exit 2 = text too long: shorten and run again
 ```
-- Open every `$WORK/*.jpg` with the Read tool: both headlines readable, nothing cut off, the red box on the right words,
+- Open every `$WORK/*.jpg` with the Read tool: both headlines readable, nothing cut off, the coloured words on the right words and easy to read on the photo,
   right-to-left correct in Sorani, the state pill and flag right.
 - `python bot/publish.py $WORK/posts.json $WORK --dry-run` and `python bot/tg_de.py $WORK --dry-run` print every
   finished caption and Telegram text without posting: read them, both dialects, before the real run.

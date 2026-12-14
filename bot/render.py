@@ -645,6 +645,9 @@ h1 .hi,h2 .hi{background:#fecc00;color:#0b2545}
 # پۆستدا دوو ڕەنگ بۆ هایلایتی تێکست بەکار مەهێنە … هەر پۆستێک و ڕەنگێک بۆ هایلایت بە پێی وێنەکەی»); the blue is a
 # brighter shade of the flag's, so it reads on a dark photo. Both headlines use the same colour.
 SE_HI_COLORS = [("#fecc00", 48, 0.0), ("#3ea6ff", 210, 0.03)]
+# Kurdemalan DE (owner, 2026-12-14: «هایلایتەکانی بگۆڕە لە ئەو هایلایتە پانەوە بۆ ڕەنگی فۆنت»): no more red box; ONE
+# coloured-word colour per card, German gold or a bright German red, whichever suits the photo.
+DE_HI_COLORS = [("#ffce00", 48, 0.0), ("#ff4d4d", 2, 0.03)]
 # region pill: the Swedish name only (as the German page shows the state's German name); "se" = all Sweden, no pill
 # all 21 Swedish counties (län) by their official letter codes; the pill shows the Swedish name, never translated
 # (owner, 2026-12-14: «لە هەواڵەکانی سوێدیشدا ناوچە و پارێزگاکان بنووسە»); "city" adds the town: «Malmö · Skåne»
@@ -883,10 +886,10 @@ def main():
                 brand = "ai4k-" + p["look"]
             if isinstance(p.get("kmr"), dict) and not str(brand or "").startswith("ai4k"):
                 # two-dialect card: Dengikurd, and Kurdemalan Sorani page (owner, 2026-12-14)
-                # coloured words per photo: Kurdemalan Canada and Kurdemalan SE (owner, 2026-12-14); Kurdemalan DE keeps the red box
-                if brand != "de" and photo_uri and not p.get("hi_color"):
+                # coloured words per photo on every page (owner, 2026-12-14): Kurdemalan Canada, SE and, since the same day, DE
+                if photo_uri and not p.get("hi_color"):
                     p["_hic"] = auto_hi_color(ph, p.get("text_pos"), (p.get("photo") or {}).get("pos"),
-                                              SE_HI_COLORS if brand == "se" else None)
+                                              {"se": SE_HI_COLORS, "de": DE_HI_COLORS}.get(brand))
                 h.write_text(duo_html(p, data["date"], photo_uri, brand if brand in COUNTRY_BRANDS else "km"), encoding="utf-8")
                 pg.goto(h.as_uri()); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(300)
                 fit = pg.evaluate(DUO_FIT_JS)
