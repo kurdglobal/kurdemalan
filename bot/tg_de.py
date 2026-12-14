@@ -1,8 +1,9 @@
-"""Post a Dengikurd run to its Telegram channel «دەنگی کوردانی ئاڵمان - Dengê Kurdên Alman» (owner, 2026-12-14).
+"""Post a Kurdemalan DE run (formerly Dengikurd) to its Telegram channel «Kurdemalan DE - کوردەماڵان» (owner, 2026-12-14).
 
     python bot/tg_de.py --check                 # the bot can post to the channel?
     python bot/tg_de.py $WORK --dry-run         # print every message, post nothing
     python bot/tg_de.py $WORK                   # post
+    python bot/tg_de.py --set-title "<title>"   # rename the channel (needs the bot's 'Change channel info' right)
     python bot/tg_de.py $WORK --km              # Kurdemalan two-dialect run on t.me/kurdemalan_ca: deletes the story's old
                                                 #   album (Sorani + Kurmanji card) and posts the two-dialect version
     python bot/tg_de.py $WORK --replace         # a story already on the channel: swap in this run's card (same message,
@@ -130,6 +131,10 @@ def main():
         raise SystemExit("config.json editions.de.telegram_channel is not set.")
     if "--check" in sys.argv:
         check(); return
+    if "--set-title" in sys.argv:  # the owner, 2026-12-14: the channel is renamed with the page (Kurdemalan DE)
+        title = sys.argv[sys.argv.index("--set-title") + 1]
+        tg.api("setChatTitle", {"chat_id": CHANNEL, "title": title})
+        print("Channel title now:", tg.api("getChat", {"chat_id": CHANNEL}).get("title")); return
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     dry = "--dry-run" in sys.argv
     d = pathlib.Path(args[0])
