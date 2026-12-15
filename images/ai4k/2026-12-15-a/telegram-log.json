@@ -1,0 +1,23 @@
+[
+ {
+  "slug": "01-gemini-agent",
+  "source_url": "https://gemini.google/release-notes/",
+  "message_id": 144,
+  "text_id": 146,
+  "link": "https://t.me/AI4Kurdistan/144"
+ },
+ {
+  "slug": "03-course-cs50-ai",
+  "source_url": "https://cs50.harvard.edu/ai/",
+  "message_id": 147,
+  "text_id": 149,
+  "link": "https://t.me/AI4Kurdistan/147"
+ },
+ {
+  "slug": "05-hidden-instructions-ai",
+  "source_url": "https://openai.com/index/prompt-injections/",
+  "message_id": 150,
+  "text_id": 152,
+  "link": "https://t.me/AI4Kurdistan/150"
+ }
+]
