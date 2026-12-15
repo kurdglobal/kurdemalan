@@ -1,20 +1,44 @@
 [
  {
   "slug": "01-smhi-plotslig-ishalka-16-dec",
-  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/6e171de7c5e374202abafd1de16471ee150ab633/images/se/2026-12-15-b/01-smhi-plotslig-ishalka-16-dec.jpg",
-  "image_url_2": null,
-  "published": false
+  "media_id": "18420186223083180",
+  "permalink": "https://www.instagram.com/p/Dg-hTFgFjZp/",
+  "source_url": "https://www.krisinformation.se/aktuellt/vadervarningar/",
+  "lang": "ckb"
  },
  {
   "slug": "02-lawen-redar-bostadspolitisk-talesperson",
-  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/6e171de7c5e374202abafd1de16471ee150ab633/images/se/2026-12-15-b/02-lawen-redar-bostadspolitisk-talesperson.jpg",
-  "image_url_2": null,
-  "published": false
+  "media_id": "18118253843611364",
+  "permalink": "https://www.instagram.com/p/Dg-hWpTDzBL/",
+  "source_url": "https://www.gp.se/nyheter/sverige/s-moblerar-om-i-toppen.5134b854-2bb9-5ecf-b1bc-1d2201299e1a",
+  "lang": "ckb"
  },
  {
   "slug": "03-influensa-covid-vinterkraksjuka-jul",
-  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/6e171de7c5e374202abafd1de16471ee150ab633/images/se/2026-12-15-b/03-influensa-covid-vinterkraksjuka-jul.jpg",
-  "image_url_2": null,
-  "published": false
+  "media_id": "17927120877527707",
+  "permalink": "https://www.instagram.com/p/Dg-habcjv_z/",
+  "source_url": "https://www.svt.se/nyheter/inrikes/statsepidemiologen-om-trippelsmockan-kan-na-sin-topp-vid-jul-och-nyar",
+  "lang": "ckb"
+ },
+ {
+  "slug": "04-ostgotatrafiken-biljettpriser-feb-2027",
+  "media_id": "17983764449922679",
+  "permalink": "https://www.instagram.com/p/Dg-heHHjeuK/",
+  "source_url": "https://www.ostgotatrafiken.se/arkiv/nyheter/arkiv---2026/nya-biljettpriser-1-februari-2027",
+  "lang": "ckb"
+ },
+ {
+  "slug": "05-goteborg-sfi-kvall-distans",
+  "media_id": "18139350106779656",
+  "permalink": "https://www.instagram.com/p/Dg-hh3kjuui/",
+  "source_url": "https://goteborg.se/wps/portal/start/forskola-och-utbildning/vuxenutbildning/sok-utbildning-pa-komvux/svenska-for-invandrare-sfi/swedish-for-immigrants-sfi",
+  "lang": "ckb"
+ },
+ {
+  "slug": "06-julklapp-oppet-kop-bytesratt-guide",
+  "media_id": "18135666433749438",
+  "permalink": "https://www.instagram.com/p/Dg-hl35GhF8/",
+  "source_url": "https://www.konsumentverket.se/konsumentratt/oppet-kop-och-bytesratt/",
+  "lang": "ckb"
  }
 ]
