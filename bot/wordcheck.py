@@ -192,8 +192,10 @@ def main():
     halves = []
     for p in data.get("posts", []):
         if isinstance(p.get("kmr"), dict):
-            halves.append(({k: v for k, v in p.items() if k != "kmr"}, "ckb"))
-            halves.append(({"slug": p.get("slug", "") + " (kmr)", **p["kmr"]}, "kmr"))
+            sl = p.get("slides") or []  # carousel slides (Kurdemalan SE): each half goes to its own dialect's rules
+            halves.append(({**{k: v for k, v in p.items() if k != "kmr"},
+                            "slides": [{k: v for k, v in x.items() if k != "kmr"} for x in sl]}, "ckb"))
+            halves.append(({"slug": p.get("slug", "") + " (kmr)", **p["kmr"], "slides": [x.get("kmr", {}) for x in sl]}, "kmr"))
         else:
             halves.append((p, p.get("lang") or data.get("lang")))
     for p, plang in halves:

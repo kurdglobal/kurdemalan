@@ -820,6 +820,77 @@ def _duo_page(p, km, B, st, photo_uri, extra_css="", body_vars=""):
               f'<span class="h">{e(B["handle"])}</span></div></body></html>')
 
 
+# Carousel slides after the cover and the Instagram Story picture (owner's rules for Kurdemalan SE, 2026-12-15).
+# posts.json: "slides": [{"title", "text", "kmr": {"title", "text"}}, ...] (3 or 4; the cover is slide 1), and
+# "format": "story" for a minor item that goes out as a Story instead of a feed post.
+SLIDE_WORDS = 20  # both dialects together, so it stays readable on a phone
+SLIDE_CSS = """
+body.slide .fade{background:rgba(8,12,22,.86)}
+.blur{position:absolute;inset:-60px;background:center/cover no-repeat;filter:blur(22px)}
+.cnt{position:absolute;top:44px;left:44px;font-family:Slab;font-size:34px;color:#fff;background:rgba(0,0,0,.45);padding:8px 24px;border-radius:34px}
+.sl{position:absolute;left:70px;right:70px;top:190px;bottom:130px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.sl h1{font-size:88px;color:var(--hic,#fecc00)} .sl .tx{direction:rtl;font-size:64px;line-height:1.5;margin-top:14px}
+.sl h2{font-size:76px;color:var(--hic,#fecc00)} .sl .tk{direction:ltr;font-family:Slab;font-size:56px;line-height:1.4;margin-top:14px}
+.sl .bar{margin:44px 0 38px}
+"""
+SLIDE_FIT_JS = """(() => { const b = document.querySelector('.sl'), els = [...b.querySelectorAll('h1,h2,.tx,.tk')].map(e => [e, parseFloat(getComputedStyle(e).fontSize)]);
+  const over = () => b.scrollHeight > b.clientHeight + 1 || b.scrollWidth > b.clientWidth + 1;
+  for (let s = 1; s >= 0.7; s -= 0.05) { els.forEach(([e, f]) => e.style.fontSize = (f * s) + 'px'); if (!over()) return s; }
+  return 0; })()"""
+
+
+def slide_words(s):
+    k = s.get("kmr") or {}
+    return sum(len(str(x).split()) for x in (s.get("title", ""), s.get("text", ""), k.get("title", ""), k.get("text", "")))
+
+
+def slide_html(p, s, n, total, photo_uri, brand):
+    e = html.escape
+    B, k = BRANDS[brand], s["kmr"]
+    return (f'<!DOCTYPE html><html lang="und"><head><meta charset="utf-8"><style>{DUO_CSS}{B.get("duo_css", "")}{SLIDE_CSS}</style></head>'
+            f'<body class="slide" style="--hic:{p.get("hi_color") or p.get("_hic") or "#fecc00"}">'
+            f'<div class="blur" style="background-image:url(&quot;{photo_uri}&quot;)"></div><div class="fade"></div>'
+            f'<div class="badge">{sun()}<div><div class="nm">{e(B["name"])}</div><div class="en">{e(B["en"])}</div></div></div>'
+            f'<div class="cnt">{n}/{total}</div><div class="sl"><h1>{_hi(s["title"], "")}</h1><div class="tx">{_hi(s.get("text", ""), "")}</div>'
+            f'<div class="bar"></div><h2>{_hi(k["title"], "")}</h2><div class="tk">{_hi(k.get("text", ""), "")}</div></div>'
+            f'<div class="stripe"></div><div class="foot"><span class="src">Çavkanî/<bdi>سەرچاوە</bdi>: '
+            f'<b>{e(p.get("source_name_orig") or p.get("source_name", ""))}</b></span><span class="h">{e(B["handle"])}</span></div></body></html>')
+
+
+def extra_pictures(pg, out, slug, p, photo_uri, brand):
+    """The slides after the cover ({slug}-s2.jpg ...) and the 9:16 Story picture ({slug}-story.jpg). Returns what does not fit."""
+    bad = []
+    for old in [*out.glob(f"{slug}-s[0-9].jpg"), *out.glob(f"{slug}-story.jpg")]:
+        old.unlink()  # from an earlier render
+    slides = p.get("slides") or []
+    if slides and not 3 <= len(slides) <= 4:
+        raise SystemExit(f"{slug}: a carousel has 4 or 5 slides, so \"slides\" needs 3 or 4 (the cover is slide 1).")
+    for n, s in enumerate(slides, 2):
+        w = slide_words(s)
+        if w > SLIDE_WORDS:
+            print(f"{slug} slide {n}: {w} words, at most {SLIDE_WORDS} (both dialects together)"); bad.append(f"{slug}-s{n}")
+        h = out / f"{slug}-s{n}.html"
+        h.write_text(slide_html(p, s, n, len(slides) + 1, photo_uri, brand), encoding="utf-8")
+        pg.goto(h.as_uri()); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(300)
+        fit = pg.evaluate(SLIDE_FIT_JS)
+        pg.screenshot(path=str(out / f"{slug}-s{n}.jpg"), type="jpeg", quality=92)
+        print(("ok " if fit else "OVERFLOW ") + str(out / f"{slug}-s{n}.jpg"))
+        if not fit:
+            bad.append(f"{slug}-s{n}")
+    if p.get("format") == "story":  # the card in the middle of a 9:16 picture, its own blurred copy behind it
+        u = (out / f"{slug}.jpg").as_uri()
+        h = out / f"{slug}-story.html"
+        h.write_text(f'<body style="margin:0;width:1080px;height:1920px;overflow:hidden;position:relative;background:#0a0a0c">'
+                     f'<img src="{u}" style="position:absolute;left:-210px;top:-60px;height:2040px;width:1500px;object-fit:cover;filter:blur(38px) brightness(.5)">'
+                     f'<img src="{u}" style="position:absolute;left:54px;top:277px;width:972px;border-radius:28px"></body>', encoding="utf-8")
+        pg.set_viewport_size({"width": 1080, "height": 1920})
+        pg.goto(h.as_uri()); pg.wait_for_timeout(300)
+        pg.screenshot(path=str(out / f"{slug}-story.jpg"), type="jpeg", quality=92)
+        pg.set_viewport_size({"width": 1080, "height": 1350})
+        print("ok " + str(out / f"{slug}-story.jpg"))
+    return bad
+
+
 def launch_chromium(pw):
     """Launch Chromium. If the browser build that this Playwright version expects is not
     installed (e.g. pip installed a newer Playwright than the pre-installed browser), fall
@@ -902,6 +973,8 @@ def main():
                 print(("OVERFLOW " if not fit else "ok ") + str(out / f"{slug}.jpg"))
                 if not fit:
                     bad.append(slug)
+                if brand in COUNTRY_BRANDS:
+                    bad += extra_pictures(pg, out, slug, p, photo_uri, brand)
                 continue
             h.write_text(card_html(p, date_label, photo_uri, lang, brand), encoding="utf-8")
             pg.goto(h.as_uri()); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(300)

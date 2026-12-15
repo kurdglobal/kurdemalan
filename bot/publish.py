@@ -142,7 +142,7 @@ def already_posted(recent):
         for f in [*pathlib.Path(root).glob("images/*/publish-log.json"), *pathlib.Path(root).glob("images/*/*/publish-log.json")]:
             try:
                 for e in json.loads(f.read_text(encoding="utf-8")):
-                    if e.get("media_id") in live and e.get("source_url"):
+                    if (e.get("media_id") in live or e.get("story")) and e.get("source_url"):  # a Story is never in the media list
                         found.add((e["source_url"], e.get("lang") or ("kmr" if f.parent.name.endswith("-kmr") else "ckb")))
             except (ValueError, OSError):
                 pass
@@ -394,6 +394,20 @@ def publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log):
         url2 = host_image(latin, gh) if latin.exists() else None
         if url2:
             print(f"{slug}: slide 2 hosted at {url2}")
+        # Kurdemalan SE (owner's rules, 2026-12-15): a guide is a carousel (cover + 3-4 slides), a minor item is a Story
+        story = p.get("format") == "story"
+        more = [url2] if url2 else []
+        for n in range(2, len(p.get("slides") or []) + 2):
+            f = img_dir / f"{slug}-s{n}.jpg"
+            if not f.exists():
+                raise SystemExit(f"{slug}: slide {n} is not rendered. Run bot/render.py again.")
+            more.append(host_image(f, gh)); print(f"{slug}: slide {n} hosted at {more[-1]}")
+        if story:
+            f = img_dir / f"{slug}-story.jpg"
+            if not f.exists():
+                raise SystemExit(f"{slug}: the Story picture is not rendered. Run bot/render.py again.")
+            url, more = host_image(f, gh), []
+            print(f"{slug}: goes out as an Instagram STORY (no caption): {url}")
         if dry:
             print(f"--- caption ({len(caption)} of 2200 characters)\n{caption}\n---")
             log.append({"slug": slug, "image_url": url, "image_url_2": url2, "published": False}); continue
@@ -407,9 +421,11 @@ def publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log):
                     raise SystemExit(f"{slug}: container status {st}")
                 time.sleep(10)
         try:
-            if url2:  # carousel: two item containers, then one CAROUSEL container with the caption
+            if story:
+                cid = api("POST", f"{ig_id}/media", image_url=url, media_type="STORIES")["id"]
+            elif more:  # carousel: one item container per slide, then one CAROUSEL container with the caption
                 kids = []
-                for u in (url, url2):
+                for u in (url, *more):
                     k = api("POST", f"{ig_id}/media", image_url=u, is_carousel_item="true")["id"]
                     ready(k); kids.append(k)
                 cid = api("POST", f"{ig_id}/media", media_type="CAROUSEL", children=",".join(kids), caption=caption)["id"]
@@ -422,7 +438,7 @@ def publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log):
             # 2026-12-09, run 2026-12-08-c on @kurdemalan.ca_k: Instagram answered 403 "action is blocked" (subcode 2207051)
             # and yet published the post. So look first: a post that is live is logged (parity and later runs need it), and
             # the run goes on; BLOCKED (stop, no retry) only when the post did not go up.
-            live = live_twin(ig_id, caption)
+            live = None if story else live_twin(ig_id, caption)
             if live:
                 print(f"PUBLISHED {slug}: {live['permalink']}  (Instagram answered with an error, but the post is live)")
                 log.append({"slug": slug, "media_id": live["id"], "permalink": live["permalink"], "source_url": src, "lang": plang})
@@ -437,7 +453,8 @@ def publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log):
                                  f"(PROMPT 5b, step 0).\n{e}")
             raise
         print(f"PUBLISHED {slug}: {link}")
-        log.append({"slug": slug, "media_id": m["id"], "permalink": link, "source_url": src, "lang": plang})
+        log.append({"slug": slug, "media_id": m["id"], "permalink": link, "source_url": src, "lang": plang,
+                    **({"story": True} if story else {})})
         time.sleep(20)
 
 
