@@ -1,0 +1,44 @@
+[
+ {
+  "slug": "01-gemini-agent",
+  "media_id": "18121255469087084",
+  "permalink": "https://www.instagram.com/p/Dg9Qlz4HzZM/",
+  "source_url": "https://gemini.google/release-notes/",
+  "lang": "ckb"
+ },
+ {
+  "slug": "02-gemini-agent",
+  "media_id": "18021049934776581",
+  "permalink": "https://www.instagram.com/p/Dg9Qp3LDHby/",
+  "source_url": "https://gemini.google/release-notes/",
+  "lang": "kmr"
+ },
+ {
+  "slug": "03-course-cs50-ai",
+  "media_id": "18032379401921441",
+  "permalink": "https://www.instagram.com/p/Dg9Qtk6j6Dx/",
+  "source_url": "https://cs50.harvard.edu/ai/",
+  "lang": "ckb"
+ },
+ {
+  "slug": "04-course-cs50-ai",
+  "media_id": "17976386997192389",
+  "permalink": "https://www.instagram.com/p/Dg9QxDnjSN0/",
+  "source_url": "https://cs50.harvard.edu/ai/",
+  "lang": "kmr"
+ },
+ {
+  "slug": "05-hidden-instructions-ai",
+  "media_id": "18138245245664000",
+  "permalink": "https://www.instagram.com/p/Dg9Q0ruFEP7/",
+  "source_url": "https://openai.com/index/prompt-injections/",
+  "lang": "ckb"
+ },
+ {
+  "slug": "06-hidden-instructions-ai",
+  "media_id": "17962713642274173",
+  "permalink": "https://www.instagram.com/p/Dg9Q5kZDGux/",
+  "source_url": "https://openai.com/index/prompt-injections/",
+  "lang": "kmr"
+ }
+]
