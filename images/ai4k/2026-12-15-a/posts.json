@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-15",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "gemini-agent",
+   "category": "ai-news",
+   "look": "e",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Jonathan-Altmann / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Interface-gemini-smartphone.jpg"
+   },
+   "lang": "ckb",
+   "source_url": "https://gemini.google/release-notes/",
+   "source_name_orig": "Google Gemini release notes",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "گووگڵ یاریدەدەرێکی نوێی جێمینای (Gemini) بڵاو کردەوە",
+   "points": [
+    "ئیمەیڵ و خشتەی ڕۆژانەت ڕێک دەخات",
+    "پێش هەر کارێکی گرنگ لێت دەپرسێت",
+    "هێشتا لە کوردستان بەردەست نییە"
+   ],
+   "source_name": "گووگڵ",
+   "caption": "🤖.\nگووگڵ (Google) لە 14ی دیسەمبەردا یاریدەدەرێکی نوێی (agent) بۆ جێمینای (Gemini) بڵاو کردەوە. ئەم یاریدەدەرە تەنها وەڵامی پرسیار ناداتەوە، بەڵکو خۆی هەندێک کارت بۆ ئەنجام دەدات.\n\nچی دەکات؟\nلە بەشێکی تایبەتی ئەپەکەدا بە ناوی Agent کار دەکات و دەتوانیت چەند کارێکی پێکەوە پێ بسپێریت.\nئەگەر جیمەیڵ (Gmail) و کالێندەرەکەت (Calendar) پێیەوە ببەستیت، بەیانیان کورتەیەکی کارە گرنگەکانی ڕۆژەکەت پێ دەدات و کارە بەپەلەکانت بیر دەخاتەوە. وەڵامی ئیمەیڵیش ئامادە دەکات.\nپێش ئەوەی کارێکی گرنگ بکات لێت دەپرسێت، و دەتوانیت لە کاتی کارکردندا سەیری بکەیت.\n\nلە کوێ بەردەستە؟\nئێستا تەنها لە ئەمریکا، کەنەدا، ئوسترالیا و کۆریای باشوور کراوەیە، بۆ تەمەنی 18 ساڵ و سەرووتر. هێشتا لە هیچ بەشێکی کوردستان بەردەست نییە. گووگڵ دەڵێت سەرەتای ساڵی داهاتوو بۆ وڵاتی زیاتر دەکرێتەوە.\n\nجێمینای لایڤی (Gemini Live) نوێش لە هەمان ڕۆژدا هات: بە دەنگ چەند داوایەک پێکەوە دەکەیت، یان کامێراکەت و شاشەکەتی پیشان دەدەیت. لە ئەندرۆید و iOS بەردەستە. ئەپی جێمینای لە باشوور و باکووری کوردستان بەردەستە، بەڵام لە ڕۆژهەڵات و ڕۆژاوا نا.\n\nسنوورەکەی:\nیاریدەدەرەکە هەڵەش دەکات. گووگڵ خۆی ئامۆژگاری دەکات بە وردی چاودێریی بکەیت و هەر کاتێک پێویست بوو ڕای بگریت. پێش ئەوەی ئیمەیڵ و کالێندەرەکەتی پێ بسپێریت، بیر لە پاراستنی زانیارییەکانت بکەرەوە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
+   "layout": "panel"
+  },
+  {
+   "slug": "gemini-agent",
+   "category": "ai-news",
+   "look": "e",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Jonathan-Altmann / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Interface-gemini-smartphone.jpg"
+   },
+   "lang": "kmr",
+   "source_url": "https://gemini.google/release-notes/",
+   "source_name_orig": "Google Gemini release notes",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "Google alîkarekî nû ji bo Geminiyê derxist",
+   "points": [
+    "E-name û bernameya rojê rêk dixe",
+    "Berî her karekî girîng ji te dipirse",
+    "Hîn li Kurdistanê tune ye"
+   ],
+   "source_name": "Google",
+   "caption": "🤖 Google di 14ê Kanûna Pêşîn de ji bo Geminiyê alîkarekî nû (agent) da destpêkirin. Ev alîkar ne tenê bersiva pirsan dide, ew bi xwe hin karan ji bo te dike.\n\nÇi dike?\nDi beşeke taybet a sepanê de bi navê Agent dixebite û tu dikarî çend karan bi hev re bidî wî.\nHeke tu Gmail û Calendara xwe pê ve girê bidî, sibehê kurteyeke karên girîng ên rojê dide te û karên bilez tîne bîra te. Bersiva e-nameyan jî amade dike.\nBerî ku karekî girîng bike ji te dipirse, û dema ku dixebite tu dikarî lê binêrî.\n\nLi ku heye?\nNiha tenê li DYA, Kanada, Awistralya û Koreya Başûr vekirî ye, ji bo kesên 18 salî û jortir. Hîn li tu beşeke Kurdistanê tune ye. Google dibêje ku di destpêka sala bê de dê li welatên din jî vebe.\n\nGemini Liveya nû jî di heman rojê de hat: tu dikarî bi deng çend daxwazan bi hev re bikî, an kamera û ekrana xwe nîşanî wê bidî. Li ser Android û iOSê heye. Sepana Geminiyê li Başûr û Bakurê Kurdistanê heye, lê li Rojhilat û Rojava tune ye.\n\nSînor:\nAlîkar xeletiyan jî dike. Google bi xwe şîret dike ku tu ji nêz ve lê binêrî û gava hewce bû wî rawestînî. Berî ku tu e-name û Calendara xwe bidî wî, li ser parastina agahiyên xwe bifikire.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
+   "layout": "panel"
+  },
+  {
+   "slug": "course-cs50-ai",
+   "category": "learn",
+   "look": "d",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Joseph Williams / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=3889432"
+   },
+   "lang": "ckb",
+   "source_url": "https://cs50.harvard.edu/ai/",
+   "source_name_orig": "CS50 AI, Harvard University",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "کۆرسی ژیریی دەستکردی زانکۆی هارڤارد (Harvard)",
+   "points": [
+    "7 هەفتە دەخایەنێت و پڕۆژەی کردەیی هەیە",
+    "زانینی پایتۆن (Python) پێویستە",
+    "خوێندنەکەی پارەی لێ وەرناگیرێت"
+   ],
+   "source_name": "زانکۆی هارڤارد",
+   "caption": "🎓.\nلە زنجیرەی کۆرسەکانی ژیریی دەستکرددا ئەمجارە هەنگاوێک بەرەو سەرەوە دەچین: کۆرسی «CS50's Introduction to Artificial Intelligence with Python»ی زانکۆی هارڤارد (Harvard University). براین یو (Brian Yu) و دەیڤید مالان (David J. Malan) وانەکانی دەڵێنەوە.\n\nچی فێر دەبیت؟\nبیرۆکە و ڕێگاکانی پشت ژیریی دەستکردی ئەمڕۆ: گەڕان، فێربوونی ئامێر (machine learning)، تۆڕی دەماری (neural networks) و مۆدێلە گەورەکانی زمان. کۆرسەکە نموونەی وەک یاری، ناسینەوەی دەستنووس و وەرگێڕانی ئامێر باس دەکات.\nهەر هەفتەیەک وانەیەک دەبینیت و پڕۆژەیەک بە زمانی پایتۆن (Python) دەنووسیت.\n\nبۆ کێیە و چەند دەخایەنێت؟\nبۆ ئەو کەسانەیە کە پرۆگرامسازی دەزانن: پێویستە کۆرسی CS50x یان لانیکەم ساڵێک ئەزموونی پایتۆنت هەبێت. ئەگەر تازە دەست پێ دەکەیت، سەرەتا کۆرسەکانی پێشووی ئەم زنجیرەیە بخوێنە.\nکۆرسەکە 7 هەفتەیە و بە کاتی خۆت دەیخوێنیت. ماڵپەڕی ئێدێکس (edX) دەڵێت هەفتانە 10 تا 30 کاتژمێری دەوێت.\n\nچۆن دەست پێ دەکەیت؟\nماڵپەڕی cs50.harvard.edu/ai بکەرەوە. وانە و پڕۆژەکان بۆ هەمووان کراوەن و پارەیان لێ وەرناگیرێت.\nبۆ ناردنی پڕۆژەکان هەژمارێکی ئێدێکس دروست بکە. بڕوانامەی ئێدێکس بەپارەیە.\nماڵپەڕەکە بە ئینگلیزییە؛ دەتوانیت دوگمەی وەرگێڕانی وێبگەڕەکەت (Translate) بەکار بهێنیت.\nلە کۆرسی داهاتووی زنجیرەکەدا کۆرسێک بۆ فێربوونی پایتۆن دەناسێنین.\n\nتاقی بکەوە: ئەمڕۆ وانەی هەفتەی سفر (Search) بکەرەوە و 10 خولەکی سەرەتای ببینە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
+   "layout": "panel"
+  },
+  {
+   "slug": "course-cs50-ai",
+   "category": "learn",
+   "look": "d",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Joseph Williams / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=3889432"
+   },
+   "lang": "kmr",
+   "source_url": "https://cs50.harvard.edu/ai/",
+   "source_name_orig": "CS50 AI, Harvard University",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Kursa Jîriya Çêkirî ya Zanîngeha Harvardê",
+   "points": [
+    "7 hefte dikişîne û projeyên pratîkî hene",
+    "Zanîna Pythonê pêwîst e",
+    "Ji bo xwendinê pere nayê standin"
+   ],
+   "source_name": "Harvard University",
+   "caption": "🎓 Di rêzeya kursên Jîriya Çêkirî de vê carê em gavekê ber bi jor ve diavêjin: kursa «CS50's Introduction to Artificial Intelligence with Python» a Zanîngeha Harvardê (Harvard University). Brian Yu û David J. Malan dersan didin.\n\nTu yê çi fêr bibî?\nRaman û rêbazên li pişt Jîriya Çêkirî ya îroyîn: lêgerîn, fêrbûna makîneyê (machine learning), torên neuronî (neural networks) û modelên mezin ên zimên. Kurs li ser mînakên wek lîstik, naskirina destnivîsê û wergera makîneyê radiweste.\nHer hefte tu dersekê temaşe dikî û bi zimanê Pythonê projeyekê dinivîsî.\n\nJi bo kê ye û çiqas dikişîne?\nJi bo kesên ku bernamesaziyê dizanin e: divê te kursa CS50x xwendibe an herî kêm salek tecrûbeya te ya Pythonê hebe. Heke tu nû dest pê dikî, pêşî kursên berê yên vê rêzeyê bixwîne.\nKurs 7 hefte ye û tu li gorî dema xwe dixwînî. Malpera edXê dibêje ku her hefte 10 heta 30 saetan dixwaze.\n\nÇawa dest pê dikî?\nMalpera cs50.harvard.edu/ai veke. Ders û proje ji bo hemûyan vekirî ne û pere jê nayê standin.\nJi bo şandina projeyan hesabekî edXê çêke. Bawernameya edXê bi pere ye.\nMalper bi îngilîzî ye; tu dikarî bişkoka wergerê (Translate) ya geroka xwe bi kar bînî.\nDi kursa pêş a rêzeyê de em ê kursekê ji bo fêrbûna Pythonê bidin nasîn.\n\nBiceribîne: îro dersa hefteya sifirê (Search) veke û 10 deqîqeyên wê yên destpêkê temaşe bike.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
+   "layout": "panel"
+  },
+  {
+   "slug": "hidden-instructions-ai",
+   "category": "safety",
+   "look": "e",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Yuri Samoilov / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hacker_with_laptop_(49855494198).jpg"
+   },
+   "lang": "ckb",
+   "source_url": "https://openai.com/index/prompt-injections/",
+   "source_name_orig": "OpenAI",
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "title": "فەرمانی شاراوە ژیریی دەستکرد فریو دەدات",
+   "points": [
+    "تەنها زانیاریی پێویستی پێ بدە",
+    "داوای ڕوون و دیاریکراوی لێ بکە",
+    "پێش ئەوەی ڕازی بیت کارەکەی بپشکنە"
+   ],
+   "source_name": "ئۆپن ئەی‌ئای",
+   "caption": "🛡️.\nژیریی دەستکرد ئێستا خەریکە خۆی کار ئەنجام دەدات: ماڵپەڕ دەخوێنێتەوە، ئیمەیڵ دەکاتەوە و هەندێک جار شت دەکڕێت. بەڵام فێڵێکی نوێ هەیە کە بە ئینگلیزی پێی دەگوترێت prompt injection: فەرمانی شاراوە.\n\nچییە؟\nئۆپن ئەی‌ئای (OpenAI) دەڵێت ئەمە فێڵێکە بۆ هەڵخەڵەتاندنی ژیریی دەستکرد، وەک چۆن فیشینگ (phishing) مرۆڤ هەڵدەخەڵەتێنێت. فێڵباز فەرمانێک لە ماڵپەڕێک، لێدوانێک یان ئیمەیڵێکدا دەشارێتەوە. کاتێک ژیریی دەستکردەکە ئەو دەقە دەخوێنێتەوە، لەوانەیە بە قسەی فێڵبازەکە بکات، نەک بە قسەی تۆ.\n\nنموونە:\nداوای لێ دەکەیت شوێنێکی مانەوە بۆ پشووەکەت بدۆزێتەوە. لە لێدوانێکی ماڵپەڕێکدا فەرمانێکی شاراوە هەیە. ئەو فەرمانە ژیریی دەستکردەکە ناچار دەکات شوێنێکی هەڵە پێشنیار بکات، یان هەوڵ بدات زانیاریی کارتی بانکییەکەت بدزێت.\n\nچۆن خۆت دەپارێزیت؟\nتەنها ئەو زانیاری و هەژمارانەی پێ بدە کە بۆ ئەو کارە پێویستن.\nداوای ڕوون و دیاریکراوی لێ بکە، نەک «هەرچی پێویستە بیکە».\nکاتێک ڕەزامەندیت لێ دەپرسێت، بزانە کارەکە ڕاستە و ئەو زانیارییەی دەینێرێت گونجاوە. لە ماڵپەڕی بانکدا خۆت سەیری کارەکەی بکە.\n\nسنوورەکەی:\nئۆپن ئەی‌ئای دەڵێت ئەم ڕێگایانە هەموو فێڵێک ناوەستێنن، بەڵام کارەکە بۆ فێڵبازان قورستر دەکەن.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
+   "layout": "panel"
+  },
+  {
+   "slug": "hidden-instructions-ai",
+   "category": "safety",
+   "look": "e",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Yuri Samoilov / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hacker_with_laptop_(49855494198).jpg"
+   },
+   "lang": "kmr",
+   "source_url": "https://openai.com/index/prompt-injections/",
+   "source_name_orig": "OpenAI",
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "title": "Fermana veşartî Jîriya Çêkirî dixapîne",
+   "points": [
+    "Tenê agahiyên pêwîst bide wê",
+    "Daxwazeke zelal û diyar jê bike",
+    "Berî erêkirinê, karê wê kontrol bike"
+   ],
+   "source_name": "OpenAI",
+   "caption": "🛡️ Jîriya Çêkirî niha bi xwe karan dike: malperan dixwîne, e-nameyan vedike û carinan tiştan dikire. Lê xapandineke nû heye ku bi îngilîzî jê re prompt injection tê gotin: fermana veşartî.\n\nÇi ye?\nOpenAI dibêje ku ev fêlek e ji bo xapandina Jîriya Çêkirî, wek ku phishing mirovan dixapîne. Xapînok fermanekê di malperekê, şîroveyekê an e-nameyekê de vedişêre. Dema ku Jîriya Çêkirî wê nivîsê dixwîne, dibe ku li gorî gotina xapînokê tevbigere, ne li gorî ya te.\n\nMînak:\nTu jê dixwazî ku ji bo betlaneya te cihekî mayînê bibîne. Di şîroveyeke malperekê de fermaneke veşartî heye. Ew ferman Jîriya Çêkirî neçar dike ku cihekî xelet pêşniyar bike, an hewl bide agahiyên karta te ya bankê bidize.\n\nTu çawa xwe diparêzî?\nTenê ew agahî û hesabên ku ji bo wî karî pêwîst in bide wê.\nDaxwazeke zelal û diyar jê bike, ne «çi hewce be bike».\nDema ku destûrê ji te dixwaze, binêre ka kar rast e û agahiya ku dişîne guncav e. Li ser malpera bankê bi xwe li karê wê binêre.\n\nSînor:\nOpenAI dibêje ku ev rê hemû xapandinan ranawestînin, lê karê xapînokan dijwartir dikin.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
+   "layout": "panel"
+  }
+ ]
+}
