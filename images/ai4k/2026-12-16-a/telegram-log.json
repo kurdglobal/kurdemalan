@@ -1,0 +1,23 @@
+[
+ {
+  "slug": "01-openai-beal-conjecture",
+  "source_url": "https://github.com/openai/math/blob/main/history.md",
+  "message_id": 159,
+  "text_id": 161,
+  "link": "https://t.me/AI4Kurdistan/159"
+ },
+ {
+  "slug": "03-course-cs50-python",
+  "source_url": "https://cs50.harvard.edu/python/",
+  "message_id": 162,
+  "text_id": 164,
+  "link": "https://t.me/AI4Kurdistan/162"
+ },
+ {
+  "slug": "05-ai-fake-jobs-war-recruitment",
+  "source_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+  "message_id": 165,
+  "text_id": 167,
+  "link": "https://t.me/AI4Kurdistan/165"
+ }
+]
