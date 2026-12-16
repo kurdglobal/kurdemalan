@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-16",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "openai-beal-conjecture",
+   "category": "ai-news",
+   "look": "e",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: David Malone / Wikimedia Commons / CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mathematics_(cryptography)_on_a_blackboard.jpg"
+   },
+   "source_url": "https://github.com/openai/math/blob/main/history.md",
+   "source_name_orig": "OpenAI (openai/math)",
+   "layout": "panel",
+   "lang": "ckb",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "ژیریی دەستکرد بەڵگەی گریمانەیەکی 33 ساڵەی بیرکاری نووسی",
+   "points": [
+    "مۆدێلێکی ئۆپن ئەی‌ئای (OpenAI) نووسیویەتی",
+    "کۆمپیوتەر پشکنیویەتی و هەڵەی تێدا نەدیوە",
+    "پسپۆڕانی بیرکاری هێشتا بڕیاریان نەداوە"
+   ],
+   "source_name": "ئۆپن ئەی‌ئای",
+   "caption": "🧮.\nئۆپن ئەی‌ئای (OpenAI) لە 14ی دیسەمبەردا لێکۆڵینەوەیەکی بیرکاریی بڵاو کردەوە. دەڵێت مۆدێلێکی نوێی خۆی بەڵگەی «گریمانەی بیل»ی (Beal's conjecture) نووسیوە. ئەو مۆدێلە هێشتا بۆ خەڵک بڵاو نەکراوەتەوە. ئەم گریمانەیە ساڵی 1993 هاتە ئاراوە و تا ئێستا کەس نەیسەلماندووە.\n\nگریمانەکە چی دەڵێت؟\nئەگەر دوو ژمارە بە توانی 3 یان زیاتر بەرز بکرێنەوە و کۆیان ببێتە ژمارەیەک کە ئەویش بە توانی 3 یان زیاتر بەرز کراوەتەوە، ئەوا هەر سێ ژمارە بنەڕەتییەکە لەسەر یەک ژمارەی سەرەتایی (prime) دابەش دەبن.\nنموونە: 3³ + 6³ = 3⁵، واتە 27 + 216 = 243. لێرەدا 3 و 6 و 3 هەموویان لەسەر 3 دابەش دەبن. گریمانەکە دەڵێت هەمیشە وایە.\nبەپێی ئۆپن ئەی‌ئای، ئەم بەڵگەیە ڕێگایەکی نوێش بۆ سەلماندنی تیۆرەمی بەناوبانگی فێرما (Fermat's Last Theorem) دەکاتەوە.\n\nچی پشتڕاست کراوەتەوە؟\nبیرکاریزانێکی زانکۆی ئێم‌ئای‌تی (MIT) بە ناوی ئەندرو سەدەرلەند (Andrew Sutherland) بەڵگەکەی بە بەرنامەی لین (Lean) پشکنی. ئەم بەرنامەیە هەنگاو بە هەنگاوی بەڵگەی بیرکاری دەپشکنێت. سەدەرلەند لە 15ی دیسەمبەردا ڕایگەیاند بەڵگەکە لە هەموو پشکنینەکاندا دەرچووە.\n\nچی هێشتا ڕوون نییە؟\nئەو پشکنینە تەنها وەشانە کۆمپیوتەرییەکەی بەڵگەکەی گرتووەتەوە، نەک نووسراوەکە. ئۆپن ئەی‌ئای خۆی دەڵێت ئەم نووسراوانە هێشتا توێژینەوەی کۆتایی نین و بڕیاری کۆتایی بۆ پسپۆڕانی بیرکارییە. خەڵاتی یەک ملیۆن دۆلاریی ئەم گریمانەیەش تەنها بە بەڵگەیەک دەدرێت کە پسپۆڕان هەڵیان سەنگاندبێت.\n\nبۆچی گرنگە؟\nئەمە نیشانی دەدات ژیریی دەستکرد ئێستا لە قورسترین مەسەلەکانی زانستیشدا کار دەکات، بەڵام هێشتا مرۆڤ دەبێت کارەکەی بپشکنێت.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "openai-beal-conjecture",
+   "category": "ai-news",
+   "look": "e",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: David Malone / Wikimedia Commons / CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mathematics_(cryptography)_on_a_blackboard.jpg"
+   },
+   "source_url": "https://github.com/openai/math/blob/main/history.md",
+   "source_name_orig": "OpenAI (openai/math)",
+   "layout": "panel",
+   "lang": "kmr",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "Jîriya çêkirî îspata texmîneke matematîkê ya 33 salî nivîsî",
+   "points": [
+    "Modeleke OpenAIyê ew nivîsiye",
+    "Kompîturê ew kontrol kiriye û xeletî nedîtiye",
+    "Pisporên matematîkê hê biryar nedane"
+   ],
+   "source_name": "OpenAI",
+   "caption": "🧮 OpenAI di 14ê Kanûna Pêşîn de lêkolîneke matematîkê weşand. Dibêje yek ji modelên wê, ku hê nehatiye weşandin, îspata «texmîna Beal» (Beal's conjecture) nivîsiye. Ev texmîn sala 1993an derketiye holê û heta niha kesî ew îspat nekiriye.\n\nTexmîn çi dibêje?\nEger berhevoka du hejmarên bi hêz (hêza 3 an zêdetir) bibe hejmareke din a bi hêz, wê demê her sê hejmarên bingehîn li ser heman hejmara seretayî (prime) dabeş dibin.\nMînak: 3³ + 6³ = 3⁵, yanî 27 + 216 = 243. Li vir 3, 6 û 3 hemû li ser 3yê dabeş dibin. Texmîn dibêje her tim wisa ye.\nLi gorî OpenAIyê, ev îspat rêyeke nû jî ji bo îspatkirina teorema navdar a Fermat (Fermat's Last Theorem) vedike.\n\nÇi hatiye piştrastkirin?\nMatematîkzanê Zanîngeha MITyê Andrew Sutherland îspat bi bernameya Lean kontrol kir. Ev bername îspatên matematîkê gav bi gav kontrol dike. Sutherland di 15ê Kanûna Pêşîn de ragihand ku îspat di hemû kontrolan de derbas bûye.\n\nÇi hê ne zelal e?\nEv kontrol tenê guhertoya kompîturê ya îspatê digire, ne nivîsara bi xwe. OpenAI bi xwe dibêje ev nivîsar hê ne lêkolînên dawî ne û biryara dawî ya pisporên matematîkê ye. Xelata yek milyon dolarî ya vê texmînê jî tenê ji bo îspateke ku pisporan nirxandibe tê dayîn.\n\nÇima girîng e?\nEv nîşan dide ku jîriya çêkirî êdî di pirsên herî dijwar ên zanistê de jî kar dike, lê hê divê mirov karê wê kontrol bike.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  }
+ ]
+}
