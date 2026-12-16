@@ -190,6 +190,9 @@ Two texts per dialect (the owner, 2026-12-14: details in the caption, more on Te
 - publish.py adds, in each half, the line «📲 وردەکاریی زیاتر لە کەناڵی تێلێگرامەکەماندایە…» / «📲 Hûrguliyên zêdetir…»
   (config.json editions.de), «سەرچاوە:» with the link, «Çavkanî:», and «وێنە:» once. Do not write these yourself.
 - **Words the owner fixed:** «sings» in Kurmanji = «distirê» (Ciwan Haco … distirê), never «distrê» (owner, 2026-12-14).
+- **Calling a number (owner, 2026-12-16):** a statement with «ئەگەر», not a question: «ئەگەر لە پشووی کریسمسدا نەخۆش کەوتیت
+  پەیوەندی 116117وە بکە» (not «… نەخۆش کەوتیت؟ پەیوەندی بە 116117ەوە بکە»). The ending follows how the number is said:
+  116117 ends in a vowel (حەڤدە) → «116117وە», «112وە». Kurmanji: «Heke … nexweş ketî, telefonî 116117 bike».
 - **Hashtags: a mix of Sorani, Kurmanji and German (the owner, 2026-12-14: «بۆ هەشتەگەکان تێکەڵێک لە هەشتەگی سۆرانی و
   کرمانجی و ئەڵمانی بەکاربهێنە»).** At most 5, at the end of `kmr.caption`, in this order:
   1–2. German tags people search: the topic or programme (#Kindergeld, #Einbürgerung, #Deutschlandticket, #Ausbildung)
