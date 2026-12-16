@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-16",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "openai-beal-conjecture",
+   "category": "ai-news",
+   "look": "e",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: David Malone / Wikimedia Commons / CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mathematics_(cryptography)_on_a_blackboard.jpg"
+   },
+   "source_url": "https://github.com/openai/math/blob/main/history.md",
+   "source_name_orig": "OpenAI (openai/math)",
+   "layout": "panel",
+   "lang": "ckb",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "ژیریی دەستکرد مەسەلەیەکی 33 ساڵەی بیرکاری چارەسەر کرد",
+   "points": [
+    "ئۆپن ئەی‌ئای (OpenAI) دەڵێت مۆدێلەکەی سەلماندوویەتی",
+    "پشکنینی کۆمپیوتەری هیچ هەڵەیەک نابینێت",
+    "پسپۆڕانی بیرکاری هێشتا هەڵی دەسەنگێنن"
+   ],
+   "source_name": "ئۆپن ئەی‌ئای",
+   "caption": "🧮.\nئۆپن ئەی‌ئای (OpenAI) لە 14ی دیسەمبەردا نووسراوێکی بیرکاریی بڵاو کردەوە. دەڵێت مۆدێلێکی بڵاونەکراوەی خۆی «گریمانەی بیل»ی (Beal's conjecture) سەلماندووە. ئەم مەسەلەیە لە هاوینی 1993ەوە بێ چارەسەر مابووەوە.\n\nمەسەلەکە چییە؟\nئەگەر سێ ژمارەی تەواو هەر یەکەیان بە توانی 3 یان زیاتر بەرز بکرێتەوە و کۆی دوانیان ببێتە سێیەمیان، ئەوا هەر سێکیان لەسەر یەک ژمارەی سەرەتایی (prime) دابەش دەبن. بەپێی نووسراوەکە، ئەم بەڵگەیە ڕێگایەکی نوێش بۆ سەلماندنی تیۆرەمی بەناوبانگی فێرما (Fermat's Last Theorem) دەدات.\n\nچی پشتڕاست کراوەتەوە؟\nبیرکاریزانی زانکۆی ئێم‌ئای‌تی (MIT) ئەندرو سەدەرلەند (Andrew Sutherland) بەڵگەکەی بە بەرنامەی لین (Lean) پشکنی. لە 15ی دیسەمبەردا ڕایگەیاند هەموو پشکنینەکان سەرکەوتوو بوون.\n\nچی هێشتا ماوە؟\nئەو پشکنینە تەنها دەقە کۆمپیوتەرییەکە دەگرێتەوە. ئایا ئەو دەقە هەمان قسەی نووسراوەکەیە یان نا، پرسیارێکی ترە. ئۆپن ئەی‌ئای خۆی دەڵێت نووسراوەکانی «داتای خاوی توێژینەوە»ن و بڕیاری کۆتایی بۆ پسپۆڕانی بیرکارییە. خەڵاتی یەک ملیۆن دۆلاری ئەم مەسەلەیەش تەنها بۆ بەڵگەیەکە کە پسپۆڕان هەڵیان سەنگاندبێت.\n\nبۆچی گرنگە؟\nژیریی دەستکرد خەریکە یارمەتی زانایان دەدات لە قورسترین پرسیارەکانی زانستدا، بەڵام هەر ئەنجامێک دەبێت مرۆڤ بیپشکنێت.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "openai-beal-conjecture",
+   "category": "ai-news",
+   "look": "e",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: David Malone / Wikimedia Commons / CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mathematics_(cryptography)_on_a_blackboard.jpg"
+   },
+   "source_url": "https://github.com/openai/math/blob/main/history.md",
+   "source_name_orig": "OpenAI (openai/math)",
+   "layout": "panel",
+   "lang": "kmr",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "Jîriya çêkirî pirseke matematîkê ya 33 salî çareser kir",
+   "points": [
+    "OpenAI dibêje modela wê ew îspat kiriye",
+    "Kontrola kompîturê tu xeletiyan nabîne",
+    "Pisporên matematîkê hê îspatê dinirxînin"
+   ],
+   "source_name": "OpenAI",
+   "caption": "🧮 OpenAI di 14ê Kanûna Pêşîn de nivîsareke matematîkê weşand. Dibêje ku modeleke wê ya hê neweşandî «texmîna Beal» (Beal's conjecture) îspat kiriye. Ev pirs ji havîna 1993an ve bê bersiv mabû.\n\nPirs çi ye?\nEger sê hejmarên tam her yek bi hêza 3 an zêdetir bên bilindkirin û berhevoka duyan bibe ya sêyem, wê demê her sê jî li ser heman hejmareke seretayî (prime) dabeş dibin. Li gorî nivîsarê, ev îspat rêyeke nû jî dide teorema navdar a Fermat (Fermat's Last Theorem).\n\nÇi hatiye piştrastkirin?\nMatematîkzanê Zanîngeha MITyê Andrew Sutherland îspat bi bernameya Lean kontrol kir. Wî di 15ê Kanûna Pêşîn de ragihand ku hemû kontrol serkeftî bûn.\n\nÇi hê maye?\nEv kontrol tenê nivîsa kompîturê digire. Gelo ew nivîs heman tiştê nivîsarê dibêje an na, pirseke din e. OpenAI bi xwe dibêje nivîsarên wê «daneyên xav ên lêkolînê» ne û biryara dawî ya pisporên matematîkê ye. Xelata yek milyon dolarî ya vê pirsê jî tenê ji bo îspateke ku pisporan nirxandibe tê dayîn.\n\nÇima girîng e?\nJîriya çêkirî êdî di pirsên herî dijwar ên zanistê de alîkariya zanyaran dike, lê divê mirov her encamê kontrol bike.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "course-cs50-python",
+   "category": "learn",
+   "look": "d",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: MikeRun / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Screen-python-code-matplotlib-physics-simulation.jpg"
+   },
+   "source_url": "https://cs50.harvard.edu/python/",
+   "source_name_orig": "Harvard University (CS50)",
+   "layout": "panel",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "کۆرسی پایتۆنی (Python) زانکۆی هارڤارد بۆ دەستپێکەران",
+   "points": [
+    "بێ ئەزموونی پرۆگرامسازیش دەست پێ دەکرێت",
+    "هەفتانە 3 تا 9 کاتژمێر کاتی دەوێت",
+    "پارە بۆ وانە و ڕاهێنانەکان وەرناگیرێت"
+   ],
+   "source_name": "زانکۆی هارڤارد",
+   "caption": "🎓.\nلە زنجیرەی کۆرسەکانی ژیریی دەستکرددا، ئەمجارە ئەو کۆرسە دەناسێنین کە بەڵێنمان دابوو: «CS50's Introduction to Programming with Python»ی زانکۆی هارڤارد (Harvard University). دەیڤید مالان (David J. Malan) وانەکانی دەڵێتەوە.\n\nبۆچی پایتۆن؟\nپایتۆن (Python) زمانێکی پرۆگرامسازییە. کۆرسی ژیریی دەستکردی هارڤارد (CS50 AI)، کە دوێنێ ناساندمان، پێویستی بە زانینی پایتۆنە. ئەم کۆرسە هەنگاوی پێش ئەوەیە.\n\nچی فێر دەبیت؟\nلە 10 وانەدا بنەماکانی نووسینی کۆد فێر دەبیت: فەنکشن (functions)، مەرج (conditionals)، لووپ (loops)، کارکردن لەگەڵ فایل و چەند بابەتێکی تر. هەر وانەیەک ڕاهێنانێکی لەگەڵە.\n\nبۆ کێیە و چەند دەخایەنێت؟\nبۆ ئەو کەسانەیە کە ئەزموونی پرۆگرامسازییان هەیە یان نییە. ماڵپەڕی ئێدێکس (edX) دەڵێت هەفتانە 3 تا 9 کاتژمێری دەوێت. بە کاتی خۆت دەیخوێنیت.\n\nچۆن دەست پێ دەکەیت؟\nماڵپەڕی cs50.harvard.edu/python بکەرەوە. وانە و ڕاهێنانەکان بۆ هەمووان کراوەن.\nبۆ ناردنی ڕاهێنانەکان هەژمارێکی ئێدێکس دروست بکە. بڕوانامە پیشەییەکانی ئێدێکس بەپارەن.\nکۆرسەکە بە ئینگلیزییە؛ دەتوانیت دوگمەی وەرگێڕانی وێبگەڕەکەت (Translate) بەکار بهێنیت.\n\nتاقی بکەوە: ئەمڕۆ وانەی سفر (Functions, Variables) بکەرەوە و 15 خولەکی سەرەتای ببینە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "course-cs50-python",
+   "category": "learn",
+   "look": "d",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: MikeRun / Wikimedia Commons / CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Screen-python-code-matplotlib-physics-simulation.jpg"
+   },
+   "source_url": "https://cs50.harvard.edu/python/",
+   "source_name_orig": "Harvard University (CS50)",
+   "layout": "panel",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Kursa Python a Zanîngeha Harvardê ji bo destpêkeran",
+   "points": [
+    "Bê ezmûna bernamesaziyê jî tê destpêkirin",
+    "Di hefteyê de 3 heta 9 saetan dixwaze",
+    "Ji bo ders û rahênanan pere nayê standin"
+   ],
+   "source_name": "Harvard University",
+   "caption": "🎓 Di rêzeya kursên jîriya çêkirî de, vê carê kursa ku me soz dabû dinasînin: «CS50's Introduction to Programming with Python» a Zanîngeha Harvardê (Harvard University). David J. Malan dersan dide.\n\nÇima Python?\nPython zimanekî bernamesaziyê ye. Kursa jîriya çêkirî ya Harvardê (CS50 AI), ku me duh nasand, zanîna Pythonê dixwaze. Ev kurs gava berî wê ye.\n\nTu dê çi fêr bibî?\nDi 10 dersan de bingehên nivîsandina kodê fêr dibî: fonksiyon (functions), merc (conditionals), xelek (loops), karê bi pelan re û çend mijarên din. Her ders bi rahênanekê re tê.\n\nJi bo kê ye û çiqas dikişîne?\nJi bo kesên ku ezmûna wan a bernamesaziyê heye û yên ku tune ye. Malpera edX dibêje di hefteyê de 3 heta 9 saetan dixwaze. Tu li gorî dema xwe dixwînî.\n\nÇawa dest pê dikî?\nMalpera cs50.harvard.edu/python veke. Ders û rahênan ji bo hemûyan vekirî ne.\nJi bo şandina rahênanan hesabekî edXê çêke. Bawernameyên profesyonel ên edXê bi pere ne.\nKurs bi Îngilîzî ye; tu dikarî bişkoka wergerê ya gerokê xwe (Translate) bi kar bînî.\n\nBiceribîne: îro dersa sifirê (Functions, Variables) veke û 15 deqeyên wê yên pêşîn temaşe bike.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "ai-fake-jobs-war-recruitment",
+   "category": "safety",
+   "look": "e",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Yuri Samoilov / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Whatsapp_app_icon_on_smartphone_screen_(perspective_render)_(49897226177).jpg"
+   },
+   "source_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "source_name_orig": "Anthropic",
+   "layout": "panel",
+   "lang": "ckb",
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "title": "بە بەڵێنی کار، خەڵکیان بۆ بەرەی شەڕ دەبرد",
+   "points": [
+    "پێش کاری دەرەوە کۆمپانیاکە بپشکنە",
+    "ئەپی نەناسراو لە مۆبایلەکەت دامەمەزرێنە",
+    "بە بەڵێنی پارەی زۆر هەڵمەخەڵەتێ"
+   ],
+   "source_name": "ئەنترۆپیک",
+   "caption": "🛡️.\nئەنترۆپیک (Anthropic)، کۆمپانیای کلۆد (Claude)، لە 15ی دیسەمبەردا ڕاپۆرتێکی بڵاو کردەوە. کۆمپانیایەکی نەرمەکاڵا لە مۆسکۆ لە ژێر ناوی OneClickVisa (دواتر ReloCare) خەڵکی بە بەڵێنی کار دەبردە ڕووسیا. بەڵگەنامەکانی خۆیان پیشانی دەدەن کە ئەو کەسانە بۆ ئەوە دەبران ببن بە سەربازی بەرەی شەڕ.\n\nچۆن فێڵیان دەکرد؟\nبەڵێنی کاری وەک شۆفێری و تەکنیکارییان دەدا: نزیکەی 15,000 دۆلار پارەی یەکجاری و 2,500 دۆلار مووچەی مانگانە. ئەو پارە یەکجارییە قەت بە تەواوی نەدەدرا.\nلە گرووپەکانی واتسئاپ (WhatsApp)، فەیسبووک و تێلێگرامدا بەدوای خەڵکدا دەگەڕان.\nئەپێکیان پێ دادەمەزراندن کە شوێن، کامێرا، مایکرۆفۆن، نامە و پەیوەندییەکانی مۆبایلی دەبینی.\nپێیان دەگوتن لە سنووردا باسی ڕووسیا و کاری سەربازی مەکەن.\n\nژیریی دەستکرد چی تێدا بوو؟\nکلۆدیان بۆ نووسینی دەقی بانگەشە، دروستکردنی ئەپەکە و ڕێکخستنی کارەکانیان بەکار هێنا. ئەنترۆپیک هەژمارەکانیانی داخست. مێتا (Meta)ش تۆڕەکەی لابرد و دەڵێت ئامانجی سەرەکی باشووری ئەفریقا بوو، بەڵام لە ڕۆژهەڵاتی ناوەڕاستیش هەوڵیان داوە.\n\nچۆن خۆت دەپارێزیت؟\nپێش هەر کارێکی دەرەوە، کۆمپانیاکە لە ڕێگەی باڵیۆزخانە یان دامەزراوە فەرمییەکانەوە بپشکنە.\nئەپی نەناسراو دامەمەزرێنە و ڕێگەی گەیشتن بە نامە و پەیوەندییەکانت مەدە.\nئەگەر پێیان گوتیت ڕاستی بە پۆلیسی سنوور مەڵێ، ئەوە نیشانەی فێڵە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "ai-fake-jobs-war-recruitment",
+   "category": "safety",
+   "look": "e",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Yuri Samoilov / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Whatsapp_app_icon_on_smartphone_screen_(perspective_render)_(49897226177).jpg"
+   },
+   "source_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "source_name_orig": "Anthropic",
+   "layout": "panel",
+   "lang": "kmr",
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "title": "Bi soza kar, mirov dibirin eniya şer",
+   "points": [
+    "Berî karê derve şirketê kontrol bike",
+    "Sepanên nenas li telefona xwe saz neke",
+    "Bi soza pereyê zêde nekeve xapê"
+   ],
+   "source_name": "Anthropic",
+   "caption": "🛡️ Anthropic, şirketa Claudeyê, di 15ê Kanûna Pêşîn de raporek weşand. Şirketeke nermalavê li Moskovayê di bin navê OneClickVisa (paşê ReloCare) de bi soza kar mirov dibirin Rûsyayê. Belgeyên wan bi xwe nîşan didin ku ew kes dihatin birin da ku bibin leşkerên eniya şer.\n\nÇawa xapandin?\nSoza karên wek ajotin û teknîkê didan: nêzîkî 15,000 dolar pereyê yekcar û 2,500 dolar meaşê mehane. Ew pereyê yekcar qet bi temamî nedihat dayîn.\nDi komên WhatsApp, Facebook û Telegramê de li mirovan digeriyan.\nSepanek didan sazkirin ku cih, kamera, mîkrofon, peyam û têkiliyên telefonê didît.\nJi wan re digotin li sînor behsa Rûsya û karê leşkerî nekin.\n\nJîriya çêkirî çi tê de hebû?\nWan Claude ji bo nivîsandina nivîsên reklamê, çêkirina sepanê û rêxistina karên xwe bi kar anî. Anthropic hesabên wan girtin. Meta jî tor rakir û dibêje armanca sereke başûrê Afrîkayê bû, lê li Rojhilata Navîn jî hewl dane.\n\nTu çawa xwe diparêzî?\nBerî her karekî derveyî welat, şirketê bi rêya balyozxaneyê an saziyên fermî kontrol bike.\nSepanên nenas saz neke û destûra gihîştina peyam û têkiliyên xwe nede.\nEger ji te re gotin rastiyê ji polîsê sînor re nebêje, ev nîşana xapandinê ye.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  }
+ ]
+}
