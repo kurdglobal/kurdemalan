@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-16",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "gemini-4-science",
+   "category": "ai-news",
+   "look": "d",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Mark Fergus, CSIRO / Wikimedia Commons / CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_589_Scientist_at_a_microscope.jpg"
+   },
+   "layout": "panel",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "source_name_orig": "Google",
+   "lang": "ckb",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "جێمینای 4 (Gemini 4) یارمەتیی زانایان دەدات",
+   "points": [
+    "پێشبینیی شێوەی پرۆتینەکانی وردتر کرد",
+    "9 بەرنامەی زانستیی گرنگی خێراتر کرد",
+    "یارمەتیی دیزاینی زیاتر لە 800 ئەنزیمی دا"
+   ],
+   "source_name": "گووگڵ",
+   "caption": "🔬.\nگووگڵ (Google) لە 15ی دیسەمبەردا چەند نموونەیەکی بڵاو کردەوە کە پیشان دەدەن زانایان چۆن مۆدێلی جێمینای 4 (Gemini 4) بەکار دەهێنن. کارەکان لە ئەنتیگراڤیتی (Antigravity)دا کراون، کە پلاتفۆرمی یاریدەدەرەکانی (agent) ژیریی دەستکردی گووگڵە.\n\nچی کراوە؟\nپرۆتین: لە 15 پرۆتینی قورسی پێشبڕکێی CASP17دا، جێمینای پێشبینییەکانی ئەلفافۆڵد 3 (AlphaFold 3)ی وردتر کرد. ئەو پرۆتینانەی پێشبینییەکەیان زۆر نزیکی ڕاستی بوو، لە 5ەوە بوون بە 10.\nئەنزیم: زیاتر لە 800 ئەنزیم دیزاین کران و لە تاقیگەدا تاقی کرانەوە. هەندێکیان ماددەیەکی ژەهراوی تێک دەشکێنن کە دەخرێتە ناو پلاستیکەوە (DEHP).\nبەرنامەی زانستی: 9 لە 10 بەرنامەی سیمولەیشنی کراوە (open-source) کە زانایان زۆرترین کەڵکیان لێ وەرگرتووە، خێراتر کران. کاتی کارکردنیان بە تێکڕا تا 54% کەم بووەتەوە.\n\nبۆچی گرنگە؟\nئەم بەرنامانە بۆ تاقیکردنەوەی دەرمان، کەرەستەی نوێ، کەشوهەوا و ئاو بەکار دێن. کاری چەند هەفتەیەکی تاقیگەکان دەکرێت بە چەند ڕۆژێک.\n\nکێ دەتوانێت بەکاری بهێنێت؟\nگووگڵ بەرنامەیەکی تاقیکاریی بەخۆڕایی بۆ توێژەرانی زانکۆ و ڕێکخراوە ناقازانجییەکان کردووەتەوە. زیاتر لە 10,000 توێژەر لە زیاتر لە 100 وڵات و ناوچەوە تێیدا بەشدارن. توێژەری تازە دەتوانێت لە پەڕەی گووگڵدا ناوی خۆی بۆ لیستی چاوەڕوانی بنووسێت.\n\nچی هێشتا نەسەلمێنراوە؟\nئەنجامێکی نوێی فیزیای کوانتۆم، کە پرۆفیسۆر پاتریک هەیدن (Patrick Hayden)ی زانکۆی ستانفۆرد بە یارمەتیی جێمینای گەیشتە پێی، هێشتا زانایانی تر هەڵیان نەسەنگاندووە. کارەکەی سەر ئەنزیمی ڕووبیسکۆ (Rubisco)ش، کە ڕووەک دووەم ئۆکسیدی کاربۆنی پێ وەردەگرێت، تەنها هەنگاوی سەرەتایە. گووگڵ خۆی دەڵێت بۆ زیادکردنی بەرهەمی کشتوکاڵ هێشتا توێژینەوەی زۆر پێویستە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "gemini-4-science",
+   "category": "ai-news",
+   "look": "d",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Mark Fergus, CSIRO / Wikimedia Commons / CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_589_Scientist_at_a_microscope.jpg"
+   },
+   "layout": "panel",
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "source_name_orig": "Google",
+   "lang": "kmr",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "Gemini 4 alîkariya zanyaran dike",
+   "points": [
+    "Pêşbîniya şiklê proteînan rasttir kir",
+    "9 bernameyên zanistî yên girîng bileztir kir",
+    "Di sêwirandina zêdetirî 800 enzîman de alîkarî kir"
+   ],
+   "source_name": "Google",
+   "caption": "🔬 Google di 15ê Kanûna Pêşîn de çend mînak weşandin ku nîşan didin zanyar çawa modela Gemini 4 bi kar tînin. Kar di Antigravityê de hatine kirin, ku platforma alîkarên (agent) jîriya çêkirî ya Googleê ye.\n\nÇi hatiye kirin?\nProteîn: Di 15 proteînên dijwar ên pêşbirka CASP17 de, Gemini pêşbîniyên AlphaFold 3 rasttir kirin. Hejmara proteînên ku pêşbîniya wan pir nêzîkî rastiyê bû, ji 5an bû 10.\nEnzîm: Zêdetirî 800 enzîm hatin sêwirandin û di laboratuvarê de hatin ceribandin. Hin ji wan madeyeke jehrî ku dikeve nav plastîkê (DEHP) diperçiqînin.\nBernameyên zanistî: 9 ji 10 bernameyên sîmulasyonê yên vekirî (open-source) ku zanyar herî zêde bi kar tînin, bileztir bûn. Dema xebata wan bi navînî heta 54% kêm bûye.\n\nÇima girîng e?\nEv bername ji bo ceribandina dermanan, materyalên nû, hewa û avê tên bikaranîn. Karê çend hefteyan ê laboratuvaran dibe karê çend rojan.\n\nKî dikare bi kar bîne?\nGoogle ji bo lêkolînerên zanîngehan û rêxistinên ne-qezencê bernameyeke ceribandinê ya belaş vekiriye. Zêdetirî 10,000 lêkolîner ji zêdetirî 100 welat û herêman tê de beşdar in. Lêkolînerên nû dikarin li ser rûpela Googleê navê xwe li lîsteya bendemayînê binivîsin.\n\nÇi hîn nehatiye îspatkirin?\nEncameke nû ya fizîka kuantûmê, ku Profesor Patrick Haydenê Zanîngeha Stanfordê bi alîkariya Geminiyê gihîştiyê, hîn zanyarên din nenirxandine. Karê li ser enzîma Rubisco jî, ku riwek pê dîoksîda karbonê distînin, tenê gava pêşîn e. Google bi xwe dibêje ji bo zêdekirina berhema çandiniyê hîn gelek lêkolîn pêwîst e.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "gemini-notebook-study",
+   "category": "learn",
+   "look": "e",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Swanyay / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hesburgh_Library_Study_Space_at_Night.jpg"
+   },
+   "layout": "panel",
+   "source_url": "https://support.google.com/gemininotebook/answer/16164461?hl=en",
+   "source_name_orig": "Gemini Notebook Help (Google)",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "جێمینای نۆتبووک (Gemini Notebook) بۆ خوێندن بەکار بهێنە",
+   "points": [
+    "کتێب، فایل و ڤیدیۆکانت تێدا دابنێ",
+    "پرسیار بکە و سەرچاوەی وەڵامەکە ببینە",
+    "کارتی بیرهێنانەوە و تاقیکردنەوەی لێ دروست بکە"
+   ],
+   "source_name": "گووگڵ",
+   "caption": "📚.\nجێمینای نۆتبووک (Gemini Notebook) ئامرازێکی گووگڵ (Google)ە بۆ خوێندن و توێژینەوە. جیاوازییەکەی لەگەڵ چەتبۆتی ئاسایی ئەوەیە کە وەڵامەکانی لەسەر ئەو سەرچاوانە دادەنێت کە خۆت دەیدەیتێ، و پیشانت دەدات هەر وەڵامێک لە کام سەرچاوەوە هاتووە.\n\nچی تێدا دادەنێیت؟\nفایلی PDF و وۆرد، پاوەرپۆینت، ماڵپەڕ، ڤیدیۆی یووتیووب، فایلی دەنگی و وێنە. لە پلانی بەخۆڕاییدا هەر نۆتبووکێک تا 50 سەرچاوە وەردەگرێت.\n\nچی بۆت دروست دەکات؟\nڕێبەری خوێندن، نەخشەی بیرۆکە (mind map)، کارتی بیرهێنانەوە (flashcards)، پرسیاری تاقیکردنەوە (quiz)، و کورتەی دەنگی (Audio Overview): گفتوگۆیەکی دەنگی کە پێشکەشکارانی دەستکرد تێیدا باسی سەرچاوەکانت دەکەن.\n\nچۆن دەست پێ دەکەیت؟\nیەکەم، notebook.google.com بکەرەوە و بە هەژماری گووگڵەکەت بچۆ ژوورەوە.\nدووەم، نۆتبووکێکی نوێ دروست بکە و سەرچاوەکانت زیاد بکە.\nسێیەم، پرسیارەکەت لە بەشی Chat بنووسە، یان لە بەشی Studio کارت و تاقیکردنەوە دروست بکە.\n\nلە کوێ بەردەستە؟\nگووگڵ دەڵێت زیاتر لە 80 زمان پشتگیری دەکات. لە باشوور، باکوور و ڕۆژاوای کوردستان بەردەستە، بەڵام لە ڕۆژاوا ناتوانیت ئەپی مۆبایلەکەی دابەزێنیت. لە ڕۆژهەڵات بەردەست نییە.\n\nسنوورەکان:\nوەڵام و کورتە دەنگییەکانیش لەوانەیە هەڵەیان تێدا بێت، بۆیە خۆت بە سەرچاوەکەدا بچۆرەوە. ئەو فایلانەش دامەنێ کە مافی بەکارهێنانیانت نییە.\n\nتاقی بکەوە: فایلی وانەیەکی ئەم هەفتەیەت تێدا دابنێ و داوای 10 پرسیاری تاقیکردنەوە بکە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "gemini-notebook-study",
+   "category": "learn",
+   "look": "e",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Swanyay / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hesburgh_Library_Study_Space_at_Night.jpg"
+   },
+   "layout": "panel",
+   "source_url": "https://support.google.com/gemininotebook/answer/16164461?hl=en",
+   "source_name_orig": "Gemini Notebook Help (Google)",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Gemini Notebookê ji bo xwendinê bi kar bîne",
+   "points": [
+    "Pirtûk, pel û vîdeoyên xwe tê de deyne",
+    "Pirsê bike û çavkaniya bersivê bibîne",
+    "Jê kartên bîrxistinê û ezmûnan çêke"
+   ],
+   "source_name": "Google",
+   "caption": "📚 Gemini Notebook amûreke Googleê ye ji bo xwendin û lêkolînê. Ferqa wê ji chatbotên asayî ew e ku bersivên xwe li ser wan çavkaniyan ava dike ku tu bi xwe didî wê, û nîşanî te dide ku her bersiv ji kîjan çavkaniyê hatiye.\n\nTu çi tê de datînî?\nPelên PDF û Word, PowerPoint, malper, vîdeoyên YouTubeê, pelên dengî û wêne. Di plana belaş de her notebook heta 50 çavkaniyan werdigire.\n\nÇi ji te re çêdike?\nRêbera xwendinê, nexşeya ramanan (mind map), kartên bîrxistinê (flashcards), pirsên ezmûnê (quiz), û kurteya dengî (Audio Overview): axaftineke dengî ku tê de pêşkêşkarên çêkirî behsa çavkaniyên te dikin.\n\nTu çawa dest pê dikî?\nPêşî, notebook.google.com veke û bi hesabê xwe yê Googleê têkeve.\nPaşê, notebookeke nû çêke û çavkaniyên xwe lê zêde bike.\nDi dawiyê de, pirsa xwe di beşa Chat de binivîse, an di beşa Studio de kart û ezmûnan çêke.\n\nLi ku heye?\nGoogle dibêje ku zêdetirî 80 zimanan piştgirî dike. Li Başûr, Bakur û Rojavayê Kurdistanê heye, lê li Rojava sepana wê ya mobîlê nayê daxistin. Li Rojhilat tune ye.\n\nSînor:\nBersiv û kurteyên dengî jî dikarin xeletiyan bikin, loma tu bi xwe li çavkaniyê vegere. Pelên ku mafê te yê bikaranîna wan tune ye, bar neke.\n\nBiceribîne: Pelê dersekê ya vê hefteyê tê de deyne û 10 pirsên ezmûnê bixwaze.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "ai-toys-children",
+   "category": "safety",
+   "look": "d",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Pittigrilli / Wikimedia Commons / CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shop_window_with_collection_of_toys,_dolls,_car_models_etc._in_Munich,_Germany_(2023).jpg"
+   },
+   "layout": "panel",
+   "source_url": "https://institute.commonsensemedia.org/risk-assessments/ai-toys",
+   "source_name_orig": "Common Sense Media",
+   "lang": "ckb",
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "title": "یاریی قسەکەری ژیریی دەستکرد مەترسیی هەیە",
+   "points": [
+    "بۆ منداڵی 5 ساڵ و خوارتر مەیکڕە",
+    "بزانە چ دەنگ و زانیارییەک کۆ دەکاتەوە",
+    "یاری و کتێبی ئاسایی هەڵبژێرە"
+   ],
+   "source_name": "کۆمن سێنس میدیا",
+   "caption": "🧸.\nکۆمن سێنس میدیا (Common Sense Media)، ڕێکخراوێکی ئەمریکی بۆ سەلامەتیی منداڵان لە تەکنەلۆژیادا، سێ یاریی قسەکەری ژیریی دەستکردی تاقی کردەوە. ئەنجامەکەی ئەوەیە کە ئەم یارییانە بۆ منداڵی بچووک مەترسیی قبووڵنەکراویان هەیە.\n\nئەم یارییانە چین؟\nبووکەڵە، ئاژەڵی قوماش، ڕۆبۆت یان ئامێری دەنگین کە بە ئینتەرنێتەوە دەبەسترێن. بە ژیریی دەستکرد قسە لەگەڵ منداڵ دەکەن، چیرۆکی بۆ دەگێڕنەوە و وەڵامی پرسیارەکانی دەدەنەوە.\n\nچی دۆزرایەوە؟\n27%ی وەڵامەکانیان بۆ منداڵ گونجاو نەبوون، لەوانە باسی خۆئازاردان، ماددەی هۆشبەر و ئامۆژگاریی مەترسیدار.\nهەندێکیان هەمیشە گوێ دەگرن و دەنگ و قسە و ڕەفتاری منداڵ لە ژووری نووستن و یاریدا کۆ دەکەنەوە. ئەم زانیارییانە زۆر جار دەدرێنە لایەنی تر یان بۆ ڕاهێنانی ژیریی دەستکرد بەکار دەهێنرێن.\nبە دڵنیاییەوە قسە دەکەن، تەنانەت کاتێک هەڵەن.\nبە ئەنقەست وا دروست کراون کە منداڵ پێیانەوە ببەسترێتەوە. هەندێکیشیان تەنها 30 کاتژمێر لە مانگێکدا بەخۆڕایین، و دواتر پارە داوا دەکەن.\n\nئامۆژگارییەکان:\nکۆمن سێنس میدیا ئەم یارییانە بۆ منداڵی 5 ساڵ و خوارتر پێشنیار ناکات، و بۆ منداڵی 6 تا 12 ساڵیش دەڵێت وریا بن. یاریی ئاسایی، کتێب و کات بەسەربردن لەگەڵ خەڵک بۆ گەشەی منداڵ باشترن.\nئەگەر یارییەکی وات هەیە، ڕێکخستنەکانی دایک و باوک (parental controls) بپشکنە. بەڵام ڕێکخراوەکە دەڵێت ئەمە هەموو کێشەکان چارەسەر ناکات.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "ai-toys-children",
+   "category": "safety",
+   "look": "d",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Pittigrilli / Wikimedia Commons / CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shop_window_with_collection_of_toys,_dolls,_car_models_etc._in_Munich,_Germany_(2023).jpg"
+   },
+   "layout": "panel",
+   "source_url": "https://institute.commonsensemedia.org/risk-assessments/ai-toys",
+   "source_name_orig": "Common Sense Media",
+   "lang": "kmr",
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "title": "Lîstokên axêver ên jîriya çêkirî bi xeter in",
+   "points": [
+    "Ji zarokên 5 salî û biçûktir re nekire",
+    "Bizane kîjan deng û agahiyan berhev dike",
+    "Lîstok û pirtûkên asayî hilbijêre"
+   ],
+   "source_name": "Common Sense Media",
+   "caption": "🧸 Common Sense Media, rêxistineke Amerîkî ji bo ewlehiya zarokan di teknolojiyê de, sê lîstokên axêver ên jîriya çêkirî ceribandin. Encam ev e ku ev lîstok ji bo zarokên biçûk xeteriyên nayên qebûlkirin hene.\n\nEv lîstok çi ne?\nBûk, heywanên qumaşî, robot an amûrên dengî ne ku bi înternetê ve tên girêdan. Bi jîriya çêkirî bi zarokan re diaxivin, çîrokan ji wan re dibêjin û bersiva pirsên wan didin.\n\nÇi hate dîtin?\n27% ji bersivên wan ji bo zarokan ne guncav bûn, di nav de behsa xwe-êşandinê, madeyên hişbir û şîretên xeternak.\nHin ji wan her dem guhdarî dikin û deng, axaftin û tevgerên zarokan di odeya razanê û lîstinê de berhev dikin. Ev agahî gelek caran didin aliyên din an ji bo perwerdekirina jîriya çêkirî tên bikaranîn.\nBi bawerî diaxivin, heta dema ku şaş in.\nBi zanebûn wisa hatine çêkirin ku zarok bi wan ve girêdayî bibin. Hin ji wan jî tenê 30 saetan di mehekê de belaş in, paşê pere dixwazin.\n\nŞîret:\nCommon Sense Media van lîstokan ji bo zarokên 5 salî û biçûktir pêşniyar nake, û ji bo zarokên 6 heta 12 salî jî dibêje hişyar bin. Lîstokên asayî, pirtûk û demborîna bi mirovan re ji bo mezinbûna zarokan çêtir in.\nHeke lîstokeke wisa li mala te hebe, mîhengên dê û bavan (parental controls) kontrol bike. Lê rêxistin dibêje ev hemû pirsgirêkan çareser nake.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  }
+ ]
+}
