@@ -2,9 +2,10 @@
  {
   "slug": "01-openai-beal-conjecture",
   "source_url": "https://github.com/openai/math/blob/main/history.md",
-  "message_id": 159,
   "text_id": 161,
-  "link": "https://t.me/AI4Kurdistan/159"
+  "link": "https://t.me/AI4Kurdistan/159",
+  "deleted_message_id": 159,
+  "deleted": "2026-12-16: deleted on the owner's request; rewritten in 2026-12-16-a-fix"
  },
  {
   "slug": "03-course-cs50-python",
