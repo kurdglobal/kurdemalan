@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-17",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "us-states-sue-ai-labs",
+   "category": "ai-news",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: General Services Administration / Wikimedia Commons / Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Federal_Building_and_U.S._Courthouse,_Providence,_RI_Sept_03.jpg"
+   },
+   "source_url": "https://www.abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656",
+   "source_name_orig": "ABC News",
+   "lang": "ckb",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "4 ویلایەتی ئەمریکا سکاڵایان لەسەر 9 کۆمپانیای ژیریی دەستکرد تۆمار کرد",
+   "points": [
+    "داوا دەکەن مۆدێلە مەترسیدارەکان ڕابگیرێن",
+    "دەیانەوێت چاودێرێکی سەربەخۆ مۆدێلەکان بپشکنێت",
+    "داوای هیچ غەرامەیەک ناکەن"
+   ],
+   "source_name": "ئەی‌بی‌سی نیوز",
+   "caption": "⚖️.\nچوار ویلایەتی ئەمریکا، ڕۆد ئایلەند، کێنتەکی، نیو هامپشایەر و نیو مێکسیکۆ، سکاڵایان لەسەر 9 کۆمپانیای ژیریی دەستکرد تۆمار کردووە. دەڵێن ئەم کۆمپانیایانە بە ئاگاییەوە مۆدێلی «زۆر مەترسیدار» دروست دەکەن. سکاڵاکە لە دادگایەکی فیدراڵی لە ڕۆد ئایلەند تۆمار کراوە.\n\nکۆمپانیاکان کێن؟\nئۆپن ئەی‌ئای (OpenAI)، مێتا (Meta)، ئەنترۆپیک (Anthropic)، گووگڵ (Google) و سپەیس ئێکس (SpaceX)، لەگەڵ چوار کۆمپانیای چینی: دیپ سیک (DeepSeek)، ئالیبابا (Alibaba)، مونشۆت (Moonshot) و Z.ai.\n\nداوای چی دەکەن؟\nگەشەپێدان و بڵاوکردنەوەی مۆدێلە پێشکەوتووەکان ڕابگیرێت، تا چاودێرێکی سەربەخۆ ڕەزامەندی دەدات.\nپشکنەری سەربەخۆ دەستی بە سیستەم و داتاکانیان بگات، تا سەلامەتییەکەیان بپشکنێت.\nهەموو ڕووداوێکی سەلامەتی، و ئەوانەش کە خەریک بوو ڕوو بدەن، بە چاودێرەکە و خەڵک ڕابگەیەنرێت.\nلانیکەم 10%ی هێزی کۆمپیوتەرەکانیان بۆ لێکۆڵینەوەی سەلامەتی تەرخان بکەن.\n\nداواکارە گشتییەکانی هەر چوار ویلایەت گوتوویانە: «کۆمپانیاکانی ژیریی دەستکرد نابێت خۆیان پشکنەری سەلامەتیی خۆیان بن.»\n\nچی هێشتا یەکلا نەبووەتەوە؟\nئەمە تەنها سکاڵایە و دادگا هێشتا بڕیاری نەداوە. کۆمپانیا ئەمریکییەکان یەکسەر وەڵامیان نەدایەوە. سکاڵاکە دەڵێت دژی ژیریی دەستکرد نییە، داوای هیچ غەرامەیەک ناکات و ئەو ژیرییە دەستکردانە سنووردار ناکات کە زۆر مەترسیدار نین.\n\nئەگەر چەت جی‌پی‌تی، کلۆد یان جێمینای بەکار دەهێنیت، ئەم سکاڵایە پەیوەندیی بە کۆمپانیاکانی ئەوانەوە هەیە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "us-states-sue-ai-labs",
+   "category": "ai-news",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: General Services Administration / Wikimedia Commons / Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Federal_Building_and_U.S._Courthouse,_Providence,_RI_Sept_03.jpg"
+   },
+   "source_url": "https://www.abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656",
+   "source_name_orig": "ABC News",
+   "lang": "kmr",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "4 eyaletên Amerîkayê li dijî 9 şirketên jîriya çêkirî doz vekirin",
+   "points": [
+    "Dixwazin modelên metirsîdar bên rawestandin",
+    "Dixwazin çavdêrekî serbixwe modelan kontrol bike",
+    "Tu cezayê pereyan naxwazin"
+   ],
+   "source_name": "ABC News",
+   "caption": "⚖️ Çar eyaletên Amerîkayê, Rhode Island, Kentucky, New Hampshire û New Mexico, li dijî 9 şirketên jîriya çêkirî doz vekirine. Ew dibêjin ev şirket bi zanebûn modelên «gelek metirsîdar» çêdikin. Doz li dadgeheke federal a li Rhode Islandê hatiye vekirin.\n\nŞirket kî ne?\nOpenAI, Meta, Anthropic, Google û SpaceX, ligel çar şirketên Çînî: DeepSeek, Alibaba, Moonshot û Z.ai.\n\nÇi dixwazin?\nPêşxistin û belavkirina modelên pêşketî bê rawestandin, heta ku çavdêrekî serbixwe destûrê bide.\nKontrolkerên serbixwe bigihêjin sîstem û daneyên wan, da ku ewlehiya wan kontrol bikin.\nHemû bûyerên ewlehiyê, û yên ku hindik mabû biqewimin jî, ji çavdêr û gel re bên ragihandin.\nHerî kêm 10% ji hêza komputerên wan ji bo lêkolînên ewlehiyê bê veqetandin.\n\nDozgerên giştî yên her çar eyaletan gotine: «Divê şirketên jîriya çêkirî ne kontrolkerên ewlehiya xwe bin.»\n\nÇi hîn ne diyar e?\nEv tenê doz e û dadgehê hîn biryar nedaye. Şirketên Amerîkî di cih de bersiv nedan. Di dozê de tê gotin ku ew ne li dijî jîriya çêkirî ye, tu cezayê pereyan naxwaze û jîriya çêkirî ya ku ne gelek metirsîdar e sînordar nake.\n\nHeke tu ChatGPT, Claude an Gemini bi kar tînî, ev doz bi şirketên wan ve girêdayî ye.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "gemini-live-english-practice",
+   "category": "learn",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: wu yi takeshi2 / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Headphones_and_smartphone_(Unsplash).jpg"
+   },
+   "source_url": "https://support.google.com/gemini/answer/15274899?hl=en",
+   "source_name_orig": "Gemini Apps Help (Google)",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "لەگەڵ جێمینای لایڤ (Gemini Live) بە ئینگلیزی قسە بکە",
+   "points": [
+    "ئەپی جێمینای بکەرەوە و دوگمەی Live دابگرە",
+    "ئاستی خۆت و بابەتی گفتوگۆکە پێ بڵێ",
+    "داوای لێ بکە هەڵەکانت ڕاست بکاتەوە"
+   ],
+   "source_name": "یارمەتیی جێمینای (گووگڵ)",
+   "caption": "🗣️.\nئەگەر دەتەوێت بە ئینگلیزی قسە بکەیت، بەڵام کەسێکت نییە ڕاهێنانی لەگەڵ بکەیت، جێمینای لایڤ (Gemini Live) دەتوانێت ببێتە هاوڕێی گفتوگۆت. جێمینای لایڤ بەشی گفتوگۆی دەنگیی ئەپی جێمینای (Gemini)ی گووگڵە: قسەی لەگەڵ دەکەیت، بە دەنگ وەڵامت دەداتەوە، و دەتوانیت لە ناوەڕاستی قسەکانیدا بیبڕیت.\n\nچۆن دەست پێ دەکەیت؟\nیەکەم، ئەپی جێمینای لەسەر مۆبایلەکەت بکەرەوە و بە هەژماری گووگڵەکەت بچۆ ژوورەوە.\nدووەم، دوگمەی Live لە خوارەوەی شاشەکە دابگرە.\nسێیەم، قسە بکە. بۆ کۆتاییهێنان End دابگرە؛ دەقی نووسراوی گفتوگۆکە دەمێنێتەوە و دواتر دەتوانیت بیخوێنیتەوە.\n\nبۆ فێربوونی ئینگلیزی چۆن بەکاری دەهێنیت؟\nئاستی خۆتی پێ بڵێ (بۆ نموونە: دەستپێکەرم)، و بابەتێک هەڵبژێرە: چاوپێکەوتنی کار، کڕین لە بازاڕ یان گەشت.\nداوای لێ بکە هەڵەکانت ڕاست بکاتەوە و ڕستە ڕاستەکە دووبارە بکاتەوە.\nئەگەر خێرا قسە دەکات، پێی بڵێ هێواشتر قسە بکات.\n\nسنوورەکان:\nکوردی لە لیستی زمانەکانی جێمینایدا نییە، بۆیە بۆ ئینگلیزی یان زمانێکی تر بەکاری بهێنە.\nئەپی جێمینای لە باشوور و باکووری کوردستان بەردەستە؛ لە ڕۆژهەڵات و ڕۆژاوا بەردەست نییە.\nجێمینای بۆ ڕاهێنان باشە، بەڵام مامۆستا نییە و هەندێک جار هەڵە دەکات. وشە نوێکان لە فەرهەنگێکدا بپشکنە.\n\nتاقی بکەوە: ئەمڕۆ بە جێمینای لایڤ بڵێ: «I am a beginner. Let's talk about my day in simple English.» و 5 خولەک لەگەڵی قسە بکە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "gemini-live-english-practice",
+   "category": "learn",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: wu yi takeshi2 / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Headphones_and_smartphone_(Unsplash).jpg"
+   },
+   "source_url": "https://support.google.com/gemini/answer/15274899?hl=en",
+   "source_name_orig": "Gemini Apps Help (Google)",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Bi Gemini Live re bi îngilîzî biaxive",
+   "points": [
+    "Sepana Gemini veke û bişkoka Live bitikîne",
+    "Asta xwe û mijara axaftinê jê re bêje",
+    "Jê bixwaze ku şaşiyên te rast bike"
+   ],
+   "source_name": "Gemini Apps Help (Google)",
+   "caption": "🗣️ Heke tu dixwazî bi îngilîzî biaxivî, lê kesekî te tune ku pê re pratîkê bikî, Gemini Live dikare bibe hevalê te yê axaftinê. Gemini Live beşa axaftina dengî ya sepana Gemini ya Googleê ye: tu pê re diaxivî, ew bi deng bersiva te dide, û tu dikarî di nîvê gotina wê de bibirî.\n\nTu çawa dest pê dikî?\nYekem, sepana Gemini li ser mobîla xwe veke û bi hesabê xwe yê Googleê têkeve.\nDuyem, bişkoka Live ya li jêrê ekranê bitikîne.\nSêyem, biaxive. Ji bo qedandinê End bitikîne; nivîsa axaftinê dimîne û tu dikarî paşê bixwînî.\n\nJi bo fêrbûna îngilîzî çawa bi kar tînî?\nAsta xwe jê re bêje (wek: ez destpêker im) û mijarekê hilbijêre: hevpeyvîna karê, kirîna ji bazarê an rêwîtî.\nJê bixwaze ku şaşiyên te rast bike û hevoka rast dubare bike.\nHeke zû diaxive, jê re bêje ku hêdîtir biaxive.\n\nSînor:\nKurdî ne di lîsteya zimanên Geminiyê de ye, ji ber vê yekê wê ji bo îngilîzî an zimanekî din bi kar bîne.\nSepana Gemini li Başûr û Bakurê Kurdistanê heye; li Rojhilat û Rojavayê tune ye.\nGemini ji bo pratîkê baş e, lê ne mamoste ye û carinan şaş dibe. Peyvên nû di ferhengekê de kontrol bike.\n\nBiceribîne: Îro ji Gemini Liveê re bêje: «I am a beginner. Let's talk about my day in simple English.» û 5 deqîqeyan pê re biaxive.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "fake-police-money-recovery",
+   "category": "safety",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: not stated / Wikimedia Commons / Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:FBI_Badge_%26_gun.jpg"
+   },
+   "source_url": "https://www.ic3.gov/PSA/2026/PSA260720",
+   "source_name_orig": "FBI (IC3)",
+   "lang": "ckb",
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "title": "پۆلیسی ساختە بەڵێنی گەڕاندنەوەی پارەکەت دەدات",
+   "points": [
+    "بۆ گەڕاندنەوەی پارەی لەدەستچوو پارە مەدە",
+    "باوەڕ بە ڤیدیۆی بەرپرسان لە سۆشیاڵ میدیا مەکە",
+    "خۆت ناونیشانی فەرمیی دامەزراوەکە بدۆزەرەوە"
+   ],
+   "source_name": "ئێف‌بی‌ئای",
+   "caption": "🚨.\nئەگەر جارێک تووشی فێڵ بوویت و پارەت لە دەست دا، ئاگادار بە: فێڵبازان دووبارە دێنە سەرت، ئەمجارە بە ناوی پۆلیس. ئێف‌بی‌ئای (FBI) ئاگاداری کردووەتەوە کە فێڵبازان خۆیان دەکەن بە کارمەندی ئێف‌بی‌ئای و ناوەندی سکاڵای تاوانەکانی ئینتەرنێت (IC3)، و بەڵێن دەدەن پارە لەدەستچووەکەت بگەڕێننەوە. ئامانجیان ئەوەیە جارێکی تر پارەت لێ بسێنن.\n\nژیریی دەستکرد چ ڕۆڵێکی هەیە؟\nبە ژیریی دەستکرد ڤیدیۆی ساختە (deepfake)ی بەرپرسان و پۆلیس دروست دەکەن، تەنانەت لە پەیوەندیی ڤیدیۆیی ڕاستەوخۆشدا، تا وا دەربکەون کە کەسی ڕاستەقینەن. ژمارەی تەلەفۆنەکەش ساختە دەکەن تا وەک ژمارەی فەرمی دەربکەوێت، و ماڵپەڕی ساختە دروست دەکەن بۆ کۆکردنەوەی زانیاریی کەسیت.\n\nچۆن خۆت دەپارێزیت؟\nپارە، کارتی دیاری یان دراوی دیجیتاڵ بۆ کەسێک مەنێرە کە تەنها لە ئینتەرنێت یان تەلەفۆنەوە دەیناسیت.\nئێف‌بی‌ئای دەڵێت ناوەندی IC3 هەرگیز ڕاستەوخۆ پەیوەندیت پێوە ناکات، و هەرگیز پارە بۆ گەڕاندنەوەی پارەی لەدەستچوو داوا ناکات.\nناونیشانی ماڵپەڕی فەرمی خۆت بنووسە؛ لەسەر بەستەری ناو نامەکان و ڕیکلامی ناو ئەنجامی گەڕان کلیک مەکە.\nئاگاداری کەموکوڕیی وێنە و دەنگ بە: دەستی شێواو، دواکەوتنی دەنگ، جووڵەی نائاسایی.\nئەو پەیامانەی زۆر دەتترسێنن یان پەلەت پێ دەکەن، لە سەرچاوەی فەرمییەوە بپشکنە.\n\nبۆ کوردستان:\nئەم ئاگادارییە ئەمریکییە، بەڵام هەمان فێڵ لە هەموو شوێنێک دەکرێت. ئەگەر کەسێک بە ناوی پۆلیس یان دامەزراوەیەکی فەرمی بۆ گەڕاندنەوەی پارەکەت داوای پارەی لێ کردیت، پەیوەندییەکە ببڕە و خۆت سەردانی نزیکترین بنکەی پۆلیس بکە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "fake-police-money-recovery",
+   "category": "safety",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: not stated / Wikimedia Commons / Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:FBI_Badge_%26_gun.jpg"
+   },
+   "source_url": "https://www.ic3.gov/PSA/2026/PSA260720",
+   "source_name_orig": "FBI (IC3)",
+   "lang": "kmr",
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "title": "Polîsên sexte soza vegerandina pereyên te didin",
+   "points": [
+    "Ji bo vegerandina pereyên winda pere nede",
+    "Bi vîdyoyên berpirsan ên li medyaya civakî bawer neke",
+    "Tu bi xwe navnîşana fermî ya saziyê bibîne"
+   ],
+   "source_name": "FBI",
+   "caption": "🚨 Heke tu carekê hatibî xapandin û te pere winda kiribe, hay ji xwe hebe: xapînok dîsa tên, vê carê bi navê polîsan. FBIê hişyarî daye ku xapînok xwe wek karmendên FBIê û Navenda Gilîyên Sûcên Înternetê (IC3) didin nasîn û soz didin ku pereyên te yên winda vegerînin. Armanca wan ew e ku careke din pereyan ji te bistînin.\n\nRola jîriya çêkirî çi ye?\nEw bi jîriya çêkirî vîdyoyên sexte (deepfake) yên berpirs û polîsan çêdikin, heta di axaftinên vîdyoyî yên zindî de jî, da ku wek kesên rastîn xuya bikin. Hejmara telefonê jî sexte dikin da ku wek hejmareke fermî xuya bike, û malperên sexte çêdikin da ku agahiyên te yên kesane berhev bikin.\n\nTu çawa xwe diparêzî?\nPere, karta diyariyê an dirava dîjîtal ji kesekî re neşîne ku tu wî tenê ji înternetê an telefonê nas dikî.\nFBI dibêje IC3 qet rasterast bi te re têkilî danayne û qet ji bo vegerandina pereyên winda pere naxwaze.\nNavnîşana malpera fermî tu bi xwe binivîse; li girêdanên di peyaman de û li reklamên di encamên lêgerînê de nexe.\nHay ji kêmasiyên wêne û deng hebe: destên ne xwezayî, derengketina deng, tevgerên ne asayî.\nPeyamên ku te gelek ditirsînin an lezê li te dikin, ji çavkaniyên fermî kontrol bike.\n\nJi bo Kurdistanê:\nEv hişyarî ya Amerîkayê ye, lê heman xapandin li her derê tê kirin. Heke kesek bi navê polîs an saziyeke fermî ji bo vegerandina pereyên te pere ji te xwest, têkiliyê qut bike û tu bi xwe here baregeha polîsan a herî nêzîk.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  }
+ ]
+}
