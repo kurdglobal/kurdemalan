@@ -1,4 +1,4 @@
-# Kurdemalan SE run: instructions for the cloud agent (the owner's fourth page, 2026-12-14; 6 slots a day since 2026-12-16)
+# Kurdemalan SE run: instructions for the cloud agent (the owner's fourth page, 2026-12-14; 12 slots a day since 2026-12-17)
 
 Kurdemalan SE (instagram.com/kurdemalan.se, handle @kurdemalan.se, name «Kurdemalan - Swêd * کوردەماڵان - سوید», bio
 «ھەواڵ و زانیاریی بۆ کوردانی سوید / Nûçe û agahî ji bo Kurdên Swêd») is news and useful information **for Kurds living in
@@ -92,7 +92,7 @@ to cover them. So make sure to have a good coverage of the news in that country.
   service (SR Kurdiska, Sorani and Kurmanji), Kurdnation, Basnews, and the Kurdish associations' own sites and pages
   (Kurdiska Riksförbundet, local Kurdish föreningar, Kurdish libraries and cultural centres in Stockholm, Göteborg,
   Malmö, Uppsala). Also search the Swedish press for «kurd», «kurdisk», «kurder».
-- **At least 2 of the 6 posts each DAY are about Kurds in Sweden** (read today's other posts.json files to see what is missing) (`"category": "community"`, `"events"`, `"culture"`,
+- **At least 3 of the 12 posts each DAY are about Kurds in Sweden** (read today's other posts.json files to see what is missing) (`"category": "community"`, `"events"`, `"culture"`,
   `"sports"`, `"politics"`): Kurdish members of the Riksdag, regions and councils and what they do; Kurdish
   associations' public events (Newroz, Yalda/Şeva Yeldayê, concerts, book fairs, language classes); Kurdish writers,
   artists, athletes, researchers and entrepreneurs in Sweden and their achievements; Kurdish mother-tongue teaching;
@@ -104,20 +104,40 @@ to cover them. So make sure to have a good coverage of the news in that country.
   (Bakur, Başûr, Rojhelat, Rojava). No symbols or pictures that are banned in Sweden.
 - A good day has both: news that changes daily life in Sweden, and the Kurdish community's own news.
 
-## 1. Schedule: 6 slots a day, ONE feed post per slot (the owner, 2026-12-15)
+## 1. Schedule: 12 slots a day, ONE feed post per slot (the owner, 2026-12-17; replaces the 6 slots of 2026-12-15)
+The owner, 2026-12-17: «لەمە بە دوا ڕۆژی 12 هەواڵدانێ لانی کەم لە کاتی جیاجیادا ئەو کاتانەی کە بۆ سوید گونجاون هەواڵەکان با
+گرنگ و جددی بن. هەروەها ڕووداوەکانی AI لە سویدیش لەبەرچاو بگرە. هەندێکی با بە شێوەی کارۆسۆڵ بێت.» and «سەردێڕەکان با
+مناڵانە نەبن. جدی و فەرمی», «کوردیەکی ڕوون و ڕەسەن بنووسە». So:
+- **At least 12 feed posts a day**, one per slot below, at the times people in Sweden read.
+- **Important and serious news only.** No light filler. A practical guide is still better than weak news.
+- **AI in Sweden:** at least 1 post a day on artificial intelligence in Sweden when there is real news (the government's AI
+  strategy and rules, the EU AI Act in Sweden, Swedish AI companies and research, AI in Swedish schools, healthcare, jobs and
+  authorities), from the official page or a major Swedish outlet. «ژیریی دەستکرد» / «jîriya çêkirî».
+- **Carousels:** at least 3 of the 12 a day (the 13:00 guide, the 22:30 explainer, and any story with steps or several facts).
+- **Headlines serious and formal, never childish:** no questions, no exclamations, no «بزانە!», no casual «you» hooks on the card
+  or in slide titles. A formal news sentence: who does what («پۆلیس … پاسپۆرتی کاتی دەردەکات»). Slide titles are formal labels
+  («کاتی داواکردن»، «بەڵگە پێویستەکان»، «کرێ و مەرجەکان»؛ «Dema serlêdanê», «Belgeyên pêwîst»).
+- **Clear, authentic Kurdish** in both dialects, as a native journalist writes it; never translated Swedish or English.
+
 The task starts about 25 minutes before each slot; `python bot/se_slot.py` says which slot this run is. Prepare and check the
 post, then publish on time with `python bot/se_slot.py --wait $SLOT`. All times are Swedish local time, summer and winter.
 
 | Slot | When people read | The post | Pillar | Format |
 |------|------------------|----------|--------|--------|
 | 07:30 | morning commute | **Sweden Overnight Briefing:** the 3 things to know today, 3 quick points | 1, 4 | single image |
+| 09:00 | start of the work day | **Important Swedish news:** government, Riksdag, economy, authorities | 4, 1 | single image |
 | 10:30 | mid-morning fika | **Homeland update:** one high-impact story from Kurdistan | 5 | single image |
+| 11:45 | before lunch | **AI and technology in Sweden** (or important Swedish news) | 4, 2 | single image or carousel |
 | 13:00 | lunch break | **Practical Swedish guide**, made to be saved | 2, 1 | **carousel, 4–5 slides** |
-| 16:00 | afternoon commute | **Diaspora & travel utility:** flights, passports, visas, exchange rate, jobs, deadlines, local services | 5, 1 | single image |
+| 14:30 | early afternoon | **Migration, laws and authorities** | 1 | carousel when it has steps |
+| 16:00 | afternoon commute | **Diaspora & travel utility:** flights, passports, visas, exchange rate, jobs, deadlines, local services | 5, 1 | single image or carousel |
+| 17:30 | home from work | **Economy, prices, jobs and money** | 1, 2 | single image |
 | 19:00 | evening peak | **Swedish politics & diaspora representation** | 4, 1 | single image |
+| 20:15 | evening | **The day's important Swedish or world news**, or AI in Sweden | 4 | single image |
 | 21:30 | night wind-down | **Culture, community spotlight or a trending discussion** | 3 | single image or carousel |
+| 22:30 | late evening | **Explainer** of the day's most important story | 1, 4 | **carousel** |
 
-- **One feed post per run, never more than 6 a day.** A carousel may also be used in another slot when a story needs steps.
+- **One feed post per run, at least 12 a day.** Each slot needs its own scheduled task (about 25 minutes before the slot).
 - **Fit the story to the slot.** If the slot's own theme has nothing good today, take another pillar that today's posts have not
   covered. Never fill a slot with weak news: a practical guide is always better.
 - **Important news does not wait:** a new migration rule, a severe weather warning or a strike goes out in the next slot, whatever
