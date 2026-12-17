@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-17",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "ftc-google-gemini-children",
+   "category": "ai-news",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: trxckster / Flickr / CC BY-SA 2.0",
+    "source": "https://www.flickr.com/photos/58965684@N00/3834817980"
+   },
+   "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+   "source_name_orig": "Federal Trade Commission (FTC)",
+   "lang": "ckb",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "گووگڵ (Google) یەک ملیار دۆلار غەرامە دەدات",
+   "points": [
+    "گەڕانی بێ چەتبۆت بۆ منداڵان دابین دەکرێت",
+    "دایک و باوک دەتوانن جێمینای دابخەن",
+    "زانیاریی منداڵان لە جێمینای دەسڕدرێتەوە"
+   ],
+   "source_name": "کۆمیسیۆنی بازرگانیی فیدراڵیی ئەمریکا",
+   "caption": "⚖️.\nکۆمیسیۆنی بازرگانیی فیدراڵیی ئەمریکا (FTC) لە 16ی دیسەمبەردا ڕایگەیاند کە گووگڵ (Google) یەک ملیار دۆلار غەرامە دەدات. ئەمە گەورەترین غەرامەیە کە تا ئێستا لەسەر شکاندنی یاسای پاراستنی نهێنیی منداڵان (COPPA) وەرگیراوە.\n\nگووگڵ چی کردووە؟\nکۆمیسیۆنەکە دەڵێت گووگڵ لە مەی 2025دا چەتبۆتی جێمینای (Gemini)ی بۆ منداڵانی خوار 13 ساڵ کردەوە، بەبێ ئەوەی دایک و باوک بە ڕوونی ئاگادار بکاتەوە و ڕەزامەندییان وەربگرێت. تاقیکردنەوەکانی خودی گووگڵ پیشانیان دابوو کە منداڵ دەتوانێت زانیاریی نەگونجاوی وەک ڤەیپ (جگەرەی ئەلیکترۆنی) لێ وەربگرێت. چەتی جێمینای لە گەڕانی گووگڵیشدا هەیە، و دایک و باوک و قوتابخانەکان نەیاندەتوانی دایبخەن.\n\nچی دەگۆڕێت؟\nگووگڵ دەبێت وەشانێکی گەڕان بۆ منداڵانی خوار 13 ساڵ دابین بکات کە هیچ چەتبۆتێکی تێدا نەبێت.\nدایک و باوک دەتوانن جێمینای بۆ منداڵەکەیان بکەنەوە یان دابخەن.\nئەو زانیارییانەی جێمینای لە منداڵانی کۆ کردووەتەوە دەسڕدرێنەوە، مەگەر دایک و باوک ڕازی بن بمێننەوە، یان قوتابخانە خۆی سڕینەوەکە بەڕێوە ببات.\n\nئێستا لە چ قۆناغێکدایە؟\nڕێککەوتنەکە کاتێک دەبێتە یاسا کە دادوەرێکی دادگای فیدراڵیی ئەمریکا واژۆی بکات.\n\nبۆ دایک و باوکی کوردستان:\nئەمە کەیسێکی ئەمریکییە، بەڵام منداڵانی ئێمەش جێمینای و گەڕانی گووگڵ بەکار دەهێنن. خۆت ڕێکخستنەکانی مۆبایل و تابلێتی منداڵەکەت بپشکنە و بزانە کام ئەپی ژیریی دەستکردی تێدا کراوەیە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "ftc-google-gemini-children",
+   "category": "ai-news",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: trxckster / Flickr / CC BY-SA 2.0",
+    "source": "https://www.flickr.com/photos/58965684@N00/3834817980"
+   },
+   "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+   "source_name_orig": "Federal Trade Commission (FTC)",
+   "lang": "kmr",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "Google 1 milyar dolar ceza dide",
+   "points": [
+    "Ji zarokan re lêgerîna bê chatbot tê dayîn",
+    "Dê û bav dikarin Geminiyê bigirin",
+    "Agahiyên zarokan ji Geminiyê tên jêbirin"
+   ],
+   "source_name": "Federal Trade Commission",
+   "caption": "⚖️ Komîsyona Bazirganiyê ya Federal a Amerîkayê (FTC) di 16ê Kanûna Pêşîn de ragihand ku Google dê 1 milyar dolar ceza bide. Ev cezayê herî mezin e ku heta niha ji ber binpêkirina qanûna parastina nepeniya zarokan (COPPA) hatiye standin.\n\nGoogle çi kiriye?\nLi gorî komîsyonê, Google di Gulana 2025an de chatbota Gemini ji zarokên di bin 13 salî de re vekir, bêyî ku dê û bavan bi zelalî agahdar bike û razîbûna wan bistîne. Ceribandinên Googleê bi xwe nîşan dabûn ku zarok dikarin jê agahiyên ne guncav, wek li ser vape (cixareya elektronîk), bistînin. Chata Geminiyê di lêgerîna Googleê de jî heye, û dê û bav û dibistanan nikaribûn wê bigirin.\n\nÇi diguhere?\nDivê Google ji zarokên di bin 13 salî de re guhertoyeke lêgerînê ya bê chatbot dabîn bike.\nDê û bav dikarin Geminiyê ji zarokê xwe re vekin an bigirin.\nAgahiyên ku Geminiyê ji zarokan berhev kirine tên jêbirin, ji xeynî rewşên ku dê û bav razî bûne ew bimînin, an dibistan bi xwe jêbirinê bi rê ve dibe.\n\nRewş niha çi ye?\nPeyman dema ku dadwerekî dadgeha federal a Amerîkayê îmze bike, dibe qanûn.\n\nJi dê û bavên Kurdistanê re:\nEv dozeke Amerîkî ye, lê zarokên me jî Gemini û lêgerîna Googleê bi kar tînin. Tu bi xwe mîhengên mobîl û tableta zarokê xwe kontrol bike û bibîne kîjan sepanên jîriya çêkirî tê de vekirî ne.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "course-kaggle-intro-ml",
+   "category": "learn",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: 4nitsirk / Flickr / CC BY-SA 2.0",
+    "source": "https://www.flickr.com/photos/26223114@N02/5186819370"
+   },
+   "source_url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+   "source_name_orig": "Kaggle",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "یەکەم مۆدێلی فێربوونی ئامێر (Machine Learning) دروست بکە",
+   "points": [
+    "کۆرسەکە لە ماڵپەڕی کەگڵ (Kaggle) بکەرەوە",
+    "7 وانەی کورت و ڕاهێنانەکانی کۆد تەواو بکە",
+    "لە کۆتاییدا بڕوانامە وەربگرە"
+   ],
+   "source_name": "کەگڵ",
+   "caption": "💻.\nئەگەر بنەماکانی پایتۆن (Python)ت فێر بوویت، ئەمە هەنگاوی دواتری زنجیرەی کۆرسەکانمانە: کۆرسی «Intro to Machine Learning» لە ماڵپەڕی کەگڵ (Kaggle). فێربوونی ئامێر (Machine Learning) ئەو بەشەی ژیریی دەستکردە کە کۆمپیوتەر لە داتاوە فێر دەکات. لەم کۆرسەدا بیرۆکە سەرەکییەکانی فێر دەبیت و خۆت یەکەم مۆدێلەکانت دروست دەکەیت.\n\nچی فێر دەبیت؟\nکۆرسەکە 7 وانەیە: لە ناسینی داتا و دروستکردنی یەکەم مۆدێلەوە تا پشکنینی مۆدێل و ڕاندۆم فۆرێست (Random Forests). لە 6 وانەیاندا ڕاهێنانی کۆد هەیە.\n\nبۆ کێیە؟\nبۆ ئەوانەی پایتۆن دەزانن، چونکە کەگڵ دەڵێت کۆرسەکە لەسەر کۆرسی پایتۆن بنیات نراوە. ئەگەر هێشتا پایتۆن نازانیت، سەرەتا کۆرسی پایتۆنی زانکۆی هارڤارد بخوێنە کە پێشتر ناساندمان، یان کۆرسی Python لە خودی کەگڵ.\n\nکات و تێچوو:\nکەگڵ دەڵێت نزیکەی 3 کاتژمێر دەخایەنێت. پارەی لێ وەرناگیرێت، وەک هەموو کۆرسەکانی کەگڵ لێرن (Kaggle Learn)، و لە کۆتاییدا بڕوانامە (certificate) دەدرێت. مامۆستاکەی دان بێکەر (Dan Becker)ە.\nکۆرسەکە بە ئینگلیزییە. بۆ تێگەیشتن دوگمەی وەرگێڕانی وێبگەڕەکەت بەکار بهێنە، بەڵام کۆدەکان وەک خۆیان بهێڵەوە.\n\nچۆن دەست پێ دەکەیت؟\nئەم پەڕەیە بکەرەوە: kaggle.com/learn/intro-to-machine-learning\nپاشان دوگمەی Begin Course دابگرە.\n\nکۆرسی دواتر لە زنجیرەکەدا: Intro to Deep Learning (فێربوونی قووڵ)، هەر لە کەگڵ.\n\nتاقی بکەوە: ئەمڕۆ وانەی یەکەم (How Models Work) بخوێنەوە؛ هیچ ڕاهێنانێکی کۆدی تێدا نییە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "course-kaggle-intro-ml",
+   "category": "learn",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: 4nitsirk / Flickr / CC BY-SA 2.0",
+    "source": "https://www.flickr.com/photos/26223114@N02/5186819370"
+   },
+   "source_url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+   "source_name_orig": "Kaggle",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Modela xwe ya yekem a fêrbûna makîneyê çêke",
+   "points": [
+    "Kursê li ser malpera Kaggle veke",
+    "7 dersên kurt û ceribandinên kodê biqedîne",
+    "Di dawiyê de sertîfîkayê bistîne"
+   ],
+   "source_name": "Kaggle",
+   "caption": "💻 Heke te bingehên Pythonê hîn bûne, gava din a rêza kursên me ev e: kursa «Intro to Machine Learning» li ser malpera Kaggle. Fêrbûna makîneyê (Machine Learning) ew beşa jîriya çêkirî ye ku komputer ji daneyan hîn dibe. Di vê kursê de tu ramanên sereke hîn dibî û bi xwe modelên xwe yên pêşîn çêdikî.\n\nTu çi hîn dibî?\nKurs 7 ders e: ji naskirina daneyan û çêkirina modela pêşîn heta kontrolkirina modelê û Random Forests. Di 6 dersan de ceribandinên kodê hene.\n\nJi bo kê ye?\nJi bo kesên ku Python dizanin, ji ber ku Kaggle dibêje kurs li ser kursa Python ava bûye. Heke tu hîn Python nizanî, pêşî kursa Pythonê ya Zanîngeha Harvardê ku me berê nas kiribû bixwîne, an kursa Python a Kaggle bi xwe.\n\nDem û biha:\nLi gorî Kaggle, nêzî 3 saetan dikişîne. Pere jê nayê standin, wek hemû kursên Kaggle Learn, û di dawiyê de sertîfîka (certificate) tê dayîn. Mamosteyê wê Dan Becker e.\nKurs bi Îngilîzî ye. Ji bo fêmkirinê bişkoka wergerê ya gerokê xwe bi kar bîne, lê kodan wek xwe bihêle.\n\nTu çawa dest pê dikî?\nVê rûpelê veke: kaggle.com/learn/intro-to-machine-learning\nPaşê bişkoka Begin Course bitikîne.\n\nKursa din a rêzê: Intro to Deep Learning (fêrbûna kûr), dîsa li ser Kaggle.\n\nBiceribîne: Îro dersa yekem (How Models Work) bixwîne; tu ceribandina kodê tê de tune ye.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "chatgpt-data-controls",
+   "category": "safety",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Océanos y dados / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Smartphone_Use.jpg"
+   },
+   "source_url": "https://help.openai.com/en/articles/7730893-data-controls-faq",
+   "source_name_orig": "OpenAI Help Center",
+   "lang": "ckb",
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "title": "گفتوگۆکانت لە چەت جی‌پی‌تی (ChatGPT) بپارێزە",
+   "points": [
+    "ڕێگە مەدە گفتوگۆکانت بۆ ڕاهێنان بەکار بێن",
+    "بۆ پرسیاری تایبەت گفتوگۆی کاتی بەکار بهێنە",
+    "ئەو گفتوگۆیانەی ناتەوێن بیانسڕەوە"
+   ],
+   "source_name": "ئۆپن ئەی‌ئای",
+   "caption": "🔒.\nئۆپن ئەی‌ئای (OpenAI) دەتوانێت گفتوگۆکانت لە چەت جی‌پی‌تی (ChatGPT)دا بۆ باشترکردنی مۆدێلەکانی بەکار بهێنێت، مەگەر خۆت ئەم ڕێکخستنە دابخەیت. داخستنی بە چەند هەنگاوێکی سادە دەکرێت.\n\nچۆن دایدەخەیت؟\nلە وێبگەڕ: لە مێنیوی پرۆفایلەکەت Settings هەڵبژێرە، پاشان Data controls، و Improve the model for everyone دابخە.\nلە مۆبایل: لیستی لاتەنیشت بکەرەوە، وێنەی پرۆفایلەکەت دابگرە، بچۆ Settings و پاشان Data controls، و هەمان ڕێکخستن دابخە.\nئەگەر بە هەژمارەکەت چوویتە ژوورەوە، ئەم ڕێکخستنە لە وێب و مۆبایل پێکەوە کار دەکات.\n\nگفتوگۆی کاتی (Temporary Chat) چییە؟\nگفتوگۆیەکە کە لە مێژووی گفتوگۆکانتدا دەرناکەوێت، هیچ شتێک ناخاتە بیرەوەریی (memory) چەت جی‌پی‌تی، و بۆ باشترکردنی مۆدێلەکان بەکار نایەت. بۆ پرسیاری تایبەت باشترە. بەڵام ئۆپن ئەی‌ئای لەوانەیە تا 30 ڕۆژ بۆ مەبەستی سەلامەتی بیهێڵێتەوە.\n\nئاگاداری ئەمانە بە:\nداخستنی ڕاهێنان گفتوگۆ پاشەکەوتکراوەکانت ناسڕێتەوە. ئەوانەی ناتەوێن، خۆت بیانسڕەوە.\nئەگەر لایک یان دیسلایک (👍 / 👎) بۆ وەڵامێک دابنێیت، لەوانەیە هەموو ئەو گفتوگۆیە بۆ ڕاهێنان بەکار بێت، تەنانەت ئەگەر ڕاهێنانت داخستبێت.\nبیرەوەری و دۆخی دەنگ (voice mode) ڕێکخستنی جیایان هەیە.\n\nباشترین پاراستن هێشتا ئەوەیە: وشەی نهێنی، ژمارەی کارتی بانک و زانیاریی پزیشکیی خۆت لە هیچ چەتبۆتێکدا مەنووسە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "chatgpt-data-controls",
+   "category": "safety",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Océanos y dados / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Smartphone_Use.jpg"
+   },
+   "source_url": "https://help.openai.com/en/articles/7730893-data-controls-faq",
+   "source_name_orig": "OpenAI Help Center",
+   "lang": "kmr",
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "title": "Axaftinên xwe yên ChatGPT biparêze",
+   "points": [
+    "Mîhenga perwerdekirina modelê bigire",
+    "Ji bo pirsên taybet axaftina demkî bi kar bîne",
+    "Axaftinên ku naxwazî jê bibe"
+   ],
+   "source_name": "OpenAI Help Center",
+   "caption": "🔒 OpenAI dikare axaftinên te yên di ChatGPT de ji bo baştirkirina modelên xwe bi kar bîne, heke tu bi xwe vê mîhengê negirî. Girtina wê bi çend gavên hêsan çêdibe.\n\nTu çawa wê digirî?\nLi ser gerokê: Ji menuya profîla xwe Settings hilbijêre, paşê Data controls, û Improve the model for everyone bigire.\nLi ser mobîlê: Lîsteya kêlekê veke, wêneyê profîla xwe bitikîne, here Settings û paşê Data controls, û heman mîhengê bigire.\nHeke tu bi hesabê xwe ketibî, ev mîheng li ser web û mobîlê bi hev re dixebite.\n\nAxaftina demkî (Temporary Chat) çi ye?\nAxaftinek e ku di dîroka axaftinên te de xuya nake, tiştekî naxe bîra (memory) ChatGPTê, û ji bo baştirkirina modelan nayê bikaranîn. Ji bo pirsên taybet çêtir e. Lê OpenAI dikare wê heta 30 rojan ji bo armancên ewlehiyê bihêle.\n\nHay ji van hebe:\nGirtina perwerdeyê axaftinên te yên tomarkirî jê nabe. Yên ku naxwazî, tu bi xwe jê bibe.\nHeke tu ji bersivekê re lîk an dîslîk (👍 / 👎) bidî, dibe ku tevahiya wê axaftinê ji bo perwerdeyê bê bikaranîn, heta heke te perwerde girtibe jî.\nBîr û moda dengî (voice mode) mîhengên xwe yên cuda hene.\n\nParastina herî baş hîn ev e: Şîfre, hejmara karta bankê û agahiyên xwe yên bijîşkî di tu chatbotê de nenivîse.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  }
+ ]
+}
