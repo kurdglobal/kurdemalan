@@ -573,6 +573,7 @@ Months always as in section 3 (جانیوەری … دیسەمبەر); names by 
 - Choose words with the dictionary (`python bot/dict.py en "<english word>"`). Before rendering run
   `python bot/dict.py check $WORK/posts.json` and look at EVERY word it lists: names, new words and loanwords are fine,
   but fix real misspellings. (The dictionary is old: بازاڕ، ڕاستەوخۆ are correct even if it has بازار، راستەخۆ.)
+- Owner's corrections (2026-12-17): apartment = «ئاپارتمان» (not «شوقە»); an adjective after an indefinite noun keeps its «ی» before what follows: «ئەنتیبایۆتیکێکی نوێی بۆ سیل» (not «نوێ دژی سیل»); a medicine is found «بۆ» a disease, not «دژی»; patients who leave without care «نەخۆشخانەیان بەجێ هێشتووە» (not «لە فریاکەوتن ڕۆیشتن»).
 - Words the owner corrected: سماق (not سومەق)، ڕینگ (not ڕنگ)، کاتژمێر (not سەعات)، حکوومەت (not حکومەت)، یاریزان (a sports player)،
   جووتیار (not جوتیار)، ئاتاتورک.
 - **Original Kurdish, not translated Kurdish** (the owner's rule): write with Kurdish syntax, words and structures, never the
