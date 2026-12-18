@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-18",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "claude-conjectures-biology",
+   "category": "ai-news",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Esculab / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_group_of_scientists_working_in_a_laboratory_Esculab.jpg"
+   },
+   "source_url": "https://www.anthropic.com/conjectures",
+   "source_name_orig": "Anthropic",
+   "lang": "ckb",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "کلۆد (Claude) سەدان گریمانەی نوێی لە بایۆلۆجیدا پێشنیار کرد",
+   "points": [
+    "کلۆد داتای گشتیی جین و پرۆتینەکان دەپشکنێت",
+    "بۆ 4 گریمانە بەڵگەی سەرەتایی هەیە",
+    "ئەنترۆپیک تا 100 ملیۆن دۆلار بە زانایان دەدات"
+   ],
+   "source_name": "ئەنترۆپیک",
+   "caption": "🧬.\nئەنترۆپیک (Anthropic)، کۆمپانیای دروستکەری کلۆد (Claude)، لە 17ی دیسەمبەردا «کلۆد کۆنجێکچەرز» (Claude Conjectures)ی بڵاو کردەوە: لیستێکی کراوە لە سەدان گریمانەی نوێ لە بایۆلۆجیدا.\n\nچۆن دروست کران؟\nلە ماوەی دوو مانگدا، تیمی بایۆلۆجیی ئەنترۆپیک لەگەڵ هەزاران بریکاری کلۆد کاری کرد. بریکارەکان داتای گشتیی جین و پرۆتینەکانیان پشکنی و دەیان هەزار دۆزینەوەی ئەگەرییان دۆزییەوە. زاناکانی کۆمپانیاکە چەند سەدێکیان هەڵبژارد و ڕێکیان خستن. بۆ نموونە: جینێکی نەناسراو کە لە مێشکی مرۆڤدا چالاکە، و ئەنزیمی سروشتی کە ڕەنگە ببنە ئامرازی پزیشکی.\n\nچی سەلمێنراوە و چی نا؟\nگریمانە لێرەدا واتە بەڵگەی بەهێزی هەیە، بەڵام هێشتا بە تاقیکردنەوە نەسەلمێنراوە. ئەنترۆپیک لە تاقیگەی خۆیدا بەڵگەی سەرەتایی بۆ 4 گریمانە دۆزیوەتەوە. خۆی دەڵێت هەندێکیان بێگومان هەڵە دەردەچن، و هەندێکیشیان ڕەنگە زانایان پێشتر زانیبێتیان.\n\nبۆ زانایانی کوردستان:\nئەنترۆپیک تا 100 ملیۆن دۆلاری بۆ تاقیکردنەوەی ئەم گریمانانە تەرخان کردووە. بۆ هەر پرۆژەیەکی پەسەندکراو 120 هەزار دۆلار پارە و 100 هەزار دۆلار کرێدیتی کلۆد دابین دەکرێت. داواکار دەبێت سەر بە زانکۆ یان دامەزراوەیەکی ناقازانج بێت، ڕەزامەندیی ئەوی هەبێت، و پلانی Team یان Enterpriseی کلۆدی هەبێت. وادەی کۆتایی نییە؛ هەڵسەنگاندنی داواکارییەکان لە یەکەم هەفتەی جانیوەرییەوە دەست پێ دەکات.\n\nلیستەکە بۆ هەمووان کراوەیە: conjectures.claude.com\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "claude-conjectures-biology",
+   "category": "ai-news",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Esculab / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_group_of_scientists_working_in_a_laboratory_Esculab.jpg"
+   },
+   "source_url": "https://www.anthropic.com/conjectures",
+   "source_name_orig": "Anthropic",
+   "lang": "kmr",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "Claude bi sedan texmînên nû di biyolojiyê de pêşniyar kirin",
+   "points": [
+    "Claude daneyên giştî yên gen û proteînan kontrol dike",
+    "Ji bo 4 texmînan delîlên destpêkê hene",
+    "Anthropic heta 100 mîlyon dolaran dide zanyaran"
+   ],
+   "source_name": "Anthropic",
+   "caption": "🧬 Anthropic, şirketa ku Claude çêkiriye, di 17ê Kanûna Pêşîn de «Claude Conjectures» belav kir: lîsteyeke vekirî ya bi sedan texmînên nû di biyolojiyê de.\n\nÇawa hatin çêkirin?\nDi nav du mehan de, tîma biyolojiyê ya Anthropicê bi hezaran ajanên Claude re xebitî. Ajanan daneyên giştî yên gen û proteînan kontrol kirin û bi deh hezaran vedîtinên muhtemel dîtin. Zanyarên şirketê çend sed ji wan hilbijartin û rêk xistin. Wek mînak: genekî nenas ku di mejiyê mirovan de çalak e, û enzîmên xwezayî ku dibe ku bibin amûrên bijîşkiyê.\n\nÇi hatiye îspatkirin, çi nehatiye?\nTexmîn li vir tê wê wateyê ku delîlên wê yên xurt hene, lê hîn bi ceribandinê nehatiye îspatkirin. Anthropic di laboratuwara xwe de ji bo 4 texmînan delîlên destpêkê dîtine. Şirket bi xwe dibêje ku hin ji wan bê guman dê şaş derkevin, û dibe ku zanyaran hinek ji wan berê zanibin.\n\nJi bo zanyarên Kurdistanê:\nAnthropic heta 100 mîlyon dolar ji bo ceribandina van texmînan veqetandiye. Ji bo her projeyeke pejirandî 120 hezar dolar pere û 100 hezar dolar krediya Claude tê dabînkirin. Divê serlêder girêdayî zanîngehekê an saziyeke ne-qezenckar be, destûra wê hebe, û plana Team an Enterprise a Claude hebe. Dema dawî tune ye; nirxandina serlêdanan di hefteya yekem a Çileya Paşîn de dest pê dike.\n\nLîste ji bo hemûyan vekirî ye: conjectures.claude.com\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "course-google-ml-crash-course",
+   "category": "learn",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: luis gomes / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pexels-luis-gomes-546819.jpg"
+   },
+   "source_url": "https://blog.google/technology/developers/machine-learning-crash-course/",
+   "source_name_orig": "Google",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "کۆرسی گووگڵ (Google) فێربوونی ئامێرت فێر دەکات",
+   "points": [
+    "12 بەشەکە لە نزیکەی 15 کاتژمێردا بخوێنە",
+    "ڕاهێنانەکانی پایتۆن لە وێبگەڕەکەتدا بکە",
+    "ئەگەر تازەکاریت، بەشەکان بە ڕیز بخوێنە"
+   ],
+   "source_name": "گووگڵ",
+   "caption": "🎓.\nلە پۆستی کۆرسی کەگڵ (Kaggle)دا گوتمان کۆرسی دواتر «Intro to Deep Learning» دەبێت، بەڵام ئەو کۆرسە ئێستا لە ماڵپەڕی کەگڵدا نەماوە. بۆیە هەنگاوی دواتری زنجیرەکەمان «Machine Learning Crash Course»ی گووگڵ (Google)ە: کۆرسێکی خێرا و کرداری بۆ فێربوونی ئامێر (Machine Learning).\n\nچی فێر دەبیت؟\nکۆرسەکە 12 بەشە: لە مۆدێلی سادەی وەک Linear Regression و کارکردن لەگەڵ داتاوە، تا تۆڕی دەماری (Neural Networks)، Embeddings و مۆدێلە گەورەکانی زمان (LLMs). بەشێکیش بۆ دادپەروەریی مۆدێلەکان (ML Fairness) هەیە. ڤیدیۆ، وێنەی کارلێککەر و ڕاهێنانی کرداریی تێدایە.\n\nبۆ کێیە؟\nبۆ ئەوانەی پایتۆن (Python) دەزانن، چونکە ڕاهێنانەکان بە پایتۆنن. گووگڵ دەڵێت پێویستە بیرکاریی سەرەتایی بزانیت، وەک گۆڕاو، هاوکێشەی هێڵی، هێڵکاری و تێکڕا. ئەگەر هێشتا پایتۆن نازانیت، سەرەتا کۆرسی پایتۆنی هارڤارد یان کەگڵ بخوێنە کە پێشتر ناساندمان.\n\nکات و تێچوو:\nگووگڵ دەڵێت کۆرسەکە نزیکەی 15 کاتژمێر دەخایەنێت و پارەی لێ وەرناگیرێت. ڕاهێنانەکان لە کۆلاب (Colab)دا ڕاستەوخۆ لە وێبگەڕەکەتدا کار دەکەن و هیچ دامەزراندنێکیان ناوێت. کۆرسەکە بە ئینگلیزییە؛ دوگمەی وەرگێڕانی وێبگەڕەکەت بەکار بهێنە، بەڵام کۆدەکان وەک خۆیان بهێڵەوە.\n\nچۆن دەست پێ دەکەیت؟\nئەم پەڕەیە بکەرەوە: developers.google.com/machine-learning/crash-course\nپاشان دوگمەی Start Crash Course دابگرە. ئەگەر تازەکاریت، گووگڵ دەڵێت بەشەکان بە ڕیز بخوێنە.\n\nتاقی بکەوە: ئەمڕۆ بەشی یەکەم (Linear Regression) بکەرەوە؛ گووگڵ دەڵێت نزیکەی 80 خولەک دەخایەنێت.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "course-google-ml-crash-course",
+   "category": "learn",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: luis gomes / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pexels-luis-gomes-546819.jpg"
+   },
+   "source_url": "https://blog.google/technology/developers/machine-learning-crash-course/",
+   "source_name_orig": "Google",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Kursa Googleê fêrbûna makîneyê hînî te dike",
+   "points": [
+    "12 beşan di nêzî 15 saetan de bixwîne",
+    "Ceribandinên Pythonê di geroka xwe de bike",
+    "Heke tu nû yî, beşan bi rêzê bixwîne"
+   ],
+   "source_name": "Google",
+   "caption": "🎓 Di posta kursa Kaggle de me gotibû ku kursa din «Intro to Deep Learning» e, lê ew kurs êdî li ser malpera Kaggle tune ye. Ji ber vê yekê gava din a rêza me «Machine Learning Crash Course» a Googleê ye: kurseke bilez û pratîk ji bo fêrbûna makîneyê (Machine Learning).\n\nTu çi hîn dibî?\nKurs 12 beş e: ji modelên sade yên wek Linear Regression û xebata bi daneyan, heta torên neuralî (Neural Networks), Embeddings û modelên mezin ên zimên (LLMs). Beşek jî ji bo dadperweriya modelan (ML Fairness) heye. Vîdyo, wêneyên înteraktîf û ceribandinên pratîk tê de hene.\n\nJi bo kê ye?\nJi bo kesên ku Python dizanin, ji ber ku ceribandin bi Pythonê ne. Google dibêje divê tu matematîka bingehîn bizanî, wek guherbar, hevkêşeyên xêzikî, grafîk û navînî. Heke tu hîn Python nizanî, pêşî kursa Pythonê ya Harvardê an ya Kaggle bixwîne ku me berê nas kiribûn.\n\nDem û biha:\nGoogle dibêje kurs nêzî 15 saetan dikişîne û pere jê nayê standin. Ceribandin di Colabê de, rasterast di geroka te de dixebitin û sazkirin naxwazin. Kurs bi Îngilîzî ye; bişkoka wergerê ya geroka xwe bi kar bîne, lê kodan wek xwe bihêle.\n\nTu çawa dest pê dikî?\nVê rûpelê veke: developers.google.com/machine-learning/crash-course\nPaşê bişkoka Start Crash Course bitikîne. Heke tu nû yî, Google dibêje beşan bi rêzê bixwîne.\n\nBiceribîne: Îro beşa yekem (Linear Regression) veke; Google dibêje nêzî 80 deqeyan dikişîne.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "fake-payment-screenshots",
+   "category": "safety",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Richard Tanzer Fotografie / VeroPay / Wikimedia Commons / CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mobile_Payment.jpg"
+   },
+   "source_url": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/beyond-screenshot-why-verify-you-see/",
+   "source_name_orig": "ESET",
+   "lang": "ckb",
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "title": "وێنەی شاشەی پارەدان بەڵگە نییە",
+   "points": [
+    "خۆت ئەپی بانکەکەت بکەرەوە و بیپشکنە",
+    "تا پارەکە نەگات، کاڵاکە مەنێرە",
+    "کۆدی گۆڕینی وشەی نهێنی بۆ کەس مەنێرە"
+   ],
+   "source_name": "ئێسێت",
+   "caption": "📱.\nکڕیارێک وێنەی شاشەیەکت (screenshot) بۆ دەنێرێت کە پارەکەی ناردووە، تۆش کاڵاکەی بۆ دەنێریت؛ دواتر دەردەکەوێت وێنەکە ساختە بووە و هیچ پارەیەک نەهاتووە. کۆمپانیای ئاسایشی ئینتەرنێتی ئێسێت (ESET) ئاگادار دەکاتەوە کە ژیریی دەستکرد و ئامرازە ئاسانەکانی تر، دروستکردنی وێنەی ساختەی وایان خێراتر و ئاسانتر کردووە.\n\nبۆ تۆ چ گرنگە؟\nئەگەر لە ئینتەرنێتەوە شت دەفرۆشیت، یان پارە بە ئەپی مۆبایل وەردەگریت، ئەم ئاگادارییە بۆ تۆیە. ئێسێت دەڵێت لە پارەناردنی بانکی و بلیتی گەشتەوە تا پۆستی تۆڕە کۆمەڵایەتییەکان و نامەی گفتوگۆ، هەمووی بە ئاسانی بە ساختە دروست دەکرێت.\n\nچی بکەیت؟\nخۆت ئەپ یان ماڵپەڕی فەرمیی بانکەکەت بکەرەوە و بزانە پارەکە گەیشتووە یان نا. لینکێک بەکار مەهێنە کە کڕیارەکە بۆی ناردوویت.\nتا پارەکە لە هەژمارەکەتدا نەبینیت، کاڵاکە مەنێرە.\nئەگەر کێشە ڕووی دا، ژمارەی پارەناردنەکە (reference number) بپارێزە؛ وێنەی شاشە تەنها بەڵگەیەکی یارمەتیدەرە.\nبۆ بلیت، گەڕاندنەوەی پارە و پسوولە، ڕاستەوخۆ لەگەڵ ئەو کۆمپانیایە قسە بکە کە گوایە دەری کردووە.\n\nئاگاداری ئەم فێڵەش بە:\nئەگەر کۆدی گۆڕینی وشەی نهێنیت بۆ هات، و نامەیەک، تەنانەت بە ناوی هاوڕێیەکەوە، داوای وێنەی شاشەکەی لێ کردیت، مەینێرە. ئێسێت دەڵێت هاکەرەکان بەم کۆدە دەچنە ناو هەژمارەکەتەوە.\n\nئێسێت دەڵێت وێنەی شاشە تەنها ئەوە پیشان دەدات کە نێرەرەکە دەیەوێت تۆ ببینیت. پشتڕاستکردنەوە دەبێت لە شوێنێکەوە بێت کە نێرەرەکە کۆنترۆڵی ناکات.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "fake-payment-screenshots",
+   "category": "safety",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Richard Tanzer Fotografie / VeroPay / Wikimedia Commons / CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mobile_Payment.jpg"
+   },
+   "source_url": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/beyond-screenshot-why-verify-you-see/",
+   "source_name_orig": "ESET",
+   "lang": "kmr",
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "title": "Wêneya ekranê ya dayîna pereyan ne delîl e",
+   "points": [
+    "Tu bi xwe sepana banka xwe veke û kontrol bike",
+    "Heta ku pere negihîje, kelûpelê neşîne",
+    "Koda guhertina şîfreyê ji kesî re neşîne"
+   ],
+   "source_name": "ESET",
+   "caption": "📱 Kiriyarek wêneyeke ekranê (screenshot) ji te re dişîne ku pere şandiye, tu jî kelûpelê jê re dişînî; paşê derdikeve holê ku wêne sexte bû û qet pere nehatiye. Şirketa ewlehiya înternetê ESET hişyarî dide ku jîriya çêkirî û amûrên din ên hêsan, çêkirina wêneyên sexte yên wiha bileztir û hêsantir kirine.\n\nJi bo te çima girîng e?\nHeke tu li ser înternetê tiştan difiroşî, an pereyan bi sepanên mobîlê distînî, ev hişyarî ji bo te ye. ESET dibêje ji veguhestina pereyan a bankê û bilêtên rêwîtiyê heta postên torên civakî û peyamên axaftinê, her tişt bi hêsanî bi sexte tê çêkirin.\n\nÇi bikî?\nTu bi xwe sepan an malpera fermî ya banka xwe veke û binêre ka pere gihîştiye an na. Lînkeke ku kiriyar ji te re şandiye bi kar neyne.\nHeta ku tu pereyan di hesabê xwe de nebînî, kelûpelê neşîne.\nHeke pirsgirêk derket, hejmara veguhestinê (reference number) biparêze; wêneya ekranê tenê delîleke alîkar e.\nJi bo bilêt, vegerandina pereyan û fatûreyan, rasterast bi wê şirketê re biaxive ku tê gotin wê ew derxistiye.\n\nHay ji vê fêlê jî hebe:\nHeke koda guhertina şîfreyê ji te re hat, û peyamek, heta bi navê hevalekî jî, wêneya ekranê ya wê ji te xwest, neşîne. ESET dibêje hacker bi vê kodê dikevin hesabê te.\n\nESET dibêje wêneya ekranê tenê tiştê ku şandêr dixwaze tu bibînî nîşan dide. Piştrastkirin divê ji cihekî bê ku şandêr wê kontrol nake.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  }
+ ]
+}
