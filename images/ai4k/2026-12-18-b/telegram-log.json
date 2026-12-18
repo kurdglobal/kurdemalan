@@ -1,0 +1,23 @@
+[
+ {
+  "slug": "01-claude-conjectures-biology",
+  "source_url": "https://www.anthropic.com/conjectures",
+  "message_id": 207,
+  "text_id": 209,
+  "link": "https://t.me/AI4Kurdistan/207"
+ },
+ {
+  "slug": "03-course-google-ml-crash-course",
+  "source_url": "https://blog.google/technology/developers/machine-learning-crash-course/",
+  "message_id": 210,
+  "text_id": 212,
+  "link": "https://t.me/AI4Kurdistan/210"
+ },
+ {
+  "slug": "05-fake-payment-screenshots",
+  "source_url": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/beyond-screenshot-why-verify-you-see/",
+  "message_id": 213,
+  "text_id": 215,
+  "link": "https://t.me/AI4Kurdistan/213"
+ }
+]
