@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-19",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "chatgpt-live-video",
+   "category": "ai-news",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Rawpixel Ltd / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hand_Holding_Mobile_Phone_Snap_Taking_Photo_(40821291134).jpg"
+   },
+   "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "source_name_orig": "OpenAI",
+   "lang": "ckb",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "چەت جی‌پی‌تی (ChatGPT) ئێستا بە کامێرا دەبینێت",
+   "points": [
+    "بە دەنگ قسە دەکات و هاوکات دەبینێت",
+    "ڤیدیۆکە تەنها لە پلانی پارەییدا کار دەکات",
+    "هەندێک جار نووسینی بچووک هەڵە دەخوێنێتەوە"
+   ],
+   "source_name": "ئۆپن ئەی‌ئای",
+   "caption": "📷.\nئۆپن ئەی‌ئای (OpenAI) لە 18ی دیسەمبەردا مۆدێلێکی نوێی دەنگی بە ناوی جی‌پی‌تی لایڤ 1.2 (GPT-Live-1.2) بڵاو کردەوە. بەم مۆدێلە، چەت جی‌پی‌تی (ChatGPT) لە یەک کاتدا گوێ دەگرێت، قسە دەکات و لە ڕێی کامێرای مۆبایلەکەتەوە دەبینێت.\n\nبۆ تۆ چ گرنگە؟\nدەتوانیت کامێراکە بەرەو تابلۆیەکی سەر شەقام، لیستی خواردنی چێشتخانەیەک یان ئامێرێکی تێکچوو بگریت و بە دەنگ پرسیاری لێ بکەیت. ئۆپن ئەی‌ئای دەڵێت هەنگاو بە هەنگاو ڕێنماییشت دەکات، بۆ نموونە لە گۆڕینی تایەی ئۆتۆمبێلدا. هەروەها دەتوانیت شاشەی مۆبایلەکەتی پیشان بدەیت، تا فێرت بکات ئەپێکی نوێ چۆن بەکار بهێنیت.\n\nچۆن بەکاری دەهێنیت؟\nلە ئەپی چەت جی‌پی‌تی، گفتوگۆیەکی دەنگی دەست پێ بکە و ئایکۆنی ڤیدیۆ لە گۆشەی سەرەوەی لای ڕاست دابگرە. بۆ پیشاندانی شاشە، لە کاتی گفتوگۆدا دوگمەی + دابگرە و Share screen هەڵبژێرە.\n\nسنوورەکان:\nڤیدیۆ و پیشاندانی شاشە تەنها لە ئایفۆن و ئەندرۆید و لە پلانە پارەییەکاندا (Plus، Pro، Business و Enterprise) هەن. بۆ پلانی بەخۆڕایی و Go، وەشانێکی سووکتری دەنگی بە ناوی GPT-Live-1.2 Quip دابین کراوە.\nکامێراکە تەنها کاتێک کار دەکات کە خۆت ڤیدیۆکە دەکەیتەوە.\nئۆپن ئەی‌ئای خۆی دەڵێت مۆدێلەکە ڕەنگە جووڵەی خێرا نەبینێت، نووسینی بچووک هەڵە بخوێنێتەوە، یان بڵێت هەنگاوێکت کردووە کە نەتکردووە.\n15 دەنگی نوێ زیاد کراون، لەوانە بە تورکی و عەرەبیی میسری؛ بەڵام کوردی لەناویاندا نییە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
+   "look": "d"
+  },
+  {
+   "slug": "chatgpt-live-video",
+   "category": "ai-news",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Rawpixel Ltd / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hand_Holding_Mobile_Phone_Snap_Taking_Photo_(40821291134).jpg"
+   },
+   "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "source_name_orig": "OpenAI",
+   "lang": "kmr",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "ChatGPT êdî bi kamerayê dibîne",
+   "points": [
+    "Bi deng diaxive û di heman demê de dibîne",
+    "Vîdyo tenê di planên bi pere de dixebite",
+    "Carinan nivîsa biçûk şaş dixwîne"
+   ],
+   "source_name": "OpenAI",
+   "caption": "📷 OpenAI di 18ê Kanûna Pêşîn de modeleke dengî ya nû bi navê GPT-Live-1.2 belav kir. Bi vê modelê, ChatGPT di heman demê de guh dide, diaxive û bi kameraya mobîla te dibîne.\n\nJi bo te çima girîng e?\nTu dikarî kamerayê ber bi tabelayeke kolanê, lîsteya xwarinê ya xwaringehekê an amûreke xerabûyî ve bigirî û bi deng jê bipirsî. OpenAI dibêje ew gav bi gav rêberiya te jî dike, wek mînak di guhertina tekerê otomobîlê de. Tu dikarî ekrana mobîla xwe jî nîşanî wê bidî, da ku hînî te bike sepaneke nû çawa bi kar bînî.\n\nÇawa bi kar tînî?\nDi sepana ChatGPT de axaftineke dengî dest pê bike û îkona vîdyoyê li quncikê jorîn ê rastê bitikîne. Ji bo nîşandana ekranê, di dema axaftinê de bişkoka + bitikîne û Share screen hilbijêre.\n\nSînor:\nVîdyo û nîşandana ekranê tenê li ser iPhone û Androidê û di planên bi pere de (Plus, Pro, Business û Enterprise) hene. Ji bo plana belaş û Go, guhertoyeke dengî ya siviktir bi navê GPT-Live-1.2 Quip tê dabînkirin.\nKamera tenê dema ku tu bi xwe vîdyoyê vedikî dixebite.\nOpenAI bi xwe dibêje model dibe ku tevgerên bilez nebîne, nivîsa biçûk şaş bixwîne, an bibêje te gavek avêtiye ku te neavêtiye.\n15 dengên nû hatine zêdekirin, di nav wan de bi tirkî û erebiya misirî; lê kurdî ne di nav wan de ye.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
+   "look": "d"
+  },
+  {
+   "slug": "course-fastai-deep-learning",
+   "category": "learn",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Tirza van Dijk tirzavandijk / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Laptop_coding_programs_(Unsplash).jpg"
+   },
+   "source_url": "https://course.fast.ai/",
+   "source_name_orig": "fast.ai",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "کۆرسی فاست ئەی‌ئای (fast.ai) فێربوونی قووڵت فێر دەکات",
+   "points": [
+    "پێشتر پایتۆن (Python) فێر بە",
+    "9 وانەی نزیکەی 90 خولەکی ببینە",
+    "ڕاهێنانەکان لەسەر کەگڵ (Kaggle) بکە"
+   ],
+   "source_name": "فاست ئەی‌ئای",
+   "caption": "🎓.\nلە زنجیرەی کۆرسەکانی ژیریی دەستکرددا ئەمجارە هەنگاوێک بەرەو سەرەوە دەچین: کۆرسی «فێربوونی قووڵی پراکتیکی بۆ کۆدنووسان» (Practical Deep Learning for Coders)ی فاست ئەی‌ئای (fast.ai). جێرمی هاوارد (Jeremy Howard) و ڕەیچڵ تۆماس (Rachel Thomas) ئامادەیان کردووە و لە زانکۆی کوینزلاند (University of Queensland) تۆمار کراوە.\n\nچی فێر دەبیت؟\nفێر دەبیت چۆن مۆدێلی فێربوونی قووڵ (deep learning) دروست بکەیت و ڕایبهێنیت: بۆ ناسینەوەی وێنە، تێگەیشتن لە دەق و شیکردنەوەی خشتەی زانیاری. هەروەها فێر دەبیت مۆدێلەکەت بۆ بەکارهێنان بڵاو بکەیتەوە، و پای‌تۆرچ (PyTorch) و هاگینگ فەیس (Hugging Face) بەکار دەهێنیت.\n\nبۆ کێیە؟\nبۆ ئەو کەسانەیە کە کۆدنووسین دەزانن. پەڕەی کۆرسەکە دەڵێت یەک ساڵ ئەزموون بەسە، باشتر بە پایتۆن (Python)، لەگەڵ بیرکاریی قوتابخانەی ئامادەیی. بیرکاریی زانکۆ پێویست نییە. ئەگەر هێشتا پایتۆن نازانیت، سەرەتا کۆرسی پایتۆنی هارڤارد بخوێنە کە پێشتر ناساندمان.\n\nکات و تێچوو:\nکۆرسەکە 9 وانەیە و هەر وانەیەک نزیکەی 90 خولەک دەخایەنێت. پارەی لێ وەرناگیرێت، و کتێبەکەشی بە ئۆنلاین بەردەستە. ئامێری تایبەتت ناوێت: ڕاهێنانەکان زیاتر لەسەر کەگڵ (Kaggle) دەکرێن. کۆرسەکە بە ئینگلیزییە؛ بۆ پەڕەکان دوگمەی وەرگێڕانی وێبگەڕەکەت بەکار بهێنە.\n\nچۆن دەست پێ دەکەیت؟\nبچۆ course.fast.ai و وانەی یەکەم بکەرەوە.\n\nتاقی بکەوە: ئەمڕۆ تەنها 20 خولەکی یەکەمی وانەی یەکەم ببینە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
+   "look": "e"
+  },
+  {
+   "slug": "course-fastai-deep-learning",
+   "category": "learn",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Tirza van Dijk tirzavandijk / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Laptop_coding_programs_(Unsplash).jpg"
+   },
+   "source_url": "https://course.fast.ai/",
+   "source_name_orig": "fast.ai",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Kursa fast.ai fêrbûna kûr hînî te dike",
+   "points": [
+    "Pêşî Pythonê hîn bibe",
+    "9 dersên nêzî 90 deqeyan temaşe bike",
+    "Ceribandinan li ser Kaggleê bike"
+   ],
+   "source_name": "fast.ai",
+   "caption": "🎓 Di rêzeya kursên Jîriya Çêkirî de vê carê gavekê ber bi jor ve diavêjin: kursa «Fêrbûna Kûr a Pratîk ji bo Kodnivîsan» (Practical Deep Learning for Coders) ya fast.ai. Jeremy Howard û Rachel Thomas ew amade kirine û li Zanîngeha Queenslandê hatiye tomarkirin.\n\nTu çi hîn dibî?\nTu hîn dibî ka çawa modelên fêrbûna kûr (deep learning) çêkî û perwerde bikî: ji bo naskirina wêneyan, têgihîştina nivîsê û analîzkirina tabloyên daneyan. Her wiha tu hîn dibî ka modela xwe ji bo bikaranînê çawa belav bikî, û tu PyTorch û Hugging Face bi kar tînî.\n\nJi bo kê ye?\nJi bo kesên ku kodnivîsînê dizanin. Rûpela kursê dibêje ezmûna salekê bes e, çêtir bi Pythonê, digel matematîka lîseyê. Matematîka zanîngehê ne pêwîst e. Heke tu hîn Python nizanî, pêşî kursa Pythonê ya Harvardê bixwîne ku me berê nas kiribû.\n\nDem û biha:\nKurs 9 ders e û her ders nêzî 90 deqeyan e. Pere jê nayê standin, û pirtûka wê jî online heye. Amûreke taybet ne pêwîst e: ceribandin bi piranî li ser Kaggleê tên kirin. Kurs bi îngilîzî ye; ji bo rûpelan bişkoka wergerê ya geroka xwe bi kar bîne.\n\nTu çawa dest pê dikî?\nHere course.fast.ai û dersa yekem veke.\n\nBiceribîne: Îro tenê 20 deqeyên pêşîn ên dersa yekem temaşe bike.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
+   "look": "e"
+  },
+  {
+   "slug": "fake-muse-apps-facebook",
+   "category": "safety",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Yuri Samoilov / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Facebook_app_icon_on_smartphone_screen_(perspective_render)_(49896915791).jpg"
+   },
+   "source_url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "source_name_orig": "The Hacker News",
+   "lang": "ckb",
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "title": "ئەپی ساختەی ژیریی دەستکرد ئەکاونتی فەیسبووک دەدزێت",
+   "points": [
+    "پێش داگرتن ناوی دروستکەری ئەپەکە بپشکنە",
+    "بە فەیسبووکەکەت مەچۆ ناو ئەپی نەناسراو",
+    "ئامێرە نەناسراوەکان لە ئەکاونتەکەت دەربکە"
+   ],
+   "source_name": "ذا هاکەر نیوز",
+   "caption": "⚠️.\nتوێژەرێکی ئاسایشی ئەلیکترۆنی، حوسێن ساڵح (Hussein Saleh)، پێنج ئەپی ساختەی لە ئەپ ستۆری ئەپڵ (App Store) دۆزیوەتەوە کە خۆیان وەک میووز (Muse)، یاریدەدەری ژیریی دەستکردی مێتا (Meta)، نیشان دەدان. ماڵپەڕی هەواڵی ئاسایشی ذا هاکەر نیوز (The Hacker News) لە 19ی دیسەمبەردا هەواڵەکەی بڵاو کردەوە.\n\nچۆن کار دەکەن؟\nئەپەکان سەرەتا وەک ئامرازێکی ئاسایی ژیریی دەستکرد دەردەکەوتن و پشکنینی ئەپڵیان تێپەڕاند. دواتر لە دوورەوە گۆڕدران و پەڕەی ڕاستەقینەی چوونەژوورەوەی فەیسبووکیان لەناو خۆیاندا دەکردەوە. کاتێک کەسێک دەچووە ژوورەوە، ئەپەکە ئەو چوونەژوورەوەیەی دەدزی و بۆ فێڵبازەکانی دەنارد. بەم شێوەیە بێ وشەی نهێنی و بێ کۆدی دووەم دەچوونە ناو ئەکاونتەکە.\n\nبۆ تۆ چ گرنگە؟\nزۆر کەس لە کوردستان پەیج و کاسبییان لەسەر فەیسبووکە. فێڵبازان بەم ڕێگەیە دەستیان دەگات بە پەیجەکان، ئەکاونتی ڕیکلام و پارەکەی، و ئەو ئینستاگرام و واتسئاپەی کە بە ئەکاونتەکەوە بەستراون.\n\nچی بکەیت؟\nئەگەر ئەپێکی وات داگرتووە، بیسڕەوە.\nلە ئامێرێکی متمانەپێکراوەوە، لە ڕێکخستنەکانی فەیسبووکدا ئامێرە نەناسراوەکان لە ئەکاونتەکەت دەربکە.\nوشەی نهێنییەکەت بگۆڕە؛ بەڵام تەنها ئەمە بەس نییە، چونکە چوونەژوورەوەکە پێشتر دزراوە.\nپێش داگرتنی هەر ئەپێک، ناوی دروستکەرەکەی بپشکنە. ئەگەر ناوی کەسێک یان کۆمپانیایەکی نەناسراو بوو، ئاگاداربە.\n\nئەم پێنج ئەپە ئێستا لە ئەپ ستۆر نەماون. بەڵام توێژەرەکە دەڵێت ئەپڵ پێشتر، لە 2ی دیسەمبەردا، 19 ئەپی ساختەی تری لەم جۆرە لابردبوو؛ بۆیە ڕەنگە ئەپی نوێ دەربکەون.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
+   "look": "d"
+  },
+  {
+   "slug": "fake-muse-apps-facebook",
+   "category": "safety",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Yuri Samoilov / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Facebook_app_icon_on_smartphone_screen_(perspective_render)_(49896915791).jpg"
+   },
+   "source_url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "source_name_orig": "The Hacker News",
+   "lang": "kmr",
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "title": "Sepanên sexte yên Jîriya Çêkirî hesabên Facebookê didizin",
+   "points": [
+    "Berî daxistinê navê çêkerê sepanê kontrol bike",
+    "Bi Facebooka xwe nekeve sepanên nenas",
+    "Amûrên nenas ji hesabê xwe derxe"
+   ],
+   "source_name": "The Hacker News",
+   "caption": "⚠️ Lêkolînerekî ewlehiya elektronîk, Hussein Saleh, li App Storeya Appleê pênc sepanên sexte dîtin ku xwe wek Muse, alîkarê Jîriya Çêkirî yê Metayê, nîşan didan. Malpera nûçeyên ewlehiyê The Hacker News di 19ê Kanûna Pêşîn de ev nûçe belav kir.\n\nÇawa dixebitin?\nSepan di destpêkê de wek amûrên asayî yên Jîriya Çêkirî xuya dikirin û ji kontrola Appleê derbas bûn. Paşê ji dûr ve hatin guhertin û rûpela rastîn a têketina Facebookê di hundirê xwe de vedikirin. Dema kesek dikete hundir, sepanê ew têketin didizî û ji sextekaran re dişand. Bi vî awayî, bê şîfre û bê koda duyem diketin hesab.\n\nJi bo te çima girîng e?\nLi Kurdistanê gelek kes rûpel û karsaziyên xwe li ser Facebookê bi rê ve dibin. Bi vî awayî sextekar digihîjin rûpelan, hesabên reklamê û pereyên wan, û Instagram û WhatsAppa ku bi hesab ve girêdayî ne.\n\nÇi bikî?\nHeke te sepaneke wiha daxistiye, jê bibe.\nJi amûreke ewle, di mîhengên Facebookê de amûrên nenas ji hesabê xwe derxe.\nŞîfreya xwe biguherîne; lê tenê ev bes nîn e, ji ber ku têketin berê hatiye dizîn.\nBerî ku tu her sepanekê daxînî, navê çêkerê wê kontrol bike. Heke navê kesekî an şirketeke nenas be, hay jê hebe.\n\nEv pênc sepan êdî li App Storeê nînin. Lê lêkolîner dibêje Appleê berê, di 2yê Kanûna Pêşîn de, 19 sepanên din ên bi vî rengî rakiribûn; ji ber vê yekê dibe ku sepanên nû derkevin.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
+   "look": "d"
+  }
+ ]
+}
