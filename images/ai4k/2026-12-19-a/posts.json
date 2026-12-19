@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-19",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "claude-live-translation",
+   "category": "ai-news",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Dennis Cortés cortes / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_smartphone_in_hand_(Unsplash).jpg"
+   },
+   "source_url": "https://claude.com/resources/articles/talk-instead-of-type",
+   "source_name_orig": "Anthropic",
+   "lang": "ckb",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "کلۆد (Claude) قسەکانت بە دەنگ وەردەگێڕێت",
+   "points": [
+    "لە 50 زماندا بە دەنگ قسە دەکات",
+    "وەرگێڕانەکە تەنها لە پلانی پارەییدا کار دەکات",
+    "زمانی کوردی هێشتا لە لیستەکەدا نییە"
+   ],
+   "source_name": "ئەنترۆپیک",
+   "caption": "🗣️.\nئەنترۆپیک (Anthropic)، کۆمپانیای دروستکەری کلۆد (Claude)، لە 17ی دیسەمبەردا «وەرگێڕانی ڕاستەوخۆ» (live translation)ی خستە ئەپی مۆبایلی کلۆدەوە. تۆ و کەسێک کە بە زمانێکی تر قسە دەکات یەک مۆبایل بەکار دەهێنن، و کلۆد قسەکانی هەردووکتان بە دەنگ وەردەگێڕێت.\n\nبۆ تۆ چ گرنگە؟\nئەگەر لە دەرەوەی کوردستان دەژیت، یان گەشت دەکەیت و زمانی ئەوێ باش نازانیت، دەتوانیت بەمە لەگەڵ دوکاندار، دراوسێ یان کارمەندێک قسە بکەیت.\n\nچۆن بەکاری دەهێنیت؟\nئەپی کلۆد لە ئایفۆن یان ئەندرۆید نوێ بکەرەوە، چەتێکی نوێ دەست پێ بکە و بنووسە، بۆ نموونە: «یارمەتیم بدە لەگەڵ کەسێک قسە بکەم کە بە فەڕەنسی قسە دەکات.»\n\nهەروەها:\nدۆخی دەنگ (voice mode) لە هەموو پلانەکاندا ئێستا 50 زمان دەزانێت؛ پێشتر 15 بوو. ئەنترۆپیک «نووسینی خێرا» (Quick Write)شی لە ئەپی کلۆدی کۆمپیوتەردا (Mac، Windows و Linux) بڵاو کردەوە: کاتێک دوگمەکانی کورتەڕێ دادەگریت و قسە دەکەیت، قسەکانت لە زۆربەی ئەپ و ماڵپەڕەکاندا دەبن بە نووسین. ئەمە لە پلانی بەخۆڕاییشدا هەیە.\n\nسنوورەکان:\nوەرگێڕانی ڕاستەوخۆ هێشتا لە قۆناغی تاقیکردنەوەدایە (beta)، و تەنها لە پلانە پارەییەکانی Pro، Max و Ultra کار دەکات.\nلە لیستی 50 زمانەکەی پەڕەی یارمەتیی ئەنترۆپیکدا کوردی نییە؛ بەڵام تورکی، عەرەبی و فارسی تێدان.\nئەنترۆپیک خۆی دەڵێت: بە کەسەکەی بەرامبەرت بڵێ کە کلۆد وەردەگێڕێت، و شتە گرنگەکان دووبارە بپشکنەوە، چونکە هەڵە دەکات.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "claude-live-translation",
+   "category": "ai-news",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Dennis Cortés cortes / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_smartphone_in_hand_(Unsplash).jpg"
+   },
+   "source_url": "https://claude.com/resources/articles/talk-instead-of-type",
+   "source_name_orig": "Anthropic",
+   "lang": "kmr",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "Claude axaftina te bi deng werdigerîne",
+   "points": [
+    "Bi 50 zimanan bi deng diaxive",
+    "Werger tenê di planên bi pere de dixebite",
+    "Zimanê kurdî hîn ne di lîsteyê de ye"
+   ],
+   "source_name": "Anthropic",
+   "caption": "🗣️ Anthropic, şirketa ku Claude çêkiriye, di 17ê Kanûna Pêşîn de «wergera zindî» (live translation) xiste sepana mobîlê ya Claude. Tu û kesekî ku bi zimanekî din diaxive yek mobîlê bi kar tînin, û Claude axaftina we herduyan bi deng werdigerîne.\n\nJi bo te çima girîng e?\nHeke tu li derveyî Kurdistanê dijî, an tu diçî gerê û zimanê wir baş nizanî, tu dikarî bi vê yekê bi dikandar, cîran an karmendekî re biaxivî.\n\nÇawa bi kar tînî?\nSepana Claude li ser iPhone an Androidê nû bike, chateke nû veke û binivîse, wek mînak: «Alîkariya min bike ku bi kesekî re biaxivim ku bi fransî diaxive.»\n\nHer wiha:\nModa dengî (voice mode) di hemû planan de niha 50 zimanan dizane; berê 15 bûn. Anthropic «Quick Write» jî di sepana Claude ya komputerê de (Mac, Windows û Linux) belav kir: dema tu bişkokên kurterêyê digirî û diaxivî, gotinên te di piraniya sepan û malperan de dibin nivîs. Ev di plana belaş de jî heye.\n\nSînor:\nWergera zindî hîn di qonaxa ceribandinê de ye (beta), û tenê di planên bi pere yên Pro, Max û Ultra de dixebite.\nDi lîsteya 50 zimanan a rûpela alîkariyê ya Anthropicê de kurdî tune ye; lê tirkî, erebî û farisî tê de ne.\nAnthropic bi xwe dibêje: ji kesê li hemberî xwe re bêje ku Claude werdigerîne, û tiştên girîng dîsa kontrol bike, ji ber ku şaşiyan dike.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "ai-small-business",
+   "category": "learn",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Middle East Minorities / Wikimedia Commons / CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shops_in_the_bazaar,_Erbil,_Iraq,_2019.jpg"
+   },
+   "source_url": "https://business.gov.au/online/artificial-intelligence",
+   "source_name_orig": "business.gov.au",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "ژیریی دەستکرد لە کاسبییەکەتدا بەکار بهێنە",
+   "points": [
+    "وەسفی کاڵا و پۆستی ڕیکلامی پێ بنووسە",
+    "سەرەتا لە یەک یان دوو کاردا تاقی بکەرەوە",
+    "خۆت هەموو دەقێک پێش بڵاوکردنەوە بپشکنە"
+   ],
+   "source_name": "ماڵپەڕی کاسبیی حکوومەتی ئوسترالیا",
+   "caption": "🏪.\nئەگەر دوکان، چێشتخانە یان کاسبییەکی بچووکت هەیە، ژیریی دەستکرد دەتوانێت لە هەندێک کاری ڕۆژانەدا یارمەتیت بدات. ماڵپەڕی کاسبیی حکوومەتی ئوسترالیا (business.gov.au) ڕێنماییەکی ساکاری لەم بارەیەوە هەیە.\n\nچی بۆ دەکات؟\nنووسین: وەسفی کاڵاکان، ئیمەیڵ، پۆستی تۆڕە کۆمەڵایەتییەکان و دەقی ماڵپەڕ.\nبیرۆکە: بۆ کاڵای نوێ یان بۆ ڕیکلام.\nلێکۆڵینەوە: زانیاری لە چەند سەرچاوەیەک کۆ دەکاتەوە و کورتی دەکاتەوە.\nکاری دووبارە: پسوولە، ڕێکخستنی کات و کورتەی کۆبوونەوەکان.\n\nچۆن دەست پێ دەکەیت؟\nیەکەم، کێشەیەک یان ئامانجێکی کاسبییەکەت دیاری بکە. ڕێنماییەکە دەڵێت ژیریی دەستکرد تەنها لەبەر ئەوە بەکار مەهێنە کە باوە.\nدووەم، سەیری ئەو ئەپانە بکە کە ئێستا بەکاریان دەهێنیت؛ زۆریان ئامرازی ژیریی دەستکردیان تێدایە.\nسێیەم، بە بچووکی دەست پێ بکە: لە یەک یان دوو کاردا تاقی بکەرەوە، پاشان زیاتری بکە.\nئەگەر کارمەندت هەیە، سوودەکانی بۆیان ڕوون بکەرەوە و فێریان بکە.\n\nئاگاداربە:\nژیریی دەستکرد هەندێک جار زانیاریی هەڵە وەک ڕاستی پیشان دەدات، بۆیە خۆت هەموو دەقێک پێش بڵاوکردنەوە بپشکنە.\nپێش ئەوەی زانیاریی کڕیارەکانت بدەیتە ئامرازێک، بزانە چۆن هەڵیدەگرێت و چۆن دەیپارێزێت.\n\nتاقی بکەوە: لە چەتبۆتێک بنووسە: «بۆ دوکانێکی شیرینی، بە کوردی سێ پۆستی کورت بۆ ئینستاگرام بنووسە.» پاشان خۆت دەقەکان بخوێنەوە و هەڵەکانیان ڕاست بکەرەوە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "ai-small-business",
+   "category": "learn",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Middle East Minorities / Wikimedia Commons / CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shops_in_the_bazaar,_Erbil,_Iraq,_2019.jpg"
+   },
+   "source_url": "https://business.gov.au/online/artificial-intelligence",
+   "source_name_orig": "business.gov.au",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Jîriya Çêkirî di karsaziya xwe de bi kar bîne",
+   "points": [
+    "Danasîna kelûpelan û postên reklamê pê binivîse",
+    "Pêşî di yek an du karan de biceribîne",
+    "Berî weşandinê her nivîsê bi xwe kontrol bike"
+   ],
+   "source_name": "business.gov.au",
+   "caption": "🏪 Heke dikan, xwaringeh an karsaziyeke te ya biçûk heye, Jîriya Çêkirî dikare di hin karên rojane de alîkariya te bike. Malpera karsaziyê ya hikûmeta Awistralyayê (business.gov.au) rêberekî hêsan li ser vê mijarê heye.\n\nÇi ji te re dike?\nNivîsandin: danasîna kelûpelan, e-name, postên torên civakî û nivîsên malperê.\nRaman: ji bo kelûpelên nû an ji bo reklamê.\nLêkolîn: agahiyan ji çend çavkaniyan berhev dike û kurt dike.\nKarên dubare: fatûre, rêkxistina demê û kurteya civînan.\n\nÇawa dest pê dikî?\nYekem, pirsgirêkek an armanceke karsaziya xwe diyar bike. Rêber dibêje Jîriya Çêkirî tenê ji ber ku moda ye bi kar neyne.\nDuyem, li wan sepanan binêre ku tu niha bi kar tînî; gelek ji wan amûrên Jîriya Çêkirî tê de hene.\nSêyem, biçûk dest pê bike: di yek an du karan de biceribîne, paşê zêdetir bike.\nHeke karmendên te hene, feydeyan ji wan re rave bike û wan hîn bike.\n\nHay jê hebe:\nJîriya Çêkirî carinan agahiyên şaş wek rastiyê nîşan dide, ji ber vê yekê berî weşandinê her nivîsê bi xwe kontrol bike.\nBerî ku tu agahiyên kiriyarên xwe bidî amûrekê, fêr bibe ka ew wan çawa hiltîne û çawa diparêze.\n\nBiceribîne: ji chatbotekê re binivîse: «Ji bo dikaneke şîraniyê, bi kurmancî sê postên kurt ji bo Instagramê binivîse.» Paşê nivîsan bi xwe bixwîne û şaşiyên wan rast bike.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "ai-not-a-therapist",
+   "category": "safety",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: www.Pixel.la Free Stock Photos / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hands-coffee-smartphone-technology_(23698591814).jpg"
+   },
+   "source_url": "https://www.mentalhealth.org.uk/explore-mental-health/blogs/what-role-ai-supporting-good-mental-health",
+   "source_name_orig": "Mental Health Foundation",
+   "lang": "ckb",
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "title": "ژیریی دەستکرد جێگەی دەروونناس ناگرێتەوە",
+   "points": [
+    "لە قەیرانی دەروونیدا پەنا بۆ پزیشک ببە",
+    "زانیاریی تایبەتیی خۆتی پێ مەدە",
+    "لەگەڵ کەسێکی نزیک و متمانەپێکراو قسە بکە"
+   ],
+   "source_name": "مێنتاڵ هێڵس فاوندەیشن",
+   "caption": "🧠.\nهەندێک کەس خەم و کێشەکانیان بە چەتبۆتەکانی ژیریی دەستکرد دەڵێن. مێنتاڵ هێڵس فاوندەیشن (Mental Health Foundation)، ڕێکخراوێکی خێرخوازیی بەریتانی بۆ تەندروستیی دەروونی، دەڵێت ئەمە دەتوانێت یارمەتیدەر بێت، بەڵام ژیریی دەستکرد چارەسەری دەروونی نییە.\n\nچی دەتوانێت بکات؟\nوەک ڕاهێنەرێک هەنگاو بە هەنگاو یارمەتیت دەدات بیر لە کێشەیەک بکەیتەوە، و دەتوانێت لە بابەتی وەک متمانە بەخۆبوون و کۆنترۆڵکردنی هەستەکاندا ڕێنماییت بکات. باشترە لە پاڵ قسەکردن لەگەڵ ئەو کەسانەدا بەکاری بهێنیت کە متمانەیان پێ دەکەیت.\n\nچی ناتوانێت بکات؟\nژیریی دەستکرد پسپۆڕی ڕاهێنراو نییە، و مرۆڤیش نییە. بۆ کەسێک کە لە قەیرانی دەروونیدایە گونجاو نییە؛ لەو کاتەدا پەنا بۆ خزمەتی تەندروستی یان هێڵی یارمەتیی تایبەت ببە.\n\nئاگاداربە:\nئاگاداری ئەو زانیارییانە بە کە پێی دەدەیت؛ بەتایبەتی ئامرازە بەخۆڕاییەکان ڕەنگە قسەکانت هەڵبگرن و دووبارە بەکاریان بهێننەوە.\nئەوەی پێت دەڵێت لەگەڵ سەرچاوەیەکی متمانەپێکراو بەراورد بکە.\nلە خۆت بپرسە: دوای قسەکردن لەگەڵی، هەستم باشترە یان خراپتر؟\nئەگەر پشتت پێی بەست، یان هانی دایت کارێکی مەترسیدار بکەیت، واز لە بەکارهێنانی بهێنە و لەگەڵ کەسێکی متمانەپێکراو قسە بکە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "ai-not-a-therapist",
+   "category": "safety",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: www.Pixel.la Free Stock Photos / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hands-coffee-smartphone-technology_(23698591814).jpg"
+   },
+   "source_url": "https://www.mentalhealth.org.uk/explore-mental-health/blogs/what-role-ai-supporting-good-mental-health",
+   "source_name_orig": "Mental Health Foundation",
+   "lang": "kmr",
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "title": "Jîriya Çêkirî nikare cihê psîkologan bigire",
+   "points": [
+    "Di krîza derûnî de serî li bijîşk bide",
+    "Agahiyên xwe yên taybet nede wê",
+    "Bi kesekî nêzîk û ewle re biaxive"
+   ],
+   "source_name": "Mental Health Foundation",
+   "caption": "🧠 Hin kes xem û pirsgirêkên xwe ji chatbotên Jîriya Çêkirî re dibêjin. Mental Health Foundation, rêxistineke xêrxwaz a Brîtanî ji bo tenduristiya derûnî, dibêje ev dikare alîkar be, lê Jîriya Çêkirî ne dermankirina derûnî ye.\n\nÇi dikare bike?\nWek rahênerekî gav bi gav alîkariya te dike ku li ser pirsgirêkekê bifikirî, û dikare di mijarên wek baweriya bi xwe û kontrolkirina hestan de rêberiya te bike. Baştir e ku tu wê li kêleka axaftina bi kesên ku tu bawerî bi wan dikî re bi kar bînî.\n\nÇi nikare bike?\nJîriya Çêkirî ne pisporekî perwerdekirî ye, û ne mirov e jî. Ji bo kesekî ku di krîzeke derûnî de ye ne guncav e; wê demê serî li xizmetên tenduristiyê an xetên alîkariyê yên taybet bide.\n\nHay jê hebe:\nHay ji wan agahiyan hebe ku tu didî wê; bi taybetî amûrên belaş dibe ku gotinên te hilînin û dîsa bi kar bînin.\nTiştê ku ji te re dibêje bi çavkaniyeke ewle re berhev bike.\nJi xwe bipirse: piştî axaftina bi wê re, hesta min çêtir e an xirabtir?\nHeke tu pê ve girêdayî bûyî, an te teşwîq kir ku tiştekî xeternak bikî, dev ji bikaranîna wê berde û bi kesekî ewle re biaxive.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  }
+ ]
+}
