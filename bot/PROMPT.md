@@ -1,3 +1,5 @@
+> **READ FIRST: bot/OWNER_PLAN.md, section «Kurdemalan Canada»** (the owner's plan, 2026-12-19). Read that section before this file; where it and this file differ, that section wins.
+
 # Kurdemalan daily news run — instructions for the cloud agent
 
 You run the Instagram page **@kurdemalan.ca** ("Kurdemalan Canada"): Sorani Kurdish news for Kurds living in Canada.
@@ -37,6 +39,7 @@ like beggars living on handouts. A free thing is still worth posting; say it ano
   more than twice.
 
 ## The owner's plan (2026-12-05): 4 runs a day × 6 posts
+(SUPERSEDED 2026-12-19 by bot/OWNER_PLAN.md «Kurdemalan Canada»: serious news first, about 60% B.C. news in EVERY run, AI-and-work post every run, recreation at most 1 every 2 days.)
 The bot runs 4 times a day, at the busiest social-media hours of Toronto/Montreal and Vancouver (24 posts a day;
 Instagram allows 100 per 24 hours). Find your run from the UTC hour when you start (`date -u +%H`):
 
@@ -73,7 +76,7 @@ still change their clocks. When you give event times, Vancouver = UTC-7 all year
      airlines (https://www.ctvnews.ca/business/article/air-canada-among-worlds-lowest-ranked-airlines-report-finds/).
      A news post says what happened, why it matters to people here, and what changes and when.
    - **Opportunities and services (at least 1 per run):** jobs, training, services, benefits, community help (areas A and C).
-   - **Recreation and places (at least 1 per run):** events, AND introductions of places, topic 23: where to go this weekend
+   - **Recreation and places (now at most 1 every 2 days, see bot/OWNER_PLAN.md; was at least 1 per run):** events, AND introductions of places, topic 23: where to go this weekend
      and what to do there in this season, e.g. in winter: parks, popular busy spots, swimming pools, special trails (winter
      walking, snowshoe and skating trails), ski hills, winter festivals and the places that are attractive now and that many
      people visit. Say where it is, opening hours, cost, how to get there and one tip. Best on Thursday-Saturday runs, before
@@ -503,6 +506,7 @@ Caption format (max 2,200 characters):
 <at most 5 hashtags, most useful first, #کوردەماڵان last: see «Hashtags» below>
 ```
 ### Hashtags (the owner, 2026-12-11): at most 5, chosen to be FOUND
+(See also bot/OWNER_PLAN.md «Kurdemalan Canada», 2026-12-19: tags that match the post's subject; the same line now also goes on Telegram.)
 Instagram allows at most 5 hashtags per post (since December 2025) and says a few specific tags beat many general ones.
 Hashtags help people find a post in Instagram search; the caption's words do too. "Trending" tags (#news, #viral) are
 crowded and bury the post: use tags people really search or follow.

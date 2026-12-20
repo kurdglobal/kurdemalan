@@ -1,3 +1,5 @@
+> **READ FIRST: bot/OWNER_PLAN.md, section «Kurdemalan Germany and Sweden»** (the owner's plan, 2026-12-19). Read that section before this file; where it and this file differ, that section wins.
+
 # Kurdemalan DE run (formerly Dengikurd): instructions for the cloud agent (the owner's third page, 2026-12-12; 2 runs a day)
 
 Kurdemalan DE (instagram.com/kurdemalan.de, handle @kurdemalan.de; the owner renamed the page from Dengikurd / @dengikurd.alman on 2026-12-14, same account id; the card badge reads «کوردەماڵان» / KURDEMALAN DE, the brand hashtag is #KurdemalanDE; no dot in the name, the owner 2026-12-14) is news and useful information **for Kurds living in
@@ -186,14 +188,14 @@ Two texts per dialect (the owner, 2026-12-14: details in the caption, more on Te
   Hashtags only at the end of `kmr.caption`.
 - **`telegram` / `kmr.telegram` (Telegram):** the full story: everything in the caption plus the background, every
   condition and step, deadlines, where to get help. Up to about 1800 characters per dialect (Telegram's limit is 4096
-  for both). No hashtags.
+  for both). No hashtags here: tg_de.py adds the caption's hashtag line itself (2026-12-19).
 - publish.py adds, in each half, the line «📲 وردەکاریی زیاتر لە کەناڵی تێلێگرامەکەماندایە…» / «📲 Hûrguliyên zêdetir…»
   (config.json editions.de), «سەرچاوە:» with the link, «Çavkanî:», and «وێنە:» once. Do not write these yourself.
 - **Words the owner fixed:** «sings» in Kurmanji = «distirê» (Ciwan Haco … distirê), never «distrê» (owner, 2026-12-14).
 - **Calling a number (owner, 2026-12-16):** a statement with «ئەگەر», not a question: «ئەگەر لە پشووی کریسمسدا نەخۆش کەوتیت
   پەیوەندی 116117وە بکە» (not «… نەخۆش کەوتیت؟ پەیوەندی بە 116117ەوە بکە»). The ending follows how the number is said:
   116117 ends in a vowel (حەڤدە) → «116117وە», «112وە». Kurmanji: «Heke … nexweş ketî, telefonî 116117 bike».
-- **Hashtags: a mix of Sorani, Kurmanji and German (the owner, 2026-12-14: «بۆ هەشتەگەکان تێکەڵێک لە هەشتەگی سۆرانی و
+- (See also bot/OWNER_PLAN.md, 2026-12-19: tags that match the subject; Telegram gets the same line.) **Hashtags: a mix of Sorani, Kurmanji and German (the owner, 2026-12-14: «بۆ هەشتەگەکان تێکەڵێک لە هەشتەگی سۆرانی و
   کرمانجی و ئەڵمانی بەکاربهێنە»).** At most 5, at the end of `kmr.caption`, in this order:
   1–2. German tags people search: the topic or programme (#Kindergeld, #Einbürgerung, #Deutschlandticket, #Ausbildung)
        and/or the place (#Köln, #NRW, #Berlin, #Hamburg, #Deutschland);

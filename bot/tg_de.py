@@ -16,7 +16,9 @@ Telegram». So every story becomes two Telegram messages:
   1. the card (both headlines on it) with the two headlines in bold under it;
   2. right after it, the full text: the post's "telegram" text (fuller than the Instagram caption; the caption if there
      is none), its source and photo lines small (italic quote block), «— — —», then the same in Kurmanji (kmr.telegram).
-No hashtags. Telegram's limits: 1024 characters under a photo, 4096 in a text message.
+  3. at the end of that text, the post's hashtag line (the same tags as on Instagram, brand tag last; the owner,
+     2026-12-19, bot/OWNER_PLAN.md: Telegram posts get matching hashtags too, so the channels are easier to find).
+Telegram's limits: 1024 characters under a photo, 4096 in a text message.
 
 A source already in any images/de/*/telegram-log.json is skipped, so a run never posts twice.
 Auth: env TELEGRAM_BOT_TOKEN, the same bot as t.me/kurdemalan_ca (never print it, never commit it).
@@ -28,6 +30,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from publish import CONFIG, repo_root   # shared helpers
 import telegram as tg                   # api() (token-safe errors)
 from tg_ai4k import body, foot, visible, E
+import hashtags as H                    # telegram_line(): the post's Instagram hashtags for Telegram
 
 KM = "--km" in sys.argv  # Kurdemalan two-dialect posts (owner, 2026-12-14) on t.me/kurdemalan_ca
 EDN = sys.argv[sys.argv.index("--edition") + 1] if "--edition" in sys.argv else "de"  # de | se
@@ -66,7 +69,8 @@ def messages(p):
         if note:
             ck, kc = ck.replace(note, "").strip(), kc.replace(note, "").strip()
     parts = [E(ck), foot("سەرچاوە", "وێنە", orig, src, credit, "سەرچاوە:" in ck), "— — —",
-             E(kc), foot("Çavkanî", "Wêne", orig, src, credit, "Çavkanî:" in kc)]
+             E(kc), foot("Çavkanî", "Wêne", orig, src, credit, "Çavkanî:" in kc),
+             E(H.telegram_line([p.get("caption", ""), km.get("caption", "")], "ckb" if KM else EDN))]
     return head, "\n\n".join(x for x in parts if x)
 
 

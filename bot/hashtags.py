@@ -8,15 +8,19 @@ So every caption ends with at most 5 hashtags, most useful first:
   3. a Kurdish-community or topic tag people really use (#Kurdish, #KurdishCanadian, #KurdishCulture, #AI)
   4. a seasonal tag only in its season (#ŞewÇile and #YaldaNight in December, #Newroz in March)
   5. ONE brand tag, last: #کوردەماڵان (Sorani page), #Kurdemalan (Kurmanji page)
-AI4Kurdistan has the owner's own fixed line (AI4K_PROMPT.md §5, 2026-12-11): exactly these 5, nothing else:
-  Sorani post   #ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي
-  Kurmanji post #JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي
+AI4Kurdistan (the owner, 2026-12-19, bot/OWNER_PLAN.md; replaces the fixed Farsi/Turkish/Arabic line of 2026-12-11):
+  Kurdish and English tags that match the news item, at most 5, #AI4Kurdistan last, e.g.
+  #Deepfake #AISafety #ئاسایش #JîriyaÇêkirî #AI4Kurdistan
 Dengikurd (owner, 2026-12-14): a mix of the three languages, exactly like
   #Kindergeld #Deutschland #کوردانی_ئاڵمان #KurdênAlman #KurdemalanDE
   (German topic or place tags first, then one Sorani tag, one Kurmanji tag, #KurdemalanDE last (Kurdemalan DE, renamed from Dengikurd 2026-12-14)).
 Never a "free" hashtag (#بەخۆڕایی, #بەلاش, #Belaş, #Free), never two brand tags.
+All pages (the owner, 2026-12-19, bot/OWNER_PLAN.md): searchable tags that match the post's subject; a warning when the
+only English/German/Swedish tag is the general one (#Canada, #Deutschland, #Sverige, #AI). Telegram posts carry the same
+hashtag line (tg_de.py and tg_ai4k.py call telegram_line()).
 
     python bot/hashtags.py check posts.json      # what wordcheck.py runs
+    python bot/hashtags.py tg posts.json         # the hashtag line each story gets on Telegram
     python bot/hashtags.py retro ckb|kmr|ai4k [OUT.md]
         lists the posts live on that Instagram account (needs the Instagram auth, as publish.py) and gives each one a
         new hashtag line by these rules, for the owner to paste in the Instagram app (the API cannot edit captions).
@@ -29,8 +33,14 @@ BRAND = {"ckb": "#کوردەماڵان", "kmr": "#Kurdemalan", "ai4k": "#AI4Kurd
 OLD_BRAND = {"#کوردەماڵان", "#کوردانی_کەنەدا", "#Kurdemalan", "#KurdênKanadayê", "#AI4Kurdistan", "#Dengikurd", "#KurdemalanDE", "#KurdemalanSE"}
 BANNED = {"#بەخۆڕایی", "#بەلاش", "#بێبەرامبەر", "#belaş", "#free", "#freeevent", "#freeevents"}
 DEFAULT_EN = {"ckb": "#Canada", "kmr": "#Canada", "de": "#Deutschland", "se": "#Sverige"}
-AI4K = {"ckb": "#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
-        "kmr": "#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"}
+# AI4Kurdistan's old fixed line (2026-12-11 to 2026-12-19): the Farsi, Turkish and Arabic AI tags are no longer used
+AI4K_OLD = {"#هوش_مصنوعی", "#yapayzeka", "#الذكاء_الاصطناعي"}
+# retro: a generic new line for old AI4Kurdistan posts (new posts choose tags that match the story)
+AI4K = {"ckb": "#ArtificialIntelligence #AI #ژیریی_دەستکرد #JîriyaÇêkirî #AI4Kurdistan",
+        "kmr": "#ArtificialIntelligence #AI #JîriyaÇêkirî #ژیریی_دەستکرد #AI4Kurdistan"}
+# Tags too general to find the right readers on their own (the owner, 2026-12-19: tags that match the subject)
+GENERIC = {"#canada", "#deutschland", "#germany", "#sverige", "#sweden", "#ai", "#news", "#kurdish", "#kurd"}
+KMR_LETTERS = r"[êîûçşÊÎÛÇŞ]"
 
 
 def dialect(caption):
@@ -56,9 +66,24 @@ def problems(caption, edition, duo=False):
     """Errors that must stop publishing, and warnings."""
     ts, err, warn = tags(caption), [], []
     if edition == "ai4k":
-        want = AI4K[dialect(caption)]
-        if ts != want.split():
-            err.append(f"AI4Kurdistan uses exactly this line (owner): {want}")
+        # the owner, 2026-12-19 (bot/OWNER_PLAN.md): Kurdish and English tags that match the news item, brand last
+        if len(ts) > MAX:
+            err.append(f"{len(ts)} hashtags: Instagram allows {MAX}")
+        old = [t for t in ts if t in AI4K_OLD]
+        if old:
+            err.append(f"no Farsi, Turkish or Arabic tags any more (owner, 2026-12-19): drop {' '.join(old)}")
+        body = [t for t in ts if t not in OLD_BRAND and t not in AI4K_OLD]
+        ku = [t for t in body if re.search(r"[\u0600-\u06ff]", t) or re.search(KMR_LETTERS, t)]
+        en = [t for t in body if latin(t) and t not in ku]
+        if not en:
+            err.append("AI4Kurdistan mixes English and Kurdish hashtags: add an English tag on the subject "
+                       "(e.g. #ChatGPT, #AISafety, #FutureOfWork)")
+        if not ku:
+            err.append("AI4Kurdistan mixes English and Kurdish hashtags: add a Kurdish tag (e.g. #ژیریی_دەستکرد, #JîriyaÇêkirî)")
+        if not ts or ts[-1] != BRAND["ai4k"]:
+            err.append(f"{BRAND['ai4k']} comes last")
+        if en and all(t.lower() in GENERIC or t in ("#ArtificialIntelligence",) for t in en):
+            warn.append("only general English tags: add one that names the subject (the product, company or topic)")
         return err, warn
     if len(ts) > MAX:
         err.append(f"{len(ts)} hashtags: Instagram allows {MAX}. Keep the {MAX} most useful (see bot/hashtags.py)")
@@ -82,6 +107,9 @@ def problems(caption, edition, duo=False):
                            f"{'German' if edition == 'de' else 'Swedish'} hashtags: add a {name} tag")
         if ts and ts[-1] != BRAND[edition]:
             err.append(f"{BRAND[edition]} comes last")
+        if de and all(t.lower() in GENERIC for t in de):
+            warn.append(f"the only {'German' if edition == 'de' else 'Swedish'} tag is general ({' '.join(de)}): "
+                        "add the topic, authority or city people search (owner, 2026-12-19)")
         if any("\u200c" in t for t in ck):
             err.append("no zero-width joiner inside a Sorani hashtag (Instagram cuts the tag there): use «_» between words")
         return err, warn
@@ -98,6 +126,9 @@ def problems(caption, edition, duo=False):
                 err.append(f"Kurdemalan mixes English, Sorani and Kurmanji hashtags: add a {name} tag")
         if ts and ts[-1] != BRAND["ckb"]:
             err.append(f"{BRAND['ckb']} comes last")
+        if en and all(t.lower() in GENERIC for t in en):
+            warn.append(f"the only English tag is general ({' '.join(en)}): add the place or topic people search "
+                        "(e.g. #Vancouver, #BCHousing, #AIJobs; owner, 2026-12-19)")
         return err, warn
     if ts and not any(latin(t) for t in ts if t not in OLD_BRAND):
         warn.append("no English hashtag: add the most searched English tag for the place or topic")
@@ -115,6 +146,19 @@ def new_line(old, edition, caption=""):
         en = [DEFAULT_EN[edition]]
     pick = (en[:3] + ku)[:MAX - 1]
     return " ".join(pick + [BRAND[edition]])
+
+
+def telegram_line(captions, edition):
+    """The hashtag line for a Telegram text message (the owner, 2026-12-19: Telegram gets matching hashtags too):
+    the tags of the given captions, each once, in order, the page's brand tag last. "" when there are none."""
+    seen, out = set(), []
+    for c in captions:
+        for t in tags(c):
+            if t.lower() not in seen and t.lower() not in BANNED and t not in AI4K_OLD:
+                seen.add(t.lower()); out.append(t)
+    brand = BRAND.get(edition)
+    out = [t for t in out if t not in OLD_BRAND] + ([brand] if brand and out else [])
+    return " ".join(out)
 
 
 def edition_of(data, p):
@@ -183,6 +227,11 @@ if __name__ == "__main__":
         n = check_file(sys.argv[2])
         print("OK: hashtags" if not n else f"{n} hashtag problem(s)")
         sys.exit(1 if n else 0)
+    elif len(sys.argv) > 2 and sys.argv[1] == "tg":
+        data = json.loads(pathlib.Path(sys.argv[2]).read_text(encoding="utf-8"))
+        for p in data.get("posts", []):
+            km = p.get("kmr") if isinstance(p.get("kmr"), dict) else {}
+            print(p.get("slug"), "|", telegram_line([p.get("caption", ""), km.get("caption", "")], edition_of(data, p)))
     elif len(sys.argv) > 2 and sys.argv[1] == "retro":
         retro(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
     else:

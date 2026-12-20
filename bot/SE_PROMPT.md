@@ -1,3 +1,5 @@
+> **READ FIRST: bot/OWNER_PLAN.md, section «Kurdemalan Germany and Sweden»** (the owner's plan, 2026-12-19). Read that section before this file; where it and this file differ, that section wins.
+
 # Kurdemalan SE run: instructions for the cloud agent (the owner's fourth page, 2026-12-14; 12 slots a day since 2026-12-17)
 
 Kurdemalan SE (instagram.com/kurdemalan.se, handle @kurdemalan.se, name «Kurdemalan - Swêd * کوردەماڵان - سوید», bio
@@ -224,11 +226,11 @@ Two texts per dialect, as on Kurdemalan DE (DE_PROMPT.md §4):
      Comment (politics, culture): a real question about the story. Vary the words; never ask for likes. About 500–700 characters per dialect; the whole caption must stay under Instagram's 2200 characters,
   publish.py stops if it is longer. Emoji and dot on their own line. Hashtags only at the end of `kmr.caption`.
 - **`telegram` / `kmr.telegram` (Telegram):** the full story: everything in the caption plus the background, every
-  condition and step, deadlines, where to get help. Up to about 1800 characters per dialect. No hashtags.
+  condition and step, deadlines, where to get help. Up to about 1800 characters per dialect. No hashtags here: tg_de.py adds the caption's hashtag line itself (2026-12-19).
 - publish.py adds, in each half, «📲 وردەکاریی زیاتر لە کەناڵی تێلێگرامەکەماندایە: t.me/kurdemalan_se» /
   «📲 Hûrguliyên zêdetir…» (config.json editions.se), «سەرچاوە:» with the link, «Çavkanî:», and «وێنە:» once. Do not
   write these yourself.
-- **Hashtags: a mix of Sorani, Kurmanji and Swedish.** At most 5 (the owner's new rules said 8–12, but Instagram accepts only
+- (See also bot/OWNER_PLAN.md, 2026-12-19: tags that match the subject; Telegram gets the same line.) **Hashtags: a mix of Sorani, Kurmanji and Swedish.** At most 5 (the owner's new rules said 8–12, but Instagram accepts only
   5 per post and publish.py stops at 6), at the end of `kmr.caption`, in this order:
   1–2. Swedish tags people search: the topic or authority (#Migrationsverket, #Försäkringskassan, #SFI, #Barnbidrag)
        and/or the place (#Stockholm, #Göteborg, #Malmö, #Sverige);

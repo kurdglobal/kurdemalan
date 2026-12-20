@@ -1,3 +1,5 @@
+> **READ FIRST: bot/OWNER_PLAN.md, section «AI4Kurdistan»** (the owner's plan, 2026-12-19). Read that section before this file; where it and this file differ, that section wins.
+
 # AI4Kurdistan run: instructions for the cloud agent (live since 2026-12-09; scheduled 2 runs a day)
 
 AI4Kurdistan (instagram.com/AI4Kurdistan, handle @AI4Kurdistan) is the owner's second page. It is made by the same bot and code as Kurdemalan.
@@ -46,6 +48,7 @@ WORK=images/ai4k/$(date -u +%F)-$RUN; [ -e $WORK ] && WORK=$WORK-2; mkdir -p $WO
 - The work dir is inside the repo (images/ai4k/…), because publish.py serves the cards from there.
 
 ## 1. Schedule and mix: 2 runs a day, 3 stories per run (each Sorani + Kurmanji = 6 posts)
+(The MIX below is SUPERSEDED 2026-12-19 by bot/OWNER_PLAN.md «AI4Kurdistan»: more learn/courses and safety, a daily AI-and-jobs post (`ai-jobs`), AI news a smaller share. The times stay.)
 - Runs at **05:00 and 16:00 UTC** (the owner, 2026-12-09): 9:00 a.m. and 10:00 p.m. in Vancouver, the owner's time, which is 8:00 and 19:00 in Erbil.
 - Each run makes 3 stories (each a Sorani post and its Kurmanji twin), normally:
   1. **News** (`"category": "ai-news"`): the most important AI news of the last 36 hours, for example:
@@ -165,7 +168,7 @@ often, as **learn** posts (about one in every two or three learn slots), one cou
 As in PROMPT.md: the emoji and dot on their own line, the Kurdish text below, the source line and the photo line. For AI4Kurdistan:
 - End **learn** posts with one practical «تاقی بکەوە:» line (Kurmanji «Biceribîne:»), a small task the reader can do now (the owner, 2026-12-12: NEVER «هەوڵ بدە:», a calque of "Try").
 - Course (the owner, 2026-12-12): always «کۆرس» / «Kurs», NEVER «خول» / «Qurs» («کۆرسی ژیریی دەستکرد»، «Kursa jîriya çêkirî»). bot/wordcheck.py fails on them.
-- Hashtags (the owner, 2026-12-11): EXACTLY 5 hashtags, one line at the end of each caption: 2 Kurdish (both dialects)
+- (SUPERSEDED 2026-12-19 by bot/OWNER_PLAN.md «AI4Kurdistan»: Kurdish and English tags that match the news item, #AI4Kurdistan last; no Farsi, Turkish or Arabic tags. hashtags.py enforces the new rule.) OLD: Hashtags (the owner, 2026-12-11): EXACTLY 5 hashtags, one line at the end of each caption: 2 Kurdish (both dialects)
   and the most-used AI hashtag in Farsi, Turkish and Arabic, so Kurds who follow Farsi, Turkish and Arabic pages see the
   Kurdish posts. No other hashtags (no #AI4Kurdistan, #کوردستان or topic tags).
   Sorani post:   `#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي`

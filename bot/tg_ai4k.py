@@ -12,7 +12,9 @@ Before that, every post became two messages:
   1. an album of the two cards (Kurdish letters, then Latin letters) with the title in both alphabets under it;
   2. right after it, one text message with the full explanation: the post's "telegram" text (fuller and more detailed
      than the Instagram caption, owner 2026-12-09; the caption if there is none), then «— — —», then latin.telegram. Each part ends with its source and photo lines, small (italic quote block), where the source
-     name is the link (no link for Kurdish news outlets: config.json name_only_domains). No hashtags.
+     name is the link (no link for Kurdish news outlets: config.json name_only_domains).
+Since 2026-12-19 (owner, bot/OWNER_PLAN.md) the text message ends with the story's hashtags: the Sorani and the Kurmanji
+post's tags together, each once, #AI4Kurdistan last, so the channel is easier to find.
 Telegram's limits: 1024 characters under an album, 4096 in a text message, so nothing is cut.
 
 A source already in any images/ai4k/*/telegram-log.json is skipped, so a run never posts twice.
@@ -24,6 +26,7 @@ import html, json, pathlib, re, sys, time
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from publish import CONFIG, name_only, repo_root  # shared helpers
 import telegram as tg                              # api() (token-safe errors), tg_len()
+import hashtags as H                               # telegram_line()
 
 CHANNEL = CONFIG.get("editions", {}).get("ai4k", {}).get("telegram_channel", "@AI4Kurdistan")
 E = lambda t: html.escape(t, quote=False)
@@ -80,6 +83,8 @@ def messages(p, km=None):
         lc = body(lat.get("telegram") or lat["caption"])
         sl, pl = ("Çavkanî", "Wêne") if km else ("Serçawe", "Wêne")
         parts += ["— — —", E(lc), foot(sl, pl, orig, src, credit, f"{sl}:" in lc)]
+    # every story ends with its hashtags (owner, 2026-12-19)
+    parts.append(E(H.telegram_line([p.get("caption", ""), (km or {}).get("caption", "")], "ai4k")))
     text = "\n\n".join(x for x in parts if x)
     return album, text
 

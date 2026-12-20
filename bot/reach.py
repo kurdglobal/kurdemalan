@@ -1,4 +1,5 @@
-"""Weekly reach report for @kurdemalan.ca, @kurdemalan.ca_k and @ai4kurdistan (the owner, 2026-12-11).
+"""Weekly reach report for @kurdemalan.ca, @ai4kurdistan, @kurdemalan.de and @kurdemalan.se (the owner, 2026-12-11;
+Germany and Sweden added 2026-12-19 for the owner's hashtag plan, bot/OWNER_PLAN.md; @kurdemalan.ca_k is stopped).
 
     python bot/reach.py [DAYS]        # default 7; writes reports/reach-YYYY-MM-DD.md, commits and pushes it
 
@@ -15,7 +16,7 @@ import hashtags as H  # noqa: E402
 DAYS = int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 7
 ROOT = pathlib.Path(P.repo_root() or ".")
 METRICS = ["reach", "views", "likes", "comments", "shares", "saved"]
-NAMES = {"ckb": "@kurdemalan.ca (Sorani)", "kmr": "@kurdemalan.ca_k (Kurmanji)", "ai4k": "@ai4kurdistan"}
+NAMES = {"ckb": "@kurdemalan.ca", "ai4k": "@ai4kurdistan", "de": "@kurdemalan.de", "se": "@kurdemalan.se"}
 
 
 def repo_posts():
@@ -91,7 +92,7 @@ def main():
     out = [f"# Reach report {now:%Y-%m-%d} (last {DAYS} days)", "",
            "Reach = how many different accounts saw the post. Averages by topic and hashtag use only groups with 2+ posts.", ""]
     summary = []
-    for lang in ("ckb", "kmr", "ai4k"):
+    for lang in NAMES:
         try:
             rows = edition(lang, since, known)
         except SystemExit as e:

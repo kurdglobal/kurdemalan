@@ -16,7 +16,8 @@ COLORS = {"kurdistan": "#138a43", "canada": "#c8102e", "world": "#1f5fa8", "comm
           "money": "#6a3fb5", "travel": "#0e7c86", "events": "#e2662b", "jobs": "#2b7a0b",
           "food": "#c2410c", "health": "#d6336c", "housing": "#1d4ed8", "culture": "#9d174d",
           "sports": "#0369a1", "weather": "#475569",
-          "ai-news": "#2563eb", "learn": "#7c3aed", "safety": "#dc2626", "ai-kurdistan": "#138a43"}  # AI4Kurdistan
+          "ai-news": "#2563eb", "learn": "#7c3aed", "safety": "#dc2626", "ai-kurdistan": "#138a43",
+          "ai-jobs": "#2b7a0b"}  # AI4Kurdistan (ai-jobs: AI and the job market, owner 2026-12-19)
 # Province label (owner, 2026-12-07): every Canada post shows WHERE it is, by name and colour.
 # posts.json "region": ca (Canada-wide/federal), bc, on, qc; any other province: "region_name" with grey.
 REGIONS = {"ca": ("هەموو کەنەدا", "#c8102e"), "bc": ("بریتش کۆلۆمبیا", "#00796b"),
@@ -343,7 +344,8 @@ body.clean{{background:#ffffff}} .clean .bgph:before{{background:linear-gradient
 
 # Soft colours (owner, 2026-12-09: «combination of mild colors ... are better»): cream, forest green, mustard, sage.
 # Safety: a deeper red with near-white text (owner, 2026-12-10: the old #b5563c with dark green text had too little contrast).
-SOFT_COLORS = {"ai-news": "#c9a227", "learn": "#c9a227", "safety": "#9e432c", "ai-kurdistan": "#c9a227"}
+SOFT_COLORS = {"ai-news": "#c9a227", "learn": "#c9a227", "safety": "#9e432c", "ai-kurdistan": "#c9a227",
+               "ai-jobs": "#c9a227"}
 SOFT_BASE = AI4K_BASE + """
 .tag{{border-radius:40px;padding:6px 34px 12px;-webkit-text-stroke:0}}
 .sunbg{{display:none}}
@@ -430,7 +432,7 @@ AI4K_LOOKS = {"a": "night blue, cyan/violet, neural-network mark: tech news, new
               "c": "light white/emerald: learning, how-to, explainers",
               "d": "cream, forest green, mustard: learning, tips, gentle explainers, research",
               "e": "olive green and cream: news, safety, society, ethics"}
-AI4K_FIT = {"ai-news": "de", "learn": "de", "safety": "de", "ai-kurdistan": "de"}
+AI4K_FIT = {"ai-news": "de", "learn": "de", "safety": "de", "ai-kurdistan": "de", "ai-jobs": "de"}
 # Owner, 2026-12-09 (after the first posts): from now on ONLY four templates: look d or e, each with a photo (layout "panel")
 # or without one (layout "classic"). Looks a, b, c stay in the code but are never used.
 AI4K_ALLOWED = "de"
