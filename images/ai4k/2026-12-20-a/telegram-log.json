@@ -1,0 +1,23 @@
+[
+ {
+  "slug": "01-gemini-helium",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "message_id": 234,
+  "text_id": 236,
+  "link": "https://t.me/AI4Kurdistan/234"
+ },
+ {
+  "slug": "03-long-chats-context",
+  "source_url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+  "message_id": 237,
+  "text_id": 239,
+  "link": "https://t.me/AI4Kurdistan/237"
+ },
+ {
+  "slug": "05-chatgpt-two-step-login",
+  "source_url": "https://help.openai.com/en/articles/7967234-enabling-multi-factor-authentication-mfa-with-openai",
+  "message_id": 240,
+  "text_id": 242,
+  "link": "https://t.me/AI4Kurdistan/240"
+ }
+]
