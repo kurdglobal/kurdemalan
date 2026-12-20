@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-20",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "what-is-ai-agent",
+   "category": "learn",
+   "look": "d",
+   "source_url": "https://cloud.google.com/discover/what-are-ai-agents",
+   "source_name_orig": "Google Cloud",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "هەندێک ئامرازی ژیریی دەستکرد خۆیان کارەکانت دەکەن",
+   "points": [
+    "ئامانجێک وەردەگرن و پلانی بۆ دادەنێن",
+    "هەنگاوەکان یەک لە دوای یەک ئەنجام دەدەن",
+    "لە بڕیاری ئەخلاقیی ئاڵۆزدا هێشتا لاوازن"
+   ],
+   "source_name": "گووگڵ کلاود",
+   "caption": "🤖.\nئەم دواییانە زۆر باسی جۆرێکی نوێی ژیریی دەستکرد دەکرێت کە بە ئینگلیزی پێی دەڵێن AI agent (ئەیجێنت). گووگڵ کلاود (Google Cloud) دەڵێت ئەیجێنت بەرنامەیەکە کە بە ژیریی دەستکرد بۆ گەیشتن بە ئامانجێک کار دەکات و کارەکان لە جیاتی بەکارهێنەر ئەنجام دەدات. بیر دەکاتەوە، پلان دادەنێت، شتەکان لە بیری دەمێنن و تا ئاستێک خۆی بڕیار دەدات.\n\nجیاوازییەکەی چییە؟\nیاریدەدەری ژیریی دەستکرد، وەک چەتبۆتێک، وەڵامی پرسیارەکانت دەداتەوە و پێشنیار دەکات، بەڵام بڕیار هەر لای تۆیە.\nئەیجێنت ئامانجێک وەردەگرێت و خۆی هەنگاوەکان یەک لە دوای یەک ئەنجام دەدات.\nبۆتی ئاسایی تەنها ڕێسای دیاریکراو جێبەجێ دەکات.\n\nبە گوتەی گووگڵ کلاود، ئەیجێنت بۆ وەڵامدانەوەی کڕیاران، کارە دووبارەکانی کارمەندان، شیکردنەوەی داتا، نووسینی کۆد و ئاسایش بەکار دەهێنرێت.\n\nسنوورەکان:\nگووگڵ کلاود دەڵێت ئەیجێنت لە تێگەیشتنی هەستە وردەکانی مرۆڤدا لاوازە. بۆ بڕیاری هەستیاری وەک دەستنیشانکردنی نەخۆشی و دادگاش ئەو هەستە ئەخلاقییەی نییە کە پێویستە. دروستکردن و بەکارهێنانیشی تێچووی زۆرە.\n\nئەگەر ئەیجێنتێک بەکار دەهێنیت، تەنها ئەو دەسەڵاتانەی پێ بدە کە پێویستن. پێش هەر کارێکی گرنگ، وەک پارەدان یان ناردنی نامە، خۆت کارەکەی بپشکنە.\n\nتاقی بکەوە: کارێکی ڕۆژانەی خۆت بنووسە و لە چەتبۆتێک بپرسە: «ئەگەر ئەیجێنتێک ئەم کارەی بۆ بکردایە، چ هەنگاوێکی دەنا؟»\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "what-is-ai-agent",
+   "category": "learn",
+   "look": "d",
+   "source_url": "https://cloud.google.com/discover/what-are-ai-agents",
+   "source_name_orig": "Google Cloud",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Hin amûrên jîriya çêkirî karên te bi xwe dikin",
+   "points": [
+    "Armancekê werdigirin û planê jê re çêdikin",
+    "Gavan yek li dû yekê bi xwe diavêjin",
+    "Di biryarên exlaqî yên aloz de hîn qels in"
+   ],
+   "source_name": "Google Cloud",
+   "caption": "🤖 Van demên dawî gelek behsa cureyekî nû yê jîriya çêkirî tê kirin, ku bi îngilîzî jê re dibêjin AI agent. Google Cloud dibêje AI agent bernameyek e ku bi jîriya çêkirî ji bo gihîştina armancekê dixebite û li şûna bikarhêner karan dike. Difikire, plan çêdike, tiştan di bîra xwe de digire û heta radeyekê bi xwe biryar dide.\n\nCudahî çi ye?\nAlîkarê jîriya çêkirî, wek chatbotekê, bersiva pirsên te dide û pêşniyaran dike, lê biryar her di destê te de ye.\nAI agent armancekê werdigire û gavan yek li dû yekê bi xwe diavêje.\nBotên asayî tenê qaydeyên diyarkirî bi cih tînin.\n\nLi gor Google Cloud, AI agent ji bo bersivdana xerîdaran, karên dubare yên karmendan, analîza daneyan, nivîsandina kodê û ewlehiyê tên bikaranîn.\n\nSînor:\nGoogle Cloud dibêje AI agent di têgihîştina hestên hûr ên mirovan de qels e. Ji bo biryarên hesas ên wek teşhîsa nexweşiyan û dadgehê jî ew hesta exlaqî ya pêwîst tune ye. Çêkirin û bikaranîna wê jî biha ye.\n\nHeke tu AI agentekê bi kar tînî, tenê destûrên pêwîst bidê. Berî her karekî girîng, wek dayîna pereyan an şandina peyaman, bi xwe kontrol bike.\n\nBiceribîne: Karekî xwe yê rojane binivîse û ji chatbotekê bipirse: «Heke AI agentekê ev kar ji bo min bikira, dê kîjan gavan biavêta?»\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "image-prompt-tips",
+   "category": "learn",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Jeff Dahl / Wikimedia Commons / CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gouache.jpg"
+   },
+   "source_url": "https://blog.google/products-and-platforms/products/gemini/image-generation-prompting-tips/",
+   "source_name_orig": "Google",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "بە شەش بەش داوای وێنەی جوان لە ژیریی دەستکرد بکە",
+   "points": [
+    "بڵێ کێ یان چی لە وێنەکەدایە",
+    "شوێن، کار و شێوازی وێنەکە دیاری بکە",
+    "بۆ گۆڕانکاری ڕاستەوخۆ بڵێ چی بگۆڕێت"
+   ],
+   "source_name": "گووگڵ",
+   "caption": "🎨.\nجێمینای (Gemini)ی گووگڵ (Google) و ئەپەکانی تری ژیریی دەستکرد لە وەسفێکی نووسراوەوە وێنە دروست دەکەن. ئەو وەسفە پێی دەڵێن پرۆمپت (prompt). گووگڵ دەڵێت پرۆمپتی باش شەش بەشی هەیە:\n\nیەکەم، بابەت: کێ یان چی لە وێنەکەدایە؟ ورد بە.\nدووەم، چوارچێوە: لە نزیکەوە یان لە دوورەوە؟ لە سەرەوە یان لە خوارەوە؟\nسێیەم، کار: چی ڕوو دەدات؟\nچوارەم، شوێن: لە کوێیە؟\nپێنجەم، شێواز: وێنەی ڕاستەقینە، تابلۆی ئاوڕەنگ یان فیلمی کۆن؟\nشەشەم، گۆڕانکاری: ئەگەر دەستکاریی وێنەیەک دەکەیت، ڕاستەوخۆ بڵێ چی بگۆڕێت، وەک «ڕەنگی قەنەفەکە بکە بە شینی تۆخ».\n\nپرۆمپتی لاواز: «وێنەی چایخانەیەک».\nپرۆمپتی باش: «وێنەیەکی ڕاستەقینە لە دوورەوە، چایخانەیەکی کۆن لە بازاڕێکی کوردستان، پیاوێکی پیر چا تێ دەکات، ڕووناکیی ئێوارە».\n\nسنوورەکان:\nگووگڵ خۆی دەڵێت نووسینی ناو وێنە لەوانەیە هەڵەی ڕێنووسی تێدا بێت، شێوازەکە هەمیشە وەک داواکراو دەرناچێت، و درێژی و پانیی وێنەکە هەمیشە وەک داوات کردووە نابێت. مافی وێنە و نهێنیی خەڵکی تر بپارێزە.\n\nتاقی بکەوە: وێنەیەک بە پرۆمپتێکی کورت دروست بکە، پاشان هەمان وێنە بە هەر شەش بەشەکەوە داوا بکە و هەردووکیان بەراورد بکە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "image-prompt-tips",
+   "category": "learn",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Jeff Dahl / Wikimedia Commons / CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gouache.jpg"
+   },
+   "source_url": "https://blog.google/products-and-platforms/products/gemini/image-generation-prompting-tips/",
+   "source_name_orig": "Google",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Bi şeş beşan ji jîriya çêkirî wêneyekî xweş bixwaze",
+   "points": [
+    "Bêje kî an çi di wêneyê de ye",
+    "Cih, kar û şêwaza wêneyê diyar bike",
+    "Ji bo guhertinê rasterast bêje çi biguhere"
+   ],
+   "source_name": "Google",
+   "caption": "🎨 Gemini ya Google û sepanên din ên jîriya çêkirî ji wesfeke nivîskî wêne çêdikin. Ji vê wesfê re prompt tê gotin. Google dibêje prompteke baş ji şeş beşan pêk tê:\n\nYekem, mijar: kî an çi di wêneyê de ye? Hûr be.\nDuyem, çarçove: ji nêzîk ve an ji dûr ve? Ji jor ve an ji jêr ve?\nSêyem, kar: çi diqewime?\nÇarem, cih: li ku ye?\nPêncem, şêwaz: wêneyekî rastîn, tabloya bi ava rengan an fîlmeke kevn?\nŞeşem, guhertin: heke tu wêneyekî diguherînî, rasterast bêje çi biguhere, wek «rengê qenepeyê bike şîna tarî».\n\nPrompta qels: «Wêneyê çayxaneyekê».\nPrompta baş: «Wêneyekî rastîn ji dûr ve, çayxaneyeke kevn li bazareke Kurdistanê, mirovekî pîr çayê tê dike, ronahiya êvarê».\n\nSînor:\nGoogle bi xwe dibêje dibe ku nivîsa di nav wêneyê de şaşiyên rastnivîsê hebin, şêwaz her tim wek ku hatiye xwestin dernakeve, û dirêjî û firehiya wêneyê her tim li gor daxwaza te nebe. Mafên wêneyan û nepeniya kesên din biparêze.\n\nBiceribîne: Bi prompteke kurt wêneyekî çêke, paşê heman wêneyî bi her şeş beşan bixwaze û herduyan berawird bike.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "chatgpt-shared-links",
+   "category": "safety",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Jernej Furman from Slovenia / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_ChatGPT_(52917076309).jpg"
+   },
+   "source_url": "https://help.openai.com/en/articles/7925741-chatgpt-shared-links-faq",
+   "source_name_orig": "OpenAI",
+   "lang": "ckb",
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "title": "لینکی گفتوگۆی چەت جی‌پی‌تی (ChatGPT) تایبەت نییە",
+   "points": [
+    "پێش ناردنی لینک گفتوگۆکە بخوێنەرەوە",
+    "زانیاریی تایبەت مەخە ناو گفتوگۆی هاوبەش",
+    "لینکە کۆنەکانت لە ڕێکخستنەکاندا بسڕەوە"
+   ],
+   "source_name": "ئۆپن ئەی‌ئای",
+   "caption": "🔗.\nلە چەت جی‌پی‌تی (ChatGPT)دا دەتوانیت لینکی گفتوگۆیەک بۆ کەسێکی تر بنێریت. بەڵام ئۆپن ئەی‌ئای (OpenAI) لە پەڕەی یارمەتیی خۆیدا دەڵێت: ئەگەر لینکەکە لە هەژمارێکی کەسییەوە دروست کرابێت، هەرکەسێک لینکەکەی هەبێت دەتوانێت گفتوگۆکە ببینێت.\n\nچی دەبێت بزانیت؟\nلینکەکە دەتوانرێت بۆ کەسانی تریش بنێردرێتەوە.\nلینکەکان بۆ دەرکەوتن لە گەڕانی ئینتەرنێتدا دروست نەکراون، بەڵام ئەمە لینکەکە تایبەت ناکات.\nناوت بە شێوەی بنەڕەتی دەرناکەوێت، بەڵام هەندێک شێوازی کۆنی هاوبەشکردن ناو پیشان دەدەن؛ پێش ناردن پێشبینینەکە ببینە.\nئەو نامانەی دوای دروستکردنی لینکەکە دەینووسیت، خۆیان ناچنە ناو لینکەکەوە.\nکردنەوەی لینکەکە ڕێگە بە کەس نادات بچێتە ناو هەژمارەکەت.\n\nچۆن لینکەکان دەسڕیتەوە؟\nبچۆ Settings، پاشان Data controls، پاشان Shared links و Manage. لەوێ دەتوانیت یەک لینک بسڕیتەوە، یان لە More actions هەموویان پێکەوە بسڕیتەوە.\nسڕینەوەی گفتوگۆکەش لینکەکەی دەسڕێتەوە.\n\nبۆ پاراستنی خۆت:\nپێش ناردنی لینک، هەموو گفتوگۆکە بخوێنەرەوە. ژمارەی تەلەفۆن، ناونیشان، وێنەی بەڵگەنامە و نهێنیی خەڵکی تر مەخە ناو گفتوگۆیەک کە دەتەوێت بۆ کەسانی تری بنێریت.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "chatgpt-shared-links",
+   "category": "safety",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Jernej Furman from Slovenia / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_ChatGPT_(52917076309).jpg"
+   },
+   "source_url": "https://help.openai.com/en/articles/7925741-chatgpt-shared-links-faq",
+   "source_name_orig": "OpenAI",
+   "lang": "kmr",
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "title": "Lînka axaftinên ChatGPT ne taybet e",
+   "points": [
+    "Berî şandina lînkê axaftinê bixwîne",
+    "Agahiyên taybet nexe nav axaftina parvekirî",
+    "Lînkên xwe yên kevn di mîhengan de jê bibe"
+   ],
+   "source_name": "OpenAI",
+   "caption": "🔗 Di ChatGPT de tu dikarî lînka axaftinekê ji kesekî din re bişînî. Lê OpenAI di rûpela xwe ya alîkariyê de dibêje: heke lînk ji hesabekî kesane hatibe çêkirin, her kesê ku lînk di destê wî de be dikare axaftinê bibîne.\n\nDivê tu çi bizanî?\nLînk dikare ji kesên din re jî were şandin.\nLînk ne ji bo derketina di lêgerînên înternetê de hatine çêkirin, lê ev yek lînkê taybet nake.\nNavê te bi awayê bingehîn xuya nabe, lê hin awayên kevn ên parvekirinê navî nîşan didin; berî şandinê li pêşdîtinê binêre.\nPeyamên ku tu piştî çêkirina lînkê dinivîsî, bi xwe nakevin nav lînkê.\nVekirina lînkê rê nade kesî ku bikeve hesabê te.\n\nÇawa lînkan jê dibî?\nHere Settings, paşê Data controls, Shared links û Manage. Li wir dikarî lînkekê jê bibî, an jî ji More actions hemûyan bi hev re jê bibî.\nJêbirina axaftinê jî lînka wê jê dibe.\n\nJi bo parastina xwe:\nBerî şandina lînkê, hemû axaftinê bixwîne. Hejmara telefonê, navnîşan, wêneyên belgeyan û nepeniyên kesên din nexe nav axaftineke ku dixwazî ji kesên din re bişînî.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  }
+ ]
+}
