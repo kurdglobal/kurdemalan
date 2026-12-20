@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-20",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "gemini-helium",
+   "category": "ai-news",
+   "layout": "panel",
+   "look": "e",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Håkan Dahlström from Malmö, Sweden / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Google_1600_Amphitheatre_(4136750386).jpg"
+   },
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "source_name_orig": "Google",
+   "lang": "ckb",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "جێمینای هیلیۆم (Gemini Helium) خێراتر وەڵام دەداتەوە",
+   "points": [
+    "بۆ هەموو بەکارهێنەرانی جێمینای دابین دەکرێت",
+    "باشتر خۆی لە فەرمانی شاراوە دەپارێزێت",
+    "لە پلانی بەخۆڕاییدا جێمینای خۆی هەڵیدەبژێرێت"
+   ],
+   "source_name": "گووگڵ",
+   "caption": "✨.\nگووگڵ (Google) لە 18ی دیسەمبەردا مۆدێلێکی نوێی بە ناوی جێمینای هیلیۆم (Gemini Helium) بڵاو کردەوە. گووگڵ دەڵێت لە مۆدێلی پێشوو، جێمینای هایدرۆجین (Gemini Hydrogen)، بەهێزترە و خێراتر وەڵام دەداتەوە.\n\nبۆ تۆ چ گرنگە؟\nهیلیۆم لە ئەپی جێمینایدا بۆ هەموو بەکارهێنەران بڵاو دەکرێتەوە. گووگڵ دەڵێت کاری چەند هەنگاوی خێراتر و باشتر تەواو دەکات، وەک گۆڕینی فایلێکی کۆن بۆ پێشکەشکردنێکی نوێ، یان کۆکردنەوە و بەراوردکردنی نرخی بیمە. هەروەها مۆدێلی سەرەکیی ئەو یاریدەدەرە نوێیەی جێمینایە کە لەم هەفتەیەدا بڵاو کرایەوە.\nلە تاقیکردنەوەیەکی فەرمانی شاراوەدا (Prompt Injection)، تەنها 1.3%ی هێرشەکان سەرکەوتوو بوون؛ لە هایدرۆجیندا 3.7% بوو.\n\nچۆن بەکاری دەهێنیت؟\nئەپی جێمینای نوێ بکەرەوە و وەک هەمیشە پرسیارەکەت بنووسە. لە پلانی بەخۆڕاییدا، جێمینای خۆی هیلیۆم هەڵدەبژێرێت کاتێک بۆ پرسیارەکەت گونجاو بێت.\n\nسنوورەکان:\nئەم ژمارانە گووگڵ خۆی بڵاوی کردوونەتەوە.\nهێرشی فەرمانی شاراوە کەمتر بووە، بەڵام بە تەواوی نەبڕاوەتەوە.\nهیلیۆم لە «AI Mode»ی گەڕانی گووگڵدا تەنها بۆ پلانە پارەییەکانە (Google AI Pro و Ultra).\nخۆت وەڵامە گرنگەکان بپشکنە، وەک هەموو ژیریی دەستکردێک.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "gemini-helium",
+   "category": "ai-news",
+   "layout": "panel",
+   "look": "e",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Håkan Dahlström from Malmö, Sweden / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Google_1600_Amphitheatre_(4136750386).jpg"
+   },
+   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "source_name_orig": "Google",
+   "lang": "kmr",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "Gemini Helium zûtir bersiv dide",
+   "points": [
+    "Ji bo hemû bikarhênerên Geminiyê tê dabînkirin",
+    "Xwe baştir ji fermanên veşartî diparêze",
+    "Di plana belaş de Gemini bi xwe wê hildibijêre"
+   ],
+   "source_name": "Google",
+   "caption": "✨ Google di 18ê Kanûna Pêşîn de modeleke nû bi navê Gemini Helium belav kir. Google dibêje ew ji modela berê, Gemini Hydrogen, bihêztir e û zûtir bersiv dide.\n\nJi bo te çima girîng e?\nHelium di sepana Gemini de ji bo hemû bikarhêneran tê belavkirin. Li gorî Google, ew karên bi çend gavan zûtir û baştir diqedîne, wek guhertina pelekî kevn bo pêşkêşiyeke nû, an berhevkirin û berawirdkirina bihayên sîgortayê. Ew herwiha modela sereke ya wê alîkarê nû yê Geminiyê ye ku vê hefteyê derket.\nDi ceribandineke fermanên veşartî (Prompt Injection) de, tenê 1.3% ji êrişan bi ser ketin; ev rêje di Hydrogen de 3.7% bû.\n\nÇawa bi kar tînî?\nSepana Gemini nû bike û wek her car pirsa xwe binivîse. Di plana belaş de, dema ku Helium ji bo pirsa te guncav be, Gemini bi xwe wê hildibijêre.\n\nSînor:\nEv hejmar Google bi xwe belav kirine.\nÊrişên fermanên veşartî kêm bûne, lê bi tevahî neqediyane.\nHelium di «AI Mode» ya lêgerîna Google de tenê ji bo planên bi pere ye (Google AI Pro û Ultra).\nBersivên girîng bi xwe kontrol bike, wek ku ji bo her jîriya çêkirî dikî.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "long-chats-context",
+   "category": "learn",
+   "layout": "panel",
+   "look": "d",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: www.Pixel.la Free Stock Photos / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hand-laptop-notebook-typing_(23698140194).jpg"
+   },
+   "source_url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+   "source_name_orig": "Anthropic",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "لە گفتوگۆی درێژدا وردیی ژیریی دەستکرد کەم دەبێتەوە",
+   "points": [
+    "بۆ هەر بابەتێکی نوێ گفتوگۆیەکی نوێ بکەرەوە",
+    "زانیارییە گرنگەکان دووبارە بنووسەوە",
+    "تەنها ئەو فایلانە بنێرە کە پێویستن"
+   ],
+   "source_name": "ئەنترۆپیک",
+   "caption": "🧠.\nژیریی دەستکرد لە کاتی گفتوگۆدا جۆرێک «بیرەوەریی کار»ی هەیە. ئەنترۆپیک (Anthropic)، کۆمپانیای کلۆد (Claude)، ڕوونی دەکاتەوە کە ئەمە هەموو ئەو دەقەیە کە مۆدێلەکە لە کاتی نووسینی وەڵامدا دەیبینێت: پرسیارەکانت، وەڵامەکانی پێشووی خۆی، فایل و وێنەکانیش. بە ئینگلیزی پێی دەڵێن context window. ئەمە جیاوازە لەو زانیارییە زۆرەی کە پێشتر لێی فێر بووە.\n\nبۆ تۆ چ گرنگە؟\nئەنترۆپیک دەڵێت دەقی زیاتر هەمیشە باشتر نییە: هەتا دەقەکە درێژتر بێت، وردیی وەڵامەکان و بیرهاتنەوەی وردەکارییەکان کەم دەبێتەوە. هەندێک ئەپیش، وەک کلۆد، دەتوانن لە گفتوگۆی درێژدا بەشە کۆنەکان لاببەن.\n\nچۆن بەکاری دەهێنیت؟\nیەکەم، بۆ هەر بابەتێکی نوێ گفتوگۆیەکی نوێ بکەرەوە.\nدووەم، لە گفتوگۆی درێژدا زانیارییە گرنگەکان، وەک ناو و ژمارە و مەرجەکان، دووبارە بنووسەوە.\nسێیەم، تەنها ئەو فایل و دەقانە بنێرە کە بۆ پرسیارەکەت پێویستن.\n\nسنوورەکان:\nقەبارەی ئەم بیرەوەرییە لە مۆدێلێکەوە بۆ مۆدێلێکی تر جیاوازە. ئەم ئامۆژگارییانە یارمەتیت دەدەن، بەڵام هەڵەکان بە تەواوی ناهێڵن؛ هەمیشە وەڵامە گرنگەکان بپشکنە.\n\nتاقی بکەوە: پرسیارێکی ئەمڕۆت لە گفتوگۆیەکی نوێدا بکە و وەڵامەکەی لەگەڵ وەڵامی گفتوگۆیەکی کۆنی درێژ بەراورد بکە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "long-chats-context",
+   "category": "learn",
+   "layout": "panel",
+   "look": "d",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: www.Pixel.la Free Stock Photos / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hand-laptop-notebook-typing_(23698140194).jpg"
+   },
+   "source_url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+   "source_name_orig": "Anthropic",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Di axaftinên dirêj de rastiya jîriya çêkirî kêm dibe",
+   "points": [
+    "Ji bo her mijareke nû axaftineke nû veke",
+    "Agahiyên girîng dîsa binivîse",
+    "Tenê pelên ku pêwîst in bişîne"
+   ],
+   "source_name": "Anthropic",
+   "caption": "🧠 Jîriya çêkirî di dema axaftinê de xwedî cureyek «bîra kar» e. Anthropic, şirketa Claude, rave dike ku ev hemû ew nivîs e ku model dema bersivê dinivîse dibîne: pirsên te, bersivên wê yên berê, pel û wêne jî. Bi îngilîzî jê re dibêjin context window. Ev ji wê zanyariya mezin cuda ye ku model berê jê fêr bûye.\n\nJi bo te çima girîng e?\nAnthropic dibêje nivîsa zêdetir her tim ne baştir e: çiqas nivîs dirêjtir bibe, rastiya bersivan û bibîrxistina hûrguliyan ewqas kêm dibe. Hin sepan jî, wek Claude, dikarin di axaftinên dirêj de beşên kevn derxînin.\n\nÇawa bi kar tînî?\nYekem, ji bo her mijareke nû axaftineke nû veke.\nDuyem, di axaftinên dirêj de agahiyên girîng, wek nav, hejmar û şert, dîsa binivîse.\nSêyem, tenê ew pel û nivîsên ku ji bo pirsa te pêwîst in bişîne.\n\nSînor:\nMezinahiya vê bîrê ji modelekê bo modeleke din cuda ye. Ev şîret alîkariya te dikin, lê şaşiyan bi tevahî ji holê ranakin; her tim bersivên girîng kontrol bike.\n\nBiceribîne: Pirseke xwe ya îro di axaftineke nû de bike û bersiva wê bi bersiva axaftineke kevn û dirêj re berawird bike.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "chatgpt-two-step-login",
+   "category": "safety",
+   "layout": "panel",
+   "look": "e",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: U.S. Air Force image by Tech. Sgt. David Salanitri / Wikimedia Commons / Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Lock_it_down_(4040440).jpeg"
+   },
+   "source_url": "https://help.openai.com/en/articles/7967234-enabling-multi-factor-authentication-mfa-with-openai",
+   "source_name_orig": "OpenAI",
+   "lang": "ckb",
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "title": "هەژماری چەت جی‌پی‌تی (ChatGPT) بە دوو هەنگاو بپارێزە",
+   "points": [
+    "لە ڕێکخستنەکاندا بەشی ئاسایش بکەرەوە",
+    "ڕێگەیەکی دووەمی پشتڕاستکردنەوە هەڵبژێرە",
+    "ڕێگەیەکی یەدەگیش زیاد بکە"
+   ],
+   "source_name": "ئۆپن ئەی‌ئای",
+   "caption": "🔐.\nگفتوگۆکانت لەگەڵ چەت جی‌پی‌تی (ChatGPT) زۆر جار زانیاریی تایبەتیان تێدایە. ئەگەر کەسێک وشەی نهێنییەکەت بزانێت، دەتوانێت بچێتە ناو هەژمارەکەت. پشتڕاستکردنەوەی چەند هەنگاوی (MFA) ڕێگرییەکی زیادەیە: لە کاتی چوونەژوورەوەدا، جگە لە وشەی نهێنی، هەنگاوێکی تریشت لێ داوا دەکات.\n\nڕێگەکان:\nئۆپن ئەی‌ئای (OpenAI) چەند ڕێگەیەک پێشکەش دەکات: کۆدی ئەپێکی وەک گووگڵ ئۆتێنتیکەیتەر (Google Authenticator)، پەسەندکردنی چوونەژوورەوە لە مۆبایلەکەتەوە، کۆدێکی 6 ژمارەیی بە نامە (SMS) یان واتسئاپ (WhatsApp)، یان پاسکی (Passkey). ئەم ڕێگایانە بەپێی ئامێر، شوێن و جۆری هەژمار جیاوازن.\n\nچۆن چالاکی دەکەیت؟\nلە چەت جی‌پی‌تی بڕۆ بۆ Settings و پاشان Security and login. لە بەشی Multi-factor authentication ڕێگەیەک هەڵبژێرە و هەنگاوەکان تەواو بکە.\nبۆ دەرچوون لە هەموو ئامێرەکانی تر، لە هەمان بەشدا Active sessions و پاشان Log out all دابگرە. لەوانەیە تا 30 خولەکی پێ بچێت.\n\nئاگادار بە:\nئیمەیڵ وەک ڕێگەی دووەم بەکار نایەت. ئەگەر هەموو ڕێگاکانت لەدەست بدەیت، گەڕاندنەوەی هەژمار بە ئیمەیڵ تەنها یەک جار دەکرێت، ئەویش ئەگەر مەرجەکانت تێدا بێت، و چەند ڕۆژێکی پێ دەچێت. بۆیە ڕێگەیەکی یەدەگیش زیاد بکە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "chatgpt-two-step-login",
+   "category": "safety",
+   "layout": "panel",
+   "look": "e",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: U.S. Air Force image by Tech. Sgt. David Salanitri / Wikimedia Commons / Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Lock_it_down_(4040440).jpeg"
+   },
+   "source_url": "https://help.openai.com/en/articles/7967234-enabling-multi-factor-authentication-mfa-with-openai",
+   "source_name_orig": "OpenAI",
+   "lang": "kmr",
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "title": "Hesabê xwe yê ChatGPT bi du gavan biparêze",
+   "points": [
+    "Di mîhengan de beşa ewlehiyê veke",
+    "Rêyeke duyem a piştrastkirinê hilbijêre",
+    "Rêyeke yedek jî lê zêde bike"
+   ],
+   "source_name": "OpenAI",
+   "caption": "🔐 Axaftinên te bi ChatGPT re pir caran agahiyên taybet di nav xwe de dihewînin. Heke yek şîfreya te bizane, dikare bikeve hesabê te. Piştrastkirina bi çend gavan (MFA) astengiyeke zêde ye: dema têketinê, ji bilî şîfreyê, gaveke din jî ji te dixwaze.\n\nRê:\nOpenAI çend rêyan pêşkêş dike: koda sepaneke wek Google Authenticator, pejirandina têketinê ji mobîla te, kodeke 6 hejmarî bi SMS an WhatsAppê, an Passkey. Ev rê li gorî cîhaz, cih û cureyê hesab cuda ne.\n\nÇawa çalak dikî?\nDi ChatGPT de here Settings û paşê Security and login. Di beşa Multi-factor authentication de rêyekê hilbijêre û gavan temam bike.\nJi bo derketina ji hemû cîhazên din, di heman beşê de Active sessions û paşê Log out all bitikîne. Dibe ku heta 30 deqeyan bidome.\n\nAgahdar be:\nE-name wek rêya duyem nayê bikaranîn. Heke tu hemû rêyên xwe winda bikî, vegerandina hesab bi e-nameyê tenê carekê dibe, ew jî heke tu şertan bi cih bînî, û çend rojan digire. Ji ber vê yekê rêyeke yedek jî lê zêde bike.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  }
+ ]
+}
