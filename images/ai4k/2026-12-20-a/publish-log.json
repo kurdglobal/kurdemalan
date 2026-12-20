@@ -1,0 +1,44 @@
+[
+ {
+  "slug": "01-gemini-helium",
+  "media_id": "18123387229786128",
+  "permalink": "https://www.instagram.com/p/DhKI05IjbG4/",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "lang": "ckb"
+ },
+ {
+  "slug": "02-gemini-helium",
+  "media_id": "17955474339055125",
+  "permalink": "https://www.instagram.com/p/DhKI5amDYrs/",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "lang": "kmr"
+ },
+ {
+  "slug": "03-long-chats-context",
+  "media_id": "18042547088891054",
+  "permalink": "https://www.instagram.com/p/DhKI-QwDMFh/",
+  "source_url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+  "lang": "ckb"
+ },
+ {
+  "slug": "04-long-chats-context",
+  "media_id": "17889215160629733",
+  "permalink": "https://www.instagram.com/p/DhKJBuMlZo_/",
+  "source_url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+  "lang": "kmr"
+ },
+ {
+  "slug": "05-chatgpt-two-step-login",
+  "media_id": "18049151180838024",
+  "permalink": "https://www.instagram.com/p/DhKJFVglFU7/",
+  "source_url": "https://help.openai.com/en/articles/7967234-enabling-multi-factor-authentication-mfa-with-openai",
+  "lang": "ckb"
+ },
+ {
+  "slug": "06-chatgpt-two-step-login",
+  "media_id": "17921703153263696",
+  "permalink": "https://www.instagram.com/p/DhKJIvHj1lT/",
+  "source_url": "https://help.openai.com/en/articles/7967234-enabling-multi-factor-authentication-mfa-with-openai",
+  "lang": "kmr"
+ }
+]
