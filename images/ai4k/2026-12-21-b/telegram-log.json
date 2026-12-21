@@ -1,0 +1,23 @@
+[
+ {
+  "slug": "01-let-ai-say-i-dont-know",
+  "source_url": "https://claude.com/en/resources/articles/best-practices-for-prompt-engineering",
+  "message_id": 261,
+  "text_id": 263,
+  "link": "https://t.me/AI4Kurdistan/261"
+ },
+ {
+  "slug": "03-chatgpt-think-mode",
+  "source_url": "https://help.openai.com/en/articles/11909943",
+  "message_id": 264,
+  "text_id": 266,
+  "link": "https://t.me/AI4Kurdistan/264"
+ },
+ {
+  "slug": "05-ai-fake-donation-appeals",
+  "source_url": "https://www.malwarebytes.com/blog/ai/2026/07/how-to-tell-if-an-image-is-ai-generated",
+  "message_id": 267,
+  "text_id": 269,
+  "link": "https://t.me/AI4Kurdistan/267"
+ }
+]
