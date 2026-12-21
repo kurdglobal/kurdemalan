@@ -17,6 +17,13 @@ Before that, every post became two messages:
   2. right after it, one text message with the full explanation: the post's "telegram" text (fuller and more detailed
      than the Instagram caption, owner 2026-12-09; the caption if there is none), then «— — —», then latin.telegram. Each part ends with its source and photo lines, small (italic quote block), where the source
      name is the link (no link for Kurdish news outlets: config.json name_only_domains). No hashtags.
+SIGN-UP (the owner, 2026-12-21: «لینک و شتەی خۆتۆمارکردنی دابنێ»): every course story has a "signup" object on its Sorani
+post: how to register, step by step, in both dialects, with the link, and one or two link buttons under the text:
+  "signup": {"url": "https://…",            # where one registers, or starts if no account is needed
+             "account": true,                # false = the course needs no registration
+             "course_url": "https://…",      # optional: the course page, when it is not the same as url
+             "ckb": ["…", "…"], "kmr": ["…", "…"]}   # 1-3 short steps, checked on the course's own page
+Without it a course is not posted.
 Telegram's limits: 1024 characters under an album, 4096 in a text message, so nothing is cut.
 
 A source already in any images/ai4k/*/telegram-log.json is skipped, so a run never posts twice.
@@ -79,13 +86,44 @@ def messages(p, km=None):
     ck = body(p.get("telegram") or p["caption"])  # "telegram": a fuller text for the channel (owner, 2026-12-09)
     # The source's own name, as the source writes it (house rule: «سەرچاوە: Anthropic», not a Kurdish rendering)
     orig = (p.get("source_name_orig") or lat.get("source_name") or p.get("source_name", "")).strip()
-    parts = [E(ck), foot("سەرچاوە", "وێنە", orig, src, credit, "سەرچاوە:" in ck)]
+    parts = [E(ck), signup_block(p, "ckb"), foot("سەرچاوە", "وێنە", orig, src, credit, "سەرچاوە:" in ck)]
     if lat.get("telegram") or lat.get("caption"):
         lc = body(lat.get("telegram") or lat["caption"])
         sl, pl = ("Çavkanî", "Wêne") if km else ("Serçawe", "Wêne")
-        parts += ["— — —", E(lc), foot(sl, pl, orig, src, credit, f"{sl}:" in lc)]
+        parts += ["— — —", E(lc), signup_block(p, "kmr"), foot(sl, pl, orig, src, credit, f"{sl}:" in lc)]
     text = "\n\n".join(x for x in parts if x)
     return album, text
+
+
+def signup_block(p, lang):
+    """How to register, with the link in plain sight (the owner, 2026-12-21)."""
+    s = p.get("signup")
+    if not s:
+        return ""
+    head = {"ckb": ("چۆن خۆت تۆمار دەکەیت؟", "خۆتۆمارکردنی ناوێت"),
+            "kmr": ("Tu çawa xwe tomar dikî?", "Tomarkirin ne pêwîst e")}[lang][0 if s.get("account", True) else 1]
+    return f"<b>📝 {head}</b>\n" + "\n".join(E(x) for x in s[lang]) + "\n🔗 " + E(s["url"])
+
+
+def buttons(p):
+    """The link buttons under the text: register (or start), and the course page if it is another one."""
+    s = p.get("signup")
+    if not s:
+        return None
+    rows = [[{"text": "📝 خۆت تۆمار بکە · Xwe tomar bike" if s.get("account", True) else "▶️ دەست پێ بکە · Dest pê bike",
+              "url": s["url"]}]]
+    if s.get("course_url") and s["course_url"] != s["url"]:
+        rows.append([{"text": "🎓 پەڕەی کۆرسەکە · Rûpela kursê", "url": s["course_url"]}])
+    return {"inline_keyboard": rows}
+
+
+def signup_problems(p):
+    s = p.get("signup") or {}
+    if not p["slug"].startswith("course-"):
+        return []
+    bad = [k for k in ("url", "ckb", "kmr") if not s.get(k)]
+    bad += [k for k in ("url", "course_url") if s.get(k) and not s[k].startswith("https://")]
+    return bad
 
 
 def visible(s):
@@ -147,6 +185,9 @@ def main():
                 continue  # the Kurmanji twin went out with its Sorani post
             if not p["slug"].startswith("course-") and "--owner-asked" not in sys.argv:
                 print(f"SKIP {slug}: only courses go to Telegram (the owner, 2026-12-21). This is correct, not an error."); continue
+            if signup_problems(p):
+                raise SystemExit(f"{slug}: a course needs its \"signup\" object ({', '.join(signup_problems(p))} missing or wrong): "
+                                 "how to register + the link, checked on the course's own page. See the top of bot/tg_ai4k.py.")
             km = posts[i] if i < len(posts) and posts[i].get("lang") == "kmr" and posts[i]["slug"] == p["slug"] else None
             if src in posted:
                 print(f"SKIP {slug}: already on Telegram."); continue
@@ -175,8 +216,10 @@ def main():
                 r = tg.api("sendMediaGroup", {"chat_id": CHANNEL, "media": json.dumps(media, ensure_ascii=False)},
                            {f"p{k}": c for k, c in enumerate(cards)})
                 time.sleep(2)
-            t = tg.api("sendMessage", {"chat_id": CHANNEL, "text": text, "parse_mode": "HTML",
-                                       "link_preview_options": {"is_disabled": True}})
+            msg = {"chat_id": CHANNEL, "text": text, "parse_mode": "HTML", "link_preview_options": {"is_disabled": True}}
+            if buttons(p):
+                msg["reply_markup"] = buttons(p)
+            t = tg.api("sendMessage", msg)
             link = f"https://t.me/{CHANNEL.lstrip('@')}/{r[0]['message_id']}"
             print(f"PUBLISHED {slug}: {link}")
             log.append({"slug": slug, "source_url": src, "message_id": r[0]["message_id"],

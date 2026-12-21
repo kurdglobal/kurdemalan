@@ -71,7 +71,21 @@
    ],
    "source_name": "گووگڵ",
    "caption": "🎓.\nئەگەر دەتەوێت بزانیت چات جی پی تی (ChatGPT) و جێمینای (Gemini) چۆن دەق و وێنە دروست دەکەن، گووگڵ (Google) خولێکی ڤیدیۆیی کورتی بۆ دەستپێکەران هەیە: ناساندنی ئەو ژیرییە دەستکردەی دەق و وێنە دروست دەکات (Introduction to Generative AI).\n\nچی فێر دەبیت؟\nئەم جۆرە ژیرییە دەستکردە چییە.\nچۆن و لە کوێدا بەکار دەهێنرێت.\nجیاوازییەکەی لەگەڵ فێربوونی ئامێری (Machine Learning) کۆن چییە.\n\nبۆ کێیە؟ گووگڵ ئاستەکەی بە «دەستپێکەر» داناوە. پارەی لێ وەرناگیرێت و لە کۆتاییدا نیشانێکی (Badge) تەواوکردن وەردەگریت.\n\nبۆچی ئەم خولە؟ لە خولی پێشووماندا، ئێلێمێنتس ئۆف ئەی ئای (Elements of AI)، بنەماکانی ژیریی دەستکردمان ناساند. ئەم خولە هەنگاوێکی ترە: ڕوونی دەکاتەوە ئەو ئامرازانەی ڕۆژانە بەکاریان دەهێنیت چۆن کار دەکەن.\n\nسنوورەکەی: خولەکە بە ئینگلیزییە. ئەگەر ئینگلیزییەکەت لاوازە، وەرگێڕی وێبگەڕەکەت و ژێرنووسی ڤیدیۆکان بەکار بهێنە.\n\nهەوڵ بدە: سەردانی ai.google/learn-ai-skills بکە، خولی Introduction to Generative AI هەڵبژێرە و یەکەم ڤیدیۆ ببینە.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #فێربوون",
-   "layout": "panel"
+   "layout": "panel",
+   "signup": {
+    "url": "https://www.skills.google/users/sign_up",
+    "account": true,
+    "course_url": "https://www.skills.google/course_templates/536",
+    "ckb": [
+     "1. لینکەکە بکەرەوە و بە هەژماری گووگڵەکەت خۆت تۆمار بکە (Continue with Google).",
+     "2. پاشان پەڕەی کۆرسەکە بکەرەوە و دەست پێ بکە. کۆرسەکە 45 خولەکە."
+    ],
+    "kmr": [
+     "1. Lînkê veke û bi hesabê xwe yê Google xwe tomar bike (Continue with Google).",
+     "2. Paşê rûpela kursê veke û dest pê bike. Kurs 45 deqe ye."
+    ]
+   },
+   "telegram": "🎓.\nئەگەر دەتەوێت بزانیت چات جی پی تی (ChatGPT) و جێمینای (Gemini) چۆن دەق و وێنە دروست دەکەن، گووگڵ (Google) خولێکی ڤیدیۆیی کورتی بۆ دەستپێکەران هەیە: ناساندنی ئەو ژیرییە دەستکردەی دەق و وێنە دروست دەکات (Introduction to Generative AI).\n\nچی فێر دەبیت؟\nئەم جۆرە ژیرییە دەستکردە چییە.\nچۆن و لە کوێدا بەکار دەهێنرێت.\nجیاوازییەکەی لەگەڵ فێربوونی ئامێری (Machine Learning) کۆن چییە.\n\nبۆ کێیە؟ گووگڵ ئاستەکەی بە «دەستپێکەر» داناوە. پارەی لێ وەرناگیرێت و لە کۆتاییدا نیشانێکی (Badge) تەواوکردن وەردەگریت.\n\nبۆچی ئەم خولە؟ لە خولی پێشووماندا، ئێلێمێنتس ئۆف ئەی ئای (Elements of AI)، بنەماکانی ژیریی دەستکردمان ناساند. ئەم خولە هەنگاوێکی ترە: ڕوونی دەکاتەوە ئەو ئامرازانەی ڕۆژانە بەکاریان دەهێنیت چۆن کار دەکەن.\n\nسنوورەکەی: خولەکە بە ئینگلیزییە. ئەگەر ئینگلیزییەکەت لاوازە، وەرگێڕی وێبگەڕەکەت و ژێرنووسی ڤیدیۆکان بەکار بهێنە.\n\nهەوڵ بدە: ئەمڕۆ یەکەم ڤیدیۆی کۆرسەکە ببینە.\n\n#ژیریی_دەستکرد #AI4Kurdistan #کوردستان #فێربوون"
   },
   {
    "slug": "course-google-intro-genai",
@@ -94,7 +108,8 @@
    ],
    "source_name": "Google",
    "caption": "🎓 Heke tu dixwazî bizanî ChatGPT û Gemini çawa nivîs û wêneyan çêdikin, Google qurseke vîdeoyî ya kurt ji bo destpêkeran heye: Introduction to Generative AI (danasîna Jîriya Çêkirî ya ku nivîs û wêneyan çêdike).\n\nTu çi hîn dibî?\nEv cureyê Jîriya Çêkirî çi ye.\nÇawa û li ku tê bikaranîn.\nFerqa wê ji fêrbûna makîneyê (Machine Learning) ya kevn çi ye.\n\nJi bo kê ye? Google asta wê wek «destpêk» daniye. Pere jê nayê standin û di dawiyê de tu nîşaneke (Badge) qedandinê distînî.\n\nÇima ev qurs? Di qursa me ya berê de, Elements of AI, me bingehên Jîriya Çêkirî nas kirin. Ev qurs gaveke din e: ew rave dike ka ew amûrên ku tu her roj bi kar tînî çawa dixebitin.\n\nSînor: Qurs bi îngilîzî ye. Heke îngilîziya te qels e, wergêra geroka xwe û binnivîsên vîdeoyan bi kar bîne.\n\nBiceribîne: Here ai.google/learn-ai-skills, qursa Introduction to Generative AI hilbijêre û vîdeoya yekem temaşe bike.\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan #Fêrbûn",
-   "layout": "panel"
+   "layout": "panel",
+   "telegram": "🎓 Heke tu dixwazî bizanî ChatGPT û Gemini çawa nivîs û wêneyan çêdikin, Google qurseke vîdeoyî ya kurt ji bo destpêkeran heye: Introduction to Generative AI (danasîna Jîriya Çêkirî ya ku nivîs û wêneyan çêdike).\n\nTu çi hîn dibî?\nEv cureyê Jîriya Çêkirî çi ye.\nÇawa û li ku tê bikaranîn.\nFerqa wê ji fêrbûna makîneyê (Machine Learning) ya kevn çi ye.\n\nJi bo kê ye? Google asta wê wek «destpêk» daniye. Pere jê nayê standin û di dawiyê de tu nîşaneke (Badge) qedandinê distînî.\n\nÇima ev qurs? Di qursa me ya berê de, Elements of AI, me bingehên Jîriya Çêkirî nas kirin. Ev qurs gaveke din e: ew rave dike ka ew amûrên ku tu her roj bi kar tînî çawa dixebitin.\n\nSînor: Qurs bi îngilîzî ye. Heke îngilîziya te qels e, wergêra geroka xwe û binnivîsên vîdeoyan bi kar bîne.\n\nBiceribîne: Îro vîdyoya yekem a kursê temaşe bike.\n\n#JîriyaÇêkirî #AI4Kurdistan #Kurdistan #Fêrbûn"
   },
   {
    "slug": "ai-phishing-messages",

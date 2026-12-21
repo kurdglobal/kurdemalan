@@ -136,6 +136,14 @@ often, as **learn** posts (about one in every two or three learn slots), one cou
   it takes, what it needs (maths, programming, English), and how to start. Never invent a language list or a number.
 - Caption: what you learn, who it is for, how long it takes, how to sign up, what is paid, and the next course in the
   series. If the course is only in English, say so and suggest the browser's translate button.
+- **Sign-up link and steps (the owner, 2026-12-21: «لینک و شتەی خۆتۆمارکردنی دابنێ»):** the Sorani post of every course has a
+  `"signup"` object: `{"url": where one registers, "account": true/false, "course_url": the course page if it is another one,
+  "ckb": [1-3 short steps], "kmr": [the same steps]}`. Open the sign-up page and the course page before you write it: links
+  move (Anthropic's course did) and a provider may ask for money elsewhere (edX offers a 7-day trial for CS50, Harvard's own
+  page is open to all). Name the buttons as the page writes them (Create account, Start course). If no account is needed, say so
+  (`"account": false`). tg_ai4k.py puts the steps, the visible link and the buttons under both texts, and refuses a course
+  without it. Good examples: images/ai4k/2026-12-11-b and 2026-12-18-b. In the Instagram caption, write the same steps and the
+  short address of the page (a link there cannot be clicked).
 - Done so far: Elements of AI (images/ai4k/2026-12-10-course).
 
 ### 3b. Cards: short, complete and the same form (the owner, 2026-12-10)
