@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-21",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "let-ai-say-i-dont-know",
+   "category": "learn",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Kansir / Flickr / CC BY 2.0",
+    "source": "https://www.flickr.com/photos/86499133@N00/134194708"
+   },
+   "source_url": "https://claude.com/en/resources/articles/best-practices-for-prompt-engineering",
+   "source_name_orig": "Claude (Anthropic)",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "ڕێگە بە ژیریی دەستکرد بدە بڵێت نازانم",
+   "points": [
+    "پێی بڵێ ئەگەر دڵنیا نییە، مەزەندە نەکات",
+    "داوای لێ بکە هەنگاو بە هەنگاو بیر بکاتەوە",
+    "خۆت وەڵامە گرنگەکان بپشکنە"
+   ],
+   "source_name": "کلۆد",
+   "caption": "🤔.\nژیریی دەستکرد هەندێک جار لەجیاتی ئەوەی بڵێت «نازانم»، مەزەندە دەکات و وەڵامێکی هەڵە دەنووسێت کە ڕاست دیارە.\n\nڕێنمایییەکانی کلۆد (Claude)، ژیریی دەستکردی کۆمپانیای ئەنترۆپیک (Anthropic)، دەڵێن: بە ڕاشکاوی ڕێگەی پێ بدە بڵێت دڵنیا نییە، لەجیاتی ئەوەی مەزەندە بکات. بەم شێوەیە کەمتر وەڵامی هەڵبەستراو دەنووسێت.\n\nچۆن بینووسیت؟\nلە کۆتایی پرسیارەکەتدا ئەم ڕستەیە زیاد بکە: «ئەگەر زانیاریی پێویستت نییە، بڵێ نازانم؛ مەزەندە مەکە.»\nبۆ پرسیاری قورس، داوای لێ بکە پێش وەڵامدانەوە هەنگاو بە هەنگاو بیر بکاتەوە. ڕێنمایییەکان دەڵێن ئەگەر ئامرازەکە بژاردەی بیرکردنەوەی درێژی هەبێت، ئەوە باشترە.\n\nبۆچی گرنگە؟\n«نازانم» باشترە لە وەڵامێکی هەڵە کە ڕاست دیار بێت، بە تایبەتی لە پرسیاری تەندروستی، یاسا، پارە و خوێندندا.\n\nسنوورەکەی: ئەم ڕێگایە هەڵە کەم دەکاتەوە، بەڵام بە تەواوی لای نابات. خۆت وەڵامە گرنگەکان لە سەرچاوەیەکی باوەڕپێکراو بپشکنە.\n\nتاقی بکەوە: پرسیارێک بکە کە وەڵامەکەی دەزانیت، جارێک بەبێ ئەو ڕستەیە و جارێک لەگەڵیدا، پاشان دوو وەڵامەکە بەراورد بکە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "let-ai-say-i-dont-know",
+   "category": "learn",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Kansir / Flickr / CC BY 2.0",
+    "source": "https://www.flickr.com/photos/86499133@N00/134194708"
+   },
+   "source_url": "https://claude.com/en/resources/articles/best-practices-for-prompt-engineering",
+   "source_name_orig": "Claude (Anthropic)",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Destûrê bide jîriya çêkirî bila bibêje: «Nizanim»",
+   "points": [
+    "Jê re bibêje ku heke ne bawer be, texmîn neke",
+    "Jê bixwaze ku gav bi gav bifikire",
+    "Bersivên girîng bi xwe kontrol bike"
+   ],
+   "source_name": "Claude",
+   "caption": "🤔 Jîriya çêkirî carinan li şûna ku bibêje «nizanim», texmîn dike û bersiveke şaş dinivîse ku rast xuya dike.\n\nRêbernameya Claude, jîriya çêkirî ya şirketa Anthropic, dibêje: bi eşkereyî destûrê bidê ku bibêje ne bawer e, li şûna ku texmîn bike. Bi vî awayî kêmtir bersivên çêkirî û derewîn dinivîse.\n\nÇawa binivîsî?\nLi dawiya pirsa xwe vê hevokê zêde bike: «Heke agahiyên te têrê nakin, bibêje nizanim; texmîn neke.»\nJi bo pirsên dijwar, jê bixwaze ku berî bersivê gav bi gav bifikire. Li gorî rêbernameyê, heke di amûrê de vebijarka fikirîna dirêj hebe, ew çêtir e.\n\nÇima girîng e?\n«Nizanim» ji bersiveke şaş a ku rast xuya dike çêtir e, bi taybetî di pirsên tenduristî, qanûn, pere û xwendinê de.\n\nSînor: Ev rê şaşiyan kêm dike, lê bi tevahî ji holê ranake. Bersivên girîng bi xwe ji çavkaniyeke pêbawer kontrol bike.\n\nBiceribîne: Pirsekê bike ku tu bersiva wê dizanî, carekê bê vê hevokê û carekê bi wê re, paşê her du bersivan bide ber hev.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "chatgpt-think-mode",
+   "category": "learn",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Acediscovery / Wikimedia Commons / CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rodin_Thinker-Musee-Rodin-Paris.jpg",
+    "pos": "50% 85%"
+   },
+   "source_url": "https://help.openai.com/en/articles/11909943",
+   "source_name_orig": "OpenAI Help Center",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "چەت جی‌پی‌تی (ChatGPT) دەتوانێت زیاتر بیر بکاتەوە",
+   "points": [
+    "بۆ پرسیاری ئاسان و خێرا، Instant بەکار بهێنە",
+    "بۆ کاری قورس، لە سندووقی نووسیندا Think هەڵبژێرە",
+    "لە مۆبایلدا + بکەرەوە و Think harder هەڵبژێرە"
+   ],
+   "source_name": "ئۆپن ئەی‌ئای",
+   "caption": "🧠.\nچەت جی‌پی‌تی (ChatGPT) دەتوانێت پێش وەڵامدانەوە زیاتر بیر بکاتەوە. ئۆپن ئەی‌ئای (OpenAI) لە پەڕەی یارمەتیی خۆیدا دەڵێت ئاستی بیرکردنەوە (reasoning) دیاری دەکات کە مۆدێلەکە چەند کات بۆ داواکارییەکەت دادەنێت.\n\nکەی کامەیان بەکار بهێنیت؟\nInstant: بۆ وەڵامی خێرا. ئەمە بژاردەی بنەڕەتییە.\nThink: بۆ کارێکی ئاڵۆزتر، بۆ نموونە پرسیارێک کە وەڵامەکەی چەند هەنگاوێکی دەوێت.\nچەت جی‌پی‌تی هەندێک جار خۆی ئاستی بەرزتر بەکار دەهێنێت، یان پێشنیاری دەکات و بڕیارەکە بە تۆ دەسپێرێت.\n\nچۆن هەڵیبژێریت؟\nلە وێبگەڕدا: لە سندووقی نووسینی پەیامدا Think هەڵبژێرە.\nلە مۆبایلدا: + بکەرەوە و Think harder هەڵبژێرە.\nپاشان پرسیارەکەت بنێرە.\n\nلە پلانی بەخۆڕایی (Free) و پلانی Goدا، دەتوانیت بۆ یەک پەیام داوا بکەیت کە زیاتر بیر بکاتەوە.\n\nسنوورەکەی: ئۆپن ئەی‌ئای دەڵێت ئاستی بەرزتری بیرکردنەوە دەکرێت زیاتر لە بەشی بەکارهێنانی پلانەکەت بخوات. بیرکردنەوەی زیاتریش وەڵام هەمیشە ڕاست ناکات، بۆیە خۆت وەڵامە گرنگەکان بپشکنە.\n\nتاقی بکەوە: مەسەلەیەکی بیرکاری جارێک بە Instant و جارێک بە Think بپرسە، پاشان دوو وەڵامەکە بەراورد بکە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "chatgpt-think-mode",
+   "category": "learn",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Acediscovery / Wikimedia Commons / CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rodin_Thinker-Musee-Rodin-Paris.jpg",
+    "pos": "50% 85%"
+   },
+   "source_url": "https://help.openai.com/en/articles/11909943",
+   "source_name_orig": "OpenAI Help Center",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "ChatGPT dikare bêtir bifikire",
+   "points": [
+    "Ji bo pirsên hêsan û bilez, Instant bi kar bîne",
+    "Ji bo karên dijwar, di qutiya nivîsê de Think hilbijêre",
+    "Li ser mobîlê + veke û Think harder hilbijêre"
+   ],
+   "source_name": "OpenAI",
+   "caption": "🧠 ChatGPT dikare berî bersivdanê bêtir bifikire. OpenAI di rûpela xwe ya alîkariyê de dibêje ku asta fikirînê (reasoning) diyar dike ka model çiqas wext dide daxwaza te.\n\nKengî kîjanê bi kar bînî?\nInstant: ji bo bersiveke bilez. Ev vebijarka bingehîn e.\nThink: ji bo karekî tevlihevtir, wek pirseke ku bersiva wê çend gavan dixwaze.\nCarinan ChatGPT bi xwe asteke bilindtir bi kar tîne, an jî pêşniyar dike û biryarê dide destê te.\n\nÇawa hilbijêrî?\nLi ser malperê: di qutiya nivîsa peyamê de Think hilbijêre.\nLi ser mobîlê: + veke û Think harder hilbijêre.\nPaşê pirsa xwe bişîne.\n\nDi plana belaş (Free) û plana Go de, tu dikarî ji bo yek peyamê bixwazî ku bêtir bifikire.\n\nSînor: OpenAI dibêje asta bilindtir a fikirînê dikare bêtir ji para bikaranîna plana te bixwe. Fikirîna zêdetir jî bersivê her tim rast nake, ji ber vê yekê bersivên girîng bi xwe kontrol bike.\n\nBiceribîne: Pirseke matematîkê carekê bi Instant û carekê bi Think bipirse, paşê her du bersivan bide ber hev.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "ai-fake-donation-appeals",
+   "category": "safety",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Dennis Cortés cortes / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_smartphone_in_hand_(Unsplash).jpg"
+   },
+   "source_url": "https://www.malwarebytes.com/blog/ai/2026/07/how-to-tell-if-an-image-is-ai-generated",
+   "source_name_orig": "Malwarebytes",
+   "lang": "ckb",
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "title": "پێش ئەوەی یارمەتی بنێریت، وێنەکە بپشکنە",
+   "points": [
+    "وێنەیەک کە داوای پارەی لەگەڵە، بە بەڵگە دامەنێ",
+    "بە گووگڵ لێنز (Google Lens) بزانە وێنەکە پێشتر لە کوێ بڵاو بووەتەوە",
+    "ئەگەر فریو درایت، پارەی زیاتر مەنێرە"
+   ],
+   "source_name": "مالوێربایتس",
+   "caption": "🎗️.\nکۆمپانیای مالوێربایتس (Malwarebytes) لە بواری ئاسایشی ئینتەرنێتدا کار دەکات. ئەو کۆمپانیایە ئاگاداری کردووەتەوە کە فێڵبازان بە ژیریی دەستکرد وێنەی منداڵی نەخۆش، ئاژەڵی بریندار و خێزانی لێقەوماو دروست دەکەن و بە ناوی یارمەتییەوە پارە کۆ دەکەنەوە. هەندێک جار کەسی ناو وێنەکە هەر بوونی نییە.\n\nبۆچی گرنگە؟\nمالوێربایتس دەڵێت وێنە تا بە سۆزتر بێت، خەڵک کەمتر دەوەستن و دەیپشکنن.\n\nچی بکەیت؟\nوێنەیەک کە داوای پارەی لەگەڵە، تا نەیپشکنیت بە بەڵگە دامەنێ.\nبە گووگڵ لێنز (Google Lens)، تین‌ئای (TinEye) یان بینگ (Bing) بزانە وێنەکە پێشتر لە کوێ بڵاو بووەتەوە.\nلە جێمینای (Gemini) بپرسە ئایا نیشانەی شاراوەی گووگڵی (SynthID) تێدایە.\nسەیری خشڵ، ڕووناکی و ڕەنگدانەوەی ناڕێک بکە.\n\nسنوورەکەی: ئەگەر وێنەکە پێشتر لە هیچ شوێنێک نەبووبێت، ئەوە بەڵگە نییە کە ساختەیە. ئەگەر نیشانەی شاراوەش نەدۆزرایەوە، ئەوە بەڵگە نییە کە وێنەکە ڕاستەقینەیە.\n\nئەگەر فریو درایت: وێنەی شاشەی پەیامەکان هەڵبگرە، پارەی زیاتر مەنێرە، ئەگەر زانیاریی بانکیت داوە پەیوەندی بە بانکەکەتەوە بکە، و هەژمارەکە بە پلاتفۆرمەکە ڕاپۆرت بکە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "ai-fake-donation-appeals",
+   "category": "safety",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Dennis Cortés cortes / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_smartphone_in_hand_(Unsplash).jpg"
+   },
+   "source_url": "https://www.malwarebytes.com/blog/ai/2026/07/how-to-tell-if-an-image-is-ai-generated",
+   "source_name_orig": "Malwarebytes",
+   "lang": "kmr",
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "title": "Berî ku alîkariyê bişînî, wêneyê kontrol bike",
+   "points": [
+    "Wêneyekî ku pere dixwaze wek delîl qebûl neke",
+    "Bi Google Lens bibîne ka wêne berê li ku derê hatiye weşandin",
+    "Heke tu hatî xapandin, êdî pere neşîne"
+   ],
+   "source_name": "Malwarebytes",
+   "caption": "🎗️ Şirketa Malwarebytes di warê ewlehiya înternetê de dixebite. Ew hişyarî dide ku dekbaz bi jîriya çêkirî wêneyên zarokên nexweş, heywanên birîndar û malbatên belengaz çêdikin û bi navê alîkariyê pere berhev dikin. Carinan kesê di wêneyê de qet tune ye.\n\nÇima girîng e?\nMalwarebytes dibêje: wêne çiqas bi hest be, mirov ewqas kêm disekinin û wî kontrol dikin.\n\nTu çi bikî?\nWêneyekî ku pere dixwaze, heta ku te kontrol nekiriye, wek delîl qebûl neke.\nBi Google Lens, TinEye an Bing bibîne ka wêne berê li ku derê hatiye weşandin.\nJi Gemini bipirse ka nîşaneya veşartî ya Google (SynthID) tê de heye an na.\nLi xişrên ne li hev, ronahî û şewqvedanên xerîb binêre.\n\nSînor: Heke wêne berê li tu derê tune be, ev nayê wê wateyê ku sexte ye. Heke nîşaneya veşartî jî neyê dîtin, ev nayê wê wateyê ku wêne rast e.\n\nHeke tu hatî xapandin: wêneyên ekranê yên peyaman hilîne, êdî pere neşîne, heke te agahiyên bankê dane bi banka xwe re têkilî dayne, û hesabê ji platformê re rapor bike.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  }
+ ]
+}
