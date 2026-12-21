@@ -70,6 +70,9 @@ CKB_FONT = os.environ.get("KM_CKB_FONT", "rudawbold.ttf")
 # Only the Kurdish letters change (owner, 2026-12-08: «فۆنتە کرمانجیەکە و لاتینیەکانی نێو سۆرانیەکە مەگۆڕە»): Latin letters and
 # digits on a Sorani card (CTV News, 2026, @kurdemalan.ca) stay in the old faces; the Kurmanji card keeps Roboto Slab.
 # U+060C (the comma «،») is left out: Rudaw draws it like a full stop, so it comes from the old face.
+# The owner, 2026-12-21: numbers on Sorani cards were smaller than the letters (they came from Sarchia).
+# Digits and % now come from the Sorani card font (Rudaw Bold), declared last so they win.
+DIGITS = "U+0025, U+0030-0039"
 ARAB = "U+0020, U+0600-060B, U+060D-06FF, U+0750-077F, U+08A0-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFF"
 # The CSS draws an outline (-webkit-text-stroke) round the text to thicken the old thin font. Rudaw Bold is already heavy and the
 # outline fills it in (owner: «تێکترنجاو و بڕگە بڕگەیە»), so on Sorani cards the Kurdish letters get no outline (KM_CKB_STROKE=1
@@ -116,6 +119,8 @@ CSS = f"""
 @font-face{{font-family:Body;src:url('{fu("RobotoSlab-Medium.ttf")}');unicode-range:{LAT}}}
 @font-face{{font-family:Body;src:url('{fu("56_Sarchia_Kurdish_Bold.ttf")}')}}
 @font-face{{font-family:Body;src:url('{fu(CKB_FONT)}');unicode-range:{ARAB}}}
+@font-face{{font-family:Head;src:url('{fu(CKB_FONT)}');unicode-range:{DIGITS}}}
+@font-face{{font-family:Body;src:url('{fu(CKB_FONT)}');unicode-range:{DIGITS}}}
 @font-face{{font-family:Logo;src:url('{fu("57_Sarchia_Kurdistan.ttf")}')}}
 @font-face{{font-family:Slab;src:url('{fu("RobotoSlab-Medium.ttf")}')}}
 @font-face{{font-family:SlabL;src:url('{fu("RobotoSlab-Light.ttf")}')}}
