@@ -15,12 +15,11 @@
   },
   "de": {
    "instagram_username": "kurdemalan.de",
-   "note": "Kurdemalan DE (formerly Dengikurd; owner, 2026-12-12, renamed 2026-12-14): news for Kurds in Germany. Since 2026-12-14 ONE post per story with both dialects (duo card: Sorani headline, Kurmanji headline; caption Sorani, — — —, Kurmanji), details in the caption, more on Telegram; posts.json \"brand\": \"de\", \"account\": \"de\", each post has a \"kmr\" object; run instructions bot/DE_PROMPT.md",
+   "note": "Kurdemalan DE (formerly Dengikurd; owner, 2026-12-12, renamed 2026-12-14): news for Kurds in Germany. Since 2026-12-14 ONE post per story with both dialects (duo card: Sorani headline, Kurmanji headline; caption Sorani, — — —, Kurmanji), all details in the caption (no Telegram since 2026-12-21); posts.json \"brand\": \"de\", \"account\": \"de\", each post has a \"kmr\" object; run instructions bot/DE_PROMPT.md",
    "ig_user_id": "17841452567685912",
    "telegram_channel": "-1005997028609",
    "telegram_link": "https://t.me/+YBHb6hCmYIs1ZTU0",
-   "telegram_note_ckb": "📲 وردەکاریی زیاتر لە کەناڵی تێلێگرامەکەماندایە، لینکەکەی لە بایۆی پەیجەکەدایە.",
-   "telegram_note_kmr": "📲 Hûrguliyên zêdetir di kanala me ya Telegramê de ne, girêdan di bioya rûpelê de ye."
+   "telegram_stopped": "2026-12-21: the owner stopped every Telegram channel except t.me/kurdemalan_ca and t.me/AI4Kurdistan («هەموو کەناڵەکانی تلگرام ڕابگرەو. غەیری کوردەماڵانی کەنەدا و ai4Kurdistan»). tg_de.py refuses this edition."
   },
   "se": {
    "instagram_username": "kurdemalan.se",
@@ -28,8 +27,7 @@
    "ig_user_id": "17841480887023617",
    "telegram_channel": "@kurdemalan_se",
    "telegram_link": "https://t.me/kurdemalan_se",
-   "telegram_note_ckb": "📲 وردەکاریی زیاتر لە کەناڵی تێلێگرامەکەماندایە: t.me/kurdemalan_se",
-   "telegram_note_kmr": "📲 Hûrguliyên zêdetir di kanala me ya Telegramê de ne: t.me/kurdemalan_se"
+   "telegram_stopped": "2026-12-21: the owner stopped every Telegram channel except t.me/kurdemalan_ca and t.me/AI4Kurdistan («هەموو کەناڵەکانی تلگرام ڕابگرەو. غەیری کوردەماڵانی کەنەدا و ai4Kurdistan»). tg_de.py refuses this edition."
   }
  },
  "telegram_channel": "@kurdemalan_ca",

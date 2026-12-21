@@ -130,6 +130,8 @@ def save(d, log):
 
 
 def main():
+    if ED.get("telegram_stopped"):  # the owner, 2026-12-21: only t.me/kurdemalan_ca and t.me/AI4Kurdistan stay
+        print(f"STOP: Telegram for edition {EDN!r} is stopped ({ED['telegram_stopped'][:10]}). Post nothing to Telegram."); return
     if not CHANNEL:
         raise SystemExit(f"config.json editions.{EDN}.telegram_channel is not set.")
     if "--check" in sys.argv:

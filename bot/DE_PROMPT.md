@@ -20,9 +20,10 @@ style, in Germany's colours (render.py brand "de": graphite, the black-red-gold 
   about all of Germany, the owner 2026-12-14: the page is only about Germany), source in the footer. No points, no tag, no sub on this card:
   the headline carries the story.
 - **The Instagram caption** = the Sorani details, «— — —», the Kurmanji details (publish.py joins them and adds
-  the «more on Telegram» line, source and photo lines). Concise: the key facts only.
-- **Telegram** (channel «Kurdemalan - Alman * کوردەماڵان - ئاڵمان»): the card, then the full details in both dialects
-  (`"telegram"` and `kmr.telegram`), posted by bot/tg_de.py right after Instagram.
+  the source and photo lines). All the details a reader needs are in the caption.
+- **NO TELEGRAM (the owner, 2026-12-21):** «هەموو کەناڵەکانی تلگرام ڕابگرەو. غەیری کوردەماڵانی کەنەدا و ai4Kurdistan».
+  Kurdemalan DE posts nothing to Telegram any more: do not run bot/tg_de.py (it refuses this edition), do not write
+  `"telegram"` / `kmr.telegram`, and never mention Telegram in a caption.
 - Never publish a separate Kurmanji post again, and never a story twice.
 
 **Headlines must be clear and mean something (the owner, 2026-12-13).** The owner deleted run 2026-12-13-b partly for
@@ -147,11 +148,9 @@ Same fields as PROMPT.md §3, plus at the top level `"brand": "de"`, `"account":
  "source_name": "حکوومەتی فیدراڵی ئاڵمان",
  "title": "یارمەتیی منداڵ لە 2027ەوە بێ داواکاری دەدرێت", "highlight": "بێ داواکاری",
  "caption": "Sorani details for Instagram (no hashtags here)",
- "telegram": "Sorani full text for Telegram",
  "kmr": {"title": "Ji 2027an ve Kindergeld bê serlêdan tê dayîn", "highlight": "bê serlêdan",
          "source_name": "Hikûmeta Federal a Alman",
-         "caption": "Kurmanji details for Instagram, ending with the hashtag line",
-         "telegram": "Kurmanji full text for Telegram"}}
+         "caption": "Kurmanji details for Instagram, ending with the hashtag line"}}
 ```
 - **Headlines:** Sorani about 6–9 words (at most ~55 characters), Kurmanji about the same; render.py shrinks them a little
   if needed and exits 2 if they still do not fit. `highlight` / `kmr.highlight`: 1–3 words copied exactly from the title
@@ -179,16 +178,14 @@ Same fields as PROMPT.md §3, plus at the top level `"brand": "de"`, `"account":
   Kurdemalan Kurmanji (Kanûna Pêşîn…).
 
 ## 4. Captions
-Two texts per dialect (the owner, 2026-12-14: details in the caption, more on Telegram):
+One text per dialect (since 2026-12-21 there is no Telegram: everything goes in the caption):
 - **`caption` / `kmr.caption` (Instagram):** the key facts in 3–5 short paragraphs: what it is, who it affects, the date,
   what to do. About 500–700 characters per dialect: Instagram allows 2200 for the whole caption (both dialects, the
-  Telegram lines, sources, hashtags); publish.py stops if it is longer. Emoji and dot on their own line as on Kurdemalan.
+  source lines, hashtags); publish.py stops if it is longer. Emoji and dot on their own line as on Kurdemalan.
   Hashtags only at the end of `kmr.caption`.
-- **`telegram` / `kmr.telegram` (Telegram):** the full story: everything in the caption plus the background, every
-  condition and step, deadlines, where to get help. Up to about 1800 characters per dialect (Telegram's limit is 4096
-  for both). No hashtags.
-- publish.py adds, in each half, the line «📲 وردەکاریی زیاتر لە کەناڵی تێلێگرامەکەماندایە…» / «📲 Hûrguliyên zêdetir…»
-  (config.json editions.de), «سەرچاوە:» with the link, «Çavkanî:», and «وێنە:» once. Do not write these yourself.
+- No `telegram` / `kmr.telegram` fields (no Telegram since 2026-12-21). Put what a reader must know (who, what, date,
+  how to apply, where to get help) in the caption.
+- publish.py adds, in each half, «سەرچاوە:» with the link, «Çavkanî:», and «وێنە:» once. Do not write these yourself.
 - **Words the owner fixed:** «sings» in Kurmanji = «distirê» (Ciwan Haco … distirê), never «distrê» (owner, 2026-12-14).
 - **Calling a number (owner, 2026-12-16):** a statement with «ئەگەر», not a question: «ئەگەر لە پشووی کریسمسدا نەخۆش کەوتیت
   پەیوەندی 116117وە بکە» (not «… نەخۆش کەوتیت؟ پەیوەندی بە 116117ەوە بکە»). The ending follows how the number is said:
@@ -213,8 +210,8 @@ python bot/render.py $WORK/posts.json $WORK  # exit 2 = text too long: shorten a
 ```
 - Open every `$WORK/*.jpg` with the Read tool: both headlines readable, nothing cut off, the coloured words on the right words and easy to read on the photo,
   right-to-left correct in Sorani, the state pill and flag right.
-- `python bot/publish.py $WORK/posts.json $WORK --dry-run` and `python bot/tg_de.py $WORK --dry-run` print every
-  finished caption and Telegram text without posting: read them, both dialects, before the real run.
+- `python bot/publish.py $WORK/posts.json $WORK --dry-run` prints every finished caption without posting: read them,
+  both dialects, before the real run.
 - Read every title, point and caption once more in both dialects. A card cannot be fixed after publishing.
 ```bash
 python bot/publish.py $WORK/posts.json $WORK
@@ -222,17 +219,12 @@ git add $WORK && git commit -q -m "Kurdemalan DE $(basename $WORK): posts.json" 
 ```
 publish.py posts each post as one image on @kurdemalan.de in posts.json order and pushes publish-log.json. If it fails
 half-way, do NOT retry and do NOT delete anything: report exactly which posts are live.
-Then Telegram (the owner, 2026-12-14), only for the posts that went live on Instagram:
-```bash
-python bot/tg_de.py --check            # the bot can post to «Kurdemalan - Alman * کوردەماڵان - ئاڵمان»
-python bot/tg_de.py $WORK              # card + full text per story, pushes telegram-log.json
-```
-If Telegram fails, Instagram stays as it is; report the error.
-- Publish ONLY to @kurdemalan.de and its own Telegram channel (config.json editions.de.telegram_channel). Never touch
-  @kurdemalan.ca, @kurdemalan.ca_k, @ai4kurdistan, t.me/kurdemalan_ca or t.me/AI4Kurdistan.
+No Telegram step (the owner stopped the DE Telegram channel on 2026-12-21).
+- Publish ONLY to @kurdemalan.de. Never post to any Telegram channel, and never touch @kurdemalan.ca, @kurdemalan.ca_k,
+  @ai4kurdistan, t.me/kurdemalan_ca or t.me/AI4Kurdistan.
 - Instagram auth is a network secret added by the proxy. Never try to print, find or log any token. Never run env,
   printenv, set or export -p.
 
 ## 6. Finish
-A short summary: run letter, the Instagram links and the Telegram links, for each story its category, region, layout and
+A short summary: run letter, the Instagram links, for each story its category, region, layout and
 source, stories skipped and why, and any errors or warnings.

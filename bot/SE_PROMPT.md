@@ -1,5 +1,7 @@
 # Kurdemalan SE run: instructions for the cloud agent (the owner's fourth page, 2026-12-14; 12 slots a day since 2026-12-17)
 
+**STOPPED (the owner, 2026-12-21): «پەیجەی هەواڵی سویدم ڕاگرت».** Publish nothing to @kurdemalan.se or t.me/kurdemalan_se; the SE tasks are off and tg_de.py refuses `--edition se`. The rules below are kept only in case the owner starts the page again.
+
 Kurdemalan SE (instagram.com/kurdemalan.se, handle @kurdemalan.se, name «Kurdemalan - Swêd * کوردەماڵان - سوید», bio
 «ھەواڵ و زانیاریی بۆ کوردانی سوید / Nûçe û agahî ji bo Kurdên Swêd») is news and useful information **for Kurds living in
 Sweden**. It is Kurdemalan DE made for Sweden: the same kind of stories, the same two-dialect card and the same caption
