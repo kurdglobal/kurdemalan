@@ -3,6 +3,10 @@
     python bot/tg_ai4k.py --check                   # the bot can post to the channel?
     python bot/tg_ai4k.py $WORK --dry-run           # print every message, post nothing
     python bot/tg_ai4k.py $WORK                     # post
+    python bot/tg_ai4k.py $WORK --owner-asked       # also post stories that are not courses: ONLY when the owner asks
+
+ONLY COURSES go to the channel (the owner, 2026-12-21: «بەڵێ، تەنها کۆرس»): a story whose slug does not start with
+"course-" is skipped. News, lessons and safety stories go to Instagram only.
 
 Since 2026-12-10 (owner) a story is a Sorani post followed by its Kurmanji twin (same slug, "lang": "kmr") in posts.json:
 the two become ONE Telegram story: an album of the Sorani and the Kurmanji card, then one text message with the Sorani
@@ -141,6 +145,8 @@ def main():
             src = p.get("source_url", "")
             if p.get("lang") == "kmr" and i > 1 and posts[i - 2]["slug"] == p["slug"]:
                 continue  # the Kurmanji twin went out with its Sorani post
+            if not p["slug"].startswith("course-") and "--owner-asked" not in sys.argv:
+                print(f"SKIP {slug}: only courses go to Telegram (the owner, 2026-12-21). This is correct, not an error."); continue
             km = posts[i] if i < len(posts) and posts[i].get("lang") == "kmr" and posts[i]["slug"] == p["slug"] else None
             if src in posted:
                 print(f"SKIP {slug}: already on Telegram."); continue

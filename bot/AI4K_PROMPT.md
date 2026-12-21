@@ -8,7 +8,8 @@ The audience is people in the Kurdistan Region and Kurds everywhere, not Canada:
 each story is published twice, one right after the other: first the Sorani post, then its Kurmanji twin, so the page reads
 Sorani, Kurmanji, Sorani, Kurmanji… The Latin-letter Sorani version is no longer made (no "latin" block, no second slide).
 - **Instagram:** one card per post (no carousel). The Kurmanji twin has the same slug, the same look and the same photo.
-- **Telegram (t.me/AI4Kurdistan):** each story is one album of the two cards (Sorani, Kurmanji), then one text message with the
+- **Telegram (t.me/AI4Kurdistan): ONLY the course posts (the owner, 2026-12-21: «بەڵێ، تەنها کۆرس»).** News, other lessons and
+  safety stories go to Instagram only. Each course is one album of the two cards (Sorani, Kurmanji), then one text message with the
   Sorani text, «— — —», and the Kurmanji text (bot/tg_ai4k.py does this).
 
 See §3a.
@@ -129,7 +130,8 @@ often, as **learn** posts (about one in every two or three learn slots), one cou
   people who use AI at work or school, and only later courses that need programming. Prefer courses from universities and
   well-known public programmes, from different places.
 - Before each course post, read the images/ai4k/*/posts.json files with "course" in the slug, so no course is posted twice
-  and the series goes up step by step. Use the slug `course-<name>`.
+  and the series goes up step by step. Use the slug `course-<name>`: only
+  stories with this slug go to Telegram.
 - Verify on the course's own page: who made it, that it is free (and which parts cost money, e.g. a certificate), how long
   it takes, what it needs (maths, programming, English), and how to start. Never invent a language list or a number.
 - Caption: what you learn, who it is for, how long it takes, how to sign up, what is paid, and the next course in the
@@ -211,10 +213,10 @@ python bot/render.py $WORK/posts.json $WORK  # exit 2 = text too long: shorten a
 
 ```bash
 python bot/publish.py $WORK/posts.json $WORK
-python bot/tg_ai4k.py $WORK                  # the same stories to t.me/AI4Kurdistan (the owner, 2026-12-10)
+python bot/tg_ai4k.py $WORK                  # posts ONLY the course- stories to t.me/AI4Kurdistan, skips the rest
 git add $WORK && git commit -q -m "AI4Kurdistan $(basename $WORK): posts.json" && git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:refs/heads/main
 ```
-publish.py pushes the cards, posts each post as a single image on @ai4kurdistan in posts.json order (Sorani, Kurmanji, Sorani, Kurmanji…), prints each link and pushes publish-log.json. tg_ai4k.py posts each story to Telegram and pushes telegram-log.json. If it fails half-way, do NOT retry and do NOT delete anything: report exactly which posts are live.
+publish.py pushes the cards, posts each post as a single image on @ai4kurdistan in posts.json order (Sorani, Kurmanji, Sorani, Kurmanji…), prints each link and pushes publish-log.json. tg_ai4k.py posts only the course stories to Telegram and pushes telegram-log.json; «SKIP … only courses» is correct, also when it skips every story (the owner, 2026-12-21; this wins over any older line that says to post every story). Never use --owner-asked in a scheduled run. If it fails half-way, do NOT retry and do NOT delete anything: report exactly which posts are live.
 
 - Publish ONLY to @ai4kurdistan. Never touch @kurdemalan.ca, @kurdemalan.ca_k or the Kurdemalan Telegram channel.
 - **Telegram:** t.me/AI4Kurdistan, only with bot/tg_ai4k.py (env TELEGRAM_BOT_TOKEN; never print it). Never post to the Kurdemalan channel.
