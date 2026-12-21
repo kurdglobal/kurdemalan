@@ -1,0 +1,44 @@
+[
+ {
+  "slug": "01-let-ai-say-i-dont-know",
+  "media_id": "18041955323892784",
+  "permalink": "https://www.instagram.com/p/DhN5OSxDO1s/",
+  "source_url": "https://claude.com/en/resources/articles/best-practices-for-prompt-engineering",
+  "lang": "ckb"
+ },
+ {
+  "slug": "02-let-ai-say-i-dont-know",
+  "media_id": "17961872706318224",
+  "permalink": "https://www.instagram.com/p/DhN5SUyDbhe/",
+  "source_url": "https://claude.com/en/resources/articles/best-practices-for-prompt-engineering",
+  "lang": "kmr"
+ },
+ {
+  "slug": "03-chatgpt-think-mode",
+  "media_id": "18112734557578915",
+  "permalink": "https://www.instagram.com/p/DhN5WBEibY4/",
+  "source_url": "https://help.openai.com/en/articles/11909943",
+  "lang": "ckb"
+ },
+ {
+  "slug": "04-chatgpt-think-mode",
+  "media_id": "18113969198316484",
+  "permalink": "https://www.instagram.com/p/DhN5ZmDD815/",
+  "source_url": "https://help.openai.com/en/articles/11909943",
+  "lang": "kmr"
+ },
+ {
+  "slug": "05-ai-fake-donation-appeals",
+  "media_id": "18138024353502603",
+  "permalink": "https://www.instagram.com/p/DhN5dX1CRua/",
+  "source_url": "https://www.malwarebytes.com/blog/ai/2026/07/how-to-tell-if-an-image-is-ai-generated",
+  "lang": "ckb"
+ },
+ {
+  "slug": "06-ai-fake-donation-appeals",
+  "media_id": "18134132236886027",
+  "permalink": "https://www.instagram.com/p/DhN5g8dDxz2/",
+  "source_url": "https://www.malwarebytes.com/blog/ai/2026/07/how-to-tell-if-an-image-is-ai-generated",
+  "lang": "kmr"
+ }
+]
