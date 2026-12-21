@@ -1,0 +1,206 @@
+{
+ "channel": "@AI4Kurdistan",
+ "note": "owner, 2026-12-21: delete these 74 stories from Telegram, keep the 12 courses and the WEF post (the ones under 48 hours: a bot cannot delete older messages)",
+ "delete": [
+  {
+   "slug": "01-gemini-helium",
+   "ids": [
+    234,
+    235,
+    236
+   ]
+  },
+  {
+   "slug": "03-long-chats-context",
+   "ids": [
+    237,
+    238,
+    239
+   ]
+  },
+  {
+   "slug": "05-chatgpt-two-step-login",
+   "ids": [
+    240,
+    241,
+    242
+   ]
+  },
+  {
+   "slug": "01-what-is-ai-agent",
+   "ids": [
+    243,
+    244,
+    245
+   ]
+  },
+  {
+   "slug": "03-image-prompt-tips",
+   "ids": [
+    246,
+    247,
+    248
+   ]
+  },
+  {
+   "slug": "05-chatgpt-shared-links",
+   "ids": [
+    249,
+    250,
+    251
+   ]
+  },
+  {
+   "slug": "01-ai-bias",
+   "ids": [
+    252,
+    253,
+    254
+   ]
+  },
+  {
+   "slug": "05-meta-muse-interests",
+   "ids": [
+    258,
+    259,
+    260
+   ]
+  },
+  {
+   "slug": "01-let-ai-say-i-dont-know",
+   "ids": [
+    261,
+    262,
+    263
+   ]
+  },
+  {
+   "slug": "03-chatgpt-think-mode",
+   "ids": [
+    264,
+    265,
+    266
+   ]
+  },
+  {
+   "slug": "05-ai-fake-donation-appeals",
+   "ids": [
+    267,
+    268,
+    269
+   ]
+  }
+ ],
+ "keep": [
+  {
+   "slug": "01-course-elements-of-ai",
+   "ids": [
+    39,
+    40,
+    41
+   ]
+  },
+  {
+   "slug": "03-course-google-intro-genai",
+   "ids": [
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "slug": "05-course-anthropic-ai-fluency",
+   "ids": [
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "slug": "03-course-ethics-of-ai",
+   "ids": [
+    72,
+    73,
+    74
+   ]
+  },
+  {
+   "slug": "03-course-ibm-ai-fundamentals",
+   "ids": [
+    108,
+    109,
+    110
+   ]
+  },
+  {
+   "slug": "03-course-openlearn-ai-fluency",
+   "ids": [
+    129,
+    130,
+    131
+   ]
+  },
+  {
+   "slug": "03-course-cs50-ai",
+   "ids": [
+    147,
+    148,
+    149
+   ]
+  },
+  {
+   "slug": "03-course-cs50-python",
+   "ids": [
+    162,
+    163,
+    164
+   ]
+  },
+  {
+   "slug": "03-course-kaggle-intro-ml",
+   "ids": [
+    183,
+    184,
+    185
+   ]
+  },
+  {
+   "slug": "03-course-google-ml-crash-course",
+   "ids": [
+    210,
+    211,
+    212
+   ]
+  },
+  {
+   "slug": "03-course-fastai-deep-learning",
+   "ids": [
+    228,
+    229,
+    230
+   ]
+  },
+  {
+   "slug": "03-course-hugging-face-llm",
+   "ids": [
+    255,
+    256,
+    257
+   ]
+  },
+  {
+   "slug": "01-wef-future-of-jobs-2027",
+   "ids": [
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278
+   ]
+  }
+ ]
+}
