@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-21",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "ai-bias",
+   "category": "learn",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Lilly_M / Wikimedia Commons / CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg"
+   },
+   "source_url": "https://www.ibm.com/think/topics/ai-bias",
+   "source_name_orig": "IBM",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "ژیریی دەستکرد هەمیشە بێلایەن نییە",
+   "points": [
+    "لایەنگیری لە داتای ڕاهێنانەوە فێر دەبێت",
+    "دکتۆر بە پیاو و پەرستار بە ژن دەناسێنێت",
+    "دەتوانێت لە بڕیاری گرنگدا زیان بە خەڵک بگەیەنێت"
+   ],
+   "source_name": "ئای‌بی‌ئێم",
+   "caption": "⚖️.\nژیریی دەستکرد لە داتاوە فێر دەبێت. ئەگەر ئەو داتایە لایەنگیریی مرۆڤی تێدا بێت، ژیریی دەستکردەکەش هەمان لایەنگیری فێر دەبێت. ئای‌بی‌ئێم (IBM) ئەمە بە لایەنگیریی ژیریی دەستکرد (AI bias) ناو دەبات: ئەنجامی هەڵە یان زیانبەخش، چونکە لایەنگیریی مرۆڤ کەوتووەتە ناو داتای ڕاهێنان یان ناو بەرنامەکە خۆی.\n\nلایەنگیری لە کوێوە دێت؟\nداتاکە لایەنگیریی کۆمەڵگەی تێدایە.\nهەندێک گرووپ لە داتاکەدا نین یان کەمن.\nپرسیار یان ئامانجی بەرنامەکە باش دیاری نەکراوە.\n\nنموونەکانی ئای‌بی‌ئێم:\nژیریی دەستکرد وا پیشان دەدات کە دکتۆر تەنها پیاوە و پەرستار هەمووی ژنە.\nسیستەمی وەرگێڕان هەندێک زمان بە ڕەگەزێک یان بە وێنەیەکی چەسپاوی نەتەوەیەکەوە دەبەستێتەوە.\nئەگەر زانکۆیەک تەنها بە داتای دەرچووان سەرکەوتنی قوتابیان پێشبینی بکات، هۆکاری وازهێنانی ئەوانی تر نابینێت.\n\nبۆچی گرنگە؟\nئای‌بی‌ئێم دەڵێت داتای لایەنگیر لە دامەزراندن، کاری پۆلیس و هەڵسەنگاندنی قەرزدا دەتوانێت زیان بەو گرووپانە بگەیەنێت کە لە مێژوودا پەراوێز خراون.\n\nتۆ چی بکەیت؟\nوەڵامی ژیریی دەستکرد وەک ڕاستییەکی بێلایەن وەرمەگرە. بۆ بڕیاری گرنگ، خۆت سەرچاوەکان بپشکنە و بڕیاری کۆتایی بە مرۆڤ بسپێرە.\n\nتاقی بکەوە: داوا لە ژیریی دەستکرد بکە وێنەی «دکتۆرێک و پەرستارێک» دروست بکات، پاشان سەیر بکە کێی کێشاوە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "ai-bias",
+   "category": "learn",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Lilly_M / Wikimedia Commons / CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Simple_balance_scales-02.jpg"
+   },
+   "source_url": "https://www.ibm.com/think/topics/ai-bias",
+   "source_name_orig": "IBM",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Jîriya çêkirî her tim ne bêalî ye",
+   "points": [
+    "Alîgiriyê ji daneyên perwerdehiyê hîn dibe",
+    "Doktoran wek mêr û hemşîreyan wek jin nîşan dide",
+    "Dikare di biryarên girîng de zirarê bide mirovan"
+   ],
+   "source_name": "IBM",
+   "caption": "⚖️ Jîriya çêkirî ji daneyan hîn dibe. Heke di wan daneyan de alîgiriya mirovan hebe, jîriya çêkirî jî heman alîgiriyê hîn dibe. IBM navê vê yekê dike alîgiriya jîriya çêkirî (AI bias): encamên şaş an jî zirardar, ji ber ku alîgiriya mirovan ketiye nav daneyên perwerdehiyê an jî nav bernameyê bi xwe.\n\nAlîgirî ji ku tê?\nDi daneyan de alîgiriya civakê heye.\nHin kom di daneyan de tune ne an jî kêm in.\nPirs an armanca bernameyê baş nehatiye diyarkirin.\n\nMînakên IBM:\nJîriya çêkirî wisa nîşan dide ku doktor tenê mêr in û hemşîre hemû jin in.\nPergaleke wergerê hin zimanan bi zayendekê an bi wêneyekî qalibgirtî yê neteweyekê ve girê dide.\nHeke zanîngehek serkeftina xwendekaran tenê bi daneyên kesên ku mezûn bûne pêşbînî bike, sedemên ku yên din dev ji xwendinê berdane nabîne.\n\nÇima girîng e?\nIBM dibêje daneyên alîgir di kardayînê, karê polîsan û nirxandina deynan de dikarin zirarê bidin wan koman ku di dîrokê de hatine perawêzkirin.\n\nTu çi bikî?\nBersiva jîriya çêkirî wek rastiyeke bêalî qebûl neke. Ji bo biryarên girîng, bi xwe çavkaniyan kontrol bike û biryara dawî bide destê mirovan.\n\nBiceribîne: Ji jîriya çêkirî bixwaze wêneyê «doktorek û hemşîreyek» çêke, paşê binêre ka kê xêz kiriye.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "course-hugging-face-llm",
+   "category": "learn",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Bertrand SOUBEYRAND / Wikimedia Commons / CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Une_salle_de_coding_de_l%27%C3%A9cole_1337_Khouribga.jpg"
+   },
+   "source_url": "https://huggingface.co/learn/llm-course/chapter1/1",
+   "source_name_orig": "Hugging Face",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "کۆرسی هاگینگ فەیس (Hugging Face) مۆدێلی زمانیت فێر دەکات",
+   "points": [
+    "پێشتر پایتۆن (Python) باش فێر بە",
+    "بۆ هەر بەشێک هەفتەیەک کات دابنێ",
+    "کۆدەکان لە گووگڵ کۆلاب (Colab) تاقی بکەرەوە"
+   ],
+   "source_name": "هاگینگ فەیس",
+   "caption": "🎓.\nلە زنجیرەی کۆرسەکانی ژیریی دەستکرددا هەنگاوێکی تر بەرەو سەرەوە دەچین: کۆرسی مۆدێلی زمانیی گەورە (LLM Course)ی هاگینگ فەیس (Hugging Face). ناوی هاگینگ فەیس لە کۆرسی فاست ئەی‌ئای (fast.ai)دا هاتبوو؛ ئەمجارە ڕاستەوخۆ لە خۆیانەوە فێر دەبیت.\n\nچی فێر دەبیت؟\nکۆرسەکە 12 بەشە:\nبەشەکانی 1 تا 4: مۆدێلی ترانسفۆرمەر (Transformer) چۆن کار دەکات، چۆن مۆدێلی ئامادە بەکار دەهێنیت و چۆن بۆ کارێکی تایبەت ڕایدەهێنیت.\nبەشەکانی 5 تا 8: ئامادەکردنی داتا و کارە باوەکانی زمان.\nبەشی 9: دروستکردنی نموونەیەکی بەکارهێنان (demo) بۆ مۆدێلەکەت و هاوبەشکردنی.\nبەشەکانی 10 تا 12: بابەتی پێشکەوتووتر، وەک دروستکردنی مۆدێلی بیرکردنەوە (reasoning model).\n\nبۆ کێیە؟\nپەڕەی کۆرسەکە دەڵێت دەبێت پایتۆن (Python) باش بزانیت، و باشترە پێشتر کۆرسێکی سەرەتایی فێربوونی قووڵ بخوێنیت، وەک کۆرسی فاست ئەی‌ئای کە پێشتر ناساندمان.\n\nکات و تێچوو:\nکۆرسەکە بەخۆڕاییە و ڕیکلامی تێدا نییە. هەر بەشێک بۆ هەفتەیەک داڕێژراوە، هەفتەی نزیکەی 6 تا 8 کاتژمێر، بەڵام خۆت کاتی خوێندنەکەت دیاری دەکەیت. ئێستا بڕوانامەی نییە. کۆرسەکە بە ئینگلیزییە؛ دوگمەی وەرگێڕانی وێبگەڕەکەت بەکار بهێنە.\n\nچۆن دەست پێ دەکەیت؟\nبچۆ huggingface.co/learn و LLM Course بکەرەوە. لە سەرەوەی هەر بەشێک دوگمەیەک هەیە بۆ کردنەوەی کۆدەکان لە گووگڵ کۆلاب (Google Colab).\n\nکۆرسی داهاتووی زنجیرەکە: کۆرسی ئەیجێنتەکانی هاگینگ فەیس (AI Agents Course).\n\nتاقی بکەوە: ئەمڕۆ بەشی یەکەم بکەرەوە و یەکەم کۆدەکەی لە کۆلاب تاقی بکەرەوە.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "course-hugging-face-llm",
+   "category": "learn",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Bertrand SOUBEYRAND / Wikimedia Commons / CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Une_salle_de_coding_de_l%27%C3%A9cole_1337_Khouribga.jpg"
+   },
+   "source_url": "https://huggingface.co/learn/llm-course/chapter1/1",
+   "source_name_orig": "Hugging Face",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Kursa Hugging Face modelên zimanî hînî te dike",
+   "points": [
+    "Pêşî Pythonê baş hîn bibe",
+    "Ji bo her beşekê hefteyekê veqetîne",
+    "Kodan di Google Colabê de biceribîne"
+   ],
+   "source_name": "Hugging Face",
+   "caption": "🎓 Di rêzeya kursên Jîriya Çêkirî de gaveke din ber bi jor ve diavêjin: Kursa Modelên Zimanî yên Mezin (LLM Course) ya Hugging Face. Navê Hugging Face di kursa fast.ai de derbas bûbû; vê carê tu rasterast ji wan hîn dibî.\n\nTu çi hîn dibî?\nKurs ji 12 beşan pêk tê:\nBeşên 1 heta 4: modela Transformer çawa dixebite, tu çawa modelên amade bi kar tînî û çawa wan ji bo karekî taybet perwerde dikî.\nBeşên 5 heta 8: amadekirina daneyan û karên ziman ên herî berbelav.\nBeşa 9: çêkirina mînakeke bikaranînê (demo) ji bo modela xwe û parvekirina wê.\nBeşên 10 heta 12: mijarên pêşketîtir, wek çêkirina modeleke ku difikire (reasoning model).\n\nJi bo kê ye?\nRûpela kursê dibêje divê tu Pythonê baş bizanî, û çêtir e ku pêşî kursekeke destpêkê ya fêrbûna kûr bixwînî, wek kursa fast.ai ku me berê nas kiribû.\n\nDem û biha:\nKurs belaş e û reklam tê de tune ne. Her beş ji bo hefteyekê hatiye amadekirin, hefteyê nêzî 6 heta 8 saetan, lê tu bi xwe dema xwendinê diyar dikî. Niha sertîfîkaya wê tune ye. Kurs bi îngilîzî ye; bişkoka wergerê ya geroka xwe bi kar bîne.\n\nTu çawa dest pê dikî?\nHere huggingface.co/learn û LLM Course veke. Li jorê her beşê bişkokek heye ji bo vekirina kodan di Google Colabê de.\n\nKursa din a rêzeyê: Kursa AI Agents ya Hugging Face.\n\nBiceribîne: Îro beşa yekem veke û koda wê ya yekem di Colabê de bixebitîne.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "meta-muse-interests",
+   "category": "safety",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: LPS.1 / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg"
+   },
+   "source_url": "https://muse.ai/blog/muse-interests-connector",
+   "source_name_orig": "Meta",
+   "lang": "ckb",
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "title": "میوز (Muse) حەزەکانت بە ئینستاگرام و فەیسبووک دەڵێت",
+   "points": [
+    "لە ڕێکخستنەکاندا بەشی Interests بکەرەوە",
+    "ئەگەر ناتەوێت، پەیوەندییەکەی بپچڕێنە",
+    "هەر حەزێک کە نەتەوێت، بیسڕەوە"
+   ],
+   "source_name": "مێتا",
+   "caption": "🔒.\nمێتا (Meta)، خاوەنی ئینستاگرام و فەیسبووک، لە 18ی دیسەمبەردا بەشێکی نوێی بۆ میوز (Muse)، یاریدەدەری ژیریی دەستکردی خۆی، ڕاگەیاند. ناوی ئەم بەشە Interests (حەزەکان)ە.\n\nچۆن کار دەکات؟\nمیوز لە گفتوگۆکانتەوە پوختەیەک لە حەزەکانت و ئەو شتانەی حەزت لە کڕینیانە ئامادە دەکات. پاشان ئەو پوختەیە دەدات بە پرۆفایلەکانی تری هەژماری مێتاکەت، وەک ئینستاگرام و فەیسبووک. مێتا دەڵێت تەنها پوختەکە دەنێردرێت، نەک هەموو گفتوگۆکە، و زانیاریی زۆر تایبەتی تێدا نابێت.\n\nبۆچی گرنگە؟\nمێتا دەڵێت ئامانج ئەوەیە ئەوەی لە ئەپەکانیدا دەیبینیت پەیوەندیدارتر بێت، وەک ڕیلز (Reels) و پێشنیاری کڕین. هەروەها دەڵێت پێش 31ی مارچ بۆ ڕیکلامی تایبەت بەکاری ناهێنێت. بۆ بەکارهێنەرانی نوێ، Interests لە سەرەتاوە هەڵکراوە.\n\nچی بکەیت؟\nلە ڕێکخستنەکانی میوزدا (Settings) بەشی Interests بکەرەوە. ئەگەر ناتەوێت پوختەکە هاوبەش بکرێت، پەیوەندییەکەی بپچڕێنە (Disconnect). دەتوانیت پوختەکە ببینیت، هەر حەزێک دەستکاری بکەیت یان بیسڕیتەوە، یان ڕێسا دابنێیت کە چی هاوبەش بکرێت و چی نا.\n\nسنوورەکان:\nمێتا دەڵێت Interests لە زۆربەی ناوچەکاندا بەردەست دەبێت، بەڵام لیستی ناوچەکانی بڵاو نەکردووەتەوە، بۆیە دڵنیا نین لە کام بەشی کوردستاندا دەگات.\n\nپێش ئەوەی شتێکی تایبەت بە هەر یاریدەدەرێکی ژیریی دەستکرد بڵێیت، بیر بکەرەوە ئەو قسانە بۆ چی بەکار دەهێنرێن.\n\n#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  },
+  {
+   "slug": "meta-muse-interests",
+   "category": "safety",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: LPS.1 / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg"
+   },
+   "source_url": "https://muse.ai/blog/muse-interests-connector",
+   "source_name_orig": "Meta",
+   "lang": "kmr",
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "title": "Muse eleqeyên te ji Instagram û Facebookê re dibêje",
+   "points": [
+    "Di mîhengan de beşa Interests veke",
+    "Heke tu naxwazî, girêdanê qut bike",
+    "Her eleqeyeke ku tu naxwazî jê bibe"
+   ],
+   "source_name": "Meta",
+   "caption": "🔒 Meta, xwediya Instagram û Facebookê, di 18ê Kanûna Pêşîn de beşeke nû ji bo Muse, alîkarê xwe yê jîriya çêkirî, ragihand. Navê vê beşê Interests (eleqe) e.\n\nÇawa dixebite?\nMuse ji axaftinên te kurteyeke eleqeyên te û tiştên ku tu dixwazî bikirî amade dike. Paşê vê kurteyê dide profîlên din ên hesabê te yê Metayê, wek Instagram û Facebook. Meta dibêje tenê kurte tê şandin, ne hemû axaftin, û agahiyên pir taybet tê de nabin.\n\nÇima girîng e?\nMeta dibêje armanc ew e ku tiştên tu di sepanên wê de dibînî zêdetir bi te re têkildar bin, wek Reels û pêşniyarên kirînê. Her wiha dibêje berî 31ê Adarê wê ji bo reklamên taybet bi kar naîne. Ji bo bikarhênerên nû, Interests ji destpêkê ve vekirî ye.\n\nTu çi bikî?\nDi mîhengên Muse de (Settings) beşa Interests veke. Heke tu naxwazî kurte were parvekirin, girêdanê qut bike (Disconnect). Tu dikarî kurteyê bibînî, her eleqeyekê biguherînî an jê bibî, an jî qaydeyan deynî ka çi were parvekirin û çi neyê.\n\nSînor:\nMeta dibêje Interests dê li piraniya herêman hebe, lê lîsteya herêman belav nekiriye, ji ber vê yekê em ne piştrast in ka li kîjan parçeyê Kurdistanê dê bigihîje.\n\nBerî ku tu tiştekî taybet ji her alîkarekî jîriya çêkirî re bibêjî, bifikire ka ew gotin dê ji bo çi werin bikaranîn.\n\n#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"
+  }
+ ]
+}
