@@ -71,7 +71,7 @@ def messages(p, km=None):
                "telegram": km.get("telegram") or km["caption"]}
     src = p.get("source_url", "")
     credit = ((p.get("photo") or {}).get("credit") or "").removeprefix("Photo:").strip()
-    album = f"<b>{E(p['title'])}</b>\n<b>{E(lat.get('title', ''))}</b>".strip()
+    album = "\n".join(f"<b>{E(t)}</b>" for t in (p["title"], lat.get("title")) if t)
     ck = body(p.get("telegram") or p["caption"])  # "telegram": a fuller text for the channel (owner, 2026-12-09)
     # The source's own name, as the source writes it (house rule: «سەرچاوە: Anthropic», not a Kurdish rendering)
     orig = (p.get("source_name_orig") or lat.get("source_name") or p.get("source_name", "")).strip()
@@ -146,6 +146,13 @@ def main():
                 print(f"SKIP {slug}: already on Telegram."); continue
             twin = d / f'{i + 1:02d}-{p["slug"]}.jpg' if km else d / f"{slug}-latin.jpg"
             cards = [c for c in (d / f"{slug}.jpg", twin) if c.exists()]
+            for n in range(2, len(p.get("slides") or []) + 2):  # a carousel post (owner, 2026-12-21): all its slides, one album
+                f = d / f"{slug}-s{n}.jpg"
+                if not f.exists():
+                    raise SystemExit(f"{slug}: slide {n} is missing ({f.name}).")
+                cards.append(f)
+            if len(cards) > 10:
+                raise SystemExit(f"{slug}: {len(cards)} pictures; a Telegram album holds 10.")
             if not cards:
                 print(f"SKIP {slug}: no rendered card."); continue
             album, text = messages(p, km)

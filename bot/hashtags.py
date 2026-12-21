@@ -8,16 +8,16 @@ So every caption ends with at most 5 hashtags, most useful first:
   3. a Kurdish-community or topic tag people really use (#Kurdish, #KurdishCanadian, #KurdishCulture, #AI)
   4. a seasonal tag only in its season (#ŞewÇile and #YaldaNight in December, #Newroz in March)
   5. ONE brand tag, last: #کوردەماڵان (Sorani page), #Kurdemalan (Kurmanji page)
-AI4Kurdistan has the owner's own fixed line (AI4K_PROMPT.md §5, 2026-12-11): exactly these 5, nothing else:
-  Sorani post   #ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي
-  Kurmanji post #JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي
+AI4Kurdistan (the owner, 2026-12-21, replaces the fixed line of 2026-12-11): Kurdish and Farsi hashtags chosen for EACH
+story, never the same line every time; 4 or 5 tags, at most 2 of them general AI tags, the rest about this story's own
+subject. See AI4K_PROMPT.md §5.
 Dengikurd (owner, 2026-12-14): a mix of the three languages, exactly like
   #Kindergeld #Deutschland #کوردانی_ئاڵمان #KurdênAlman #KurdemalanDE
   (German topic or place tags first, then one Sorani tag, one Kurmanji tag, #KurdemalanDE last (Kurdemalan DE, renamed from Dengikurd 2026-12-14)).
 Never a "free" hashtag (#بەخۆڕایی, #بەلاش, #Belaş, #Free), never two brand tags.
 
     python bot/hashtags.py check posts.json      # what wordcheck.py runs
-    python bot/hashtags.py retro ckb|kmr|ai4k [OUT.md]
+    python bot/hashtags.py retro ckb|kmr [OUT.md]
         lists the posts live on that Instagram account (needs the Instagram auth, as publish.py) and gives each one a
         new hashtag line by these rules, for the owner to paste in the Instagram app (the API cannot edit captions).
 """
@@ -29,8 +29,9 @@ BRAND = {"ckb": "#کوردەماڵان", "kmr": "#Kurdemalan", "ai4k": "#AI4Kurd
 OLD_BRAND = {"#کوردەماڵان", "#کوردانی_کەنەدا", "#Kurdemalan", "#KurdênKanadayê", "#AI4Kurdistan", "#Dengikurd", "#KurdemalanDE", "#KurdemalanSE"}
 BANNED = {"#بەخۆڕایی", "#بەلاش", "#بێبەرامبەر", "#belaş", "#free", "#freeevent", "#freeevents"}
 DEFAULT_EN = {"ckb": "#Canada", "kmr": "#Canada", "de": "#Deutschland", "se": "#Sverige"}
-AI4K = {"ckb": "#ژیریی_دەستکرد #JîriyaÇêkirî #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي",
-        "kmr": "#JîriyaÇêkirî #ژیریی_دەستکرد #هوش_مصنوعی #yapayzeka #الذكاء_الاصطناعي"}
+# AI4Kurdistan: the general AI tags. At most 2 per post, so that at least 2 tags are about the story itself.
+AI4K_GENERAL = {"#ژیریی_دەستکرد", "#ژیری_دەستکرد", "#jîriyaçêkirî", "#هوش_مصنوعی"}
+AI4K_REPEAT_DAYS = 14  # no other story of the last 14 days may have the same set of tags
 
 
 def dialect(caption):
@@ -52,14 +53,70 @@ def latin(t):
     return bool(re.search(r"[A-Za-z]", t))
 
 
+def script(t):
+    """Language of a hashtag: "ckb", "fa", "ar" or "latin" (by its letters)."""
+    if not re.search(r"[\u0600-\u06ff]", t):
+        return "latin"
+    if re.search(r"[ێۆەڕڵڤ]|وو|کورد|[#_]ئ", t):
+        return "ckb"
+    if re.search(r"[ةيكىأإؤ]", t) or re.match(r"#ال", t):
+        return "ar"
+    return "fa"
+
+
+def ai4k_problems(ts, lang):
+    err, kinds = [], [script(t) for t in ts]
+    if not 4 <= len(ts) <= MAX:
+        err.append(f"{len(ts)} hashtags: AI4Kurdistan uses 4 or 5")
+    general = [t for t in ts if t.lower() in AI4K_GENERAL]
+    if len(general) > 2:
+        err.append(f"at most 2 general AI tags, not {' '.join(general)}: use tags about this story's own subject")
+    if lang not in [{"latin": "kmr"}.get(k, k) for k in kinds]:
+        err.append("add a tag in the post's own dialect (" + ("Sorani" if lang == "ckb" else "Kurmanji") + ")")
+    if "fa" not in kinds:
+        err.append("add a Farsi tag (e.g. #امنیت_سایبری, #برنامه_نویسی, #آموزش_هوش_مصنوعی)")
+    bad = [t for t, k in zip(ts, kinds) if k == "ar" or t.lower() in ("#yapayzeka", "#yapayzekâ")
+           or (k == "latin" and lang == "ckb")]
+    if bad:
+        err.append(f"Kurdish and Farsi hashtags only (the owner, 2026-12-21), not {' '.join(bad)}")
+    if any("\u200c" in t or "-" in t for t in ts):
+        err.append("Instagram cuts a hashtag at a short space (ZWNJ) or a hyphen: join the words with «_»")
+    bad = [t for t in ts if t in OLD_BRAND]
+    if bad:
+        err.append(f"no brand tag on AI4Kurdistan: {' '.join(bad)}")
+    return err
+
+
+def ai4k_repeats(path, data):
+    """Errors for AI4Kurdistan stories whose hashtags are the same set as another story's (this run or the last 14 days)."""
+    import datetime
+    path, seen = pathlib.Path(path).resolve(), {}
+    folder = pathlib.Path(__file__).resolve().parent.parent / "images/ai4k"
+    today = datetime.date.fromisoformat(data["date"]) if data.get("date") else datetime.date.today()
+    for f in sorted(folder.glob("*/posts.json")):
+        m = re.match(r"\d{4}-\d\d-\d\d", f.parent.name)
+        if f.resolve() == path or not m or abs((today - datetime.date.fromisoformat(m.group(0))).days) > AI4K_REPEAT_DAYS:
+            continue
+        try:
+            old = json.loads(f.read_text(encoding="utf-8")).get("posts", [])
+        except (ValueError, OSError):
+            continue
+        for p in old:
+            seen.setdefault(frozenset(t.lower() for t in tags(p.get("caption", ""))), p.get("slug"))
+    err = []
+    for p in data.get("posts", []):
+        key = frozenset(t.lower() for t in tags(p.get("caption", "")))
+        if key and seen.get(key, p.get("slug")) != p.get("slug"):
+            err.append((p.get("slug"), f"the same hashtags as the story «{seen[key]}»: choose tags for this story"))
+        seen.setdefault(key, p.get("slug"))
+    return err
+
+
 def problems(caption, edition, duo=False):
     """Errors that must stop publishing, and warnings."""
     ts, err, warn = tags(caption), [], []
     if edition == "ai4k":
-        want = AI4K[dialect(caption)]
-        if ts != want.split():
-            err.append(f"AI4Kurdistan uses exactly this line (owner): {want}")
-        return err, warn
+        return ai4k_problems(ts, dialect(caption)), warn
     if len(ts) > MAX:
         err.append(f"{len(ts)} hashtags: Instagram allows {MAX}. Keep the {MAX} most useful (see bot/hashtags.py)")
     bad = [t for t in ts if t.lower() in BANNED]
@@ -106,8 +163,6 @@ def problems(caption, edition, duo=False):
 
 def new_line(old, edition, caption=""):
     """A rule-following hashtag line built from a post's old hashtags (for posts already live)."""
-    if edition == "ai4k":
-        return AI4K[dialect(caption)]
     keep = [t for t in old if t not in OLD_BRAND and t.lower() not in BANNED]
     en = [t for t in keep if latin(t)]
     ku = [t for t in keep if not latin(t)]
@@ -137,10 +192,15 @@ def check_file(path):
             bad += 1; print(f'{p.get("slug")} hashtags: {e}')
         for w in warn:
             print(f'WARN {p.get("slug")} hashtags: {w}')
+    if data.get("brand") == "ai4k":
+        for slug, e in ai4k_repeats(path, data):
+            bad += 1; print(f"{slug} hashtags: {e}")
     return bad
 
 
 def retro(edition, out=None):
+    if edition == "ai4k":
+        raise SystemExit("AI4Kurdistan: the hashtags are chosen by hand for each story since 2026-12-21; no automatic line.")
     sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
     import publish as P  # Instagram auth as in publish.py (never printed)
     ig = P.check(edition)
