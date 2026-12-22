@@ -350,7 +350,7 @@ def live_twin(ig_id, caption):
 
 def publish_all(data, img_dir, lab, lang, main_id, posted, gh, dry, log, kmr_id=None):
     for i, p in enumerate(data["posts"], 1):
-        slug = f'{i:02d}-{p["slug"]}'
+        slug = p.get("_slug") or f'{i:02d}-{p["slug"]}'
         src = p.get("source_url", "")
         if not src.startswith("http") or not p.get("source_name"):
             raise SystemExit(f"{slug}: every post needs source_name and source_url.")
