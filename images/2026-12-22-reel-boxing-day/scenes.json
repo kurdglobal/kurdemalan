@@ -1,0 +1,55 @@
+[
+ {
+  "k": "cv",
+  "photo": "photo-mcarthurglen.jpg",
+  "pos": "50% 40%",
+  "cr": "Photo: mcarthurglen.com",
+  "ck": "بۆکسینگ دەی: ڕۆژی بۆکسێن نییە، ڕۆژی بازاڕە!",
+  "hc": 2,
+  "km": "Boxing Day: ne roja boksê ye, roja bazarê ye!",
+  "hk": 2
+ },
+ {
+  "photo": "photo-letter-carrier.jpg",
+  "pos": "100% 5%",
+  "cr": "Photo: postalmuseum.org",
+  "ck": "«بۆکس» واتە سندووق",
+  "ct": "ڕۆژی دوای کریسمس، دیارییان دەدا بە پۆستەچی و خزمەتکار",
+  "km": "«Box» yanî qutî",
+  "kt": "Roja piştî Noelê, diyarî didan postevan û xizmetkaran",
+  "size": "130%"
+ },
+ {
+  "photo": "photo-queue.jpg",
+  "pos": "42% 50%",
+  "cr": "Photo: torontosun.com",
+  "ck": "پشووی فەرمی نییە",
+  "ct": "لە بی‌سی، 26ی دیسەمبەر بە یاسا ڕۆژێکی ئاساییی کارە",
+  "km": "Ne betlaneya fermî ye",
+  "kt": "Li BCyê, 26ê Dîsêmbir rojeke kar a asayî ye"
+ },
+ {
+  "photo": "photo-metrotown.jpg",
+  "pos": "50% 18%",
+  "cr": "Photo: tripadvisor.com",
+  "ck": "8ی بەیانی تا 9ی شەو",
+  "ct": "مۆڵی مێترۆتاون و مەک‌ئارتەرگلێن بەم کاتە کراوەن",
+  "km": "8ê sibê heta 9ê şevê",
+  "kt": "Metrotown û McArthurGlen vekirî ne"
+ },
+ {
+  "photo": "photo-sale-bag.jpg",
+  "pos": "52% 50%",
+  "cr": "Photo: pexels.com",
+  "ck": "پێش کڕین بپرسە",
+  "ct": "ئایا دەتوانم ئەم شتە بگەڕێنمەوە؟ پسوولەکەش هەڵبگرە",
+  "km": "Berî kirînê bipirse",
+  "kt": "Gelo ez dikarim vî tiştî vegerînim? Fîşê jî hilîne"
+ },
+ {
+  "k": "end",
+  "photo": "photo-mcarthurglen.jpg",
+  "ck": "درێژەکەی لە کەپشندایە",
+  "km": "Hûrgulî di nivîsa jêrîn de"
+ }
+]

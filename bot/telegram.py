@@ -61,7 +61,7 @@ def api(method, fields=None, files=None):
             body += f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
         for k, path in files.items():
             body += (f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"; filename="{pathlib.Path(path).name}"\r\n'
-                     f"Content-Type: image/jpeg\r\n\r\n").encode() + pathlib.Path(path).read_bytes() + b"\r\n"
+                     f"Content-Type: {'video/mp4' if str(path).endswith('.mp4') else 'image/jpeg'}\r\n\r\n").encode() + pathlib.Path(path).read_bytes() + b"\r\n"
         body += f"--{boundary}--\r\n".encode()
         req = urllib.request.Request(url, data=body, headers={"Content-Type": f"multipart/form-data; boundary={boundary}"})
     else:
