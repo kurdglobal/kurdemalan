@@ -165,6 +165,10 @@ def main():
             card = d / f"{slug}.jpg"
             if not card.exists():
                 print(f"SKIP {slug}: no rendered card."); continue
+            cards = [card] + [d / f"{slug}-s{n}.jpg" for n in range(2, len(p.get("slides") or []) + 2)]
+            lost = [c.name for c in cards if not c.exists()]
+            if lost:
+                raise SystemExit(f"{slug}: slides are not rendered: {lost}. Run bot/render.py again.")
             head, text = messages(p)
             if "--replace" in sys.argv:
                 mid = posted.get(src)
@@ -194,10 +198,16 @@ def main():
                 print(f"SKIP {slug}: already on Telegram."); continue
             if visible(head) > 1024 or visible(text) > 4096:
                 raise SystemExit(f"{slug}: too long for Telegram ({visible(head)}/1024, {visible(text)}/4096).")
-            print(f"--- {slug} (photo caption {visible(head)}, text {visible(text)} chars)\n{head}\n\n{text}\n")
+            print(f"--- {slug} ({len(cards)} picture(s), photo caption {visible(head)}, text {visible(text)} chars)\n{head}\n\n{text}\n")
             if dry:
                 continue
-            r = tg.api("sendPhoto", {"chat_id": CHANNEL, "caption": head, "parse_mode": "HTML"}, {"photo": card})
+            if len(cards) > 1:  # a guide carousel: all its slides in one album
+                media = [{"type": "photo", "media": f"attach://p{k}"} for k in range(len(cards))]
+                media[0]["caption"], media[0]["parse_mode"] = head, "HTML"
+                r = tg.api("sendMediaGroup", {"chat_id": CHANNEL, "media": json.dumps(media, ensure_ascii=False)},
+                           {f"p{k}": c for k, c in enumerate(cards)})[0]
+            else:
+                r = tg.api("sendPhoto", {"chat_id": CHANNEL, "caption": head, "parse_mode": "HTML"}, {"photo": card})
             time.sleep(2)
             t = tg.api("sendMessage", {"chat_id": CHANNEL, "text": text, "parse_mode": "HTML",
                                        "link_preview_options": {"is_disabled": True}})
