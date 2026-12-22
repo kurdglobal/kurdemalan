@@ -71,14 +71,15 @@ def rtl_fix(caption):
     """Instagram mis-aligns Kurdish lines that start with an emoji/symbol. House style:
     put the emoji and a dot on their own line, then the text on the next line:
         "🇨🇦 لە 1ی دیسەمبەر..."  ->  "🇨🇦." + newline + "لە 1ی دیسەمبەر..."
-    Link lines (🔗 https://...) and hashtag lines are left alone."""
+    Link lines (🔗 https://...) and hashtag lines are left alone.
+    So is a line that opens with a quotation mark or bracket («بۆکس» was split in two, 2026-12-22)."""
     out = []
     for line in caption.split("\n"):
         i = 0
         while i < len(line) and not line[i].isspace() and not line[i].isalnum():
             i += 1
         lead, rest = line[:i], line[i:].strip()
-        if (lead and rest and not lead.startswith("#") and not rest.startswith(("http", "#"))
+        if (lead.strip("«»‹›“”„‘’\"'()[]") and rest and not lead.startswith("#") and not rest.startswith(("http", "#"))
                 and any(c.isalpha() for c in rest)):  # a line of only symbols (the «— — —» separator) stays as it is
             out.append(lead.rstrip(".") + ".")
             out.append(rest)
