@@ -488,6 +488,15 @@ MORE_CSS = (".tag.cat-safety{color:#fffaf0}"
             "html[dir=ltr] .more{font-family:Slab;font-weight:500;font-size:30px;padding:10px 26px}")
 
 
+def ai4k_handle(brand, lang):
+    """AI4Kurdistan's Kurmanji page (the owner, 2026-12-22): its own handle on the Kurmanji cards, once config.json switches it on."""
+    if lang != "kmr" or not str(brand or "").startswith("ai4k"):
+        return None
+    ed = json.loads(pathlib.Path(__file__).with_name("config.json").read_text(encoding="utf-8"))["editions"]
+    ke = ed["ai4k"].get("kmr_edition")
+    return "@" + ed[ke]["instagram_username"] if ke else None
+
+
 def card_html(p, date_label, photo_uri=None, lang="ckb", brand=None):
     """Layouts (p["layout"]): photo cards -> "clean" (default, Hawlati style), "panel", "poster", "split"; no photo -> "classic".
     Vary layouts across a day's posts; all keep white-on-dark (or dark-on-light) high contrast."""
@@ -500,7 +509,7 @@ def card_html(p, date_label, photo_uri=None, lang="ckb", brand=None):
     B = BRANDS.get(brand or "") or {}
     if B:
         en = B.get("en_latn", B["en"]) if lang == "ckb-latn" else B.get("en_kmr", B["en"]) if lang == "kmr" else B["en"]
-        L = dict(L, page=B.get("name_kmr", B["name"]) if lang in LTR else B["name"], en=e(en), handle=B["handle"])
+        L = dict(L, page=B.get("name_kmr", B["name"]) if lang in LTR else B["name"], en=e(en), handle=ai4k_handle(brand, lang) or B["handle"])
         if B.get("regions"):
             L = dict(L, regions=B.get("regions_kmr") if lang in LTR else {k: v[0] for k, v in B["regions"].items()})
         color = B.get("colors", {}).get(p.get("category"), color)

@@ -46,6 +46,11 @@ def account(lang):
     return a["instagram_username"], a.get("ig_user_id")
 
 
+def kmr_edition(acct):
+    """The edition that gets the Kurmanji twins of this one («ai4k» -> «ai4k_k»), or None when they share one page."""
+    return CONFIG.get("editions", {}).get(acct or "", {}).get("kmr_edition")
+
+
 STOPPED = {"kurdemalan.ca_k"}  # the owner, 2026-12-14: «stop posting on instagram.com/kurdemalan.ca_k»
 
 
@@ -313,11 +318,17 @@ def main():
     print("Publishing limit:", lim)
     recent = api("GET", f"{ig_id}/media", fields="id,caption,timestamp", limit=50).get("data", [])
     posted = already_posted(recent)
+    # Kurmanji twins on their own page (AI4Kurdistan, the owner, 2026-12-22): checked before anything is published
+    kid, ke = ig_id, kmr_edition(data.get("account"))
+    if ke and any(p.get("lang") == "kmr" for p in data["posts"]):
+        kid = check(ke)
+        krec = api("GET", f"{kid}/media", fields="id,caption,timestamp", limit=50).get("data", [])
+        posted = {k for k in posted if k[1] != "kmr"} | {k for k in already_posted(krec) if k[1] == "kmr"}
     gh = github_publish_images(img_dir)
     print("GitHub image hosting:", "on" if gh else "off")
     log = []
     try:
-        publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log)
+        publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log, kid)
     finally:
         save_log(img_dir, log)  # also when a post fails half-way, so the posts already live are recorded
 
@@ -337,7 +348,7 @@ def live_twin(ig_id, caption):
     return None
 
 
-def publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log):
+def publish_all(data, img_dir, lab, lang, main_id, posted, gh, dry, log, kmr_id=None):
     for i, p in enumerate(data["posts"], 1):
         slug = f'{i:02d}-{p["slug"]}'
         src = p.get("source_url", "")
@@ -345,6 +356,7 @@ def publish_all(data, img_dir, lab, lang, ig_id, posted, gh, dry, log):
             raise SystemExit(f"{slug}: every post needs source_name and source_url.")
         plang = p.get("lang") or lang  # AI4Kurdistan (owner, 2026-12-10): a Sorani post, then its Kurmanji twin, same account
         plab = LABELS[plang]
+        ig_id = kmr_id if kmr_id and p.get("lang") == "kmr" else main_id
         if (src, plang) in posted and "--repost" not in sys.argv:  # --repost: a re-made card (the owner deletes the old post)
             print(f"SKIP {slug}: already posted (this source is in a live {plang} post).")
             continue

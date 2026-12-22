@@ -13,6 +13,10 @@
    "ig_user_id": "17841413209655159",
    "telegram_channel": "@AI4Kurdistan"
   },
+  "ai4k_k": {
+   "instagram_username": "ai4kurdistan_k",
+   "note": "Kurmanji page of AI4Kurdistan (owner, 2026-12-22). NOT ACTIVE until the page is on the Instagram token: to switch it on, add \"kmr_edition\": \"ai4k_k\" to the ai4k edition; publish.py then sends every \"lang\": \"kmr\" post there and render.py writes its handle on those cards."
+  },
   "de": {
    "instagram_username": "kurdemalan.de",
    "note": "Kurdemalan DE (formerly Dengikurd; owner, 2026-12-12, renamed 2026-12-14): news for Kurds in Germany. Since 2026-12-14 ONE post per story with both dialects (duo card: Sorani headline, Kurmanji headline; caption Sorani, — — —, Kurmanji), all details in the caption (no Telegram since 2026-12-21); posts.json \"brand\": \"de\", \"account\": \"de\", each post has a \"kmr\" object; run instructions bot/DE_PROMPT.md",
