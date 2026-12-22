@@ -42,7 +42,8 @@ ones. Places, events and sports: only the ones worth it, at most 1 a day, in B.C
 **Carousel for guides, about 3 a week, in the evening run:** a «know Canadian life» or how-to post with steps is a carousel: the
 two-dialect card is slide 1, then `"slides"`: 3 or 4 of `{"title","text","kmr":{"title","text"}}`, at most 20 words per slide in both
 dialects together (render.py stops if there are more); details in the caption and on Telegram; the last slide says what to do.
-render.py makes `<slug>-s2.jpg`…, publish.py posts them as one carousel. News stays one card. Example: images/2026-12-22-guide.
+render.py makes `<slug>-s2.jpg`… and puts an arrow on the cover and every slide but the last (the owner, 2026-12-21: people must see it is a
+carousel; check that it covers no text), publish.py posts them as one carousel. News stays one card. Example: images/2026-12-22-guide.
 No Reels in the runs (a Reel is made by hand, bot/reel.py).
 Use `"region": "bc"` or `"ca"`; for world and AI news leave `region` out. Quiet hours do not need posts.
 

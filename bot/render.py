@@ -793,6 +793,14 @@ def auto_hi_color(photo, text_pos=None, pos=None, colors=None):
     return min(HI_COLORS, key=lambda c: clash(c[1]) + c[2])[0]
 
 
+def swipe(color, top):
+    """The arrow on a carousel's cover and slides, so people see there is more to swipe to (the owner, 2026-12-21)."""
+    return (f'<div style="position:absolute;right:26px;top:{top}px;width:104px;height:104px;border-radius:50%;background:{color};color:#10131c;'
+            'display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 7px rgba(255,255,255,.28),0 6px 22px rgba(0,0,0,.55);z-index:9">'
+            '<svg viewBox="0 0 24 24" width="66" height="66"><path d="M4 12h15m0 0l-6.5-6.5M19 12l-6.5 6.5" fill="none" stroke="currentColor" '
+            'stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>')
+
+
 def _duo_page(p, km, B, st, photo_uri, extra_css="", body_vars=""):
     e = html.escape
     logo = (f'<div class="badge">{sun()}<div><div class="nm">{e(B["name"])}</div><div class="en">{e(B["en"])}</div></div></div>')
@@ -824,6 +832,7 @@ def _duo_page(p, km, B, st, photo_uri, extra_css="", body_vars=""):
                if "textsplit" in body_cls else
                f'<div class="block"><h1>{_hi(p["title"], p.get("highlight"))}</h1><div class="bar"></div>'
                f'<h2>{_hi(km["title"], km.get("highlight"))}</h2></div>')
+            + (swipe(p.get("hi_color") or p.get("_hic") or "#fecc00", 540) if p.get("slides") else "")
             + f'<div class="stripe"></div><div class="foot"><span class="src">Çavkanî/<bdi>سەرچاوە</bdi>: <b>{e(src_ck)}</b></span>'
               f'<span class="h">{e(B["handle"])}</span></div></body></html>')
 
@@ -870,6 +879,7 @@ def slide_html(p, s, n, total, photo_uri, brand):
             f'<div class="badge">{sun()}<div><div class="nm">{e(B["name"])}</div><div class="en">{e(B["en"])}</div></div></div>'
             f'<div class="cnt">{n}/{total}</div><div class="sl"><h1>{_hi(s["title"], "")}</h1><div class="tx">{_hi(s.get("text", ""), "")}</div>'
             f'<div class="bar"></div><h2>{_hi(k["title"], "")}</h2><div class="tk">{_hi(k.get("text", ""), "")}</div></div>'
+            + (swipe(p.get("hi_color") or p.get("_hic") or "#fecc00", 1112) if n < total else "") +
             f'<div class="stripe"></div><div class="foot"><span class="src">Çavkanî/<bdi>سەرچاوە</bdi>: '
             f'<b>{e(p.get("source_name_orig") or p.get("source_name", ""))}</b></span><span class="h">{e(B["handle"])}</span></div></body></html>')
 
