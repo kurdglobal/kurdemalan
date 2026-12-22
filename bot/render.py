@@ -992,6 +992,19 @@ def main():
         pg = br.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=1)
         jobs = []
         for i, p in enumerate(data["posts"], 1):
+            if data.get("brand") == "ai4k" and p.get("slides"):
+                # AI4Kurdistan carousel (the owner, 2026-12-22): cover + 2-4 slides {"title", "points", "photo"}; {slug}-s2.jpg ...
+                if not 2 <= len(p["slides"]) <= 4:
+                    raise SystemExit(f'{p["slug"]}: an AI4K carousel is the cover + 2 to 4 "slides" (a Telegram album holds 10 cards).')
+                jobs.append((i, {**p, "more": False, "_arrow": True}, p.get("lang") or lang, ""))
+                for n, s in enumerate(p["slides"], 2):
+                    last = n == len(p["slides"]) + 1
+                    q = {k: v for k, v in p.items() if k not in ("photo", "layout", "table", "note", "more")}
+                    q.update(s, _arrow=not last, layout="panel" if s.get("photo") else "classic")
+                    if not last:
+                        q["more"] = False  # only the last card says that the rest is in the caption
+                    jobs.append((i, q, p.get("lang") or lang, f"-s{n}"))
+                continue
             jobs.append((i, p, p.get("lang") or lang, ""))
             if p.get("latin"):  # AI4Kurdistan: slide 2 = the same post in Latin letters
                 jobs.append((i, {**p, **p["latin"]}, "ckb-latn", "-latin"))
@@ -1043,7 +1056,7 @@ def main():
             over = pg.evaluate("(() => { const f=document.querySelector('.foot').getBoundingClientRect();"
                                " const m=document.querySelector('.main');"
                                " return f.bottom > 1351 || m.scrollHeight > m.clientHeight + 1; })()")
-            if str(brand or "").startswith("ai4k") and data.get("carousel") and i < len(data["posts"]):
+            if str(brand or "").startswith("ai4k") and (p.get("_arrow") or data.get("carousel") and i < len(data["posts"])):
                 if not pg.evaluate(AI4K_SWIPE_JS + f"({json.dumps(swipe('#c9a227', 0))})"):
                     print(f"NO ROOM for the carousel arrow on {slug}: shorten the text")
                     bad.append(slug)

@@ -1,4 +1,4 @@
-# AI4Kurdistan run: instructions for the cloud agent (live since 2026-12-09; scheduled 2 runs a day)
+# AI4Kurdistan run: instructions for the cloud agent (live since 2026-12-09; 3 stories a day in 2 runs since 2026-12-22)
 
 AI4Kurdistan (instagram.com/AI4Kurdistan, handle @AI4Kurdistan) is the owner's second page. It is made by the same bot and code as Kurdemalan.
 Its aim (the owner, 2026-12-09) is to publish the latest important, valuable AI news, and to **introduce AI to the people of Kurdistan**.
@@ -7,10 +7,8 @@ The audience is people in the Kurdistan Region and Kurds everywhere, not Canada:
 **Two dialects: every story is a Sorani post, then the same post in Kurmanji (the owner, 2026-12-10).** On @AI4Kurdistan
 each story is published twice, one right after the other: first the Sorani post, then its Kurmanji twin, so the page reads
 Sorani, Kurmanji, Sorani, Kurmanji… The Latin-letter Sorani version is no longer made (no "latin" block, no second slide).
-- **Instagram:** one card per post (no carousel). The Kurmanji twin has the same slug, the same look and the same photo.
-  Only when the owner asks for a carousel: render its cards from one file with `"carousel": true` at the top (example:
-  images/ai4k/2026-12-21-wef-jobs/slides-render.json). render.py then puts a round arrow on every card but the last, so people
-  see it is a carousel (the owner, 2026-12-22). «NO ROOM for the carousel arrow» = shorten that card's text and render again.
+- **Instagram:** a story is one card or a carousel, whichever suits it better (§3c). The Kurmanji twin has the same slug, the same
+  look, the same photos and the same number of slides.
 - **Telegram (t.me/AI4Kurdistan): ONLY the course posts (the owner, 2026-12-21: «بەڵێ، تەنها کۆرس»).** News, other lessons and
   safety stories go to Instagram only. Each course is one album of the two cards (Sorani, Kurmanji), then one text message with the
   Sorani text, «— — —», and the Kurmanji text (bot/tg_ai4k.py does this).
@@ -19,7 +17,7 @@ See §3a.
 
 Everything in PROMPT.md that is not about Canada applies here word for word. In particular:
 - §2 accuracy: verify every fact on the original or a major source and link it.
-- §3b photos: free-licensed only, with credit.
+- §3b photos: from ANY website (no licence check), clear, specific and beautiful, web image search first, with credit.
 - §3d language check: natural Kurdish, the owner's word lists first, points all in one tense, no title repeated in the points, wordcheck.py and dict.py check.
 - §5c Telegram rules.
 
@@ -49,29 +47,20 @@ WORK=images/ai4k/$(date -u +%F)-$RUN; [ -e $WORK ] && WORK=$WORK-2; mkdir -p $WO
 - The owner's dictionary is in the private repo, as in PROMPT.md §0 (`python bot/dict.py …`; if it says "Dictionary not found", set KM_DICT with the `find` line there). Never copy it into this public repo.
 - The work dir is inside the repo (images/ai4k/…), because publish.py serves the cards from there.
 
-## 1. Schedule and mix: 2 runs a day, 3 stories per run (each Sorani + Kurmanji = 6 posts)
-- Runs at **05:00 and 16:00 UTC** (the owner, 2026-12-09): 9:00 a.m. and 10:00 p.m. in Vancouver, the owner's time, which is 8:00 and 19:00 in Erbil.
-- Each run makes 3 stories (each a Sorani post and its Kurmanji twin), normally:
-  1. **News** (`"category": "ai-news"`): the most important AI news of the last 36 hours, for example:
-     - new models and products from the big labs (Anthropic, OpenAI, Google DeepMind, Meta, Microsoft, Mistral, DeepSeek…);
-     - research from universities (MIT, Stanford, Oxford…);
-     - laws and rules (EU AI Act, US, UN);
-     - AI in medicine and science;
-     - chips and data centres.
-
-     Pick what matters to ordinary people, not hype. Never post rumours or "leaks".
-  2. **Learn AI** (`"category": "learn"`): one clear lesson for beginners, for example:
-     - what AI, a language model or training is;
-     - how to write a good prompt;
-     - how to use AI for study, work, translation, health questions (with its limits) or a small business;
-     - how to check an AI answer.
-
-     Build lessons as a series over the days (simple first, then deeper), and never repeat a lesson you have already posted (check `images/ai4k/*/posts.json`).
-  3. **Safety, or AI in Kurdistan**, taking turns. An AI-in-Kurdistan story is NOT a must (the owner, 2026-12-11):
-     post one only when there is a real top story; otherwise use safety (or a second lesson).
-     - Safety (`"category": "safety"`): deepfakes, voice-clone scams, fake news, privacy, protecting children, phishing with AI.
-     - AI in Kurdistan (`"category": "ai-kurdistan"`): AI at Kurdistan universities, companies and government, Kurdish-language AI tools, the AI Olympiad. Sources are Rudaw and Kurdistan24 (name only, no link, as in PROMPT.md) and the institution's own page.
-- If a day has no real news, use 2 learn posts instead. Never fill the slot with weak news.
+## 1. Schedule and mix: 3 stories a day (the owner, 2026-12-22)
+The owner: «ڕۆژانە 3 پۆست دادەنێیت: هەواڵێکی گرنگی AI، هەواڵێکی پاراستن یان ئاسایش، لەگەڵ کۆرسێکی فێرکردن. هەر کامیان گونجاوتر بوو
+بە شێوەی کارۆسێڵ دایبنێ.» Exactly these three a day, never more; each is a Sorani post and its Kurmanji twin:
+- **Run a, 05:00 UTC** (8:00 in Erbil, 10 p.m. in Vancouver): **1 story: the course** (`"category": "learn"`, slug `course-<name>`, §3a2).
+  A course not posted before. Only if no good new course can be verified: one clear lesson for beginners instead
+  (how to write a prompt, check an answer, use AI for study, work or a small business), never one already posted.
+- **Run b, 16:00 UTC** (19:00 in Erbil, 9 a.m. in Vancouver): **2 stories:**
+  1. **The day's important AI news** (`"category": "ai-news"`), from the last 36 hours: new models and products of the big labs, research
+     from universities, laws and rules, AI in medicine and science. The ONE story that matters most to ordinary people, not hype,
+     never rumours or "leaks". A real top story about AI in Kurdistan may take this place (`"category": "ai-kurdistan"`; Rudaw and
+     Kurdistan24 by name only, no link, or the institution's own page).
+  2. **Protection and security** (`"category": "safety"`): best a fresh, real case or warning (a scam with AI, a deepfake, a data leak,
+     a dangerous app, a new protection tool), and always what the reader should do. If nothing is new: one clear safety lesson.
+- If a day has no real news, publish one story fewer. Never fill a slot with weak news, and never make up a missed story later.
 
 ## 2. Sources
 - **News:** the company's or university's own page first:
@@ -103,7 +92,7 @@ Same fields as PROMPT.md §3, plus:
 
 Looks a, b and c, and the layouts clean, poster and split, are no longer used.
 - Alternate d and e so two posts in a row never look the same. render.py does this itself: it picks d or e, never the same as the post before, and sets the layout from whether there is a photo.
-- Still put a free-licensed photo on a post whenever there is one, since the photo templates make the page varied.
+- Put a good photo on every cover (PROMPT.md §3b: any website, clear, specific, beautiful); a card without one only when no fitting photo exists.
 
 ### 3a. The Kurmanji twin (every post, the owner 2026-12-10)
 Right after each Sorani post in `posts.json`, add its Kurmanji twin: the same `slug`, `category`, `look`, `photo`,
@@ -127,8 +116,8 @@ The Sorani post has `"lang": "ckb"`.
   «کلۆد (Claude)», «جێمینای (Gemini)», «نانۆ بەنانا 3 (Nano Banana 3)», «ئای‌بی‌ئێم (IBM)». Kurmanji writes the names as they are.
 
 ### 3a2. Free AI courses: a standing series (the owner, 2026-12-10)
-The owner: «من دەمەوێت کۆمەڵگای کوردستان هەرچی زووتر خۆیان فێری AI بکەن. زۆر گرنگە.» Introduce free online AI courses
-often, as **learn** posts (about one in every two or three learn slots), one course per post.
+The owner: «من دەمەوێت کۆمەڵگای کوردستان هەرچی زووتر خۆیان فێری AI بکەن. زۆر گرنگە.» Introduce a free online AI course
+every day (run a), as a **learn** post, one course per post.
 - **Start from the most basic courses and go up.** First courses for everyone (no maths, no programming), then courses for
   people who use AI at work or school, and only later courses that need programming. Prefer courses from universities and
   well-known public programmes, from different places.
@@ -148,6 +137,17 @@ often, as **learn** posts (about one in every two or three learn slots), one cou
   without it. Good examples: images/ai4k/2026-12-11-b and 2026-12-18-b. In the Instagram caption, write the same steps and the
   short address of the page (a link there cannot be clicked).
 - Done so far: Elements of AI (images/ai4k/2026-12-10-course).
+
+### 3c. Card or carousel (the owner, 2026-12-22): choose what suits the story
+- **Carousel** when there are steps or several parts to explain: most courses (who it is for and what you learn → time and cost → how
+  to register, step by step) and most safety stories (what happens → how to recognise it → what to do), and big news with several facts.
+- **One card** when one title and 3 points say it all. Never stretch a small story over slides.
+- How: the post itself is the cover (title, 3 points, photo) and gets `"slides"`: 2 to 4 of
+  `{"title": "...", "points": ["...", "..."], "photo": {"file","credit","source"}}` (1 to 3 points; `photo` optional: a different one
+  from the cover's, only if it fits that slide). The Kurmanji twin has its own `"slides"` in Kurmanji, the same number.
+- render.py makes `<nn>-<slug>-s2.jpg`…, puts a round arrow on every card but the last and the «درێژەکەی لە کەپشندایە» pill on the last;
+  publish.py posts them as one carousel, tg_ai4k.py puts all of a course's cards in one album. «NO ROOM for the carousel arrow» =
+  shorten that card's text and render again. The slides repeat nothing the cover already says; the details stay in the caption.
 
 ### 3b. Cards: short, complete and the same form (the owner, 2026-12-10)
 - Title + 3 points. Each point is a complete, simple sentence.
@@ -219,7 +219,7 @@ python bot/wordcheck.py $WORK/posts.json     # must print OK (checks Sorani and 
 python bot/render.py $WORK/posts.json $WORK  # exit 2 = text too long: shorten and run again
 ```
 - Open every `$WORK/*.jpg` with the Read tool: text readable, nothing cut off, right-to-left correct on the Sorani card,
-  the Kurmanji twin the same story and the same look, the look d or e, the «درێژەکەی لە کەپشندایە ↓» pill there.
+  the Kurmanji twin the same story and the same look, the look d or e, the «درێژەکەی لە کەپشندایە ↓» pill there (on a carousel: only on the last card, and the arrow on all the others).
 - Read every title, point and caption once more, in both dialects (PROMPT.md §3d). A card cannot be fixed after publishing.
 
 ```bash
@@ -227,7 +227,7 @@ python bot/publish.py $WORK/posts.json $WORK
 python bot/tg_ai4k.py $WORK                  # posts ONLY the course- stories to t.me/AI4Kurdistan, skips the rest
 git add $WORK && git commit -q -m "AI4Kurdistan $(basename $WORK): posts.json" && git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:refs/heads/main
 ```
-publish.py pushes the cards, posts each post as a single image on @ai4kurdistan in posts.json order (Sorani, Kurmanji, Sorani, Kurmanji…), prints each link and pushes publish-log.json. tg_ai4k.py posts only the course stories to Telegram and pushes telegram-log.json; «SKIP … only courses» is correct, also when it skips every story (the owner, 2026-12-21; this wins over any older line that says to post every story). Never use --owner-asked in a scheduled run. If it fails half-way, do NOT retry and do NOT delete anything: report exactly which posts are live.
+publish.py pushes the cards, posts each post (one image, or a carousel when it has "slides") on @ai4kurdistan in posts.json order (Sorani, Kurmanji, Sorani, Kurmanji…), prints each link and pushes publish-log.json. tg_ai4k.py posts only the course stories to Telegram and pushes telegram-log.json; «SKIP … only courses» is correct, also when it skips every story (the owner, 2026-12-21; this wins over any older line that says to post every story). Never use --owner-asked in a scheduled run. If it fails half-way, do NOT retry and do NOT delete anything: report exactly which posts are live.
 
 - Publish ONLY to @ai4kurdistan. Never touch @kurdemalan.ca, @kurdemalan.ca_k or the Kurdemalan Telegram channel.
 - **Telegram:** t.me/AI4Kurdistan, only with bot/tg_ai4k.py (env TELEGRAM_BOT_TOKEN; never print it). Never post to the Kurdemalan channel.

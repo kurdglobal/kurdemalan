@@ -192,12 +192,15 @@ def main():
             if src in posted:
                 print(f"SKIP {slug}: already on Telegram."); continue
             twin = d / f'{i + 1:02d}-{p["slug"]}.jpg' if km else d / f"{slug}-latin.jpg"
-            cards = [c for c in (d / f"{slug}.jpg", twin) if c.exists()]
-            for n in range(2, len(p.get("slides") or []) + 2):  # a carousel post (owner, 2026-12-21): all its slides, one album
-                f = d / f"{slug}-s{n}.jpg"
-                if not f.exists():
-                    raise SystemExit(f"{slug}: slide {n} is missing ({f.name}).")
-                cards.append(f)
+            cards = []
+            for c, q in ((d / f"{slug}.jpg", p), (twin, km or {})):  # Sorani card(s), then the Kurmanji twin's
+                if c.exists():
+                    cards.append(c)
+                for n in range(2, len(q.get("slides") or []) + 2):  # a carousel post (owner, 2026-12-21): all its slides, one album
+                    f = d / f"{c.stem}-s{n}.jpg"
+                    if not f.exists():
+                        raise SystemExit(f"{slug}: slide {n} is missing ({f.name}).")
+                    cards.append(f)
             if len(cards) > 10:
                 raise SystemExit(f"{slug}: {len(cards)} pictures; a Telegram album holds 10.")
             if not cards:
