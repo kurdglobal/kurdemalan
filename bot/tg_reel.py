@@ -2,6 +2,7 @@
 
     python bot/tg_reel.py $WORK --dry-run     # print both messages, post nothing
     python bot/tg_reel.py $WORK               # post, push telegram-log.json
+    python bot/tg_reel.py $WORK --replace     # already on the channel: swap the video in the same message, post nothing new
 
 Run it after bot/reel.py. The same two messages as a two-dialect picture post (tg_de.py --km), with the video as the card.
 A source that any run already posted on the channel is skipped. Auth: as telegram.py. Never print or log the token.
@@ -18,12 +19,24 @@ import telegram as tg
 def main():
     d = pathlib.Path([a for a in sys.argv[1:] if not a.startswith("--")][0])
     dry = "--dry-run" in sys.argv
-    done = {e.get("slug") for f in d.parent.glob("*/telegram-log.json") for e in json.loads(f.read_text(encoding="utf-8")) if e.get("message_id")}
+    done = {e.get("slug"): e["message_id"] for f in d.parent.glob("*/telegram-log.json") for e in json.loads(f.read_text(encoding="utf-8")) if e.get("message_id")}
     for p in json.loads((d / "posts.json").read_text(encoding="utf-8"))["posts"]:
         head, text = tg_de.messages(p)
         print(f"--- {p['slug']} (caption {tg_de.visible(head)} of 1024, text {tg_de.visible(text)} of 4096)\n{head}\n\n{text}\n---")
         if tg_de.visible(head) > 1024 or tg_de.visible(text) > 4096:
             raise SystemExit("Too long for Telegram. Nothing was posted.")
+        if "--replace" in sys.argv:
+            mid = done.get(p["slug"])
+            if not mid:
+                raise SystemExit("This Reel is not in any telegram-log.json. Nothing was changed.")
+            print("REPLACE the video in", tg_de.msg_link(mid))
+            if not dry:
+                media = {"type": "video", "media": "attach://video", "caption": head, "parse_mode": "HTML",
+                         "width": 1080, "height": 1920, "supports_streaming": True}
+                tg.api("editMessageMedia", {"chat_id": tg_de.CHANNEL, "message_id": mid,
+                                            "media": json.dumps(media, ensure_ascii=False)}, {"video": d / p["video"]})
+                print("REPLACED on Telegram:", tg_de.msg_link(mid))
+            continue
         if p["slug"] in done:
             print("SKIP: already on the channel."); continue
         if dry:
