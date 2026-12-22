@@ -1,7 +1,7 @@
 """Move AI4Kurdistan's Kurmanji posts to their own page @ai4kurdistan_k (the owner, 2026-12-22).
 
     python bot/ai4k_move.py N --dry-run    # show the next N posts, publish nothing
-    python bot/ai4k_move.py N              # publish the next N, oldest first, with the saved cards and captions as they are
+    python bot/ai4k_move.py N              # publish the next N, oldest first, with the saved cards and captions, and new hashtags
                                            # («پێویست ناکات نوێیان بکەیتەوە»: the cards are not made again)
 At most 20 posts a day (the owner, 2026-12-22: «هەر ڕۆژ 20 پۆستی بگوازەوە و لەوێ پۆستی نوێ دامەنێ تا هەموویان دەگوازیتەوە»):
 the script counts the day itself. Until all are moved, new Kurmanji posts still go to @ai4kurdistan and are moved in their turn;
@@ -19,13 +19,22 @@ MORE = {"2026-12-22": 40}  # the owner: «ئەمڕۆ 40 بگوازەوە»
 GAP = 60  # seconds between two posts: a new page that posts fast can be blocked
 
 
-EXTRA = ("#ژیریی_دەستکرد", "#YapayZeka", "#الذكاء_الاصطناعي")  # three posts of 2026-12-11 have 8 tags; Instagram now takes 5
+TAGS = pathlib.Path(__file__).with_name("ai4k_move_tags.json")
+# The owner, 2026-12-22: "while moving give them good hashtags". The old posts carry a general line (some with 8 tags, Turkish and
+# Arabic too); ai4k_move_tags.json has 5 Kurmanji + Farsi tags on each post's own subject. A post that is not in the file
+# (published after 2026-12-21) already follows the rules of AI4K_PROMPT.md §5 and keeps its own tags.
 
 
-def five_tags(caption):
+def new_tags(caption, key):
+    """The saved caption with this post's new hashtag line in place of the old one; nothing else is changed."""
+    line = json.loads(TAGS.read_text(encoding="utf-8")).get(key)
+    if line:
+        rows = caption.rstrip().split("\n")
+        if not rows[-1].split() or not all(w.startswith("#") for w in rows[-1].split()) or "#" in "\n".join(rows[:-1]):
+            raise SystemExit(f"{key}: the hashtags are not one line at the end of the caption. Stopped; report this line.")
+        caption = "\n".join(rows[:-1] + [line])
     if len(set(re.findall(r"#[^\s#]+", caption))) > 5:
-        for t in EXTRA:
-            caption = re.sub(re.escape(t) + r"(?!\S) ?", "", caption)
+        raise SystemExit(f"{key}: more than 5 hashtags. Stopped; report this line.")
     return caption.rstrip()
 
 
@@ -104,7 +113,7 @@ def main():
                 for f in d.glob(f"{e['slug']}*.jpg")}
         got = []
         try:
-            P.publish_all({"account": "ai4k_k", "posts": [{**p, "_slug": e["slug"], "caption": five_tags(p["caption"])}]}, d, P.LABELS["kmr"], "kmr", new, set(), urls, dry, got)
+            P.publish_all({"account": "ai4k_k", "posts": [{**p, "_slug": e["slug"], "caption": new_tags(p["caption"], f"{d.name}/{e['slug']}")}]}, d, P.LABELS["kmr"], "kmr", new, set(), urls, dry, got)
         finally:
             if not dry and got:
                 got[0].update(slug=f"{d.name}/{e['slug']}", account="ai4k_k", moved=today(), **{"from": e["permalink"]})
