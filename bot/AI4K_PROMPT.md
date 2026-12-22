@@ -183,23 +183,25 @@ every day (run a), as a **learn** post, one course per post.
 As in PROMPT.md: the emoji and dot on their own line, the Kurdish text below, the source line and the photo line. For AI4Kurdistan:
 - End **learn** posts with one practical «تاقی بکەوە:» line (Kurmanji «Biceribîne:»), a small task the reader can do now (the owner, 2026-12-12: NEVER «هەوڵ بدە:», a calque of "Try").
 - Course (the owner, 2026-12-12): always «کۆرس» / «Kurs», NEVER «خول» / «Qurs» («کۆرسی ژیریی دەستکرد»، «Kursa jîriya çêkirî»). bot/wordcheck.py fails on them.
-- **Hashtags: Kurdish and Farsi, different for every story (the owner, 2026-12-21; replaces the fixed 5-tag line).** The owner:
+- **Hashtags: Sorani posts Kurdish and Farsi, Kurmanji posts Kurmanji and Turkish (the owner, 2026-12-22), different for every story (the owner, 2026-12-21; replaces the fixed 5-tag line).** The owner:
   «نەک هەمیشە هەمان هەشتەگ، بە پێی هەواڵەکە هەشتەگی جیاواز دانە لە بواری ئایدا». One line at the end of each caption, 4 or 5
   tags (Instagram allows 5):
-  - At most 2 general AI tags: #ژیریی_دەستکرد (Kurmanji post: #JîriyaÇêkirî) and #هوش_مصنوعی.
+  - At most 2 general AI tags: #ژیریی_دەستکرد and #هوش_مصنوعی (Kurmanji post: #JîriyaÇêkirî and #YapayZeka).
   - The other 2 or 3 are about THIS story's own subject: the tool, the skill, the danger, the profession or the field. Ask:
-    what would someone who needs this post type into search? Mix Kurdish and Farsi. Prefer short, common phrases that people
+    what would someone who needs this post type into search? Mix the post's two languages. Prefer short, common phrases that people
     really use; never invent a long tag nobody searches.
-  - Sorani post: Sorani + Farsi tags. Kurmanji twin: Kurmanji + Farsi tags, on the same subject. Each has at least one tag in
-    its own dialect and one in Farsi.
-  - No Turkish or Arabic tags, no brand tag (#AI4Kurdistan), no "free" tag. #کوردستان / #Kurdistan only when it helps the story.
+  - Sorani post: Sorani + Farsi tags. Kurmanji twin: trending Kurmanji + Turkish AI and tech tags on the same subject (the owner,
+    2026-12-22: "Use trending Kurmanji and Turkish AI sector hashtags for the new page"): at least 2 Kurmanji tags, #YapayZeka on
+    most posts, then the Turkish subject tag people use (#Teknoloji, #YapayZekaAraçları, #SiberGüvenlik, #Yazılım, #Sağlık) or the
+    tool's name (#ChatGPT, #Gemini, #Claude). No Farsi or other Arabic-letter tags on a Kurmanji post.
+  - No Turkish tags on a Sorani post, no Arabic tags anywhere, no brand tag (#AI4Kurdistan), no "free" tag. #کوردستان / #Kurdistan only when it helps the story.
   - Join words with «_», never a short space (ZWNJ) or a hyphen: Instagram cuts the tag there.
   - Never the same set as another story of the last 14 days. Read the newest reports/reach-*.md and prefer subjects that reached
     more people. bot/hashtags.py (run by wordcheck.py) checks all this.
   Examples to learn from, NOT lines to copy:
   - jobs report: `#ژیریی_دەستکرد #کوردستان #هوش_مصنوعی #بازار_کار #آینده_شغلی`
   - a fake-message scam: `#ژیریی_دەستکرد #ئاسایش #کلاهبرداری_اینترنتی #امنیت_سایبری`
-  - its Kurmanji twin: `#JîriyaÇêkirî #Ewlehî #کلاهبرداری_اینترنتی #امنیت_سایبری`
+  - its Kurmanji twin: `#Ewlehî #Xapandin #YapayZeka #SiberGüvenlik #Dolandırıcılık`
   - a programming course: `#فێربوون #بەرنامەسازی #هوش_مصنوعی #برنامه_نویسی #پایتون`
   - a ChatGPT tip: `#ژیریی_دەستکرد #چەت_جی_پی_تی #چت_جی_پی_تی #آموزش_هوش_مصنوعی`
   (The Instagram API can neither edit a live caption nor comment with this token; the owner changes old posts by hand.)

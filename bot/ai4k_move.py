@@ -21,8 +21,8 @@ GAP = 60  # seconds between two posts: a new page that posts fast can be blocked
 
 TAGS = pathlib.Path(__file__).with_name("ai4k_move_tags.json")
 # The owner, 2026-12-22: "while moving give them good hashtags". The old posts carry a general line (some with 8 tags, Turkish and
-# Arabic too); ai4k_move_tags.json has 5 Kurmanji + Farsi tags on each post's own subject. A post that is not in the file
-# (published after 2026-12-21) already follows the rules of AI4K_PROMPT.md §5 and keeps its own tags.
+# Arabic too); ai4k_move_tags.json has 5 Kurmanji + Turkish AI tags for each post. A post that is not in the file
+# (published after 2026-12-22) already follows the rules of AI4K_PROMPT.md §5 and keeps its own tags.
 
 
 def new_tags(caption, key):

@@ -10,7 +10,7 @@ So every caption ends with at most 5 hashtags, most useful first:
   5. ONE brand tag, last: #کوردەماڵان (Sorani page), #Kurdemalan (Kurmanji page)
 AI4Kurdistan (the owner, 2026-12-21, replaces the fixed line of 2026-12-11): Kurdish and Farsi hashtags chosen for EACH
 story, never the same line every time; 4 or 5 tags, at most 2 of them general AI tags, the rest about this story's own
-subject. See AI4K_PROMPT.md §5.
+subject. Sorani posts: Sorani + Farsi. Kurmanji posts: Kurmanji + Turkish (the owner, 2026-12-22). See AI4K_PROMPT.md §5.
 Dengikurd (owner, 2026-12-14): a mix of the three languages, exactly like
   #Kindergeld #Deutschland #کوردانی_ئاڵمان #KurdênAlman #KurdemalanDE
   (German topic or place tags first, then one Sorani tag, one Kurmanji tag, #KurdemalanDE last (Kurdemalan DE, renamed from Dengikurd 2026-12-14)).
@@ -30,7 +30,14 @@ OLD_BRAND = {"#کوردەماڵان", "#کوردانی_کەنەدا", "#Kurdemal
 BANNED = {"#بەخۆڕایی", "#بەلاش", "#بێبەرامبەر", "#belaş", "#free", "#freeevent", "#freeevents"}
 DEFAULT_EN = {"ckb": "#Canada", "kmr": "#Canada", "de": "#Deutschland", "se": "#Sverige"}
 # AI4Kurdistan: the general AI tags. At most 2 per post, so that at least 2 tags are about the story itself.
-AI4K_GENERAL = {"#ژیریی_دەستکرد", "#ژیری_دەستکرد", "#jîriyaçêkirî", "#هوش_مصنوعی"}
+AI4K_GENERAL = {"#ژیریی_دەستکرد", "#ژیری_دەستکرد", "#jîriyaçêkirî", "#هوش_مصنوعی", "#yapayzeka"}
+# Kurmanji posts (@ai4kurdistan_k): "Use trending Kurmanji and Turkish AI sector hashtags for the new page" (the owner, 2026-12-22).
+# Both are written in Latin letters: a tag with ê î û x w q counts as Kurmanji, one with ğ ı ö ü as Turkish, the others by these lists.
+KMR_TAGS = {"#kurdistan", "#zanist", "#ziman", "#werger", "#zarok", "#malbat", "#kar", "#pere", "#civak", "#deng", "#huner", "#dadgeh",
+            "#perwerde", "#roman", "#dan", "#kurs", "#çav"}
+TR_TAGS = {"#yapayzeka", "#teknoloji", "#teknolojihaberleri", "#yapayzekaetiği", "#yapayzekanedir", "#bilim", "#robotik", "#radyoloji",
+           "#ekonomi", "#verimlilik", "#ebeveyn", "#kodlama", "#matematik", "#biyoloji", "#psikoloji", "#hukuk", "#oyuncak", "#eticaret",
+           "#sahteuygulama", "#sesklonlama", "#girişimcilik", "#çeviri", "#işilanları"}
 AI4K_REPEAT_DAYS = 14  # no other story of the last 14 days may have the same set of tags
 
 
@@ -64,7 +71,32 @@ def script(t):
     return "fa"
 
 
+def ai4k_kmr_problems(ts):
+    err, low = [], [t.lower() for t in ts]
+    if not 4 <= len(ts) <= MAX:
+        err.append(f"{len(ts)} hashtags: AI4Kurdistan uses 4 or 5")
+    if sum(t in AI4K_GENERAL for t in low) > 2:
+        err.append("at most 2 general AI tags (#JîriyaÇêkirî, #YapayZeka): use tags about this story's own subject")
+    tr = [t for t in low if t in TR_TAGS or re.search(r"[ğıöü]", t)]
+    ku = [t for t in low if t not in tr and (t in KMR_TAGS or re.search(r"[êîûxwq]", t))]
+    if len(ku) < 2:
+        err.append("add Kurmanji tags, at least 2 (e.g. #Fêrbûn, #Ewlehî, #Tenduristî)")
+    if not tr:
+        err.append("add a Turkish tag people really use (e.g. #YapayZeka, #Teknoloji, #SiberGüvenlik)")
+    bad = [t for t in ts if re.search(r"[\u0600-\u06ff]", t)]
+    if bad:
+        err.append(f"Kurmanji posts: Kurmanji and Turkish hashtags only (the owner, 2026-12-22), not {' '.join(bad)}")
+    if any("-" in t for t in ts):
+        err.append("Instagram cuts a hashtag at a hyphen")
+    bad = [t for t in ts if t in OLD_BRAND]
+    if bad:
+        err.append(f"no brand tag on AI4Kurdistan: {' '.join(bad)}")
+    return err
+
+
 def ai4k_problems(ts, lang):
+    if lang == "kmr":
+        return ai4k_kmr_problems(ts)
     err, kinds = [], [script(t) for t in ts]
     if not 4 <= len(ts) <= MAX:
         err.append(f"{len(ts)} hashtags: AI4Kurdistan uses 4 or 5")
