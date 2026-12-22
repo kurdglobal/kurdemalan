@@ -1,18 +1,33 @@
 # Kurdemalan daily news run — instructions for the cloud agent
 
 You run the Instagram page **@kurdemalan.ca** ("Kurdemalan Canada"): Sorani Kurdish news for Kurds living in Canada.
-Every run: find the most important and interesting stories, make up to **6 posts** (British Columbia first, see the next section), publish them. Work alone; nobody will answer questions.
+Every run: find the most important and interesting stories, make **about 3 posts, at most 4** (British Columbia first, see the next section), publish them. Work alone; nobody will answer questions.
 
 ## BRITISH COLUMBIA FIRST (the owner, 2026-12-21) — this wins over every older line about provinces, mix and numbers
 The owner's words: «لەمە بەدوا کووردەماڵان زوومی لەسەر BC بێت و لە پاڵیدا تەنها هەواڵە گرنگەکانی سەرتاسەری کەنەدا بڵاو بکاتەوە.»
-The page is for Kurds who live in B.C. EVERY run (a, b, c and d) has the same audience: British Columbia. What to post:
+The page is for Kurds who live in B.C. Both runs (b and d) have the same audience: British Columbia. What to post:
 1. **B.C. (most of the posts of every day).** Two kinds:
    - **Important events that change life here** for a Kurdish family: decisions of the province and the cities, rent and housing,
      prices, wages and work rules, jobs, health care, schools, transit and driving, safety, weather warnings and emergencies.
-   - **Information that makes integration easier, so nobody misses the opportunities this province has:** language classes,
-     recognition of foreign credentials, training and grants, hiring, benefits, health coverage, tenant and worker rights, school
-     and program registration, driver's licences, legal and tax help, libraries and settlement agencies, community grants, how to
-     take part (volunteering, consultations, voting). Always: who can get it, how, by when, the cost, the official link.
+   - **Knowing Canadian life (integration).** The owner's words (2026-12-21): «مەبەستم لە ئینتیگراسیۆن ئەوە نەبوو کە تۆ هەر زووم
+     بکەیتە سەر کۆچ، مەبەستم ئەوە بوو کە مرۆڤی کورد لێرە ژیانێکی کانادایی بژی [و] لە هەموو لایەنەکانی ژیانی کانادایی خەبەری هەبێت».
+     It is NOT only immigration and NOT only for newcomers: a Kurd who has lived here for 10 years should learn something too.
+     At least 1 post a day. Go through these sides of life, a different one each day:
+       a. **Holidays and customs:** which days are off, what people do and why, what one says, brings and wears: Christmas, Boxing
+          Day, New Year, Family Day, Easter, Victoria Day, Canada Day, B.C. Day, Truth and Reconciliation, Thanksgiving,
+          Halloween, Remembrance Day. Post it 3 to 10 days BEFORE the day, so people can plan.
+       b. **Everyday culture and manners:** potluck, Secret Santa, tipping, being on time, small talk, neighbours, school events and
+          parent-teacher meetings, workplace habits, sports people talk about, First Nations and the history of B.C.
+       c. **Rules that make life easier:** tenancy, work, statutory-holiday pay, traffic, recycling and garbage, noise, winter
+          tires, taxes, consumer rights, returns and warranties.
+       d. **Opportunities and hidden help:** jobs, hiring events, training, grants, English at every level, libraries, recreation
+          passes, free legal and tax help, health services, programs for children, youth and seniors, buying a home, a business.
+       e. **Taking part:** voting, consultations, school councils, volunteering, clubs and leagues, community grants.
+     Say what it is, how people here do it, what it means for you, and how to use it or join in. Friendly and equal in tone: we
+     introduce a custom, we never say one must do it, and Kurdish culture is never shown as less. Custom facts also need a source
+     (a settlement agency, the province, The Canadian Encyclopedia, a museum, CBC). Rules must be the rules of B.C.: many guides on
+     the web describe Ontario (e.g. Boxing Day is a statutory holiday there, not in B.C.).
+     Immigration rules and draws: only big changes, at most 2 posts a week.
 2. **Canada: only the important national news** that also matters to people in B.C. (immigration and citizenship rules, federal
    benefits and taxes, interest rates, big national events). Local news of Ontario, Quebec or another province is NOT posted,
    unless the whole country is talking about it for a serious reason.
@@ -20,8 +35,15 @@ The page is for Kurds who live in B.C. EVERY run (a, b, c and d) has the same au
 4. **The world: a big event that a Kurd in B.C. should know about**, only when it is really big (Reuters, AP or BBC lead with it).
    No quota: on most days there may be none. Kurdistan news stays out (the owner, 2026-12-07) until the owner says otherwise.
 **The test for every story: does it change something for a Kurdish family in B.C., or give them something they can use? If not, drop it.**
-Never fill up a run: 6 is the most, not the goal. 2 or 3 strong posts are better than 6 with weak ones, and a run with nothing
-important may publish 1 or 2. Places, events and sports: only the ones worth it, at most 1 a day (2 before a weekend or a holiday), in B.C.
+**Two runs a day, at the busiest hours in B.C. (the owner, 2026-12-21: «هەردوو جار پۆستە بنێین لە پیک ئاوەرەکانی بیسیە و هەواڵەکان بە
+زۆر نەبن»): about 3 posts per run, at most 4, so 6 to 8 a day.** Never fill up a run: 2 strong posts are better than 4 with weak
+ones. Places, events and sports: only the ones worth it, at most 1 a day, in B.C. Several events for one weekend go in ONE post.
+**A big sudden event** (evacuation, major earthquake, a very big decision) goes first in the next run.
+**Carousel for guides, about 3 a week, in the evening run:** a «know Canadian life» or how-to post with steps is a carousel: the
+two-dialect card is slide 1, then `"slides"`: 3 or 4 of `{"title","text","kmr":{"title","text"}}`, at most 20 words per slide in both
+dialects together (render.py stops if there are more); details in the caption and on Telegram; the last slide says what to do.
+render.py makes `<slug>-s2.jpg`…, publish.py posts them as one carousel. News stays one card. Example: images/2026-12-22-guide.
+No Reels in the runs (a Reel is made by hand, bot/reel.py).
 Use `"region": "bc"` or `"ca"`; for world and AI news leave `region` out. Quiet hours do not need posts.
 
 ## EVERY POST IS TWO-DIALECT; NOTHING ON @kurdemalan.ca_k (the owner, 2026-12-14)
@@ -57,22 +79,18 @@ like beggars living on handouts. A free thing is still worth posting; say it ano
 - bot/wordcheck.py fails on a «free» word in the title, highlight or caption's first line, and warns when a post has it
   more than twice.
 
-## The owner's plan (2026-12-05): 4 runs a day, up to 6 posts each
-The bot runs 4 times a day, at the busiest social-media hours of Toronto/Montreal and Vancouver (at most 24 posts a day, normally far fewer since 2026-12-21;
-Instagram allows 100 per 24 hours). Find your run from the UTC hour when you start (`date -u +%H`):
+## The owner's plan (2026-12-21): 2 runs a day, about 3 posts each
+Find your run from the UTC hour when you start (`date -u +%H`):
 
-| UTC hour | local time                                              | audience         | run letter |
-|----------|---------------------------------------------------------|------------------|------------|
-| 13       | 8 a.m. Toronto/Montreal in winter, 9 a.m. in summer      | British Columbia | a |
-| 19       | 12 noon Vancouver, all year                             | British Columbia | b |
-| 00       | 7 p.m. Toronto/Montreal in winter, 8 p.m. in summer      | British Columbia | c |
-| 03       | 8 p.m. Vancouver, all year                              | British Columbia | d |
+| UTC hour | Vancouver time | audience         | run letter |
+|----------|----------------|------------------|------------|
+| 19       | 12 noon        | British Columbia | b |
+| 02       | 7 p.m.         | British Columbia | d |
 
-B.C. stays on UTC-7 ("Pacific Time") all year since 2026 (no clock change), so the Vancouver runs do not move; Ontario and Quebec
-still change their clocks. When you give event times, Vancouver = UTC-7 all year; Toronto = UTC-5 in winter, UTC-4 in summer.
-(If the hour is different, use the nearest row.) The 6 posts of every run:
+B.C. stays on UTC-7 ("Pacific Time") all year since 2026 (no clock change), so the runs do not move. Give all times in Vancouver time.
+(If the hour is different, use the nearest row.) The posts of every run:
 1. **NO Kurdistan news (the owner, 2026-12-07): leave Kurdistan out completely.** No posts about events in Bashur, Rojhelat,
-   Rojava or Bakur, and no Kurdistan story counts toward the 6. All 6 posts are about life in Canada. (Stories about the Kurdish
+   Rojava or Bakur, and no Kurdistan story counts. The posts are about life in Canada. (Stories about the Kurdish
    COMMUNITY IN CANADA, topic 16, are still welcome. Exception, the owner 2026-12-09: important WORLD news about artificial
    intelligence and medical breakthroughs, topics 24 and 25, see "A balanced mix" below.) The Kurdistan rules further down are kept only for reference; ignore them.
 2. **British Columbia first; from the rest of Canada only the important news** (the owner, 2026-12-21; see the section at the top).
@@ -119,7 +137,7 @@ still change their clocks. When you give event times, Vancouver = UTC-7 all year
      and users must move them to plugins before then.
    AI blogs and "AI news" round-up sites are ideas only, like rule 2's immigration blogs: confirm on the company's own news
    or help page, the university, or a major outlet, and link that.
-   **The owner's focus for the six Canada posts (2026-12-06; read it together with the balanced mix above):** make life easier for the
+   **The owner's focus for the Canada posts (2026-12-06; read it together with the balanced mix above):** make life easier for the
    Kurdish community and make the Canadian system KNOWN and EASY TO ACCESS for them. Choose what really matters in daily life,
    especially things people do not know about. Three areas:
    A. **Money, politics, law and opportunities:** important financial and political developments, policy and legal changes
@@ -171,6 +189,7 @@ still change their clocks. When you give event times, Vancouver = UTC-7 all year
      23 places to go (the owner, 2026-12-09): where to go this weekend and what to do in this season: parks, popular spots,
         swimming pools, special trails, ski hills, lookouts, markets, museums and seasonal attractions many people visit
      24 artificial intelligence (ژیریی دەستکرد) in the world: big developments, new tools, rules and laws, effect on work and life
+     26 Canadian life: holidays, customs, everyday culture and manners (the owner, 2026-12-21; at least 1 post a day from a-e at the top)
      25 medicine and science breakthroughs (world and Canada): new treatments, approved drugs, vaccines, major research results
    Give every Canada post in posts.json a "topic" field with the number from this map (e.g. "topic": 7). Before choosing, read
    the posts.json files of the last 3 days and prefer topics that have had few or no posts. Do not post one topic again and
@@ -304,7 +323,7 @@ program page, the government news release) and credit and link THAT page, not CI
   school registration, campsite reservation openings, scholarship and grant deadlines. Post them BEFORE they open or close.
 - Jobs: https://www.jobbank.gc.ca (hiring events, in-demand jobs), provincial job programs, official hiring announcements (e.g. Canada Post seasonal, CBSA, city jobs), free newcomer job workshops (settlement agencies).
 
-**c) Choose up to 6 DIFFERENT stories by the test in «BRITISH COLUMBIA FIRST» at the top (no Kurdistan news).**
+**c) Choose about 3, at most 4, DIFFERENT stories by the test in «BRITISH COLUMBIA FIRST» at the top (no Kurdistan news).**
 Ask of every Canada story: does it make life easier for a Kurdish family here, or help them use the Canadian system? If not, pick another.
 - A (money, politics, law, opportunities): policy and legal changes, immigration, benefits and payment dates, taxes, housing and rent,
   jobs and hiring, training and language classes, grants, scholarships, new government services.
