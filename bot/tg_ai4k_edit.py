@@ -24,25 +24,32 @@ def main():
                 continue
             p = next(x for x in posts if x["slug"] == slug and x.get("lang") != "kmr")
             km = next((x for x in posts if x["slug"] == slug and x.get("lang") == "kmr"), None)
-            jobs.append((e["text_id"], slug, p, km))
+            jobs.append((e["text_id"], slug, p, km, e["message_id"]))
     jobs.sort(key=lambda j: -j[0])
     bad = 0
-    for tid, slug, p, km in jobs[:1] if first else jobs:
-        text = messages(p, km)[1]
+    for tid, slug, p, km, aid in jobs[:1] if first else jobs:
+        album, text = messages(p, km)
         if signup_problems(p) or visible(text) > 4096:
             print(f"BAD {tid} {slug}: signup {signup_problems(p)}, {visible(text)}/4096"); bad += 1; continue
+        # a corrected headline ("telegram_title") also goes under the album
+        retitle = bool(p.get("telegram_title") or (km or {}).get("telegram_title"))
         if dry:
+            if retitle:
+                print(f"--- {aid} {slug} caption\n{album}")
             print(f"--- {tid} {slug} ({visible(text)} chars)\n{text}\n{json.dumps(buttons(p), ensure_ascii=False)}\n"); continue
-        try:
-            tg.api("editMessageText", {"chat_id": CHANNEL, "message_id": tid, "text": text, "parse_mode": "HTML",
-                                       "link_preview_options": {"is_disabled": True}, "reply_markup": buttons(p)})
-            print(f"EDITED {tid} {slug}")
-        except SystemExit as x:  # tg.api gives token-safe messages
-            if "not modified" in str(x):
-                print(f"SAME {tid} {slug}")
-            else:
-                print(f"FAILED {tid} {slug}: {x}"); bad += 1
-        time.sleep(3)
+        calls = [(tid, "editMessageText", {"text": text, "link_preview_options": {"is_disabled": True}, "reply_markup": buttons(p)})]
+        if retitle:
+            calls.append((aid, "editMessageCaption", {"caption": album}))
+        for mid, method, fields in calls:
+            try:
+                tg.api(method, {"chat_id": CHANNEL, "message_id": mid, "parse_mode": "HTML", **fields})
+                print(f"EDITED {mid} {slug}")
+            except SystemExit as x:  # tg.api gives token-safe messages
+                if "not modified" in str(x):
+                    print(f"SAME {mid} {slug}")
+                else:
+                    print(f"FAILED {mid} {slug}: {x}"); bad += 1
+            time.sleep(3)
     print(f"{len(jobs[:1] if first else jobs)} courses, {bad} problems")
     if bad:
         raise SystemExit(1)

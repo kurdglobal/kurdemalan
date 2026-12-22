@@ -78,11 +78,11 @@ def messages(p, km=None):
     """(album caption, full text) for one post (and its Kurmanji twin, if given), both HTML."""
     lat = p.get("latin") or {}
     if km:
-        lat = {"title": km["title"], "source_name": km.get("source_name_orig") or km.get("source_name"),
+        lat = {"title": km.get("telegram_title") or km["title"], "source_name": km.get("source_name_orig") or km.get("source_name"),
                "telegram": km.get("telegram") or km["caption"]}
     src = p.get("source_url", "")
     credit = ((p.get("photo") or {}).get("credit") or "").removeprefix("Photo:").strip()
-    album = "\n".join(f"<b>{E(t)}</b>" for t in (p["title"], lat.get("title")) if t)
+    album = "\n".join(f"<b>{E(t)}</b>" for t in (p.get("telegram_title") or p["title"], lat.get("title")) if t)
     ck = body(p.get("telegram") or p["caption"])  # "telegram": a fuller text for the channel (owner, 2026-12-09)
     # The source's own name, as the source writes it (house rule: «سەرچاوە: Anthropic», not a Kurdish rendering)
     orig = (p.get("source_name_orig") or lat.get("source_name") or p.get("source_name", "")).strip()
