@@ -719,12 +719,15 @@ def _hi(text, word):
     return re.sub(r"(?<![\w.,])(\$?\d[\d.,]*(?:\s?[%٪€])?)", r'<bdi dir="ltr">\1</bdi>', t)
 
 
+KM_BRAND = {"name": "کوردەماڵان", "en": "KURDEMALAN CANADA", "handle": "@kurdemalan.ca"}
+
+
 def duo_html(p, iso_date, photo_uri=None, brand="de"):
     e = html.escape
     B = BRANDS.get(brand) if brand in COUNTRY_BRANDS else BRANDS["de"]
     km = p["kmr"]
     if brand not in COUNTRY_BRANDS:  # Kurdemalan (Canada)
-        B = {"name": "کوردەماڵان", "en": "KURDEMALAN CANADA", "handle": "@kurdemalan.ca"}
+        B = KM_BRAND
         r = (p.get("region") or "ca").lower()
         col = REGIONS.get(r, ("", "#c8102e"))[1]
         st = ""
@@ -838,6 +841,7 @@ body.slide .fade{background:rgba(8,12,22,.86)}
 .sl h2{font-size:76px;color:var(--hic,#fecc00)} .sl .tk{direction:ltr;font-family:Slab;font-size:56px;line-height:1.4;margin-top:14px}
 .sl .bar{margin:44px 0 38px}
 """
+KM_SLIDE_CSS = "html body.slide .fade{background:rgba(8,12,22,.58)} html body.slide .blur{filter:blur(9px)}"  # Canada: the photo stays visible
 SLIDE_FIT_JS = """(() => { const b = document.querySelector('.sl'), els = [...b.querySelectorAll('h1,h2,.tx,.tk')].map(e => [e, parseFloat(getComputedStyle(e).fontSize)]);
   const over = () => b.scrollHeight > b.clientHeight + 1 || b.scrollWidth > b.clientWidth + 1;
   for (let s = 1; s >= 0.7; s -= 0.05) { els.forEach(([e, f]) => e.style.fontSize = (f * s) + 'px'); if (!over()) return s; }
@@ -851,9 +855,11 @@ def slide_words(s):
 
 def slide_html(p, s, n, total, photo_uri, brand):
     e = html.escape
-    B, k = BRANDS[brand], s["kmr"]
+    k = s["kmr"]
+    B = BRANDS[brand] if brand in COUNTRY_BRANDS else {**KM_BRAND, "duo_css": DUO_KM_CSS + KM_SLIDE_CSS}  # else: Kurdemalan (Canada)
+    foot = "" if brand in COUNTRY_BRANDS else ";--foot:" + REGIONS.get((p.get("region") or "ca").lower(), ("", "#c8102e"))[1]
     return (f'<!DOCTYPE html><html lang="und"><head><meta charset="utf-8"><style>{DUO_CSS}{B.get("duo_css", "")}{SLIDE_CSS}</style></head>'
-            f'<body class="slide" style="--hic:{p.get("hi_color") or p.get("_hic") or "#fecc00"}">'
+            f'<body class="slide" style="--hic:{p.get("hi_color") or p.get("_hic") or "#fecc00"}{foot}">'
             f'<div class="blur" style="background-image:url(&quot;{photo_uri}&quot;)"></div><div class="fade"></div>'
             f'<div class="badge">{sun()}<div><div class="nm">{e(B["name"])}</div><div class="en">{e(B["en"])}</div></div></div>'
             f'<div class="cnt">{n}/{total}</div><div class="sl"><h1>{_hi(s["title"], "")}</h1><div class="tx">{_hi(s.get("text", ""), "")}</div>'
@@ -978,8 +984,8 @@ def main():
                 print(("OVERFLOW " if not fit else "ok ") + str(out / f"{slug}.jpg"))
                 if not fit:
                     bad.append(slug)
-                if brand in COUNTRY_BRANDS:
-                    bad += extra_pictures(pg, out, slug, p, photo_uri, brand)
+                # carousels on every Kurdemalan page; Canada («km») since 2026-12-21 (guides to Canadian life)
+                bad += extra_pictures(pg, out, slug, p, photo_uri, brand if brand in COUNTRY_BRANDS else "km")
                 continue
             h.write_text(card_html(p, date_label, photo_uri, lang, brand), encoding="utf-8")
             pg.goto(h.as_uri()); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(300)
