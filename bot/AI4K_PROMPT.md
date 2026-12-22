@@ -108,7 +108,7 @@ Right after each Sorani post in `posts.json`, add its Kurmanji twin: the same `s
 The Sorani post has `"lang": "ckb"`.
 - Write the Kurmanji as natural, original Kurmanji (as if first written in Kurmanji), never a word-by-word translation of the
   Sorani. Never translate proper names (Google, Claude, British Columbia…). AI in Kurmanji = «Jîriya Çêkirî» (the owner's choice).
-  Months in Kurmanji = the English names (the owner, 2026-12-21): «7ê December», never «Kanûna Pêşîn». Kurdish places by their Kurdish names (Hewlêr, Silêmanî, Duhok).
+  Months in Kurmanji = the owner's list in PROMPT.md section on Kurmanji (Cenyûwerî … Dîsêmbir): «7ê Dîsêmbir», never «Kanûna Pêşîn» or «December». Kurdish places by their Kurdish names (Hewlêr, Silêmanî, Duhok).
 - Tags on the card (Sorani / Kurmanji):
   - ai-news: «هەواڵی ژیریی دەستکرد» / «Nûçeyên Jîriya Çêkirî»
   - learn: «فێربوونی ژیریی دەستکرد» / «Fêrbûna Jîriya Çêkirî»

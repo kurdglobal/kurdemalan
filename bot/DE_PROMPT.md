@@ -181,7 +181,7 @@ Same fields as PROMPT.md §3, plus at the top level `"brand": "de"`, `"account":
 - **Minimum wage (Mindestlohn) = «کەمترین مووچە»** (the owner, 2026-12-12), never «کەمترین کرێ» / «کەمترین کرێی کار»; per hour = «کەمترین مووچە بۆ هەر کاتژمێرێک». Salary/pay in general = «مووچە». Kurmanji: «Mûçeya herî kêm ji bo her saetekê».
 - **Germany = «ئاڵمان» / «Alman»** (the owner, 2026-12-12: «مەنووسە Almanya. ئاڵمان. Alman»): never «ئەڵمانیا» or «Almanya»;
   «لە ئاڵمان»، «کوردانی ئاڵمان»، «li Alman». The German tag #Deutschland stays as a search hashtag. Euro = «یۆرۆ» / «euro». Months: Sorani month names as in PROMPT.md; Kurmanji = the
-  English names (the owner, 2026-12-21): «7ê December», never «Kanûna Pêşîn».
+  owner's list in PROMPT.md (Cenyûwerî … Dîsêmbir): «7ê Dîsêmbir», never «Kanûna Pêşîn» or «December».
 
 ## 4. Captions
 One text per dialect (since 2026-12-21 there is no Telegram: everything goes in the caption):

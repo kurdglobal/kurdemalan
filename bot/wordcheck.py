@@ -74,7 +74,9 @@ KMR = [
     (r"(?i)" + W + r"t[iî]k[eê]t\w*", "ticket = «bilêt» or «kart»"),
     (W + r"(?:Kanûna? (?:Pêşîn|Paşîn|Yekem|Duyem)|(?:\d+(?:ê|yê|î)? |[Mm]eha )(?:Çile|Sibat|Reşemî|Adar|Avdar|Nîsan|Avrêl|Gulan|Hezîran|Pûşper|"
      r"Tîrmeh|Tebax|Gelawêj|Îlon|Rezber|Cotmeh|Mijdar|Sermawez|Berfanbar)\w*)",
-     "months in Kurmanji = the English names (the owner, 2026-12-21): «25ê December», «1ê January», «di March de»"),
+     "months in Kurmanji = the owner's list (2026-12-21): Cenyûwerî Febrûwerî Març Eypril Mey Cûn Cûlay Ogist Sêptêmbir Oktobir Novêmbir Dîsêmbir («25ê Dîsêmbir»)"),
+    (W + r"(?:(?:\d+(?:ê|yê|î)? |[Mm]eha )(?:January|February|March|April|May|June|July|August|September|October|November|December))",
+     "months in Kurmanji are spelled the owner's way (2026-12-21): Cenyûwerî Febrûwerî Març Eypril Mey Cûn Cûlay Ogist Sêptêmbir Oktobir Novêmbir Dîsêmbir («25ê Dîsêmbir»)"),
     (r"(?i)" + W + r"qurs\w*", "course = «Kurs» (the owner, 2026-12-12), never «Qurs»: «Kursa almanî», «kursek online»"),
     (r"(?i)xizmetguzar\w*", "use «xizmet», not «xizmetguzarî»"),
     (W + r"Santa" + W, "Santa Claus = «Baba Noel» (an official English event name may stay only in brackets after the Kurmanji words)"),
