@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-22",
+ "brand": "de",
+ "account": "de",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "telefonische-krankschreibung-bleibt-vorerst",
+   "category": "health",
+   "region": "de",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: tagesschau.de",
+    "source": "https://www.tagesschau.de/inland/innenpolitik/unklarheit-zum-ende-der-telefonischen-krankschreibung-100.html"
+   },
+   "source_url": "https://www.tagesschau.de/inland/innenpolitik/unklarheit-zum-ende-der-telefonischen-krankschreibung-100.html",
+   "source_name_orig": "tagesschau.de",
+   "source_name": "تاگەسشاو",
+   "title": "تا یاسای نوێ، پزیشک دەتوانێت بە تەلەفۆن مۆڵەتی نەخۆشیت بداتێ",
+   "highlight": "بە تەلەفۆن",
+   "caption": "📞.\nمۆڵەتی نەخۆشی بە تەلەفۆن (telefonische Krankschreibung) لە ئاڵمان هێشتا هەڵنەگیراوە\n\nحکوومەتی ئاڵمان لە جوولای ڕێک کەوتبوو ئەم ڕێگایە نەهێڵێت. ئێستا 10 ڕۆژ پێش سەری ساڵ ڕوون نییە کە لە 1ی جانیوەری 2027ەوە هەڵدەگیرێت یان نا.\n\nوەزارەتی تەندروستی دووشەممە ڕایگەیاند: «تا ڕێسایەکی نوێ دانەنرێت، ڕێساکانی ئێستا بەردەوام دەبن.» واتە بۆ ئێستا دەتوانیت بە تەلەفۆنکردن بۆ پزیشکی خێزانەکەت (Hausarzt) مۆڵەتی نەخۆشی وەربگریت. ئەم ڕێگایە لە کاتی کۆرۆنادا دانرا.\n\nبە پێی یاسا، کرێکار لە ڕۆژی چوارەمی نەخۆشییەوە دەبێت بەڵگەی پزیشک بداتە شوێنی کارەکەی. هەندێک گرێبەستی کار ڕێسای تریان هەیە.\n\nیەکێتیی پزیشکانی بیمەی تەندروستی (KBV) دەڵێت ئەگەر ئەم ڕێگایە نەمێنێت، ساڵانە لانیکەم 30 ملیۆن سەردانی زیاتر بۆ نۆرینگەکان دەبێت.",
+   "kmr": {
+    "title": "Heta qanûna nû, bijîşk dikare bi telefonê rapora nexweşiyê bide",
+    "highlight": "bi telefonê",
+    "source_name": "tagesschau.de",
+    "caption": "📞.\nRapora nexweşiyê bi telefonê (telefonische Krankschreibung) li Alman hîn nehatiye rakirin\n\nHikûmeta Alman di Cûlay de li hev kiribû ku vê rêyê rake. Niha 10 roj berî sersalê ne diyar e ka ji 1ê Cenyûwerî 2027an ve tê rakirin yan na.\n\nWezareta Tenduristiyê roja Duşemê ragihand: «Heta rêziknameyeke nû neyê danîn, rêzikên heyî derbas dibin.» Ango niha tu dikarî bi telefonkirina bijîşkê malbata xwe (Hausarzt) rapora nexweşiyê bistînî. Ev rê di dema Koronayê de hatibû danîn.\n\nLi gorî qanûnê, karker ji roja çaremîn a nexweşiyê ve divê belgeya bijîşk bide cihê karê xwe. Hin peymanên kar rêzikên din hene.\n\nYekîtiya Federal a Bijîşkên Sîgorteya Tenduristiyê (KBV) dibêje heke ev rê nemîne, salê herî kêm 30 milyon serdanên zêdetir dê li muayenexaneyan çêbibin.\n\n#Krankschreibung #Deutschland #تەندروستی #Tenduristî #KurdemalanDE"
+   }
+  },
+  {
+   "slug": "bverfg-elternunterhalt-100000-euro-bleibt",
+   "category": "money",
+   "region": "de",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: LTO",
+    "source": "https://www.lto.de/recht/nachrichten/n/2bvr3121-bverfg-angehoerigen-entlastungsgesetz-kommunen-nrw-sozialrecht",
+    "pos": "80% 40%"
+   },
+   "source_url": "https://www1.wdr.de/nrw/pflegeheim-kosten-elternunterhalt-einkommensgrenze-100.html",
+   "source_name_orig": "WDR",
+   "source_name": "ڤێ دێ ئێر (WDR)",
+   "title": "تا 100 هەزار یۆرۆ داهات، پارەی خانەی پیرانی دایک و باوکت نادەیت",
+   "highlight": "100 هەزار یۆرۆ",
+   "caption": "⚖️.\nدادگای دەستووریی فیدراڵ (Bundesverfassungsgericht) و تێچووی خانەی پیرانی دایک و باوک\n\nدادگای دەستووریی فیدراڵ لە کارلسروهە سکاڵای پێنج شار و دوو ناوچەی نۆردڕاین-ڤێستفالنی ڕەت کردەوە: بۆخوم، بۆن، دوسلدۆرف، کۆلن، مۆنشنگلادباخ و ناوچەکانی گوتەرسلۆ و ئونا.\n\nبەم بڕیارە یاسای سووککردنی باری خزمان (Angehörigen-Entlastungsgesetz) وەک خۆی دەمێنێت: ئەگەر دایک یان باوکت لە خانەی پیران بێت و پارەی تێچووەکەی نەبێت، تەنیا ئەو کاتە بەشداری لە پارەکەدا دەکەیت کە داهاتی ساڵانەت (بروتۆ) لە 100 هەزار یۆرۆ زیاتر بێت. ئەگەر کەمتر بێت، فەرمانگەی کۆمەڵایەتی (Sozialamt) پارەکە دەدات. شارەکان سکاڵایان کردبوو چونکە ئەم تێچووە دەکەوێتە سەر ئەوان.\n\nداهاتی زیاتر لە 100 هەزار یۆرۆش بە خۆکاری پارەدان ناهێنێت. مۆریتس هێردلە، پارێزەری یاسای خێزان، بە WDRی گوتووە لە 2027ەوە دەبێت لانیکەم 2,750 یۆرۆ لە داهاتی مانگانەی کەسێکی سەڵت بۆ خۆی بمێنێتەوە و 4,950 یۆرۆ بۆ ژن و مێردێک.",
+   "kmr": {
+    "title": "Heta 100 hezar euro dahat, tu pereyê mala pîran a dê û bavan nadî",
+    "highlight": "100 hezar euro",
+    "source_name": "WDR",
+    "caption": "⚖️.\nDadgeha Destûrî ya Federal (Bundesverfassungsgericht) û lêçûna mala kal û pîran a dê û bavan\n\nDadgeha Destûrî ya Federal li Karlsruheyê giliyê pênc bajar û du navçeyên Nordrhein-Westfalenê red kir: Bochum, Bonn, Düsseldorf, Köln, Mönchengladbach û navçeyên Gütersloh û Unna.\n\nBi vê biryarê qanûna sivikkirina barê xizman (Angehörigen-Entlastungsgesetz) wek xwe dimîne: heke dê yan bavê te li mala kal û pîran be û pereyê lêçûnê tune be, tu tenê wê demê beşdarî lêçûnê dibî ku dahata te ya salane (brûto) ji 100 hezar euro zêdetir be. Heke kêmtir be, fermangeha civakî (Sozialamt) lêçûnê dide. Bajaran gilî kiribûn ji ber ku ev lêçûn dikeve ser wan.\n\nDahata ji 100 hezar euro zêdetir jî bixweber nayê wê wateyê ku tu dê pere bidî. Parêzerê qanûna malbatê Moritz Härdle ji WDRê re got ji 2027an ve divê herî kêm 2,750 euro ji dahata mehane ya kesekî bi tenê re bimîne û 4,950 euro ji bo jin û mêrekî.\n\n#Pflegeheim #Elternunterhalt #هەواڵی_ئاڵمان #Nûçe #KurdemalanDE"
+   }
+  },
+  {
+   "slug": "merz-lehnt-afd-arbeitsgruppe-ab",
+   "category": "germany",
+   "region": "de",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: tagesschau.de",
+    "source": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html",
+    "pos": "25% 35%"
+   },
+   "source_url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html",
+   "source_name_orig": "tagesschau.de",
+   "source_name": "تاگەسشاو",
+   "title": "مێرتس گرووپی پشکنینی قەدەغەکردنی ئەی‌ئێف‌دی ڕەت دەکاتەوە",
+   "highlight": "ڕەت دەکاتەوە",
+   "caption": "🏛.\nڕاوێژکار فریدریش مێرتس (Friedrich Merz) و پشکنینی قەدەغەکردنی ئەی‌ئێف‌دی (AfD)\n\nهەینیی ڕابردوو 12 ویلایەت لە 16 ویلایەت لە بوندسرات (Bundesrat) دەنگیان دا کە گرووپێکی هاوبەشی حکوومەتی فیدراڵ و ویلایەتەکان دابمەزرێت و ڕێگای قەدەغەکردنی ئەی‌ئێف‌دی بپشکنێت.\n\nمێرتس لە پۆدکاستێکدا گوتی: «گرووپێکی وا لە نێوان ویلایەتەکان و حکوومەتی فیدراڵدا نابێت.» بە بۆچوونی ئەو قەدەغەکردن ڕێگای دروست نییە بۆ ڕووبەڕووبوونەوەی ئەی‌ئێف‌دی و جێگەی ململانێی سیاسی ناگرێتەوە. گوتیشی بوندسرات بۆی هەیە خۆی بڕیاری وا بدات، بەڵام حکوومەت ئێستا ئەمە ناکات و لە بوندستاگیش (Bundestag) زۆرینە بۆی نییە.\n\nپێنج سەرۆکی حکوومەتی ویلایەت لە پارتەکەی خودی مێرتس (CDU) دەنگیان بۆ گرووپەکە دابوو، لەوانە هێندریک ڤووست لە نۆردڕاین-ڤێستفالن. پارتی سۆسیال دیموکرات (SPD) کە هاوبەشی مێرتسە لە حکوومەتدا، سەوزەکان و پارتی چەپ ڕەخنەیان لە بڕیارەکەی گرت.",
+   "kmr": {
+    "title": "Merz koma lêkolîna qedexekirina AfDê red dike",
+    "highlight": "red dike",
+    "source_name": "tagesschau.de",
+    "caption": "🏛.\nŞêwirmend Friedrich Merz û lêkolîna qedexekirina AfDê\n\nÎna borî 12 eyaletan ji 16 eyaletan li Bundesratê deng dan ku komeke hevbeş a hikûmeta federal û eyaletan were damezrandin û rêya qedexekirina AfDê lêkolîn bike.\n\nMerz di podkastekê de got: «Komeke wiha di navbera eyaletan û hikûmeta federal de dê nebe.» Li gorî wî qedexekirin ne rêya rast e ji bo rûbirûbûna AfDê û cihê têkoşîna siyasî nagire. Wî her wiha got Bundesrat dikare bi xwe biryareke wiha bide, lê hikûmet niha vê nake û di Bundestagê de jî piranî ji bo vê tune ye.\n\nPênc serokên hikûmetên eyaletan ji partiya Merz bi xwe (CDU) deng dabûn komê, di nav wan de Hendrik Wüst ji Nordrhein-Westfalenê. Partiya Sosyal Demokrat (SPD) ku di hikûmetê de hevpara Merz e, Kesk û Partiya Çep rexne li biryarê girtin.\n\n#AfD #Merz #هەواڵی_ئاڵمان #Nûçe #KurdemalanDE"
+   },
+   "text_pos": "top"
+  },
+  {
+   "slug": "meyer-werft-papenburg-vier-kreuzfahrtschiffe",
+   "category": "jobs",
+   "region": "ni",
+   "photo": {
+    "file": "photos/04.jpg",
+    "credit": "Photo: NDR",
+    "source": "https://www.ndr.de/nachrichten/niedersachsen/osnabrueck_emsland/vier-kreuzfahrtschiffe-meyer-werft-sichert-sich-milliarden-auftrag,meyerwerft-176.html",
+    "pos": "30% 40%"
+   },
+   "source_url": "https://www.ndr.de/nachrichten/niedersachsen/osnabrueck_emsland/vier-kreuzfahrtschiffe-meyer-werft-sichert-sich-milliarden-auftrag,meyerwerft-176.html",
+   "source_name_orig": "NDR",
+   "source_name": "ئێن دێ ئێر (NDR)",
+   "title": "کارگەی کەشتیسازیی پاپنبورگ 4 کەشتیی گەشتیاری دروست دەکات",
+   "highlight": "4 کەشتیی گەشتیاری",
+   "caption": "🚢.\nکارگەی کەشتیسازیی مایەر (Meyer Werft) لە پاپنبورگ (Papenburg) لە نیدەرزاکسن\n\nکارگەکە دووشەممە گرێبەستی دروستکردنی 4 کەشتیی گەشتیاریی گەورەی واژۆ کرد. هەر کەشتییەک جێگای 5,400 گەشتیار و نزیکەی 1,800 کارمەندی تێدا دەبێت. لە 2030یەوە ساڵانە یەکێکیان تەسلیم دەکرێت و لەوانەیە دوو کەشتیی تریش زیاد بکرێن.\n\nکارگەکە پێشتر لە قەیرانی داراییدا بوو و دەوڵەت بۆ ڕزگارکردنی بەشداری تێدا کرد. ئێستا حکوومەتی فیدراڵ و ویلایەتی نیدەرزاکسن بەشێکی زۆری قەرزی پڕۆژەکە زەمانەت دەکەن.\n\nسەرۆکی حکوومەتی نیدەرزاکسن ئۆلاف لیس (Olaf Lies) گوتی ئەم گرێبەستە کار بۆ ماوەیەکی درێژ لە دەیەی داهاتوودا مسۆگەر دەکات. بە گوتەی ئەو، لە کارگەکە و ئەو کۆمپانیایانەی کەرەستەی بۆ دابین دەکەن، زیاتر لە 20 هەزار کەس لە ناوچەکەدا کار دەکەن.",
+   "kmr": {
+    "title": "Meyer Werft li Papenburgê 4 keştiyên geştiyariyê çêdike",
+    "highlight": "4 keştiyên geştiyariyê",
+    "source_name": "NDR",
+    "caption": "🚢.\nKargeha keştîsaziyê Meyer Werft li Papenburgê li Niedersachsen\n\nKargehê roja Duşemê peymana çêkirina 4 keştiyên geştiyariyê yên mezin îmze kir. Her keştî dê cih ji bo 5,400 geştiyar û nêzîkî 1,800 karmendan hebe. Ji 2030an ve her sal yek ji wan tê radestkirin û dibe ku du keştiyên din jî lê werin zêdekirin.\n\nKarge berê di qeyrana aborî de bû û dewletê ji bo rizgarkirina wê bû hevpar. Niha hikûmeta federal û eyaleta Niedersachsen beşeke mezin a deynê projeyê garantî dikin.\n\nSerokê hikûmeta Niedersachsen Olaf Lies got ev peyman kar heta salên dûr ên dehsala bê misoger dike. Li gorî wî, li kargehê û li wan şîrketên ku malzemeyan jê re peyda dikin, zêdetirî 20 hezar kes li herêmê dixebitin.\n\n#MeyerWerft #Papenburg #کار #KurdênAlman #KurdemalanDE"
+   },
+   "text_pos": "top"
+  },
+  {
+   "slug": "rundfunkbeitrag-befreiung-sozialleistungen-guide",
+   "category": "community",
+   "region": "de",
+   "photo": {
+    "file": "photos/05.jpg",
+    "credit": "Photo: netzwelt.de",
+    "source": "https://www.netzwelt.de/news/257668-rundfunkbeitrag-gruppen-gar-zahlenso-stellt-befreiungsantrag-richtig.html",
+    "pos": "12% 50%"
+   },
+   "source_url": "https://www.rundfunkbeitrag.de/pxy/assets/4529007aa410988a5eb1ef46b440d342102bb3cf/Infobrosch%C3%BCre%20Befreiung%20%26%20Erm%C3%A4%C3%9Figung.pdf",
+   "source_name_orig": "Beitragsservice",
+   "source_name": "بایتراگسسێرڤیس (Beitragsservice)",
+   "title": "کێ دەتوانێت پارەی ڕادیۆ و تەلەفزیۆن نەدات؟",
+   "highlight": "نەدات",
+   "caption": "📺.\nپارەی ڕادیۆ و تەلەفزیۆن (Rundfunkbeitrag): کێ دەتوانێت نەیدات؟\n\nهەر ماڵێک لە ئاڵمان دەبێت پارەی ڕادیۆ و تەلەفزیۆن بدات. بەڵام ئەم کەسانە دەتوانن داوا بکەن پارەکەیان لێ وەرنەگیرێت (Befreiung):\nئەوانەی یارمەتیی هاووڵاتیان (Bürgergeld) وەردەگرن\nئەوانەی یارمەتیی کۆمەڵایەتی (Sozialhilfe) یان یارمەتیی بنەڕەتیی پیران و ئەوانەی ناتوانن کار بکەن (Grundsicherung) وەردەگرن\nخوێندکار و فێرخوازێک کە بافۆگ (BAföG) یان Berufsausbildungsbeihilfe وەردەگرێت و لەگەڵ دایک و باوکی ناژی\nئەوانەی پارە بە پێی یاسای پەناخوازان (Asylbewerberleistungsgesetz) وەردەگرن\n\nئەمە خۆکار نییە: فۆرمی داواکاری لە ماڵپەڕی rundfunkbeitrag.de پڕ بکەرەوە، چاپی بکە و لەگەڵ کۆپیی بڕیارنامەی یارمەتییەکەت (Bescheid) بە پۆست بینێرە. هەرگیز بەڵگەنامەی ئەسڵی مەنێرە.\n\nدەتوانیت تا 3 ساڵ بۆ دواوە داوا بکەیت، ئەگەر بەڵگەت بۆ ئەو ماوەیە هەبێت. بڕیارەکە هاوسەر و منداڵەکانی خوار 25 ساڵی ناو ماڵەکەش دەگرێتەوە. کاتێک بڕیارنامەکەت بەسەر دەچێت، داواکارییەکی نوێ بنێرە.",
+   "kmr": {
+    "title": "Kî dikare pereyê radyo û televizyonê nede?",
+    "highlight": "nede",
+    "source_name": "Beitragsservice",
+    "caption": "📺.\nPereyê radyo û televizyonê (Rundfunkbeitrag): kî dikare nede?\n\nHer malek li Alman divê pereyê radyo û televizyonê bide. Lê ev kes dikarin daxwaz bikin ku pere ji wan neyê standin (Befreiung):\nKesên ku alîkariya welatiyan (Bürgergeld) distînin\nKesên ku alîkariya civakî (Sozialhilfe) yan alîkariya bingehîn a kal û pîran û kesên ku nikarin bixebitin (Grundsicherung) distînin\nXwendekar û şagirtên ku BAföG yan Berufsausbildungsbeihilfe distînin û bi dê û bavên xwe re najîn\nKesên ku li gorî qanûna penaxwazan (Asylbewerberleistungsgesetz) pere distînin\n\nEv bixweber nabe: forma serlêdanê li ser malpera rundfunkbeitrag.de dagire, çap bike û bi kopiya biryarnameya alîkariya xwe (Bescheid) re bi postê bişîne. Tu caran belgeyên eslî neşîne.\n\nTu dikarî heta 3 salan ber bi paş ve serlêdanê bikî, heke belgeya te ji bo wê demê hebe. Biryar hevjîn û zarokên di bin 25 saliyê de yên di heman malê de jî digire. Dema biryarnameya te biqede, serlêdaneke nû bişîne.\n\n#Rundfunkbeitrag #Bürgergeld #کوردانی_ئاڵمان #KurdênAlman #KurdemalanDE"
+   }
+  },
+  {
+   "slug": "jiyan-saeed-skulptur-eschweiler",
+   "category": "culture",
+   "region": "nw",
+   "photo": {
+    "file": "photos/06.jpg",
+    "credit": "Photo: Rudaw",
+    "source": "https://www.rudaw.net/sorani/categories/diaspora/1877949"
+   },
+   "source_url": "https://www.rudaw.net/sorani/categories/diaspora/1877949",
+   "source_name_orig": "Rudaw",
+   "source_name": "ڕووداو",
+   "title": "پەیکەرتاشێکی کورد پەیکەری ژنی کوردی لە ئێشڤایلەر دانا",
+   "highlight": "ئێشڤایلەر",
+   "text_pos": "top",
+   "caption": "🎨.\nپەیکەرتاش ژیان سەعید و پەیکەرەکەی لە ئێشڤایلەر (Eschweiler)\n\nژیان سەعید لە حەوشەی ماڵی باوکی لە دێرکی ڕۆژاوای کوردستان دەستی بە کار کرد. لە دیمەشق هونەرە جوانەکانی خوێند و ساڵی 2016 هاتە ئاڵمان.\n\nئێستا لە بەردێکی مەڕمەڕی 3 تۆنیی ئیتاڵی پەیکەرێکی لەسەر ڕۆڵی ژنی کورد دروست کردووە و لە شاری ئێشڤایلەر دای ناوە. ناوی پەیکەرەکەی ناوە «فرەیدا» و لە ژێریدا نووسیویەتی: «ژن، ژیان، ئازادی». بەردەکە لە ناوچەی ماسا-کارارای ئیتاڵیاوە هێنرا و ئێستا بەرزییەکەی 2 میتر و 10 سانتیمیترە.\n\nژیان سەعید بە ڕووداوی گوتووە: «بیرۆکەی ئەم پەیکەرە لە گرنگیی ڕۆڵی ژن لە کولتوور، ژیانی منداڵەکان، ماڵبات و مێژووی کورددا سەرچاوەی گرتووە.»",
+   "kmr": {
+    "title": "Peykersaza kurd li Eschweilerê peykera jina kurd danî",
+    "highlight": "Eschweilerê",
+    "source_name": "Rudaw",
+    "caption": "🎨.\nPeykersaz Jiyan Seîd û peykera wê li Eschweilerê\n\nJiyan Seîd li hewşa mala bavê xwe li Dêrika Rojavayê Kurdistanê dest bi kar kir. Li Şamê hunerên bedew xwend û sala 2016an hat Alman.\n\nNiha ji kevirekî mermerê Îtalî yê 3 tonî peykereke li ser rola jina kurd çêkiriye û li bajarê Eschweilerê daniye. Navê peykerê kiriye «Freyda» û li binê wê nivîsiye: «Jin, jiyan, azadî». Kevir ji herêma Massa-Carrara ya Îtalyayê hat anîn û niha bilindahiya wê 2 metre û 10 santîmetre ye.\n\nJiyan Seîd ji Rudawê re got: «Ramana vê peykerê ji girîngiya rola jinê di çand, jiyana zarokan, malbat û dîroka kurdan de tê.»\n\n#Eschweiler #NRW #هونەر #KurdênAlman #KurdemalanDE"
+   }
+  }
+ ]
+}
