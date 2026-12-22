@@ -32,8 +32,8 @@ LANGS = {
     "ckb": {"page": PAGE, "en": "KURDEMAŁAN CANADA", "src": "سەرچاوە:", "handle": "@kurdemalan.ca", "months": MONTHS,
             "regions": {k: v[0] for k, v in REGIONS.items()}},
     "kmr": {"page": "Kurdemalan", "en": "KANADA", "src": "Çavkanî:", "handle": "@kurdemalan.ca_k",
-            "months": ["Kanûna Paşîn", "Sibat", "Adar", "Nîsan", "Gulan", "Hezîran",
-                       "Tîrmeh", "Tebax", "Îlon", "Cotmeh", "Mijdar", "Kanûna Pêşîn"],
+            "months": ["January", "February", "March", "April", "May", "June",  # English names (the owner, 2026-12-21)
+                       "July", "August", "September", "October", "November", "December"],
             "regions": {"ca": "Hemû Kanada", "bc": "British Columbia", "on": "Ontario", "qc": "Quebec"}},
     # Sorani in the Latin alphabet (AI4Kurdistan, owner 2026-12-09: every post as 2 slides, Kurdish letters then Latin letters).
     # Letters: ڕ=ř, ڵ=ł (as in «KURDEMAŁAN»), ە=e, ێ=ê, ۆ=o, وو=û, ی=î/y, ج=c, چ=ç, ش=ş, ژ=j, خ=x, ح=ḧ, غ=ẍ, ع=', ڤ=v.

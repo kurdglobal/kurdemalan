@@ -721,8 +721,8 @@ of every two-dialect post.
   If a reader may not know what the name is, explain it with ordinary Kurmanji words around it (Posta Kanadayê → «şirketa postê
   Canada Post»), but the name itself stays as it is. Only names Kurmanji already has stay in Kurmanji: Kanada, Amerîka,
   Kurdistan, Hewlêr, Silêmanî.
-- Months: Kanûna Paşîn, Sibat, Adar, Nîsan, Gulan, Hezîran, Tîrmeh, Tebax, Îlon, Cotmeh, Mijdar, Kanûna Pêşîn
-  («7ê Kanûna Pêşîn», «heta 15ê Sibatê»). Western digits, $ amounts like the Sorani posts (7,500 dolar).
+- Months in Kurmanji = the ENGLISH names, written in English and without case endings (the owner, 2026-12-21): January, February, March, April, May, June, July, August, September, October, November, December
+  («7ê December», «heta 15ê February», «di January de»). Never Kanûna Pêşîn, Sibat, Adar, Nîsan ... Western digits, $ amounts like the Sorani posts (7,500 dolar).
 - Card: `kmr.title` max ~50 characters, a short complete sentence with a verb («Sînor dibe 7,500 dolar»).
 - Caption: same structure as the Sorani caption (2–4 short paragraphs: who it is for, what they get, how to get it,
   deadline, cost, official link), then the 5 hashtags (3b-2). «Çavkanî: …» is added by publish.py.

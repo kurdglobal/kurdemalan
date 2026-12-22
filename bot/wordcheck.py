@@ -72,6 +72,9 @@ KMR = [
     (r"(?i)" + W + r"p[iî]rem[eê]r\w*", "«pîremêr» is only an old man: write «kal û pîr» / «kesên pîr»"),
     (r"(?i)" + W + r"pas(?:ê|a|ên|an|ek|eke|ekê|ekî)?" + W, "bus = «otobus», ticket/pass = «bilêt» or «kart»; never «pas»"),
     (r"(?i)" + W + r"t[iî]k[eê]t\w*", "ticket = «bilêt» or «kart»"),
+    (W + r"(?:Kanûna? (?:Pêşîn|Paşîn|Yekem|Duyem)|(?:\d+(?:ê|yê|î)? |[Mm]eha )(?:Çile|Sibat|Reşemî|Adar|Avdar|Nîsan|Avrêl|Gulan|Hezîran|Pûşper|"
+     r"Tîrmeh|Tebax|Gelawêj|Îlon|Rezber|Cotmeh|Mijdar|Sermawez|Berfanbar)\w*)",
+     "months in Kurmanji = the English names (the owner, 2026-12-21): «25ê December», «1ê January», «di March de»"),
     (r"(?i)" + W + r"qurs\w*", "course = «Kurs» (the owner, 2026-12-12), never «Qurs»: «Kursa almanî», «kursek online»"),
     (r"(?i)xizmetguzar\w*", "use «xizmet», not «xizmetguzarî»"),
     (W + r"Santa" + W, "Santa Claus = «Baba Noel» (an official English event name may stay only in brackets after the Kurmanji words)"),
