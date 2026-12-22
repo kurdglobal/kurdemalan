@@ -15,7 +15,7 @@ import hashtags as H  # noqa: E402
 DAYS = int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 7
 ROOT = pathlib.Path(P.repo_root() or ".")
 METRICS = ["reach", "views", "likes", "comments", "shares", "saved"]
-NAMES = {"ckb": "@kurdemalan.ca (Sorani)", "kmr": "@kurdemalan.ca_k (Kurmanji)", "ai4k": "@ai4kurdistan"}
+NAMES = {"ckb": "@kurdemalan.ca (Sorani)", "kmr": "@kurdemalan.ca_k (Kurmanji)", "ai4k": "@ai4kurdistan (Sorani)", "ai4k_k": "@ai4kurdistan_k (Kurmanji)"}
 
 
 def repo_posts():
@@ -91,7 +91,7 @@ def main():
     out = [f"# Reach report {now:%Y-%m-%d} (last {DAYS} days)", "",
            "Reach = how many different accounts saw the post. Averages by topic and hashtag use only groups with 2+ posts.", ""]
     summary = []
-    for lang in ("ckb", "kmr", "ai4k"):
+    for lang in ("ckb", "kmr", "ai4k", "ai4k_k"):
         try:
             rows = edition(lang, since, known)
         except SystemExit as e:

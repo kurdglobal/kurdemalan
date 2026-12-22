@@ -11,11 +11,13 @@
    "instagram_username": "ai4kurdistan",
    "note": "AI4Kurdistan (owner, 2026-12-10): every story is a Sorani post then its Kurmanji twin (\"lang\": \"kmr\"), one card each, no Latin Sorani; posts.json \"account\": \"ai4k\"",
    "ig_user_id": "17841413209655159",
-   "telegram_channel": "@AI4Kurdistan"
+   "telegram_channel": "@AI4Kurdistan",
+   "kmr_edition": "ai4k_k"
   },
   "ai4k_k": {
    "instagram_username": "ai4kurdistan_k",
-   "note": "Kurmanji page of AI4Kurdistan (owner, 2026-12-22). NOT ACTIVE until the page is on the Instagram token: to switch it on, add \"kmr_edition\": \"ai4k_k\" to the ai4k edition; publish.py then sends every \"lang\": \"kmr\" post there and render.py writes its handle on those cards."
+   "ig_user_id": "17841457945684054",
+   "note": "Kurmanji page of AI4Kurdistan (owner, 2026-12-22). Active because the ai4k edition has \"kmr_edition\": \"ai4k_k\": publish.py sends every \"lang\": \"kmr\" post of an ai4k run there and render.py writes its handle on those cards."
   },
   "de": {
    "instagram_username": "kurdemalan.de",
