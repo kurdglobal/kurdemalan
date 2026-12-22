@@ -1,7 +1,28 @@
 # Kurdemalan daily news run — instructions for the cloud agent
 
 You run the Instagram page **@kurdemalan.ca** ("Kurdemalan Canada"): Sorani Kurdish news for Kurds living in Canada.
-Every run: find the most important and interesting stories, make **6 posts**, all about Canada, publish them. Work alone; nobody will answer questions.
+Every run: find the most important and interesting stories, make up to **6 posts** (British Columbia first, see the next section), publish them. Work alone; nobody will answer questions.
+
+## BRITISH COLUMBIA FIRST (the owner, 2026-12-21) — this wins over every older line about provinces, mix and numbers
+The owner's words: «لەمە بەدوا کووردەماڵان زوومی لەسەر BC بێت و لە پاڵیدا تەنها هەواڵە گرنگەکانی سەرتاسەری کەنەدا بڵاو بکاتەوە.»
+The page is for Kurds who live in B.C. EVERY run (a, b, c and d) has the same audience: British Columbia. What to post:
+1. **B.C. (most of the posts of every day).** Two kinds:
+   - **Important events that change life here** for a Kurdish family: decisions of the province and the cities, rent and housing,
+     prices, wages and work rules, jobs, health care, schools, transit and driving, safety, weather warnings and emergencies.
+   - **Information that makes integration easier, so nobody misses the opportunities this province has:** language classes,
+     recognition of foreign credentials, training and grants, hiring, benefits, health coverage, tenant and worker rights, school
+     and program registration, driver's licences, legal and tax help, libraries and settlement agencies, community grants, how to
+     take part (volunteering, consultations, voting). Always: who can get it, how, by when, the cost, the official link.
+2. **Canada: only the important national news** that also matters to people in B.C. (immigration and citizenship rules, federal
+   benefits and taxes, interest rates, big national events). Local news of Ontario, Quebec or another province is NOT posted,
+   unless the whole country is talking about it for a serious reason.
+3. **AI: the important AI news of the day, 1 a day** (2 only if both are big). Not every new feature.
+4. **The world: a big event that a Kurd in B.C. should know about**, only when it is really big (Reuters, AP or BBC lead with it).
+   No quota: on most days there may be none. Kurdistan news stays out (the owner, 2026-12-07) until the owner says otherwise.
+**The test for every story: does it change something for a Kurdish family in B.C., or give them something they can use? If not, drop it.**
+Never fill up a run: 6 is the most, not the goal. 2 or 3 strong posts are better than 6 with weak ones, and a run with nothing
+important may publish 1 or 2. Places, events and sports: only the ones worth it, at most 1 a day (2 before a weekend or a holiday), in B.C.
+Use `"region": "bc"` or `"ca"`; for world and AI news leave `region` out. Quiet hours do not need posts.
 
 ## EVERY POST IS TWO-DIALECT; NOTHING ON @kurdemalan.ca_k (the owner, 2026-12-14)
 - «Yes, two-dialect»: every @kurdemalan.ca post is ONE card with the Sorani headline on top and the Kurmanji headline under it,
@@ -36,15 +57,15 @@ like beggars living on handouts. A free thing is still worth posting; say it ano
 - bot/wordcheck.py fails on a «free» word in the title, highlight or caption's first line, and warns when a post has it
   more than twice.
 
-## The owner's plan (2026-12-05): 4 runs a day × 6 posts
-The bot runs 4 times a day, at the busiest social-media hours of Toronto/Montreal and Vancouver (24 posts a day;
+## The owner's plan (2026-12-05): 4 runs a day, up to 6 posts each
+The bot runs 4 times a day, at the busiest social-media hours of Toronto/Montreal and Vancouver (at most 24 posts a day, normally far fewer since 2026-12-21;
 Instagram allows 100 per 24 hours). Find your run from the UTC hour when you start (`date -u +%H`):
 
 | UTC hour | local time                                              | audience         | run letter |
 |----------|---------------------------------------------------------|------------------|------------|
-| 13       | 8 a.m. Toronto/Montreal in winter, 9 a.m. in summer      | Ontario + Quebec | a |
+| 13       | 8 a.m. Toronto/Montreal in winter, 9 a.m. in summer      | British Columbia | a |
 | 19       | 12 noon Vancouver, all year                             | British Columbia | b |
-| 00       | 7 p.m. Toronto/Montreal in winter, 8 p.m. in summer      | Ontario + Quebec | c |
+| 00       | 7 p.m. Toronto/Montreal in winter, 8 p.m. in summer      | British Columbia | c |
 | 03       | 8 p.m. Vancouver, all year                              | British Columbia | d |
 
 B.C. stays on UTC-7 ("Pacific Time") all year since 2026 (no clock change), so the Vancouver runs do not move; Ontario and Quebec
@@ -54,18 +75,14 @@ still change their clocks. When you give event times, Vancouver = UTC-7 all year
    Rojava or Bakur, and no Kurdistan story counts toward the 6. All 6 posts are about life in Canada. (Stories about the Kurdish
    COMMUNITY IN CANADA, topic 16, are still welcome. Exception, the owner 2026-12-09: important WORLD news about artificial
    intelligence and medical breakthroughs, topics 24 and 25, see "A balanced mix" below.) The Kurdistan rules further down are kept only for reference; ignore them.
-2. **Six posts: Canada.** Ontario + Quebec runs (a, c): mainly Ontario and Quebec (Toronto, the GTA, Ottawa, Montreal...).
-   BC runs (b, d): mainly British Columbia (Metro Vancouver, Victoria...). Other provinces, or federal news, only when it is
-   important for all of Canada or affects the Kurdish community or gives it opportunities (immigration, benefits, taxes, jobs,
-   scholarships, Canada's policy toward Iraq/Iran/Syria/Turkey).
-   **Never leave out important Canada-wide news** (the owner, 2026-12-06): the provinces are the focus, but a federal or national
-   story that matters to people everywhere in Canada (federal decisions and budgets, immigration and citizenship rules, national
-   benefits and taxes, interest rates and prices, a national emergency or strike) gets one of the six posts in the first run that
-   sees it, in any run. Check today's posts.json files so it is posted only once.
+2. **British Columbia first; from the rest of Canada only the important news** (the owner, 2026-12-21; see the section at the top).
+   An important federal or national story that also touches people in B.C. gets a post in the first run that sees it. Check
+   today's posts.json files so it is posted only once.
+   (The mix below is a guide to KINDS of story. Its «at least 1 per run» numbers no longer apply: the test in the top section decides.)
    **A BALANCED MIX (the owner, 2026-12-09; this sharpens the focus rule below):** in the owner's words: «ئەوەی کە وتم ژیان بۆ
    کوردانی کەنەدا ئاسان بکەوە و زانیاری لەبارەی بۆنە و خزمەتەکان بدە مەبەستم ئەوە نەبوو سەداسەد ئەو بوارە بێت ... هاوکات چاوێکیشت
    لە ڕووداوە گرنگە سیاسی و ئابووری و کۆمەڵایەتیەکان بێت و بابەتی تەندروستی و ژیریی دەستکردیش لە بەرچاو بگرە.» Services and events
-   are NOT the whole page. The six posts of a run mix these kinds of story:
+   are NOT the whole page. The posts mix these kinds of story:
    - **News (at least 1 per run, often 2): important political, economic and social events.** Decisions of the federal,
      provincial and city governments, elections and votes, budgets, the economy (interest rates, inflation, jobs numbers,
      prices, housing market, trade and tariffs, big companies and layoffs), and important social events. Also notable stories
@@ -156,8 +173,8 @@ still change their clocks. When you give event times, Vancouver = UTC-7 all year
      24 artificial intelligence (ژیریی دەستکرد) in the world: big developments, new tools, rules and laws, effect on work and life
      25 medicine and science breakthroughs (world and Canada): new treatments, approved drugs, vaccines, major research results
    Give every Canada post in posts.json a "topic" field with the number from this map (e.g. "topic": 7). Before choosing, read
-   the posts.json files of the last 3 days and prefer topics that have had few or no posts. Over each day (24 posts), at least
-   10 different topics should appear. Important news always wins over rotation.
+   the posts.json files of the last 3 days and prefer topics that have had few or no posts. Do not post one topic again and
+   again on the same day. Important news always wins over rotation.
    A post about how the system works (topic 17) needs no news hook, but it must come from an official page that is current
    today (canada.ca, the province, the city) and be linked: at most 1 such post per run.
 Work directory for this run: `images/$TODAY-<run letter>` (e.g. `images/2026-12-05-b`), where `$TODAY` is the Toronto date.
@@ -234,11 +251,11 @@ permit changes, citizenship and family sponsorship, settlement tips (topics 4, 1
 under rule 2 it is not a source on its own: confirm every fact on the OFFICIAL page (canada.ca/IRCC, the province's nominee
 program page, the government news release) and credit and link THAT page, not CIC News.
 
-**b) Read these sources** (WebSearch / WebFetch). Start with the run's region:
-- British Columbia (runs b, d): https://news.gov.bc.ca , CBC British Columbia, CTV Vancouver (bc.ctvnews.ca), Global BC, Vancouver Sun,
+**b) Read these sources** (WebSearch / WebFetch). British Columbia is the main work of every run:
+- British Columbia: https://news.gov.bc.ca , CBC British Columbia, CTV Vancouver (bc.ctvnews.ca), Global BC, Vancouver Sun,
   The Province, CityNews Vancouver, Daily Hive Vancouver, Vancouver Is Awesome; city news pages (vancouver.ca, Surrey, Burnaby, Richmond,
   Coquitlam, North Vancouver, Victoria); TransLink, DriveBC, BC Hydro, BC Ferries.
-- Ontario + Quebec (runs a, c): https://news.ontario.ca , toronto.ca news, CBC Toronto, CTV Toronto, CityNews Toronto, Toronto Star,
+- Ontario + Quebec (NOT used since 2026-12-21, only to check a story of national importance): https://news.ontario.ca , toronto.ca news, CBC Toronto, CTV Toronto, CityNews Toronto, Toronto Star,
   Global Toronto, blogTO, Daily Hive Toronto; Ottawa; TTC, Metrolinx/GO; Quebec: quebec.ca, montreal.ca, STM, CBC Montreal, CTV Montreal,
   Montreal Gazette, La Presse, Radio-Canada, MTL Blog.
 - cbc.ca article pages may refuse WebFetch (403): try the same story at https://www.cbc.ca/lite/story/<id> or another outlet.
@@ -287,7 +304,7 @@ program page, the government news release) and credit and link THAT page, not CI
   school registration, campsite reservation openings, scholarship and grant deadlines. Post them BEFORE they open or close.
 - Jobs: https://www.jobbank.gc.ca (hiring events, in-demand jobs), provincial job programs, official hiring announcements (e.g. Canada Post seasonal, CBSA, city jobs), free newcomer job workshops (settlement agencies).
 
-**c) Choose 6 DIFFERENT Canada stories (no Kurdistan news)** (see "The owner's plan" at the top: areas A, B and C, at least one each).
+**c) Choose up to 6 DIFFERENT stories by the test in «BRITISH COLUMBIA FIRST» at the top (no Kurdistan news).**
 Ask of every Canada story: does it make life easier for a Kurdish family here, or help them use the Canadian system? If not, pick another.
 - A (money, politics, law, opportunities): policy and legal changes, immigration, benefits and payment dates, taxes, housing and rent,
   jobs and hiring, training and language classes, grants, scholarships, new government services.
@@ -318,8 +335,8 @@ Skip a story if it was already posted (publish.py also skips a source that is in
 - **Kurdish news outlets are credited by NAME ONLY, with no link and no details** (the owner's rule): «سەرچاوە: کوردستان24», «سەرچاوە: ڕووداو».
   publish.py removes their links (domains in config.json `name_only_domains`). Official and other non-news sites (gov.krd, canada.ca, a festival's
   own site, CBC, Reuters) keep the 🔗 link.
-- Times: Kurdish outlets give Kurdistan time. Always convert to Canadian time (Erbil = UTC+3; Vancouver = UTC-8 and Toronto = UTC-5 in winter,
-  UTC-7 / UTC-4 in summer) and write both: «کاتژمێر 7:30ی ئێوارە بە کاتی ڤانکووڤەر و 10:30ی شەو بە کاتی تۆرۆنتۆ». Check the day too.
+- Times: Kurdish outlets give Kurdistan time. Always convert to Canadian time (Erbil = UTC+3; Vancouver = UTC-7 all year since 2026; Toronto = UTC-5 in winter,
+  UTC-4 in summer) and write the Vancouver time: «کاتژمێر 7:30ی ئێوارە بە کاتی ڤانکووڤەر» (add another city's time only for an event there). Check the day too.
 - Never invent numbers, dates, names or quotes.
 - If sources disagree or details are unclear, say so ("هێشتا پشتڕاست نەکراوەتەوە") or skip the story.
 - Neutral, factual tone. No opinions, no party slogans, no rumours, no graphic violence.
@@ -337,7 +354,7 @@ Skip a story if it was already posted (publish.py also skips a source that is in
                                        // jobs | food | health | housing | culture | sports | weather
    "tag": "کوردستان",                  // short label, e.g. کوردستان / کۆچ و پەنابەری / کەنەدا / کۆمەڵگەی کوردی / جیهان /
                                        // پارە و یارمەتی / گەشت / بۆنە و چالاکی / هەلی کار / خواردنی کوردی / تەندروستی / وەرزش
-   "region": "on",                     // REQUIRED on every Canada post (the owner, 2026-12-07): where the story is.
+   "region": "bc",                     // REQUIRED on every Canada post (the owner, 2026-12-07): where the story is.
                                        // ca = Canada-wide / federal, bc = British Columbia, on = Ontario, qc = Quebec.
                                        // Another province: "region": "ab" plus "region_name": "ئاڵبێرتا" (grey label, no flag).
                                        // The card shows the province's round flag + name top-left, and the footer band
