@@ -858,9 +858,15 @@ def slide_html(p, s, n, total, photo_uri, brand):
     k = s["kmr"]
     B = BRANDS[brand] if brand in COUNTRY_BRANDS else {**KM_BRAND, "duo_css": DUO_KM_CSS + KM_SLIDE_CSS}  # else: Kurdemalan (Canada)
     foot = "" if brand in COUNTRY_BRANDS else ";--foot:" + REGIONS.get((p.get("region") or "ca").lower(), ("", "#c8102e"))[1]
-    return (f'<!DOCTYPE html><html lang="und"><head><meta charset="utf-8"><style>{DUO_CSS}{B.get("duo_css", "")}{SLIDE_CSS}</style></head>'
+    own = s.get("photo") or {}  # a slide may have its own photo (owner, 2026-12-21): shown sharp, with its credit
+    photo_uri = own.get("_uri") or photo_uri
+    pos = f';background-position:{e(own["pos"])}' if own.get("pos") else ""
+    own_css = ("html body.slide .blur{filter:none;inset:0} html body.slide .fade{background:linear-gradient(rgba(8,12,22,.25),rgba(8,12,22,.68) 24%,rgba(8,12,22,.68) 76%,rgba(8,12,22,.45))}"
+               ".cr2{position:absolute;top:118px;left:46px;font-family:Slab;font-size:17px;color:#fff;background:rgba(0,0,0,.45);padding:3px 10px;border-radius:4px}") if own.get("_uri") else ""
+    return (f'<!DOCTYPE html><html lang="und"><head><meta charset="utf-8"><style>{DUO_CSS}{B.get("duo_css", "")}{SLIDE_CSS}{own_css}</style></head>'
             f'<body class="slide" style="--hic:{p.get("hi_color") or p.get("_hic") or "#fecc00"}{foot}">'
-            f'<div class="blur" style="background-image:url(&quot;{photo_uri}&quot;)"></div><div class="fade"></div>'
+            f'<div class="blur" style="background-image:url(&quot;{photo_uri}&quot;){pos}"></div><div class="fade"></div>'
+            f'{"<div class=cr2>" + e(own.get("credit", "")) + "</div>" if own.get("_uri") and own.get("credit") else ""}'
             f'<div class="badge">{sun()}<div><div class="nm">{e(B["name"])}</div><div class="en">{e(B["en"])}</div></div></div>'
             f'<div class="cnt">{n}/{total}</div><div class="sl"><h1>{_hi(s["title"], "")}</h1><div class="tx">{_hi(s.get("text", ""), "")}</div>'
             f'<div class="bar"></div><h2>{_hi(k["title"], "")}</h2><div class="tk">{_hi(k.get("text", ""), "")}</div></div>'
@@ -880,6 +886,12 @@ def extra_pictures(pg, out, slug, p, photo_uri, brand):
         w = slide_words(s)
         if w > SLIDE_WORDS:
             print(f"{slug} slide {n}: {w} words, at most {SLIDE_WORDS} (both dialects together)"); bad.append(f"{slug}-s{n}")
+        if (s.get("photo") or {}).get("file"):
+            sp = pathlib.Path(s["photo"]["file"])
+            sp = sp if sp.is_absolute() else pathlib.Path(p.get("_dir") or out) / sp
+            if not sp.exists():
+                raise SystemExit(f"{slug} slide {n}: photo file not found: {sp}")
+            s = {**s, "photo": {**s["photo"], "_uri": sp.resolve().as_uri()}}
         h = out / f"{slug}-s{n}.html"
         h.write_text(slide_html(p, s, n, len(slides) + 1, photo_uri, brand), encoding="utf-8")
         pg.goto(h.as_uri()); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(300)
@@ -985,6 +997,7 @@ def main():
                 if not fit:
                     bad.append(slug)
                 # carousels on every Kurdemalan page; Canada («km») since 2026-12-21 (guides to Canadian life)
+                p["_dir"] = str(posts_file.parent)
                 bad += extra_pictures(pg, out, slug, p, photo_uri, brand if brand in COUNTRY_BRANDS else "km")
                 continue
             h.write_text(card_html(p, date_label, photo_uri, lang, brand), encoding="utf-8")

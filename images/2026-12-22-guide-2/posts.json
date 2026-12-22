@@ -20,9 +20,9 @@
    ],
    "photo": {
     "file": "photos/01.jpg",
-    "pos": "57% 40%",
-    "credit": "Photo: GoToVan / Flickr / CC BY 2.0",
-    "source": "https://www.flickr.com/photos/47022937@N03/49257316551"
+    "pos": "78% 50%",
+    "credit": "Photo: Gabriel Lam / Vancouver Sun",
+    "source": "https://vancouversun.com/arts-life/music/new-years-eve-get-ready-to-party/"
    },
    "title": "کریسمس و ساڵی نوێ: جیاوازییان چییە و کەی مارکێتەکان داخراون؟",
    "highlight": "کریسمس و ساڵی نوێ",
@@ -42,6 +42,12 @@
      "kmr": {
       "title": "Noel",
       "text": "25ê Kanûna Pêşîn: roja malbatê ye"
+     },
+     "photo": {
+      "file": "photos/02.jpg",
+      "pos": "50% 50%",
+      "credit": "Photo: This Brit's Life",
+      "source": "https://thisbritslife.com/vancouver-at-christmas/"
      }
     },
     {
@@ -50,6 +56,12 @@
      "kmr": {
       "title": "Sersal",
       "text": "Şahiya şeva 31ê Kanûna Pêşîn"
+     },
+     "photo": {
+      "file": "photos/03.jpg",
+      "pos": "92% 50%",
+      "credit": "Photo: newyearseveblog.com",
+      "source": "https://newyearseveblog.com/vancouver-nye-fireworks/"
      }
     },
     {
@@ -58,6 +70,12 @@
      "kmr": {
       "title": "25ê Kanûna Pêşîn",
       "text": "Piraniya marketan girtî ne"
+     },
+     "photo": {
+      "file": "photos/04.jpg",
+      "pos": "50% 50%",
+      "credit": "Photo: Destination Vancouver",
+      "source": "https://www.destinationvancouver.com/inspirations/events/santa-restores-holiday-magic-to-metropolis-at-metrotown"
      }
     },
     {
@@ -66,10 +84,16 @@
      "kmr": {
       "title": "1ê Kanûna Paşîn",
       "text": "Costco girtî ye, Walmart vekirî ye"
+     },
+     "photo": {
+      "file": "photos/05.jpg",
+      "pos": "60% 50%",
+      "credit": "Photo: Robson Street BIA",
+      "source": "https://robsonstreet.ca/2021/11/christmas-in-vancouver-shop-dine-and-be-merry-onrobson/"
      }
     }
    ],
-   "hi_color": "#7fe3ff"
+   "hi_color": "#ffd24a"
   }
  ]
 }

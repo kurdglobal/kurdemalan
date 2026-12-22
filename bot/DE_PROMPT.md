@@ -50,6 +50,12 @@ The owner, 2026-12-14: «هەواڵەکان بێوێنە بڵاو مەکەوە �
 may come from ANY website: the source article's own main image (its `og:image` / `twitter:image` meta tag: the quickest),
 news sites and agencies, the organiser's or artist's poster, official press photos, Google/Bing image results, Wikimedia
 Commons/Openverse. Do not check licences. Search until there is a good, sharp photo that shows the story.
+- **CLEAR, SPECIFIC AND BEAUTIFUL (the owner, 2026-12-21: «هەمیشە لە پۆستەکاندا وێنەی ڕوون و تایبەت و جوان دانێ با سەرنجی
+  خەڵک ڕاکێشێت، کەم لە وێنەی جەنەراڵ و هیچ و پوچ کەڵک وەربگرە»).** The photo must stop people scrolling: bright, sharp, and of
+  the ACTUAL thing in the story (the event, place, shop, person or object, best in the real city). Avoid generic photos: a plain
+  skyline, an anonymous building, an office desk, a handshake, a flag, a stock picture that would fit any story.
+  Start with an image search of the whole web and compare at least 5 candidates side by side before choosing;
+  never settle for the first free-licensed one. At least 1000 px wide, no watermark. Never use a photo already used on the page.
 - Credit: `photo.credit` = «Photo: <the site or agency it came from>» (e.g. «Photo: tagesschau.de», «Photo: dpa / tagesschau.de»,
   «Photo: kurdevents.com»), and `photo.source` = the page. A Kurdish news outlet: its name only. A photo the owner sent:
   `"owner": true`, no credit needed.

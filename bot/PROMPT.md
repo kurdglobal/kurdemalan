@@ -450,6 +450,14 @@ The owner, 2026-12-14: «هەواڵەکان بێوێنە بڵاو مەکەوە �
 may come from ANY website: the source article's own main image (its `og:image` / `twitter:image` meta tag: the quickest),
 news sites and agencies, the organiser's or artist's poster, official press photos, Google/Bing image results, Wikimedia
 Commons/Openverse. Do not check licences. Search until there is a good, sharp photo that shows the story.
+- **CLEAR, SPECIFIC AND BEAUTIFUL (the owner, 2026-12-21: «هەمیشە لە پۆستەکاندا وێنەی ڕوون و تایبەت و جوان دانێ با سەرنجی
+  خەڵک ڕاکێشێت، کەم لە وێنەی جەنەراڵ و هیچ و پوچ کەڵک وەربگرە»).** The photo must stop people scrolling: bright, sharp, and of
+  the ACTUAL thing in the story (the event, place, shop, person or object, best in the real city). Avoid generic photos: a plain
+  skyline, an anonymous building, an office desk, a handshake, a flag, a stock picture that would fit any story.
+  Start with an image search of the whole web and compare at least 5 candidates side by side before choosing;
+  never settle for the first free-licensed one. At least 1000 px wide, no watermark. Never use a photo already used on the page.
+- **A carousel: a different photo on every slide**, each fitting that slide's text: `"photo": {"file","pos","credit","source"}` inside
+  the slide too (render.py shows it sharp, with its credit). Example: images/2026-12-22-guide-2.
 - Credit: `photo.credit` = «Photo: <the site or agency it came from>» (e.g. «Photo: tagesschau.de», «Photo: dpa / tagesschau.de»,
   «Photo: kurdevents.com»), and `photo.source` = the page. A Kurdish news outlet: its name only. A photo the owner sent:
   `"owner": true`, no credit needed.
@@ -459,7 +467,7 @@ Commons/Openverse. Do not check licences. Search until there is a good, sharp ph
 - A wide photo: `photo.pos` picks the part the card keeps («25% 50%» = left part), so a logo or face is not cut off.
 Download the image with curl (`-A "Mozilla/5.0"`) into $WORK/photos, convert webp/png to jpg, and open it with the Read
 tool before using it.
-Free-licensed photos are still welcome when one fits quickly:
+Only as a LAST resort, when the web gives nothing good, this tool finds free-licensed photos (often generic, so rarely the best):
 ```bash
 mkdir -p $WORK/photos
 python bot/photos.py search "Air Canada A220"          # lines starting "OK" are allowed licence and big enough
@@ -475,7 +483,7 @@ python bot/photos.py get "openverse:<id>" $WORK/photos/03.jpg            # same,
 - **The look the owner likes (the t.me/canada channel, 2026-12-07):** one big, bright, sharp scene photo of the ACTUAL place or
   subject of the story: the city skyline, the museum building, the park, the concert stage, the bison in the national park,
   seasonal when possible (snow in winter, a lit-up street at Christmas). Prefer wide, colourful, well-lit landscape shots with one
-  clear subject; skip dark, blurry, tiny or cluttered photos. Find such a photo of the SAME place or subject with photos.py
+  clear subject; skip dark, blurry, tiny or cluttered photos. Find such a photo of the SAME place or subject on the web
   (search the exact place name first, then the landmark or city, then the kind of thing).
 
 ### 3b-2. The two-dialect post (EVERY post, the owner 2026-12-14)
