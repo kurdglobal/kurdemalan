@@ -15,7 +15,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import publish as P  # noqa: E402
 
 PER_DAY = 20
-MORE = {"2026-12-22": 40, "2026-12-23": 100}  # the owner: 40 on the 22nd; all the rest on the 23rd ("postpone it to tomorrow")
+MORE = {"2026-12-22": 70, "2026-12-23": 100}  # the owner: 40, then «ئێستا 30 دانەی تر» on the 22nd; the rest on the 23rd
 GAP = 60  # seconds between two posts: a new page that posts fast can be blocked
 
 
@@ -73,6 +73,14 @@ def live_ids(ig):
             return ids
 
 
+def born(permalink):
+    """Instagram's post number, read from the link's short code: it grows with time, so it sorts posts by when they came out."""
+    n = 0
+    for c in permalink.rstrip("/").rsplit("/", 1)[1]:
+        n = n * 64 + "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_".index(c)
+    return n
+
+
 def saved(root):
     """Every Kurmanji post in the logs, oldest first: (day folder, log entry, its posts.json entry)."""
     out = []
@@ -83,7 +91,7 @@ def saved(root):
         if log:
             posts = json.loads((f.parent / "posts.json").read_text(encoding="utf-8"))["posts"]
             out += [(f.parent, e, posts[int(e["slug"][:2]) - 1]) for e in log if e.get("account") != "ai4k_k"]
-    return out
+    return sorted(out, key=lambda x: born(x[1]["permalink"]))  # the owner: «لە کۆنەوە بۆ تازە»
 
 
 def main():
