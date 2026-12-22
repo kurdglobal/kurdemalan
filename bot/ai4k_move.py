@@ -3,14 +3,18 @@
     python bot/ai4k_move.py N --dry-run    # show the next N posts, publish nothing
     python bot/ai4k_move.py N              # publish the next N, oldest first, with the saved cards and captions as they are
                                            # («پێویست ناکات نوێیان بکەیتەوە»: the cards are not made again)
+At most 20 posts a day (the owner, 2026-12-22: «هەر ڕۆژ 20 پۆستی بگوازەوە و لەوێ پۆستی نوێ دامەنێ تا هەموویان دەگوازیتەوە»):
+the script counts the day itself. Until all are moved, new Kurmanji posts still go to @ai4kurdistan and are moved in their turn;
+when none is left, the script switches the new page on in config.json ("kmr_edition") and from then on they go there directly.
 Instagram has no "move": each post goes out again on the new page; the owner deletes the old ones from @ai4kurdistan.
 A post that is no longer live on @ai4kurdistan is left out. Log: images/ai4k/moved-kmr/publish-log.json, so nothing goes out twice.
 """
-import json, pathlib, re, sys, time
+import datetime, json, pathlib, re, sys, time
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import publish as P  # noqa: E402
 
+PER_DAY = 20
 GAP = 60  # seconds between two posts: a new page that posts fast can be blocked
 
 
@@ -22,6 +26,30 @@ def five_tags(caption):
         for t in EXTRA:
             caption = re.sub(re.escape(t) + r"(?!\S) ?", "", caption)
     return caption.rstrip()
+
+
+def today():
+    return (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=7)).strftime("%Y-%m-%d")  # Vancouver
+
+
+def switch_on(root):
+    """All moved: new Kurmanji posts go straight to the new page from now on."""
+    f = root / "bot/config.json"
+    s = f.read_text(encoding="utf-8")
+    if '"kmr_edition"' in s:
+        return
+    a = '"telegram_channel": "@AI4Kurdistan"'
+    if s.count(a) != 1:
+        raise SystemExit("All posts are moved, but config.json could not be switched to the new page. Report this line.")
+    f.write_text(s.replace(a, a + ',\n   "kmr_edition": "ai4k_k"'), encoding="utf-8")
+    g = lambda *x: P.subprocess.run(["git", "-C", str(root), *x], capture_output=True, text=True)
+    g("add", "bot/config.json")
+    g("-c", "user.name=kurdemalan-bot", "-c", "user.email=bot@kurdemalan.ca", "commit", "-qm", "AI4K: all Kurmanji posts moved, new ones go to @ai4kurdistan_k")
+    for _ in range(3):
+        g("fetch", "-q", "origin", "main"); g("rebase", "-q", "origin/main")
+        if g("push", "-q", "origin", "HEAD:refs/heads/main").returncode == 0:
+            print("SWITCHED ON: new Kurmanji posts go to @ai4kurdistan_k from now on."); return
+    raise SystemExit("All posts are moved, but the switch to the new page could not be pushed. Report this line.")
 
 
 def live_ids(ig):
@@ -54,11 +82,17 @@ def main():
     moved = root / "images/ai4k/moved-kmr"
     log = json.loads((moved / "publish-log.json").read_text(encoding="utf-8")) if (moved / "publish-log.json").exists() else []
     done = {e["from"] for e in log}
+    used = sum(e.get("moved", "2026-12-22") == today() for e in log)
+    if used >= PER_DAY and not dry:
+        print(f"DAILY LIMIT: {used} posts moved today, the owner wants at most {PER_DAY} a day. Finished for today."); return
+    n = min(n, PER_DAY - used) if not dry else n
     new = P.check("ai4k_k")
     print("Publishing limit:", P.api("GET", f"{new}/content_publishing_limit", fields="quota_usage,config"))
     live = live_ids(P.check("ai4k"))
     todo = [x for x in saved(root) if x[1]["media_id"] in live and x[1]["permalink"] not in done]
-    print(f"{len(todo)} posts left to move; this time {min(n, len(todo))}.")
+    print(f"{len(todo)} posts left to move; {used} moved today; this time {min(n, len(todo))}.")
+    if not todo and not dry:
+        switch_on(root); return
     sha = P.subprocess.run(["git", "rev-parse", "origin/main"], cwd=root, capture_output=True, text=True).stdout.strip()
     moved.mkdir(parents=True, exist_ok=True)
     for k, (d, e, p) in enumerate(todo[:n]):
@@ -71,7 +105,7 @@ def main():
             P.publish_all({"account": "ai4k_k", "posts": [{**p, "_slug": e["slug"], "caption": five_tags(p["caption"])}]}, d, P.LABELS["kmr"], "kmr", new, set(), urls, dry, got)
         finally:
             if not dry and got:
-                got[0].update(slug=f"{d.name}/{e['slug']}", account="ai4k_k", **{"from": e["permalink"]})
+                got[0].update(slug=f"{d.name}/{e['slug']}", account="ai4k_k", moved=today(), **{"from": e["permalink"]})
                 P.save_log(moved, got)
         if not dry and k + 1 < min(n, len(todo)):
             time.sleep(GAP)

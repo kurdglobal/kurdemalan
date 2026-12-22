@@ -6,7 +6,9 @@ The audience is people in the Kurdistan Region and Kurds everywhere, not Canada:
 
 **Two dialects, two pages (the owner, 2026-12-22): every story is a Sorani post on @ai4kurdistan and the same post in Kurmanji on
 @ai4kurdistan_k.** Write both in posts.json as before, the Sorani post and right after it its Kurmanji twin ("lang": "kmr"):
-publish.py sends each one to its own page by itself, and render.py writes @ai4kurdistan_k on the Kurmanji cards. The Latin-letter Sorani version is no longer made (no "latin" block, no second slide).
+publish.py sends each one to the right page by itself. **Until the old Kurmanji posts are all moved (20 a day since 2026-12-22, the
+owner), nothing new goes to @ai4kurdistan_k: the Kurmanji twins still go to @ai4kurdistan, and that is correct.** Once
+bot/config.json has "kmr_edition" in the ai4k edition, they go to @ai4kurdistan_k and the cards carry its name. Never change this yourself. The Latin-letter Sorani version is no longer made (no "latin" block, no second slide).
 - **Instagram:** a story is one card or a carousel, whichever suits it better (§3c). The Kurmanji twin has the same slug, the same
   look, the same photos and the same number of slides.
 - **Telegram (t.me/AI4Kurdistan): ONLY the course posts (the owner, 2026-12-21: «بەڵێ، تەنها کۆرس»).** News, other lessons and
@@ -227,7 +229,7 @@ python bot/publish.py $WORK/posts.json $WORK
 python bot/tg_ai4k.py $WORK                  # posts ONLY the course- stories to t.me/AI4Kurdistan, skips the rest
 git add $WORK && git commit -q -m "AI4Kurdistan $(basename $WORK): posts.json" && git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:refs/heads/main
 ```
-publish.py pushes the cards, posts each post (one image, or a carousel when it has "slides") in posts.json order: the Sorani posts on @ai4kurdistan, the Kurmanji twins on @ai4kurdistan_k, prints each link and pushes publish-log.json. tg_ai4k.py posts only the course stories to Telegram and pushes telegram-log.json; «SKIP … only courses» is correct, also when it skips every story (the owner, 2026-12-21; this wins over any older line that says to post every story). Never use --owner-asked in a scheduled run. If it fails half-way, do NOT retry and do NOT delete anything: report exactly which posts are live.
+publish.py pushes the cards, posts each post (one image, or a carousel when it has "slides") in posts.json order: the Sorani posts on @ai4kurdistan, the Kurmanji twins on @ai4kurdistan too until the move is finished, then on @ai4kurdistan_k, prints each link and pushes publish-log.json. tg_ai4k.py posts only the course stories to Telegram and pushes telegram-log.json; «SKIP … only courses» is correct, also when it skips every story (the owner, 2026-12-21; this wins over any older line that says to post every story). Never use --owner-asked in a scheduled run. If it fails half-way, do NOT retry and do NOT delete anything: report exactly which posts are live.
 
 - Publish ONLY to @ai4kurdistan (Sorani) and @ai4kurdistan_k (Kurmanji). bot/ai4k_move.py is not part of a daily run: never start it here. Never touch @kurdemalan.ca, @kurdemalan.ca_k or the Kurdemalan Telegram channel.
 - **Telegram:** t.me/AI4Kurdistan, only with bot/tg_ai4k.py (env TELEGRAM_BOT_TOKEN; never print it). Never post to the Kurdemalan channel.
