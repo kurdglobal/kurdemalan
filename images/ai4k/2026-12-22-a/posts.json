@@ -1,0 +1,161 @@
+{
+ "date": "2026-12-22",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "claude-opus-sonnet-5-6",
+   "category": "ai-news",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Anthropic / Wikimedia Commons / Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Claude_AI_logo.svg"
+   },
+   "source_url": "https://www.anthropic.com/news/claude-opus-5-6",
+   "source_name_orig": "Anthropic",
+   "lang": "ckb",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "دوو مۆدێلی نوێی کلۆد (Claude) بڵاو کرانەوە",
+   "points": [
+    "ئۆپەس 5.6 (Opus 5.6) کاری ئاڵۆز باشتر دەکات",
+    "خشتە و بەڵگەنامەی چڕ وردتر دەخوێنێتەوە",
+    "سۆنێت 5.6 (Sonnet 5.6) لە پلانی خۆڕاییشدا هەیە"
+   ],
+   "source_name": "ئەنترۆپیک",
+   "caption": "🆕.\nکۆمپانیای ئەنترۆپیک (Anthropic) لە 21ی دیسەمبەردا دوو مۆدێلی نوێی کلۆد (Claude)ی بڵاو کردەوە: ئۆپەس 5.6 (Opus 5.6) و سۆنێت 5.6 (Sonnet 5.6).\n\nچی گۆڕاوە؟\nئەنترۆپیک دەڵێت ئۆپەس 5.6 لە ئۆپەس 5.5 زۆر باشترە. سەرچاوەکان بە وردی دەخوێنێتەوە و زیاتر کارەکەی خۆی دەپشکنێت. خشتە و بەڵگەنامەی چڕ باشتر دەخوێنێتەوە و دەتوانێت مۆدێلی سێ ڕەهەندی (3D) دروست بکات.\nسۆنێت 5.6 لە claude.ai بووەتە مۆدێلی سەرەکیی پلانی خۆڕایی. ئەنترۆپیک دەڵێت وەڵامەکانی ڕوونترن و ئاسانتر دەخوێنرێنەوە.\n\nبۆ تۆ چی دەگەیەنێت؟\nئەگەر کلۆد بەکار دەهێنیت، پێویست ناکات هیچ بکەیت: سۆنێت 5.6 خۆی دەبێتە مۆدێلی سەرەکیت. ئۆپەس 5.6 تەنها لە پلانە پارەییەکاندا هەیە. لەم پلانانەدا سنووری بەکارهێنان تا 3ی جانیوەری زیاد کراوە (تا دوو هێندە).\n\nسنوورەکان:\nئەنترۆپیک لە بوارەکانی بایۆلۆجی، ئاسایشی سایبەری و کریپتۆگرافی (cryptography)دا ڕێگریی توندی داناوە و خۆی دەڵێت لەوانەیە هەندێک داواکاریی دروستیش ڕەت بکرێتەوە. ئەو بەراوردانەی باشتربوونی مۆدێلەکان پیشان دەدەن، کۆمپانیاکە خۆی بڵاوی کردوونەتەوە.\n\n#ژیریی_دەستکرد #کلۆد #هوش_مصنوعی #کلود #مدل_زبانی"
+  },
+  {
+   "slug": "claude-opus-sonnet-5-6",
+   "category": "ai-news",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Anthropic / Wikimedia Commons / Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Claude_AI_logo.svg"
+   },
+   "source_url": "https://www.anthropic.com/news/claude-opus-5-6",
+   "source_name_orig": "Anthropic",
+   "lang": "kmr",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "Du modelên nû yên Claude hatin weşandin",
+   "points": [
+    "Opus 5.6 karên aloz çêtir dike",
+    "Tablo û belgeyên tije bi hûrî dixwîne",
+    "Sonnet 5.6 di plana belaş de jî heye"
+   ],
+   "source_name": "Anthropic",
+   "caption": "🆕 Şirketa Anthropic di 21ê Kanûna Pêşîn de du modelên nû yên Claude weşandin: Opus 5.6 û Sonnet 5.6.\n\nÇi guherî?\nAnthropic dibêje Opus 5.6 ji Opus 5.5 gelek çêtir e. Çavkaniyan bi baldarî dixwîne û bêtir karê xwe kontrol dike. Tablo û belgeyên tije çêtir dixwîne û dikare modelên sê pîvanî (3D) çêke.\nLi claude.ai, Sonnet 5.6 bû modela sereke ya plana belaş. Anthropic dibêje bersivên wê zelaltir in û hêsantir têne xwendin.\n\nJi bo te çi tê wateyê?\nHeke tu Claude bi kar tînî, ne hewce ye tu tiştekî bikî: Sonnet 5.6 bi xwe dibe modela te ya sereke. Opus 5.6 tenê di planên bi pere de heye. Di van planan de heta 3ê Kanûna Paşîn sînorê bikaranînê hatiye zêdekirin (heta du qatan).\n\nSînor:\nAnthropic di warên biyolojî, ewlehiya sîber û krîptografiyê (cryptography) de astengiyên hişk danîne û bi xwe dibêje dibe ku hin daxwazên rast jî werin redkirin. Ew berawirdên ku pêşketina modelan nîşan didin, şirketê bi xwe belav kirine.\n\n#JîriyaÇêkirî #Claude #هوش_مصنوعی #کلود #مدل_زبانی"
+  },
+  {
+   "slug": "course-hugging-face-agents",
+   "category": "learn",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Jernej Furman from Slovenia / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Homepage_of_HUGGING_FACE_Website_magnified_on_logo_with_magnifying_glass_(53146954891).jpg"
+   },
+   "source_url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+   "source_name_orig": "Hugging Face",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "بە کۆرسی هاگینگ فەیس (Hugging Face) ئەیجێنت دروست بکە",
+   "points": [
+    "پێشتر بنەماکانی پایتۆن (Python) فێر بە",
+    "هەفتانە 3 تا 4 کاتژمێر کات دابنێ",
+    "بەشی یەکەم تەواو بکە و بڕوانامە وەربگرە"
+   ],
+   "source_name": "هاگینگ فەیس",
+   "signup": {
+    "url": "https://huggingface.co/join",
+    "account": true,
+    "course_url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+    "ckb": [
+     "لە huggingface.co/join هەژمارێک دروست بکە (پارەی لێ وەرناگیرێت).",
+     "لاپەڕەی کۆرسەکە بکەرەوە و بەشی 0 (Onboarding) بخوێنەوە.",
+     "بەشی 1 تەواو بکە تا بڕوانامەی بنەماکان وەربگریت."
+    ],
+    "kmr": [
+     "Li huggingface.co/join hesabekî çêke (pere jê nayê standin).",
+     "Rûpela kursê veke û beşa 0 (Onboarding) bixwîne.",
+     "Beşa 1 temam bike da ku sertîfîkaya bingehan bistînî."
+    ]
+   },
+   "caption": "🎓.\nوەک بەڵێنمان دابوو، لە زنجیرەی کۆرسەکانی ژیریی دەستکرددا ئەمجارە کۆرسی ئەیجێنتەکانی هاگینگ فەیس (Hugging Face AI Agents Course) دەناسێنین. ئەیجێنت (AI agent) بەرنامەیەکی ژیریی دەستکردە کە ئامانجێک وەردەگرێت و خۆی هەنگاو بە هەنگاو کارەکە ئەنجام دەدات.\n\nچی فێر دەبیت؟\nبەشی 1: بنەماکانی ئەیجێنت: ئامراز، بیرکردنەوە، کردار و چاودێری.\nبەشی 2: سێ ئامرازی باوی بەرنامەسازی: smolagents، LangGraph و LlamaIndex.\nبەشی 3: نموونەی ڕاستەقینەی بەکارهێنان.\nبەشی 4: پرۆژەی کۆتایی: ئەیجێنتی خۆت دروست دەکەیت و تاقی دەکەیتەوە.\n\nبۆ کێیە؟\nپەڕەی کۆرسەکە دەڵێت دەبێت بنەماکانی پایتۆن (Python) بزانیت و کەمێک شارەزای مۆدێلی زمانیی گەورە (LLM) بیت. بەشی یەکەم ئەم بابەتەی دووبارە ڕوون دەکاتەوە.\n\nکات و تێچوو:\nهەر بەشێک بۆ هەفتەیەک داڕێژراوە، هەفتانە نزیکەی 3 تا 4 کاتژمێر. کۆرسەکە و بڕوانامەکانی بەخۆڕایین و کاتی کۆتاییان نییە. بە تەواوکردنی بەشی 1 بڕوانامەی بنەماکان وەردەگریت. بۆ بڕوانامەی تەواوکردن، بەشی 1، یەکێک لە ئەرکەکانی بەشی بەکارهێنان و تاقیکردنەوەی کۆتایی تەواو بکە. کۆرسەکە بە ئینگلیزییە؛ دوگمەی وەرگێڕانی وێبگەڕەکەت بەکار بهێنە.\n\nچۆن دەست پێ دەکەیت؟\n1. لە huggingface.co/join هەژمارێک دروست بکە.\n2. لە huggingface.co/learn کۆرسی AI Agents Course بکەرەوە.\n3. بەشی 0 (Onboarding) بخوێنەوە، پاشان بەشی 1 دەست پێ بکە.\n\nکۆرسی داهاتووی زنجیرەکە: کۆرسی AI Agents for Beginnersی مایکرۆسۆفت (Microsoft).\n\nتاقی بکەوە: ئەمڕۆ هەژمارەکەت دروست بکە و بەشی 0 بخوێنەوە.\n\n#ژیریی_دەستکرد #فێربوون #هوش_مصنوعی #ایجنت_هوش_مصنوعی #آموزش_هوش_مصنوعی"
+  },
+  {
+   "slug": "course-hugging-face-agents",
+   "category": "learn",
+   "look": "d",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/02.jpg",
+    "credit": "Photo: Jernej Furman from Slovenia / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Homepage_of_HUGGING_FACE_Website_magnified_on_logo_with_magnifying_glass_(53146954891).jpg"
+   },
+   "source_url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+   "source_name_orig": "Hugging Face",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Bi kursa Hugging Face agentan çêke",
+   "points": [
+    "Pêşî bingehên Pythonê hîn bibe",
+    "Her hefte 3 heta 4 saetan veqetîne",
+    "Beşa yekem temam bike û sertîfîkayê bistîne"
+   ],
+   "source_name": "Hugging Face",
+   "caption": "🎓 Wek ku me soz dabû, di rêzeya kursên Jîriya Çêkirî de vê carê Kursa Agentan a Hugging Face (AI Agents Course) dinasînin. Agent (AI agent) bernameyeke jîriya çêkirî ye ku armancekê werdigire û bi xwe gav bi gav karî pêk tîne.\n\nTu çi hîn dibî?\nBeşa 1: bingehên agentan: amûr, fikirîn, kirin û çavdêrî.\nBeşa 2: sê amûrên berbelav ên bernamesaziyê: smolagents, LangGraph û LlamaIndex.\nBeşa 3: mînakên rastîn ên bikaranînê.\nBeşa 4: projeya dawî: tu agentê xwe çêdikî û diceribînî.\n\nJi bo kê ye?\nRûpela kursê dibêje divê tu bingehên Pythonê bizanî û hinekî ji modelên zimanî yên mezin (LLM) fam bikî. Beşa yekem vê mijarê dîsa rave dike.\n\nDem û biha:\nHer beş ji bo hefteyekê hatiye amadekirin, her hefte nêzî 3 heta 4 saetan. Kurs û sertîfîkayên wê belaş in û dema wan a dawî tune ye. Bi temamkirina beşa 1 tu sertîfîkaya bingehan distînî. Ji bo sertîfîkaya temamkirinê, beşa 1, yek ji erkên beşa bikaranînê û ezmûna dawî temam bike. Kurs bi îngilîzî ye; bişkoka wergerê ya geroka xwe bi kar bîne.\n\nTu çawa dest pê dikî?\n1. Li huggingface.co/join hesabekî çêke.\n2. Li huggingface.co/learn kursa AI Agents Course veke.\n3. Beşa 0 (Onboarding) bixwîne, paşê dest bi beşa 1 bike.\n\nKursa din a rêzeyê: Kursa AI Agents for Beginners a Microsoftê.\n\nBiceribîne: Îro hesabê xwe çêke û beşa 0 bixwîne.\n\n#JîriyaÇêkirî #Fêrbûn #هوش_مصنوعی #ایجنت_هوش_مصنوعی #آموزش_هوش_مصنوعی"
+  },
+  {
+   "slug": "ai-fake-doctor-videos",
+   "category": "safety",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Mx. Granger / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:DHA_pills.jpg"
+   },
+   "source_url": "https://thestar.com.my/tech/tech-news/2026/07/30/fake-ai-doctors-are-taking-over-social-media-heres-how-to-spot-them",
+   "source_name_orig": "The Star",
+   "lang": "ckb",
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "title": "پزیشکی ساختە بە ژیریی دەستکرد حەب دەفرۆشێت",
+   "points": [
+    "باوەڕ بە چارەسەری موعجیزەیی مەکە",
+    "لەبەر «داشکاندنی کاتی» پەلە مەکە",
+    "پێش کڕین پرسیار لە پزیشکەکەت بکە"
+   ],
+   "source_name": "ذا ستار",
+   "caption": "⚠️.\nلە تۆڕە کۆمەڵایەتییەکاندا ڤیدیۆی «پزیشک» و «شارەزای تەندروستی» زۆرە کە حەب و بەرهەمی تەندروستی پێشنیار دەکەن. شارەزایان ئاگادار دەکەنەوە کە هەندێک لەم کەسانە ڕاستەقینە نین: بە ژیریی دەستکرد دروست کراون تا بەرهەمی گوماناوی بفرۆشن.\n\nبۆچی گرنگە؟\nزۆرێک لەم بەرهەمانە لەلایەن دەزگای خۆراک و دەرمانی ئەمریکاوە (FDA) پەسەند نەکراون و لەوانەیە هیچ بەڵگەیەکی زانستییان نەبێت. ئەلێکس هامەرستۆنی شارەزای ئاسایش دەڵێت ڤیدیۆی نوێی ژیریی دەستکرد زۆر لە جاران قورستر دەناسرێتەوە، چونکە هەڵە ئاشکراکانی جارانی وەک دەستی نائاسایی نەماون.\n\nچۆن بیناسیتەوە؟\nشارەزایان دەڵێن سەیری قسەکان بکە، نەک جوانیی ڤیدیۆکە:\nبەڵێنی چارەسەری موعجیزەیی یان ئەنجامی مەحاڵ نیشانەی مەترسییە.\nفشاری «ئێستا بیکڕە» و «داشکاندنی کاتی» نیشانەی مەترسییە.\nئەو ستایشانەی ناوی ڕاستەقینە و بڕوانامەیان لەگەڵ نییە، جێی متمانە نین.\nئەوەی ڤیدیۆکە ڕاستەقینە دەردەکەوێت، بەڵگە نییە.\n\nچی بکەیت؟\nئامۆژگاریی تەندروستیی ژیریی دەستکرد وەک قسەی کەسێکی نەناسراو وەربگرە. پێش کڕین یان خواردنی هەر شتێک، پرسیار لە پزیشک یان دەرمانسازەکەت بکە. ڤیدیۆکە بە پلاتفۆرمەکە ڕاپۆرت بکە. ئەگەر فریوت خوارد، شەرم مەکە.\n\n#ژیریی_دەستکرد #تەندروستی #هوش_مصنوعی #کلاهبرداری_اینترنتی #دیپ_فیک"
+  },
+  {
+   "slug": "ai-fake-doctor-videos",
+   "category": "safety",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/03.jpg",
+    "credit": "Photo: Mx. Granger / Wikimedia Commons / CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:DHA_pills.jpg"
+   },
+   "source_url": "https://thestar.com.my/tech/tech-news/2026/07/30/fake-ai-doctors-are-taking-over-social-media-heres-how-to-spot-them",
+   "source_name_orig": "The Star",
+   "lang": "kmr",
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "title": "Bijîşkên sexte yên jîriya çêkirî heban difroşin",
+   "points": [
+    "Ji dermanên mûcîzeyî bawer neke",
+    "Ji ber «erzaniya demkî» lez neke",
+    "Berî kirînê ji bijîşkê xwe bipirse"
+   ],
+   "source_name": "The Star",
+   "caption": "⚠️ Li ser torên civakî gelek vîdyoyên «bijîşk» û «pisporên tenduristiyê» hene ku heb û berhemên tenduristiyê pêşniyar dikin. Pispor hişyar dikin ku hin ji van kesan ne rastîn in: bi jîriya çêkirî hatine çêkirin da ku berhemên bi guman bifroşin.\n\nÇima girîng e?\nGelek ji van berheman ji aliyê Saziya Xwarin û Dermanan a Amerîkayê (FDA) ve nehatine pejirandin û dibe ku tu delîlên wan ên zanistî tune bin. Alex Hamerstone, pisporê ewlehiyê, dibêje naskirina vîdyoyên nû yên jîriya çêkirî ji berê gelek zehmettir e, ji ber ku şaşiyên berê yên eşkere, wek destên ne asayî, êdî nemane.\n\nTu çawa wan nas dikî?\nPispor dibêjin li gotinan binêre, ne li xweşikiya vîdyoyê:\nSoza dermanê mûcîzeyî an encamên ne mimkûn nîşana xetereyê ye.\nZexta «niha bikire» û «erzaniya demkî» nîşana xetereyê ye.\nPesnên bê navên rastîn û bê belgeyên pisporiyê ne cihê baweriyê ne.\nKu vîdyo rastîn xuya dike, ne delîl e.\n\nTu çi bikî?\nŞîreta tenduristiyê ya jîriya çêkirî wek gotina kesekî nenas bigire. Berî ku tu tiştekî bikirî an bixwî, ji bijîşk an dermanfiroşê xwe bipirse. Vîdyoyê ji platformê re rapor bike. Heke tu hatî xapandin, şerm neke.\n\n#JîriyaÇêkirî #Tenduristî #هوش_مصنوعی #کلاهبرداری_اینترنتی #دیپ_فیک"
+  }
+ ]
+}
