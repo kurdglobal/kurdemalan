@@ -15,6 +15,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import publish as P  # noqa: E402
 
 PER_DAY = 20
+MORE = {"2026-12-22": 40}  # the owner: «ئەمڕۆ 40 بگوازەوە»
 GAP = 60  # seconds between two posts: a new page that posts fast can be blocked
 
 
@@ -83,9 +84,10 @@ def main():
     log = json.loads((moved / "publish-log.json").read_text(encoding="utf-8")) if (moved / "publish-log.json").exists() else []
     done = {e["from"] for e in log}
     used = sum(e.get("moved", "2026-12-22") == today() for e in log)
-    if used >= PER_DAY and not dry:
-        print(f"DAILY LIMIT: {used} posts moved today, the owner wants at most {PER_DAY} a day. Finished for today."); return
-    n = min(n, PER_DAY - used) if not dry else n
+    most = MORE.get(today(), PER_DAY)
+    if used >= most and not dry:
+        print(f"DAILY LIMIT: {used} posts moved today, the owner wants at most {most} today. Finished for today."); return
+    n = min(n, most - used) if not dry else n
     new = P.check("ai4k_k")
     print("Publishing limit:", P.api("GET", f"{new}/content_publishing_limit", fields="quota_usage,config"))
     live = live_ids(P.check("ai4k"))
