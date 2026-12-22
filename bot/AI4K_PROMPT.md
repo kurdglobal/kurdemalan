@@ -8,6 +8,9 @@ The audience is people in the Kurdistan Region and Kurds everywhere, not Canada:
 each story is published twice, one right after the other: first the Sorani post, then its Kurmanji twin, so the page reads
 Sorani, Kurmanji, Sorani, Kurmanji… The Latin-letter Sorani version is no longer made (no "latin" block, no second slide).
 - **Instagram:** one card per post (no carousel). The Kurmanji twin has the same slug, the same look and the same photo.
+  Only when the owner asks for a carousel: render its cards from one file with `"carousel": true` at the top (example:
+  images/ai4k/2026-12-21-wef-jobs/slides-render.json). render.py then puts a round arrow on every card but the last, so people
+  see it is a carousel (the owner, 2026-12-22). «NO ROOM for the carousel arrow» = shorten that card's text and render again.
 - **Telegram (t.me/AI4Kurdistan): ONLY the course posts (the owner, 2026-12-21: «بەڵێ، تەنها کۆرس»).** News, other lessons and
   safety stories go to Instagram only. Each course is one album of the two cards (Sorani, Kurmanji), then one text message with the
   Sorani text, «— — —», and the Kurmanji text (bot/tg_ai4k.py does this).

@@ -801,6 +801,28 @@ def swipe(color, top):
             'stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>')
 
 
+# The same arrow on an AI4Kurdistan carousel (the owner, 2026-12-22), on every card but the last. Those cards are full of text, so it is
+# placed after the text has its final size: on the photo just above the panel, or in the free band between headline and points
+# (else under the last point). Returns false when there is no free place for it.
+AI4K_SWIPE_JS = """((html) => {
+  const box = e => e.getBoundingClientRect(), h1 = box(document.querySelector('h1'));
+  const lis = [...document.querySelectorAll('.main li, .main .row, .main .note')].map(box);
+  const ph = document.querySelector('body.panel .ph'), foot = box(document.querySelector('.stripe')).top;
+  let bands;
+  if (ph) { const low = Math.max(...[...ph.children].map(e => box(e).bottom)); bands = [[low, box(document.querySelector('.main')).top]]; }
+  else bands = [[h1.bottom, lis.length ? lis[0].top : foot], [lis.length ? lis[lis.length - 1].bottom : h1.bottom, foot]];
+  for (const [a, b] of bands) {
+    const size = Math.min(104, b - a - 14);
+    if (size < 72) continue;
+    const top = ph ? b - size - 22 : (a + b - size) / 2;
+    document.body.insertAdjacentHTML('beforeend', html);
+    const el = document.body.lastElementChild;
+    el.style.top = Math.max(top, a + 7) + 'px'; el.style.width = el.style.height = size + 'px';
+    return true;
+  }
+  return false; })"""
+
+
 def _duo_page(p, km, B, st, photo_uri, extra_css="", body_vars=""):
     e = html.escape
     logo = (f'<div class="badge">{sun()}<div><div class="nm">{e(B["name"])}</div><div class="en">{e(B["en"])}</div></div></div>')
@@ -1021,6 +1043,10 @@ def main():
             over = pg.evaluate("(() => { const f=document.querySelector('.foot').getBoundingClientRect();"
                                " const m=document.querySelector('.main');"
                                " return f.bottom > 1351 || m.scrollHeight > m.clientHeight + 1; })()")
+            if str(brand or "").startswith("ai4k") and data.get("carousel") and i < len(data["posts"]):
+                if not pg.evaluate(AI4K_SWIPE_JS + f"({json.dumps(swipe('#c9a227', 0))})"):
+                    print(f"NO ROOM for the carousel arrow on {slug}: shorten the text")
+                    bad.append(slug)
             pg.screenshot(path=str(out / f"{slug}.jpg"), type="jpeg", quality=92)
             print(("OVERFLOW " if over else "ok ") + str(out / f"{slug}.jpg"))
             if over:
