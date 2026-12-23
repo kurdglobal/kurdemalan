@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-23",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "anthropic-oss-scanner",
+   "subject": "news",
+   "category": "ai-news",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Anthropic",
+    "source": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+   },
+   "source_url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+   "source_name_orig": "Anthropic",
+   "lang": "ckb",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "بە یارمەتیی کلۆد (Claude) زیاتر لە 21 هەزار کەلێنی ئەمنی چاک کران",
+   "points": [
+    "594 پرۆژەی نەرمامرازی کراوە بەشدار بوون",
+    "زیاتر لە 85 هەزار ڕاپۆرتی ئەمنی نێردران",
+    "84%ی ڕاپۆرتەکان چارەسەریان لەگەڵ بوو"
+   ],
+   "source_name": "ئەنترۆپیک",
+   "caption": "🛡️.\nئەنترۆپیک (Anthropic)، کۆمپانیای دروستکەری کلۆد (Claude)، لە 22ی دیسەمبەردا یەکەم ئەنجامەکانی ئامرازی «OSS Scanner»ی بڵاو کردەوە. ئەم ئامرازە لە ئۆکتۆبەرەوە کار دەکات: بە بەهێزترین مۆدێلەکانی کلۆد کۆدی پرۆژەکانی نەرمامرازی کراوە (open source) دەپشکنێت، کەلێنی ئەمنییان تێدا دەدۆزێتەوە و چارەسەریان بۆ پێشنیار دەکات. نەرمامرازی کراوە ئەو بەرنامانەن کە کۆدەکەیان بۆ هەمووان ئاشکرایە.\n\nژمارەکان:\n• 594 پرۆژە بەشدار بوون.\n• تا 15ی دیسەمبەر ئامرازەکە 85,077 ڕاپۆرتی ناردووە. 12,253یان کەلێنی مەترسیدار یان زۆر مەترسیدار بوون.\n• پەرەپێدەرانی پرۆژەکان 21,337 کەلێن و کێشەیان چاک کردووە.\n• 84%ی ڕاپۆرتەکان چارەسەرێکی ئامادەیان لەگەڵ بوو کە کلۆد نووسیبووی و پشکنیبووی.\n• نیوەی ئەو کەلێنانەی چاک کران، لە ماوەی 6.6 ڕۆژ یان کەمتردا چاک کران.\n\nبۆ تۆ چی دەگەیەنێت؟\nئەنترۆپیک دەیەوێت کەلێنەکان پێش ئەوەی هێرشبەران بەکاریان بهێنن، چاک بکرێن. تۆش ئەپ و بەرنامەکانت هەمیشە نوێ بکەرەوە.\n\nسنوورەکان:\nئەنترۆپیک خۆی دەڵێت کلۆد هێشتا ناتوانێت بە تەنها هەموو کارەکە بکات: پەرەپێدەران خۆیان ڕاپۆرتەکان دەپشکنن و بڕیار دەدەن. تا 15ی دیسەمبەر تەنها 25%ی هەموو کێشە ڕاپۆرتکراوەکان چاک کرابوون. ئەنترۆپیک دەڵێت تێچووی ئامرازەکە نزیکەی 8.7 ملیۆن دۆلار بووە و خۆی داویەتی. ئەم ژمارانە کۆمپانیاکە خۆی بڵاوی کردوونەتەوە.\n\n#ژیریی_دەستکرد #ئاسایشی_سایبەری #هوش_مصنوعی #امنیت_سایبری #متن_باز",
+   "layout": "panel",
+   "look": "e"
+  },
+  {
+   "slug": "anthropic-oss-scanner",
+   "subject": "news",
+   "category": "ai-news",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Anthropic",
+    "source": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+   },
+   "source_url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+   "source_name_orig": "Anthropic",
+   "lang": "kmr",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "Bi alîkariya Claude zêdetirî 21 hezar valahiyên ewlehiyê hatin çareserkirin",
+   "points": [
+    "594 projeyên nermalava vekirî beşdar bûn",
+    "Zêdetirî 85 hezar raporên ewlehiyê hatin şandin",
+    "Di 84%ê raporan de çareseriyek amade hebû"
+   ],
+   "source_name": "Anthropic",
+   "caption": "🛡️ Şirketa Anthropic, ku Claude çêdike, di 22ê Dîsêmbir de encamên pêşîn ên amûra xwe ya «OSS Scanner» weşand. Ev amûr ji Oktobirê ve dixebite: bi modelên herî xurt ên Claude koda projeyên nermalava çavkaniya vekirî (open source) kontrol dike, valahiyên ewlehiyê tê de dibîne û ji bo wan çareseriyê pêşniyar dike. Nermalava çavkaniya vekirî ew bername ne ku koda wan ji her kesî re eşkere ye.\n\nHejmar:\n• 594 proje beşdar bûne.\n• Heta 15ê Dîsêmbir amûrê 85,077 rapor şandine. 12,253 ji wan valahiyên xeternak an pir xeternak bûn.\n• Pêşdebirên projeyan 21,337 valahî û kêmasî çareser kirine.\n• Di 84%ê raporan de çareseriyeke amade hebû ku Claude nivîsîbû û kontrol kiribû.\n• Nîvê wan valahiyên ku hatin çareserkirin, di 6.6 rojan an kêmtir de hatin çareserkirin.\n\nJi bo te çi tê wateyê?\nAnthropic dixwaze valahî berî ku êrîşkar wan bi kar bînin, werin çareserkirin. Tu jî sepan û bernameyên xwe her tim nû bike.\n\nSînor:\nAnthropic bi xwe dibêje Claude hîn nikare hemû karî bi tena serê xwe bike: pêşdebir bi xwe raporan kontrol dikin û biryarê didin. Heta 15ê Dîsêmbir tenê 25%ê hemû kêmasiyên hatine ragihandin hatibûn çareserkirin. Anthropic dibêje lêçûna amûrê nêzî 8.7 mîlyon dolar bû û wê bi xwe da. Ev hejmar ji aliyê şirketê bi xwe ve hatine weşandin.\n\n#JîriyaÇêkirî #EwlehiyaSîber #YapayZeka #SiberGüvenlik #AçıkKaynak",
+   "layout": "panel",
+   "look": "e"
+  }
+ ]
+}
