@@ -633,6 +633,8 @@ Months always as in section 3 (جانیوەری … دیسەمبەر); names by 
   If you are not sure what the source means, leave that detail out.
 - Never write that something is the "main event", "first", "biggest", "record" etc. unless the source says exactly that.
 - **Exact words and correct verbs (the owner, 2026-12-07; a card is an image, a wrong word means deleting the post):**
+  - Given to someone (the owner, 2026-12-23, every page): «پێ دەدرێت», with «پێ» before the verb, NEVER «دەدرێتێ»: «مووچەی زیاترت پێ
+    دەدرێت»، «مۆڵەتیان پێ دەدرێت». wordcheck.py fails on it.
   - Suffix after a number (the owner, 2026-12-12): it follows how the number is SAID. Ends in a consonant -> «ە»:
     «2004ە» (چوار)، «2027ە» (حەوت)، «2000ە» (هەزار); ends in a vowel -> «یە»: «2003یە» (سێ)، «2010یە» (دە)، «18یە» (هەژدە).
     bot/wordcheck.py checks this.
