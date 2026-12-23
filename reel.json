@@ -1,0 +1,79 @@
+{
+ "video": "01-test.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "full",
+ "theme": "pacific",
+ "move": "zoom",
+ "music": {
+  "mood": "bright",
+  "seed": 900
+ },
+ "source": "WorkSafeBC",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/photo-queue.jpg",
+   "credit": "Test",
+   "t": "لە ڕۆژی پشوودا *کار دەکەیت؟*",
+   "b": "مافی خۆت بزانە",
+   "kmr": {
+    "t": "Di roja betlaneyê de *kar dikî?*",
+    "b": "Mafê xwe bizane"
+   }
+  },
+  {
+   "photo": "photos/photo-sale-bag.jpg",
+   "credit": "Test",
+   "n": 1,
+   "t": "مووچەی زیاترت *دەدرێتێ*",
+   "b": "بۆ 12 کاتژمێری یەکەم، یەک جار و نیوی مووچەی ئاسایی وەردەگریت.",
+   "kmr": {
+    "t": "Mûçeya te *zêdetir dibe*",
+    "b": "Ji bo 12 saetên pêşîn, tu carek û nîv mûçeya asayî distînî."
+   }
+  },
+  {
+   "photo": "photos/photo-metrotown.jpg",
+   "credit": "Test",
+   "num": {
+    "v": 30,
+    "suf": ""
+   },
+   "t": "ڕۆژ کارکردن *پێویستە*",
+   "p": "پێش ڕۆژی پشووەکە",
+   "kmr": {
+    "t": "roj *kar pêwîst e*",
+    "p": "Berî roja betlaneyê"
+   }
+  },
+  {
+   "photo": "photos/photo-letter-carrier.jpg",
+   "credit": "Test",
+   "mark": "ok",
+   "t": "چیت *پێویستە؟*",
+   "l": [
+    "خشتەی کارەکەت",
+    "پسووڵەی مووچەکەت"
+   ],
+   "kmr": {
+    "t": "Çi ji te re *pêwîst e?*",
+    "l": [
+     "Bernameya karê te",
+     "Belgeya mûçeyê"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/photo-mcarthurglen.jpg",
+   "credit": "Test",
+   "t": "تۆ لە ڕۆژی پشوودا کارت کردووە؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Te di roja betlaneyê de kar kiriye?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
