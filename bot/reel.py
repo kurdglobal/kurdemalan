@@ -82,7 +82,8 @@ def main():
         else:
             raise SystemExit(f"{url} is not reachable yet. Nothing was posted.")
         print("Video hosted at", url)
-        cid = api("POST", f"{ig_id}/media", media_type="REELS", video_url=url, caption=cap, share_to_feed="true")["id"]
+        cid = api("POST", f"{ig_id}/media", media_type="REELS", video_url=url, caption=cap, share_to_feed="true",
+                  **({"thumb_offset": p["thumb_offset"]} if p.get("thumb_offset") else {}))["id"]  # cover = the frame at this many ms
         for _ in range(60):  # a video takes a few minutes to process
             st = api("GET", cid, fields="status_code,status").get("status_code")
             if st == "FINISHED":
