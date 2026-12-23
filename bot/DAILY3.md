@@ -21,6 +21,10 @@ The owner's words: «لەمەبەدوا لە هەریەکەیان ڕۆژانە �
 | @kurdemalan.ca | 15, 19, 02 | Vancouver 8:00, 12:00, 19:00 | see §2, British Columbia |
 | @kurdemalan.de | 07:15, 11:15, 17:15 | Germany 8:15, 12:15, 18:15 (winter) | see §2, Germany |
 
+- **This plan is a fixed rule** (the owner, 2026-12-23: «زۆر باشە ئەمە بکە بە ڕێسا»): these times, these forms and Reels made by the run itself.
+- **Every AI4Kurdistan story is on both pages** (the owner, 2026-12-23, found two that the Kurmanji page did not have). After publishing, run
+  `python bot/today.py ai4k` again: if it prints `MISSING …`, publish that Kurmanji twin in the same run (the same form, the same photos),
+  or say in the report why not. A twin made up for later gets `"extra": true`. Never repost an older story that the owner took down.
 - **AI4Kurdistan:** the usual order is news, course, safety, but today.py decides: do a subject that is still missing. Every story is
   made in both dialects, Sorani for @ai4kurdistan and Kurmanji for @ai4kurdistan_k, the same form, the same photos. **The course is a
   post or a carousel, never the Reel** (people must be able to read the sign-up steps, and it also goes to Telegram).

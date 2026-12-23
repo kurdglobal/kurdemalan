@@ -33,14 +33,14 @@ def form(data, p):
 
 
 def stories(page, first):
+    seen = set()      # a story once per day, also when its Kurmanji twin has a folder of its own
     for when, d, data in runs(page):
-        seen = set()
         for p in data.get("posts", []):
             key = p.get("slug", "").removesuffix("-kmr")
             if p.get("extra"):          # made on the owner's request, on top of the day's three
                 continue
-            if when >= first and key not in seen and (d / "publish-log.json").exists():
-                seen.add(key); yield when, d.name, form(data, p), p
+            if when >= first and (when, key) not in seen and (d / "publish-log.json").exists():
+                seen.add((when, key)); yield when, d.name, form(data, p), p
 
 
 def subject(page, p):
@@ -65,6 +65,22 @@ def reels(page=None):
     return sorted(out, key=lambda x: x[0].name)
 
 
+def missing_twins():
+    """AI4Kurdistan stories that are live on the Sorani page but have no live Kurmanji twin on @ai4kurdistan_k (the owner, 2026-12-23)."""
+    ckb, kmr = {}, set()
+    for f in sorted(DIRS["ai4k"].glob("*/publish-log.json")):
+        if f.parent.name[:10] < "2026-12-23":      # older ones: moved, or taken down by the owner; never repost those
+            continue
+        for e in json.loads(f.read_text(encoding="utf-8")):
+            if not e.get("media_id") or not e.get("source_url"):
+                continue
+            if e.get("lang") != "kmr":
+                ckb.setdefault(e["source_url"], f"{f.parent.name}/{e.get('slug')}")
+            else:
+                kmr.add(e["source_url"])
+    return [(d, u) for u, d in ckb.items() if u not in kmr]
+
+
 def main():
     page = sys.argv[1] if len(sys.argv) > 1 else ""
     if page not in DIRS:
@@ -80,6 +96,11 @@ def main():
         print("Subjects still to do today:", ", ".join(s for s in SUBJECTS[page] if s not in got) or "none")
     if len(now) >= 3:
         print("THE DAY IS COMPLETE (3 stories): publish nothing in this run and say so.")
+    if page == "ai4k":
+        gone = missing_twins()
+        print("Sorani stories without a Kurmanji twin on @ai4kurdistan_k:", "none" if not gone else "")
+        for d, u in gone:
+            print(f"  MISSING {d}  {u}")
     print("== last 7 days (never repeat one; read also the folders with «reel» in the name)")
     for when, _, f, p in stories(page, t - datetime.timedelta(days=7)):
         first = next((l for l in p.get("caption", "").split("\n") if sum(c.isalpha() for c in l) > 3), "")
