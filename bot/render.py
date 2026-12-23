@@ -1003,8 +1003,8 @@ def main():
         for i, p in enumerate(data["posts"], 1):
             if data.get("brand") == "ai4k" and p.get("slides"):
                 # AI4Kurdistan carousel (the owner, 2026-12-22): cover + 2-4 slides {"title", "points", "photo"}; {slug}-s2.jpg ...
-                if not 2 <= len(p["slides"]) <= 4:
-                    raise SystemExit(f'{p["slug"]}: an AI4K carousel is the cover + 2 to 4 "slides" (a Telegram album holds 10 cards).')
+                if not 2 <= len(p["slides"]) <= (4 if p.get("category") == "learn" else 9):
+                    raise SystemExit(f'{p["slug"]}: an AI4K carousel is the cover + 2 to 4 "slides" (a course: its Telegram album holds 10 cards; a big report may have up to 9).')
                 jobs.append((i, {**p, "more": False, "_arrow": True}, p.get("lang") or lang, ""))
                 for n, s in enumerate(p["slides"], 2):
                     last = n == len(p["slides"]) + 1

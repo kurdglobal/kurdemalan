@@ -1,0 +1,152 @@
+{
+ "date": "2026-12-23",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "note": "Kurmanji twins of two Sorani posts the Kurmanji page did not have (the owner, 2026-12-23)",
+ "posts": [
+  {
+   "slug": "wef-future-of-jobs-2027-kmr",
+   "category": "ai-news",
+   "look": "d",
+   "lang": "kmr",
+   "extra": true,
+   "subject": "news",
+   "layout": "panel",
+   "tag": "Nûçeya Jîriya Çêkirî",
+   "source_url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027",
+   "source_name_orig": "World Economic Forum",
+   "source_name": "World Economic Forum",
+   "title": "Heta sala 2032yan li cîhanê 217 milyon karên nû çêdibin û 128 milyon kar jî namînin",
+   "points": [
+    "World Economic Forumê rapora nû weşandiye",
+    "Nêrîna zêdetirî 1500 şîrketan wergirtiye",
+    "Şîrketan jîriya çêkirî wek sedema herî girîng a guherînê nîşan daye"
+   ],
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Steve Jurvetson / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rethink_Robotics_%E2%80%94_Brooks_and_Baxter_(8000143255).jpg"
+   },
+   "slides": [
+    {
+     "title": "Di encamê de 89 milyon kar zêde dibin",
+     "photo": {
+      "file": "photos/02.jpg",
+      "credit": "Photo: DFID / Flickr / CC BY 2.0",
+      "source": "https://www.flickr.com/photos/14214150@N02/8756741875"
+     },
+     "points": [
+      "Ev hejmar ji sedî 6ê hemû karên îro yên cîhanê ye",
+      "Jîriya çêkirî herî zêde kar çêdike û herî zêde kar jî ji holê radike",
+      "Lê ferqa wan tenê nêzîkî 400 hezar e"
+     ]
+    },
+    {
+     "title": "Karên teknolojiyê û enerjiya paqij herî zû zêde dibin",
+     "photo": {
+      "file": "photos/03.jpg",
+      "credit": "Photo: Wayne National Forest / Wikimedia Commons / CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wayne_National_Forest_Solar_Panel_Construction_(3751684287).jpg"
+     },
+     "points": [
+      "Pisporên rêveberiya ewlehiyê û otomasyona kar li pêş in",
+      "Li pey wan pisporên jîriya çêkirî, fêrbûna makîneyê û Internet of Things (IoT) tên",
+      "Endezyarên hawirdorê û enerjiya rojê jî di nav 15 karên pêşîn de ne"
+     ]
+    },
+    {
+     "title": "Kîjan kar zêde dibin?",
+     "photo": {
+      "file": "photos/04.jpg",
+      "credit": "Photo: U.S. Department of Agriculture / rawpixel / CC0",
+      "source": "https://www.rawpixel.com/image/3306092/free-photo-image-farmer-business-agriculture-woman-gardening"
+     },
+     "points": [
+      "Hejmara karkerên çandiniyê ji hemûyan zêdetir dibe",
+      "Li pey wan karkerên avahîsaziyê û hemşîre tên",
+      "Karkerên xwaringeh û kafeyan jî zêde dibin"
+     ]
+    },
+    {
+     "title": "Kîjan kar kêm dibin?",
+     "photo": {
+      "file": "photos/05.jpg",
+      "credit": "Photo: Wolfmann / Wikimedia Commons / CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=63916496"
+     },
+     "points": [
+      "Kasiyer, depovan û alîkarên kargêriyê ji hemûyan zêdetir kêm dibin",
+      "Pêşdebirên webê û ceribînerên nermalavê jî zû kêm dibin",
+      "Kesên ku bi telefonê tiştan difiroşin jî kêm dibin"
+     ]
+    },
+    {
+     "title": "Zanîna jîriya çêkirî bûye jêhatîbûna herî girîng",
+     "photo": {
+      "file": "photos/06.jpg",
+      "credit": "Photo: NEC Corporation of America / Flickr / CC BY 2.0",
+      "source": "https://www.flickr.com/photos/42956186@N04/14445391302"
+     },
+     "points": [
+      "Di 5 salên pêş de ji sedî 40ê jêhatîbûnên karmendan diguherin",
+      "Ji sedî 82yê şîrketan dibêjin heta 2032yan ev zanîn hîn pêwîsttir dibe",
+      "Lê xweragirî û afirînerî jî her girîng in"
+     ]
+    },
+    {
+     "title": "Ji her 100 karmendan 64 kes hewceyî perwerdeyê dibin",
+     "photo": {
+      "file": "photos/07.jpg",
+      "credit": "Photo: USACE Europe District / Flickr / CC BY 2.0",
+      "source": "https://www.flickr.com/photos/34728058@N08/11437071685"
+     },
+     "points": [
+      "31 kes li cihê karê xwe perwerde dibin",
+      "19 kes ji bo karekî din perwerde dibin û cihê xwe diguherin",
+      "14 kes bi îhtimaleke mezin tu perwerdeyê nabînin"
+     ]
+    },
+    {
+     "title": "Tu çawa xwe amade bikî?",
+     "photo": {
+      "file": "photos/08.jpg",
+      "credit": "Photo: EU-Ukraine cooperation / Flickr / CC BY-SA 2.0",
+      "source": "https://www.flickr.com/photos/149400054@N04/54241970559"
+     },
+     "points": [
+      "Di karê xwe de jîriya çêkirî bi kar bîne û hînî wê bibe",
+      "Her tim tiştên nû hîn bibe û afirîneriya xwe pêş bixe",
+      "Kursên ku em li vê rûpelê didin nasîn bixwîne"
+     ]
+    }
+   ],
+   "caption": "📊.\nWorld Economic Forumê rapora xwe ya li ser pêşeroja kar (Future of Jobs Report 2027) weşandiye. Rapor li ser nêrîna zêdetirî 1500 şîrketên mezin hatiye amadekirin. Ew şîrket li 55 welat û herêmên cîhanê ne û zêdetirî 24 milyon karmendên wan hene.\n\nŞîrket texmîn dikin ku heta sala 2032yan li cîhanê 217 milyon karên nû çêbibin û 128 milyon kar jî nemînin. Ango 89 milyon kar zêde dibin. Ev ji sedî 6ê hemû karên îro yên cîhanê ye.\n\nSedema herî girîng a vê guherînê jîriya çêkirî ye. Ji sedî 60ê şîrketan dibêjin jîriya çêkirî heta 2032yan bandorê li geşbûna şîrketa wan dike. Jîriya çêkirî herî zêde kar çêdike û herî zêde kar jî ji holê radike, lê ferqa navbera wan tenê nêzîkî 400 hezar kar e. Zêdebûna kesên di temenê kar de herî zêde kar lê zêde dike (11,2 milyon). Li pey wê enerjiya paqij û guherîna avhewayê tê (10,1 milyon).\n\nKarên nû herî zêde ji bo karkerên çandiniyê, karkerên avahîsaziyê û hemşîreyan in. Kasiyer, depovan û alîkarên kargêriyê jî ji hemûyan zêdetir kêm dibin.\n\nŞîrket dibêjin di 5 salên pêş de ji sedî 40ê jêhatîbûnên karmendan diguherin. Ji her 100 karmendan 64 kes hewceyî perwerdeyê dibin, lê 14 ji wan bi îhtimaleke mezin tu perwerdeyê nabînin.\n\nJi sedî 53yê şîrketan ditirsin ku karmend hêdî hêdî şarezayiya xwe winda bikin, lê tenê ji sedî 29ê wan pêşî li vê yekê digirin.\n\nBiceribîne: Îro yek ji karên xwe yên rojane bi alîkariya jîriya çêkirî bike, paşê encamê bi xwe kontrol bike.\n\n#JîriyaÇêkirî #Kar #YapayZeka #Kariyer #Teknoloji"
+  },
+  {
+   "slug": "gemini-cv-kmr",
+   "category": "learn",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/cv.jpg",
+    "credit": "Photo: Shixart1985 / Wikimedia Commons / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hands_typing_on_a_laptop_at_a_wooden_table_during_a_casual_indoor_setting_with_a_relaxed_atmosphere.jpg"
+   },
+   "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/",
+   "source_name_orig": "Google",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Bi alîkariya Gemini CV-ya xwe baştir bike",
+   "points": [
+    "Karên xwe yên berê bi zimanekî sade binivîse",
+    "Ji bo karê nû 4 xalên kurt jê bixwaze",
+    "Her rêza CV-yê bi xwe kontrol bike"
+   ],
+   "source_name": "Google",
+   "caption": "💼.\nGoogle di bloga xwe de rêyeke hêsan nîşan daye ku tu bi alîkariya Gemini CV-ya xwe nû bikî. Ne hewce ye ku tu ji destpêkê ve xweş binivîsî, Gemini nivîsê bi rêk û pêk dike.\n\nÇawa?\n1. Gemini veke. Karên xwe yên berê û tiştên ku te di wan de kirine bi zimanekî sade binivîse.\n2. Jê bixwaze ku wek nivîskarekî şareza yê CV-yan kar bike û ji bo karê ku tu dixwazî 4 xalên xurt binivîse. Bila her xal bi lêkereke xurt dest pê bike.\n3. Pê re biaxive û hûrgulî û şêwaza nivîsê biguherîne, heta ku li gorî dilê te be.\n4. Xalên amade têxe nav CV-ya xwe.\n\nHay ji van tiştan hebe:\nKar, belge an şarezayiyeke ku te tune ye nenivîse. Heke Gemini tiştekî ne rast lê zêde kiribe, wî jê bibe.\nHejmara telefona xwe, navnîşana mala xwe û agahiyên xwe yên din ên kesane nede chatbotê. Paşê bi xwe lê zêde bike.\nBerî ku tu CV-yê bişînî, wê rêz bi rêz bixwîne.\n\nBiceribîne: Îro ji Gemini re bi çend rêzên sade behsa karekî xwe yê berê bike û jê 4 xalên CV-yê bixwaze.\n\n#JîriyaÇêkirî #Fêrbûn #YapayZeka #Gemini #Özgeçmiş",
+   "lang": "kmr",
+   "extra": true,
+   "subject": "course"
+  }
+ ]
+}
