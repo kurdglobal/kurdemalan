@@ -57,7 +57,7 @@ NAMES = {  # badge: big name, small line, handle
     ("ca", "duo"): ("کوردەماڵان", "KURDEMALAN CANADA", "@kurdemalan.ca"),
     ("de", "duo"): ("کوردەماڵان", "KURDEMALAN DE", "@kurdemalan.de"),
 }
-SRC = {"ckb": "سەرچاوە", "kmr": "Çavkanî", "duo": "Çavkanî / سەرچاوە"}
+SRC = {"ckb": "سەرچاوە", "kmr": "Çavkanî", "duo": "سەرچاوە / Çavkanî"}
 MOVES = ("slide", "zoom", "rise", "wipe")
 
 

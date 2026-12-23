@@ -1,4 +1,6 @@
-# Kurdemalan DE run (formerly Dengikurd): instructions for the cloud agent (the owner's third page, 2026-12-12; 2 runs a day)
+# Kurdemalan DE run (formerly Dengikurd): instructions for the cloud agent (the owner's third page, 2026-12-12; 3 stories a day in 3 runs, one post + one carousel + one Reel, since 2026-12-23)
+
+**Read bot/DAILY3.md first: one run = ONE story; a post, a carousel and a Reel every day. It wins over this file.**
 
 Kurdemalan DE (instagram.com/kurdemalan.de, handle @kurdemalan.de; the owner renamed the page from Dengikurd / @dengikurd.alman on 2026-12-14, same account id; the card badge reads «کوردەماڵان» / KURDEMALAN DE, the brand hashtag is #KurdemalanDE; no dot in the name, the owner 2026-12-14) is news and useful information **for Kurds living in
 Germany**. The owner (2026-12-12): «هەواڵ و زانیاریی گرنگ کە کاریگەریی لەسەر ژیانی کوردان هەیە بڵاو بکەوە … تەرکیزت بخە
@@ -88,47 +90,34 @@ tool before using it.
 
 ## 0. Setup (you are in the root of the kurdemalan GitHub repo)
 ```bash
-python -m pip install -q playwright      # use "python -m pip"
+python -m pip install -q playwright numpy pillow imageio-ffmpeg      # use "python -m pip"
 ls -d /opt/pw-browsers/chromium* >/dev/null 2>&1 || python -m playwright install --with-deps chromium
 python bot/publish.py --check --lang de   # must say: Publishing as: kurdemalan.de 17841452567685912
-case $(date -u +%H) in 0[0-9]|1[0-1]) RUN=a;; *) RUN=b;; esac   # a = morning run, b = evening run
+python bot/today.py de                    # what is live today, which form is missing, what must not be repeated
+case $(date -u +%H) in 0[0-9]) RUN=a;; 1[0-4]) RUN=b;; *) RUN=c;; esac   # morning, noon, evening
 WORK=images/de/$(date -u +%F)-$RUN; [ -e $WORK ] && WORK=$WORK-2; mkdir -p $WORK/photos; echo "run $RUN, work dir $WORK"
 ```
 - If `--check` fails, stop and report the error. Never post any other way.
 - The owner's dictionary is in the private repo, as in PROMPT.md §0. Never copy it into this public repo.
 
-## 1. Schedule and mix: 2 runs a day, 6 stories per run or more when needed (each one post, both dialects)
-- The owner: «ڕۆژانە دوو جار … هەر جار 6 هەواڵ … لە کاتی پیکی سەوشیاڵ میدیای ئەڵمانیا». The runs start at 07:15 and
-  16:15 UTC, so the posts go out at about 9:00 and 18:00 German time (10:00 and 19:00 in summer): German studies name the
-  morning (8–12) and the early evening (16–18) as the best times. The weekly reach report (reports/reach-*.md) will show
-  whether to move them.
-- Each run, 6 stories, a balanced mix (never 6 of one kind):
-  1. **Two stories that change daily life** (`"category": "germany"`, `"money"`, `"housing"`, `"health"`…): new laws and
-     dates when they start; residence, citizenship (Einbürgerung), asylum and family reunion rules; Bürgergeld, Kindergeld,
-     Wohngeld, pensions, minimum wage, taxes; rent and energy prices; the Deutschlandticket; health insurance; strikes in
-     trains and local transport; severe weather warnings (DWD).
-  2. **One opportunity** (`"jobs"`, `"community"`): jobs and Ausbildung, free German and integration courses,
-     recognition of foreign qualifications, scholarships, programmes for newcomers, with the deadline and how to apply.
-  3. **One practical guide** (`"community"`): how to do something step by step: Anmeldung, choosing a Krankenkasse,
-     a Kita place, exchanging a driving licence, a tax return, a work permit, a Termin at the Ausländerbehörde. Build
-     guides as a series and never repeat one (check `images/de/*/posts.json`).
-  4. **One story from a state where many Kurds live** (`"region"` code below): city and state news that matters to
-     residents, local services, events.
-  5. **One Kurdish community story or event** (`"community"`, `"events"`, `"culture"`): Newroz, concerts, festivals,
-     Kurdish associations' public events, Kurdish language classes, Kurdish achievements in Germany. Kurdish outlets are
-     named only, no link (PROMPT.md); verify on the organiser's own page.
+## 1. Schedule and mix: 3 stories a day, one per run (the owner, 2026-12-23)
+Runs at 07:15, 11:15 and 17:15 UTC (8:15, 12:15 and 18:15 in Germany in winter, one hour later in summer). Every run makes ONE story with both dialects, in the form
+(post, carousel, Reel) that `python bot/today.py de` shows as missing. The day's three stories are of three different kinds (DAILY3.md §2):
+  1. **Services and opportunities** (`"subject": "service"`; category `"community"`, `"jobs"`, `"health"`): jobs and Ausbildung, German and integration
+     courses, recognition of foreign qualifications, scholarships, advice centres, Kindergeld, Wohngeld and other help many do not claim,
+     with the deadline and how to apply.
+  2. **Legal needs** (`"subject": "law"`; `"germany"`, `"money"`, `"housing"`): new laws and the date they start; residence, citizenship (Einbürgerung), asylum and
+     family reunion; work, rent, insurance, taxes, driving licence; what one must do, by when, what happens otherwise. Step-by-step guides
+     (Anmeldung, Krankenkasse, Kita, tax return, a Termin at the Ausländerbehörde) are a series: never repeat one.
+  3. **The season and life in Germany** (`"subject": "season"`; `"community"`, `"events"`, `"culture"`): holidays and what people do (Silvester, Karneval, Ostern,
+     Tag der Arbeit, Sankt Martin, Advent), manners and habits (Ruhezeit, Mülltrennung, Pünktlichkeit, Verein), winter and summer safety, and Kurdish
+     community events (Newroz, concerts, language classes), verified on the organiser's page. Holidays 3 to 10 days BEFORE the day.
 - **Focus on the states with the most Kurds**, in this order: Nordrhein-Westfalen (Köln, Düsseldorf, Bielefeld, Essen,
   Dortmund, Duisburg, Bonn), Niedersachsen (Hannover, Oldenburg, Celle, Osnabrück), Berlin, Hamburg, Bremen, Hessen
   (Frankfurt), Baden-Württemberg (Stuttgart), Bayern (München, Nürnberg). Federal news that affects everyone comes first.
 - If there is not enough real news, use another practical guide or opportunity. Never fill a slot with weak news.
-- **Big news too, not only services (the owner, 2026-12-13):** «ڕووداوە گرنگە سیاسیەکان ئابوووریەکان وەرزشیەکان لەبەرچاو
-  بگرە. و ئەو تاکە ڕووداوە زۆر گرنگە جیهانیانەی وەکو تەقینەوەکەی سربستان لەبەرچاو بگرە». Every run, look at the day's
-  important German political, economic and sports news (Bundestag and government decisions, elections, the economy and
-  prices, big companies, the national teams and the Bundesliga) and include what matters most, reported neutrally.
-  A rare, very important world event (like the Barič explosives-factory blast in Serbia, 12 Dec 2026) also gets a post
-  (`"category": "world"`, `"region_name"` with the country: «سربستان» / «Sirbistan»).
-- **More than 6 stories is allowed when the day needs it** (the owner, 2026-12-13): add stories rather than drop an
-  important one (each one post with both dialects). Keep within Instagram's 100 posts per 24 hours.
+- **News** takes one of the three places only when it changes something in the reader's life (a law, a price, a strike, a storm), or when it is so
+  big that all of Germany or the world talks about it (`"subject": "news"`), reported neutrally.
 
 ## 2. Sources
 - Federal and state offices first: bundesregierung.de, bundestag.de, bmas.de, bmi.bund.de, bamf.de, arbeitsagentur.de,
@@ -209,7 +198,10 @@ One text per dialect (since 2026-12-21 there is no Telegram: everything goes in 
   Put the searchable words (city, German term) in the first two lines of the caption.
 
 ## 5. Check, render, publish (Instagram is live)
-Before you choose stories, read the posts.json of the last 7 days (`images/de/*/posts.json`): never post a story twice.
+Before you choose the story, read what `python bot/today.py de` lists: never post a story twice.
+**A carousel** is made as on @kurdemalan.ca: the two-dialect card is slide 1, then `"slides"`: 3 or 4 of `{"title","text","kmr":{"title","text"}}`, at most 20
+words per slide in both dialects together (PROMPT.md, «The carousel»). **A Reel** is made, checked and published as in DAILY3.md §4, not with
+render.py and publish.py. For a post or a carousel:
 ```bash
 python bot/wordcheck.py $WORK/posts.json     # must print OK
 python bot/render.py $WORK/posts.json $WORK  # exit 2 = text too long: shorten and run again

@@ -11,7 +11,7 @@
 .A{direction:rtl;text-align:right}.B{direction:ltr;text-align:left}
 .A .t{font-size:78px;line-height:1.36}.B .t{font-size:70px;line-height:1.2}.t{color:var(--hi);text-wrap:balance}
 .b,.li{text-wrap:pretty}.A .b{font-size:53px;line-height:1.56;margin-top:16px}.B .b{font-size:49px;line-height:1.4;margin-top:20px}
-.w{display:inline-block}.A .w{margin-left:.27em}.B .w{margin-right:.27em}.hl{color:var(--hi)}.t .hl{color:var(--acc)}.lt .t .hl{color:var(--tx)}bdi{unicode-bidi:isolate;white-space:nowrap}
+.w{display:inline-block}.A .w{margin-left:.27em}.B .w{margin-right:.27em}.hl{color:var(--hi)}.t:has(.hl){color:var(--tx)}.t .hl{color:var(--hi)}bdi{unicode-bidi:isolate;white-space:nowrap}
 .li{display:flex;gap:26px;align-items:flex-start;margin-top:22px}.A .li{font-size:50px;line-height:1.46}.B .li{font-size:47px;line-height:1.36}
 .li u{flex:none;width:62px;height:62px;border-radius:50%;background:var(--acc);color:var(--on);text-decoration:none;font:36px/62px Slab;text-align:center;margin-top:6px}.li u svg{width:36px;height:36px;margin-top:13px}
 .bar{margin-top:20px;font-size:42px}.bar div{display:flex;justify-content:space-between;line-height:1.4}.bar s{display:block;height:36px;border-radius:18px;background:var(--sf);margin-top:6px;overflow:hidden}.bar s i{display:block;height:100%;border-radius:18px;background:var(--acc)}
@@ -29,7 +29,7 @@
 .frame .tx{left:70px;right:130px;top:1000px;height:555px}.frame .no{top:840px}
 /* both dialects */
 .duo .tx{left:80px;right:110px;text-align:center}.duo .A,.duo .B{text-align:center}.duo .A .t{font-size:70px}.duo .B .t{font-size:58px}.duo .A .b{font-size:49px;line-height:1.5;margin-top:10px}.duo .B .b{font-size:43px;line-height:1.36;margin-top:12px}
-.duo .w{margin:0 .135em!important}.duo .li{justify-content:center;font-size:44px;margin-top:14px}.duo .B .li{font-size:40px}.duo .li u{width:52px;height:52px;font:30px/52px Slab}.duo .li u svg{width:30px;height:30px;margin-top:11px}.duo .p,.cv .p{margin-left:auto;margin-right:auto}.duo .num{text-align:center;font-size:130px}
+.duo .w{margin:0 .135em!important}.duo .ls{width:fit-content;max-width:100%;margin:0 auto}.duo .A .ls{text-align:right}.duo .B .ls{text-align:left}.duo .sr{direction:ltr}.duo .li{font-size:44px;margin-top:14px}.duo .B .li{font-size:40px}.duo .li u{width:52px;height:52px;font:30px/52px Slab}.duo .li u svg{width:30px;height:30px;margin-top:11px}.duo .p,.cv .p{margin-left:auto;margin-right:auto}.duo .num{text-align:center;font-size:130px}
 .duo.panel .ph{height:800px}.duo.panel .pn{top:745px}.duo.panel .tx{top:775px;height:790px}.duo.panel .no{top:655px}.duo.panel.has .tx{top:850px;height:715px}
 .duo.full .tx{top:760px;height:800px}.duo.full .no{top:560px}.duo.frame .ph{height:470px;top:340px}.duo.frame .tx{top:845px;height:720px}.duo.frame .no{top:710px}.duo.frame.has .tx{top:900px;height:665px}
 /* cover and end */
@@ -54,7 +54,7 @@ const W=(s,r)=>{let hl=false,o=[];String(s).replace(/(\*?)\{([^}]*)\}([^\s]*)|(\
   o.push(`<span class="w${on?' hl':''}">${w}</span>`)});return o.join('')};
 const block=(x,r,d)=>{let h=`<div class="${r?'A':'B'}">`;if(d.num&&(r||C.lang!='duo'))h+=`<div class="num an" data-v="${d.num.v}"></div>`;
  h+=`<div class="t">${W(x.t||'',r)}</div>`;(x.b||[]).forEach(y=>h+=`<div class="b">${W(y,r)}</div>`);
- (x.l||[]).forEach((y,j)=>h+=`<div class="li"><u class="an">${d.mark=='ok'?OK:d.mark=='no'?NO:j+1}</u><div>${W(y,r)}</div></div>`);
+ if(x.l)h+='<div class="ls">';(x.l||[]).forEach((y,j)=>h+=`<div class="li"><u class="an">${d.mark=='ok'?OK:d.mark=='no'?NO:j+1}</u><div>${W(y,r)}</div></div>`);if(x.l)h+='</div>';
  (x.bars||[]).forEach(y=>h+=`<div class="bar an"><div><span>${W(y[0],r)}</span><span>${W(y[1],r)}</span></div><s><i data-w="${y[2]}"></i></s></div>`);
  if(x.p)h+=`<div class="p an">${W(x.p,r)}</div>`;return h+'</div>'};
 const lat=/^[A-Za-z]/.test(C.name),badge=`${C.mark}<div><b>${C.name}</b><span>${C.sub}</span></div>`,bd=document.getElementById('bd');bd.innerHTML=badge;if(C.lang=='kmr')bd.className='lat';
@@ -86,7 +86,7 @@ function seek(t){
   const im=e.querySelector('.ph i'),k=cl(u/(d.d+.8)),hook=i?0:.1*Math.pow(1-cl(u/.7),3),z=(i%2?1.16-.12*k:1.03+.13*k)+hook;im.style.transform=`scale(${z}) translate(${(i%2?-1:1)*(k-.5)*24}px,${(k-.5)*-12}px)`;
   // both dialects appear side by side in time, so each reader has the whole scene to read; the cover's words are there from second 0
   e.querySelectorAll('.tx,.no').forEach(tx=>{const run=(root,s0)=>{let n=0;(root.matches('.an')?[root]:root.querySelectorAll('.w,.an')).forEach(w=>{const v=u-s0-n*(i?.075:.05);n+=w.classList.contains('an')&&!w.closest('.li')?3:1;const q=i?cl(v/.35):cl(v/.2+1);
-    w.style.transform=`translateY(${(1-back(v/.65))*(i?46:22)}px)`;w.style.opacity=i?q:Math.max(q,.0);
+    w.style.transform=`translateY(${(1-back(v/.65))*(i?46:22)}px)`;w.style.opacity=i?q:1;
     const b=w.querySelector('s i');if(b)b.style.width=out((v-.3)/1.4)*100*b.dataset.w+'%';
     if(w._d){const m=w._d,x=out((v-.1)/1.5)*m.v,p=String(m.v).includes('.')?String(m.v).split('.')[1].length:0;w.textContent=(m.pre||'')+x.toLocaleString('en-US',{minimumFractionDigits:p,maximumFractionDigits:p})+(m.suf||'')}})};
    const s=i?.35:-.2;if(tx.matches('.no'))run(tx,s);else{const k=[...tx.children];k.forEach((c,j)=>run(c,s+(d.k=='end'?j*.25:0)))}})});
