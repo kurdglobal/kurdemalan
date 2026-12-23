@@ -15,7 +15,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import publish as P  # noqa: E402
 
 PER_DAY = 20
-MORE = {"2026-12-22": 70, "2026-12-23": 100}  # the owner: 40, then «ئێستا 30 دانەی تر» on the 22nd; the rest on the 23rd
+MORE = {"2026-12-22": 100, "2026-12-23": 100}  # the owner on the 22nd: 40, then 30 more, then «باقیەکەی بگوازەوە» (all the rest)
 GAP = 60  # seconds between two posts: a new page that posts fast can be blocked
 
 
