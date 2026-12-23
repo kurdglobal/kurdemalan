@@ -104,6 +104,9 @@ def make(seconds, mood="calm", seed=1, cuts=()):
     for d, g in ((.037, .24), (.053, .2), (.083, .17), (.127, .13), (.193, .1), (.281, .07)):
         k = int(d * SR); wet[:, k:] += x[::-1, :-k] * g
     x = (x + wet)[:, :n]; f = min(n, int(1.6 * SR)); x[:, -f:] *= np.linspace(1, 0, f)
+    # Phone speakers play almost nothing under 200 Hz: less bass and drum, more melody and air (2026-12-23)
+    X = np.fft.rfft(x, axis=1); fr = np.fft.rfftfreq(x.shape[1], 1 / SR)
+    x = np.fft.irfft(X * np.interp(fr, [0, 30, 70, 170, 330, 1500, 4000, SR / 2], [0, .2, .4, .45, 1, 1.3, 1.6, 1.4]), x.shape[1], axis=1)
     x = np.tanh(x / np.abs(x).max() * 1.4)
     return x * .8 / np.abs(x).max(), SR
 
