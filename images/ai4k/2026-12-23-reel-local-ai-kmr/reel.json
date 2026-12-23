@@ -1,0 +1,116 @@
+{
+ "video": "01-local-ai-kmr.mp4",
+ "brand": "ai4k",
+ "lang": "kmr",
+ "look": "panel",
+ "theme": "forest",
+ "move": "slide",
+ "music": {
+  "mood": "hope",
+  "seed": 7
+ },
+ "source": "ZDNET",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/h2.jpg",
+   "pos": "50% 40%",
+   "size": "auto 125%",
+   "credit": "How-To Geek",
+   "t": "Jîriya çêkirî li ser komputera xwe bi kar bîne",
+   "b": "Bê înternet û bê abonetiya mehane"
+  },
+  {
+   "photo": "photos/b4.jpg",
+   "pos": "50% 50%",
+   "credit": "Connie Zhou / Google",
+   "t": "Niha çawa ye?",
+   "b": "ChatGPT û Claude li ser serverên şîrketan dixebitin. Planên wan ên baştir her meh pere dixwazin û sînorê bikaranînê jî heye."
+  },
+  {
+   "photo": "photos/c1.jpg",
+   "pos": "62% 50%",
+   "credit": "Pexels",
+   "t": "Rêyeke din jî heye",
+   "b": "Tu modeleke vekirî (open-weight) daxînî û li ser komputera xwe bi kar tînî."
+  },
+  {
+   "photo": "photos/c2.jpg",
+   "pos": "50% 62%",
+   "credit": "Pexels",
+   "t": "Sê feydeyên mezin",
+   "mark": "ok",
+   "l": [
+    "Piştî daxistina modelê, bê înternet dixebite",
+    "Pereyê mehane û sînorê bikaranînê tune ne",
+    "Nivîs û pelên te ji komputera te dernakevin"
+   ]
+  },
+  {
+   "photo": "photos/d2.jpg",
+   "pos": "45% 50%",
+   "credit": "Sweetwater",
+   "t": "Ya herî girîng bîr e (RAM)",
+   "b": "Divê model bi tevahî di bîra komputerê de cih bigire. Mînak: modeleke 7 milyar parametreyî",
+   "bars": [
+    [
+     "Modela temam",
+     "14 GB",
+     1
+    ],
+    [
+     "Modela biçûkkirî",
+     "4 heta 5 GB",
+     0.34
+    ]
+   ]
+  },
+  {
+   "photo": "photos/i2.jpg",
+   "pos": "62% 50%",
+   "credit": "Windows Central",
+   "t": "Laptopa bi 32 GB bîr",
+   "b": "Modela Googlê (Gemma 4 12B) li ser wê dixebite. Ji bo kurtkirina belgeyan û nivîsandina metnan baş e, lê ne pir bilez e.",
+   "p": "16 GB tenê têra modeleke biçûk dike"
+  },
+  {
+   "photo": "photos/e1.jpg",
+   "pos": "40% 50%",
+   "credit": "Ars Technica",
+   "t": "Karta grafîkê ya 16 GB",
+   "b": "Modela OpenAIyê (gpt-oss-20b) bi lez li ser wê dixebite. Di nivîsandina kodan û derxistina agahiyan ji fatûreyan de alîkariya te dike."
+  },
+  {
+   "photo": "photos/f2.jpg",
+   "pos": "45% 45%",
+   "credit": "MacStories",
+   "t": "64 heta 128 GB",
+   "b": "Bi 128 GB, modelên mezin ên wek gpt-oss-120b jî dixebitin, lê komputerên wisa pir biha ne."
+  },
+  {
+   "photo": "photos/h1.jpg",
+   "pos": "50% 50%",
+   "credit": "Ollama",
+   "t": "Tu çawa dest pê dikî?",
+   "l": [
+    "Bernameya Ollama an LM Studio daxîne",
+    "Di bernameyê de modeleke biçûk daxîne",
+    "Bi çend pelên xwe biceribîne"
+   ]
+  },
+  {
+   "photo": "photos/c3.jpg",
+   "pos": "50% 42%",
+   "credit": "Pexels",
+   "t": "Ya herî baş: herdu bi hev re",
+   "b": "Karên rojane û pelên veşartî li ser komputera xwe bihêle. Ji bo karên giran ChatGPT û Claude bi kar bîne, ji ber ku ew bihêztir in."
+  },
+  {
+   "k": "end",
+   "photo": "photos/h5.jpg",
+   "pos": "50% 50%",
+   "t": "Te jîriya çêkirî li ser komputera xwe ceribandiye?",
+   "b": "Ezmûna xwe di şîroveyan de binivîse"
+  }
+ ]
+}

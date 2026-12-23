@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-23",
+ "account": "ai4k",
+ "brand": "ai4k",
+ "type": "reels",
+ "posts": [
+  {
+   "slug": "local-ai-kmr",
+   "lang": "kmr",
+   "video": "01-local-ai-kmr.mp4",
+   "thumb_offset": 3000,
+   "source_url": "https://www.zdnet.com/tech/local-ai-hardware-guide-cut-token-costs/",
+   "source_name": "ZDNET",
+   "sources": [],
+   "caption": "💻.\nTu dikarî jîriya çêkirî li ser komputera xwe bi kar bînî, bê înternet û bê abonetiya mehane. Malpera ZDNET ji bo vî karî rêberek weşandiye.\n\nÇawa dixebite?\nTu modeleke vekirî (open-weight) daxînî û bi bernameyeke wek Ollama an LM Studio bi kar tînî. Piştî daxistina modelê, nivîs û pelên te ji komputera te dernakevin.\n\nKomputera te têra çi dike?\nDivê model bi tevahî di bîra komputerê (RAM) de cih bigire.\n16 GB: tenê modelên biçûk.\n32 GB: modeleke wek Gemma 4 12B ya Googlê, ji bo kurtkirina belgeyan û nivîsandina metnan.\nKarta grafîkê ya 16 GB: modela gpt-oss-20b ya OpenAIyê, ji bo nivîsandina kodan û derxistina agahiyan ji fatûreyan.\n128 GB: modelên mezin ên wek gpt-oss-120b, lê komputerên wisa pir biha ne.\n\nSînorê wê çi ye?\nModela li ser komputera te bi qasî ChatGPT û Claude ne bihêz e. Loma ya herî baş herdu bi hev re ne: karên rojane û pelên veşartî li ser komputera xwe, karên giran jî bi wan xizmetan.\n\nBiceribîne: Ollama ji ollama.com an LM Studio ji lmstudio.ai daxîne, modeleke biçûk hilbijêre û bi çend pelên xwe biceribîne.\n\nÇavkanî: ZDNET\n\n#JîriyaÇêkirî #Fêrbûn #YapayZeka #Teknoloji #Ollama",
+   "extra": true
+  }
+ ]
+}

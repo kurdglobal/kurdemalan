@@ -205,6 +205,12 @@ def main():
     # Dengikurd duo posts (owner, 2026-12-14): the Sorani fields and a "kmr" object with the Kurmanji ones, in ONE post.
     # Check each half with its own dialect's rules.
     halves = []
+    # The words on the screen of a Reel (bot/reel_make.py's reel.json): the scenes, each half with its own dialect's rules
+    for i, s in enumerate(data.get("scenes", []), 1):
+        keep = {k: s[k] for k in ("t", "b", "l", "p", "bars") if k in s}
+        halves.append(({"slug": f"scene {i}", "title": s.get("t", ""), **keep}, "kmr" if data.get("lang") == "kmr" else "ckb"))
+        if isinstance(s.get("kmr"), dict):
+            halves.append(({"slug": f"scene {i} (kmr)", "title": s["kmr"].get("t", ""), **s["kmr"]}, "kmr"))
     for p in data.get("posts", []):
         if isinstance(p.get("kmr"), dict):
             sl = p.get("slides") or []  # carousel slides (Kurdemalan SE): each half goes to its own dialect's rules
@@ -249,7 +255,8 @@ def main():
     # Hashtags (the owner, 2026-12-11): at most 5, one brand tag, no "free" tag; see bot/hashtags.py
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import hashtags
-    bad += hashtags.check_file(sys.argv[1])
+    if data.get("posts"):
+        bad += hashtags.check_file(sys.argv[1])
     print("OK: no banned words" if not bad else f"{bad} banned word(s): fix them and run again")
     sys.exit(1 if bad else 0)
 

@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-23",
+ "account": "ai4k",
+ "brand": "ai4k",
+ "type": "reels",
+ "posts": [
+  {
+   "slug": "artex-8-ways-kmr",
+   "lang": "kmr",
+   "video": "01-artex-kmr.mp4",
+   "thumb_offset": 3000,
+   "source_url": "https://www.zdnet.com/innovation/artex-ai-attacks-business-protection/",
+   "source_name": "ZDNET",
+   "sources": [
+    "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+   ],
+   "caption": "🔐.\nÊrîşên hakeran bi jîriya çêkirî êdî ne tenê kêşeya şîrketên mezin in. Karsaziyên biçûk û mirovên asayî jî di xeterê de ne.\n\nÇi qewimî?\nARTEX di Cûlaya 2026an de wek amûreke ceribandina ewlehiyê li ser GitHubê hat weşandin, lê hakeran zû ji bo êrîşan bi kar anî. Di 9 û 10ê Dîsêmbirê de, di kêmtirî 13 saetan de, 81 serverên 65 saziyên hikûmeta Amerîkayê hatin hakkirin. Şîrketa Infrawatch dibêje ku êrîş bi îhtimaleke mezin bi ARTEXê hatiye kirin.\n\n8 rêyên hêsan ji bo xweparastinê:\n1. Bizane kîjan cîhazên te bi înternetê ve girêdayî ne, û gihîştina ku ne pêwîst e bigire.\n2. Nûvekirinên ewlehiyê dereng nexe.\n3. Qelsiyên biçûk jî sererast bike.\n4. Li ser malpera xwe parastina xweber saz bike, wek Cloudflare, Wordfence an Sucuri.\n5. Têketina bi du gavan an mifteya ewlehiyê bi kar bîne.\n6. Mifteyên API nexe nav koda vekirî û carinan wan biguherîne.\n7. Tora karê xwe dabeş bike û destûra her kesî sînordar bike.\n8. Sê kopiyên daneyên xwe hilîne, yek ji wan li derveyî cihê kar, û carinan biceribîne ka tên vegerandin.\n\nHeta niha hesabê te an malpera te hatiye hakkirin? Ezmûna xwe di şîroveyan de binivîse.\n\nÇavkanî: ZDNET, Infrawatch\n\n#JîriyaÇêkirî #Ewlehî #YapayZeka #SiberGüvenlik #Hacker",
+   "subject": "safety"
+  }
+ ]
+}

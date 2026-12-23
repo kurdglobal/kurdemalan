@@ -1,0 +1,162 @@
+{
+ "video": "01-artex-kmr.mp4",
+ "brand": "ai4k",
+ "lang": "kmr",
+ "look": "panel",
+ "theme": "night",
+ "move": "rise",
+ "music": {
+  "mood": "pulse",
+  "seed": 12
+ },
+ "source": "ZDNET",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/a_hacker.jpg",
+   "pos": "42% 30%",
+   "size": "auto 125%",
+   "credit": "Pexels",
+   "t": "Êrîşên hakeran bi jîriya çêkirî",
+   "b": "8 rêyên hêsan ji bo xweparastinê"
+  },
+  {
+   "photo": "photos/b_shop.jpg",
+   "pos": "100% 0%",
+   "size": "auto 125%",
+   "credit": "RASi",
+   "t": "Kî di xeterê de ye?",
+   "b": "Ne tenê şîrketên mezin, lê karsaziyên biçûk û mirovên asayî jî."
+  },
+  {
+   "photo": "photos/c_artex2.jpg",
+   "pos": "45% 50%",
+   "credit": "Lumu",
+   "t": "ARTEX çi ye?",
+   "b": "Bernameyeke nû ya jîriya çêkirî ye ku karê hakeran pir hêsan dike."
+  },
+  {
+   "photo": "photos/d_github1.jpg",
+   "pos": "100% 0%",
+   "size": "auto 112%",
+   "credit": "ITPro",
+   "t": "Ji ceribandinê ber bi êrîşê ve",
+   "b": [
+    "Wek amûreke ceribandina ewlehiyê li ser GitHubê hat weşandin.",
+    "Lê hakeran zû ji bo êrîşan bi kar anî."
+   ]
+  },
+  {
+   "photo": "photos/e_cap1.jpg",
+   "pos": "100% 40%",
+   "credit": "Louis Velazquez / Unsplash",
+   "num": {
+    "v": 81
+   },
+   "t": "serverên hikûmeta Amerîkayê hatin hakkirin",
+   "b": "Ew serverên 65 saziyan bûn. Tê texmînkirin ku êrîş bi ARTEXê hatiye kirin."
+  },
+  {
+   "photo": "photos/f_ms1.jpg",
+   "pos": "30% 50%",
+   "credit": "Matthew Manuel / Unsplash",
+   "t": "Hişyariya Microsoftê",
+   "b": "ARTEX dikare di çend deqeyan de bikeve tora şîrketekê û wê kontrol bike."
+  },
+  {
+   "photo": "photos/g_night1.jpg",
+   "pos": "82% 50%",
+   "credit": "Emiliano Cicero / Unsplash",
+   "t": "Biçûkbûn êdî te naparêze",
+   "b": "Êrîş pir bilez in û lêçûna wan nêzîkî sifirê ye."
+  },
+  {
+   "photo": "photos/h_dev2.jpg",
+   "pos": "35% 50%",
+   "credit": "XDA",
+   "n": 1,
+   "t": "Cîhazên xwe nas bike",
+   "b": [
+    "Bizane çi bi înternetê ve girêdayî ye.",
+    "Heke gihîştina ji derve ne pêwîst be, wê bigire."
+   ]
+  },
+  {
+   "photo": "photos/i_upd.jpg",
+   "pos": "50% 50%",
+   "credit": "How-To Geek",
+   "n": 2,
+   "t": "Zû nûve bike",
+   "b": "Nûvekirinên ewlehiyê yên komputer û malpera xwe dereng nexe."
+  },
+  {
+   "photo": "photos/j_crack1.jpg",
+   "pos": "62% 60%",
+   "credit": "Lallaoke / Unsplash",
+   "n": 3,
+   "t": "Qelsiyên biçûk jî sererast bike",
+   "b": "Jîriya çêkirî dikare çend qelsiyên biçûk bi hev ve girê bide û wan bike xetereke mezin."
+  },
+  {
+   "photo": "photos/k_cf.jpg",
+   "pos": "44% 0%",
+   "size": "auto 125%",
+   "credit": "DLR Group",
+   "n": 4,
+   "t": "Parastina xweber saz bike",
+   "b": "Li ser malpera xwe pergalekê saz bike ku rê li ber bot û êrîşan bigire.",
+   "p": "Mînak: Cloudflare"
+  },
+  {
+   "photo": "photos/l_key1.jpg",
+   "pos": "68% 0%",
+   "size": "auto 155%",
+   "credit": "MakeUseOf",
+   "n": 5,
+   "t": "Tenê bi şîfreyê bawer nebe",
+   "b": [
+    "Têketina bi du gavan an mifteya ewlehiyê bi kar bîne.",
+    "Heke şîfreya te bê dizîn jî, kes nikare bikeve hesabê te."
+   ]
+  },
+  {
+   "photo": "photos/m_code1.jpg",
+   "pos": "45% 50%",
+   "credit": "Chris Ried / Unsplash",
+   "n": 6,
+   "t": "Mifteyên API biparêze",
+   "b": [
+    "Wan nexe nav koda vekirî.",
+    "Carinan wan biguherîne."
+   ]
+  },
+  {
+   "photo": "photos/n_net.jpg",
+   "pos": "60% 50%",
+   "credit": "MakeUseOf",
+   "n": 7,
+   "t": "Tora karê xwe dabeş bike",
+   "b": "Destûra her kesî sînordar bike, da ku heke haker bikeve hundir, nikaribe bigihîje her tiştî."
+  },
+  {
+   "photo": "photos/o_nas1.jpg",
+   "pos": "50% 50%",
+   "credit": "CNET",
+   "n": 8,
+   "t": "Sê kopiyên daneyên xwe hilîne",
+   "mark": "ok",
+   "l": [
+    "Li ser du cîhazên cuda",
+    "Yek ji wan li derveyî cihê kar",
+    "Carinan biceribîne ka tên vegerandin"
+   ]
+  },
+  {
+   "k": "end",
+   "photo": "photos/g_night2.jpg",
+   "pos": "50% 50%",
+   "t": "Heta niha hesabê te an malpera te hatiye hakkirin?",
+   "b": "Ezmûna xwe di şîroveyan de binivîse"
+  }
+ ]
+}
