@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-23",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "course-microsoft-ai-agents",
+   "category": "learn",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Microsoft / GitHub",
+    "source": "https://github.com/microsoft/ai-agents-for-beginners"
+   },
+   "source_url": "https://github.com/microsoft/ai-agents-for-beginners",
+   "source_name_orig": "Microsoft",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "مایکرۆسۆفت (Microsoft) دروستکردنی ئەیجێنت بە 18 وانە فێر دەکات",
+   "points": [
+    "وانەکان بەبێ هەژمار لە گیتهەب (GitHub) بخوێنەوە",
+    "پێشتر بنەماکانی پایتۆن (Python) فێر بە",
+    "وانەکانی 1 تا 6 بە ڕیز تەواو بکە"
+   ],
+   "source_name": "مایکرۆسۆفت",
+   "signup": {
+    "url": "https://github.com/microsoft/ai-agents-for-beginners",
+    "account": false,
+    "ckb": [
+     "پەڕەی کۆرسەکە بکەرەوە؛ بۆ خوێندنەوە هەژمار پێویست نییە.",
+     "لە خشتەی Lessons وانەی یەکەم (Intro to AI Agents) بکەرەوە.",
+     "بۆ کارپێکردنی کۆدەکان هەژمارێکی گیتهەب (GitHub) دروست بکە و دوگمەی Fork دابگرە."
+    ],
+    "kmr": [
+     "Rûpela kursê veke; ji bo xwendinê hesab ne pêwîst e.",
+     "Di tabloya Lessons de dersa yekem (Intro to AI Agents) veke.",
+     "Ji bo xebitandina kodan hesabekî GitHubê çêke û bişkoka Forkê bitikîne."
+    ]
+   },
+   "slides": [
+    {
+     "title": "وانەکان چی فێرت دەکەن؟",
+     "photo": {
+      "file": "photos/02.jpg",
+      "credit": "Photo: Microsoft / GitHub",
+      "source": "https://github.com/microsoft/ai-agents-for-beginners/tree/main/01-intro-to-ai-agents"
+     },
+     "points": [
+      "یەکەم وانە ئەیجێنت و بەکارهێنانەکانی دەناسێنێت",
+      "چەند وانەیەک بەکارهێنانی ئامراز و پلاندانان ڕوون دەکەنەوە",
+      "دوایین وانە پاراستنی ئەیجێنت فێر دەکات"
+     ]
+    },
+    {
+     "title": "تێچوو و زمانی کۆرسەکە چۆنە؟",
+     "points": [
+      "خوێندنی وانەکان پارەی ناوێت",
+      "کۆدە هەورییەکان لەوانەیە پارەیان تێ بچێت",
+      "وەرگێڕانی فارسی و تورکیشی هەیە"
+     ]
+    }
+   ],
+   "caption": "🎓.\nوەک بەڵێنمان دابوو، لە زنجیرەی کۆرسەکانی ژیریی دەستکرددا ئەمجارە کۆرسی «ئەیجێنتی ژیریی دەستکرد بۆ سەرەتاکاران» (AI Agents for Beginners)ی مایکرۆسۆفت (Microsoft) دەناسێنین. ئەیجێنت (AI agent) تەنها وەڵام نادات: ئامراز بەکار دەهێنێت و خۆی کارەکە ئەنجام دەدات.\n\nچی فێر دەبیت؟\nکۆرسەکە 18 وانەیە. هەر وانەیەک دەقێکی نووسراو و نموونەی کۆدی پایتۆن (Python) یان دۆت‌نێت (.NET)ی تێدایە، و 13 وانەی یەکەم ڤیدیۆشیان هەیە. فێر دەبیت ئەیجێنت چییە، چۆن ئامراز بەکار دەهێنێت، چۆن پلان دادەنێت، چۆن چەند ئەیجێنت پێکەوە کار دەکەن، و چۆن ئەیجێنتێکی پارێزراو دروست دەکەیت.\n\nبۆ کێیە؟\nبۆ کۆدەکان پایتۆن پێویستە. پەڕەی کۆرسەکە دەڵێت ئەگەر بۆ یەکەم جار بە ژیریی دەستکرد شتێک دروست دەکەیت، سەرەتا کۆرسی Generative AI for Beginnersی مایکرۆسۆفت بخوێنە.\n\nکات و تێچوو:\nخوێندنی وانەکان پارەی ناوێت و هەژماریشی ناوێت. پەڕەکە باسی کاتی دیاریکراو و بڕوانامە ناکات. کۆدە هەورییەکان بەشداربوونی ئەژەر (Azure)یان دەوێت و لەوانەیە پارەیان تێ بچێت؛ بەڵام وانەی 17 مۆدێلێک لەسەر کۆمپیوتەری خۆت بەکار دەهێنێت. کۆرسەکە بە ئینگلیزییە، بەڵام وەرگێڕانی فارسی و عەرەبی و تورکیشی هەیە.\n\nچۆن دەست پێ دەکەیت؟\n1. بچۆ aka.ms/ai-agents-beginners.\n2. لە خشتەی Lessons وانەی یەکەم بکەرەوە.\n3. وانەکانی 1 تا 6 بە ڕیز بخوێنە.\n\nتاقی بکەوە: ئەمڕۆ وانەی یەکەم بخوێنە و ڤیدیۆکەی ببینە.\n\n#ژیریی_دەستکرد #فێربوون #هوش_مصنوعی #مایکروسافت #برنامه_نویسی"
+  },
+  {
+   "slug": "course-microsoft-ai-agents",
+   "category": "learn",
+   "look": "e",
+   "layout": "panel",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Microsoft / GitHub",
+    "source": "https://github.com/microsoft/ai-agents-for-beginners"
+   },
+   "source_url": "https://github.com/microsoft/ai-agents-for-beginners",
+   "source_name_orig": "Microsoft",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Microsoft bi 18 dersan çêkirina agentan hîn dike",
+   "points": [
+    "Dersan bê hesab li GitHubê bixwîne",
+    "Pêşî bingehên Pythonê hîn bibe",
+    "Dersên 1 heta 6 li pey hev temam bike"
+   ],
+   "source_name": "Microsoft",
+   "slides": [
+    {
+     "title": "Ders çi hînî te dikin?",
+     "photo": {
+      "file": "photos/02.jpg",
+      "credit": "Photo: Microsoft / GitHub",
+      "source": "https://github.com/microsoft/ai-agents-for-beginners/tree/main/01-intro-to-ai-agents"
+     },
+     "points": [
+      "Dersa yekem agentan û bikaranîna wan dide nasîn",
+      "Hin ders bikaranîna amûran û plankirinê rave dikin",
+      "Dersa dawî parastina agentan hîn dike"
+     ]
+    },
+    {
+     "title": "Biha û zimanê kursê çi ne?",
+     "points": [
+      "Xwendina dersan ne bi pere ye",
+      "Kodên li ser ewrê dibe ku bi pere bin",
+      "Wergera wê ya farisî û tirkî jî heye"
+     ]
+    }
+   ],
+   "caption": "🎓.\nWek ku me soz dabû, di rêzeya kursên Jîriya Çêkirî de vê carê kursa «Agentên Jîriya Çêkirî ji bo Destpêkeran» (AI Agents for Beginners) ya Microsoftê dinasînin. Agent (AI agent) ne tenê bersivê dide: amûran bi kar tîne û karî bi xwe pêk tîne.\n\nTu çi hîn dibî?\nKurs ji 18 dersan pêk tê. Di her dersê de nivîsek û mînakên kodê yên Python an .NET hene, û 13 dersên pêşîn vîdyoyên wan jî hene. Tu hîn dibî agent çi ye, çawa amûran bi kar tîne, çawa plan dike, çend agent çawa bi hev re dixebitin, û tu çawa agenteke ewle çêdikî.\n\nJi bo kê ye?\nJi bo kodan Python pêwîst e. Rûpela kursê dibêje heke cara te ya yekem e ku bi jîriya çêkirî tiştekî çêdikî, pêşî kursa Generative AI for Beginners ya Microsoftê bixwîne.\n\nDem û biha:\nXwendina dersan ne bi pere ye û hesab jî ne pêwîst e. Rûpel behsa demeke diyar û sertîfîkayê nake. Kodên li ser ewrê abonetiya Azureê dixwazin û dibe ku bi pere bin; lê dersa 17 modelekê li ser komputera te bi kar tîne. Kurs bi îngilîzî ye, lê wergera wê ya farisî, erebî û tirkî jî heye.\n\nTu çawa dest pê dikî?\n1. Here aka.ms/ai-agents-beginners.\n2. Di tabloya Lessons de dersa yekem veke.\n3. Dersên 1 heta 6 li pey hev bixwîne.\n\nBiceribîne: Îro dersa yekem bixwîne û li vîdyoya wê temaşe bike.\n\n#JîriyaÇêkirî #Fêrbûn #YapayZeka #Microsoft #YapayZekaAjanları"
+  }
+ ]
+}
