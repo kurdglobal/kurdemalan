@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-24",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "course-anthropic-mcp",
+   "category": "learn",
+   "subject": "course",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: modelcontextprotocol.io",
+    "source": "https://modelcontextprotocol.io/"
+   },
+   "source_url": "https://anthropic.skilljar.com/introduction-to-model-context-protocol",
+   "source_name_orig": "Anthropic",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "ئەنترۆپیک (Anthropic) دروستکردنی سێرڤەری MCP فێر دەکات",
+   "points": [
+    "بە ئیمەیڵێک خۆت تۆمار بکە",
+    "پێشتر پایتۆن (Python) فێر بە",
+    "لە کۆتاییدا تاقیکردنەوەکە تەواو بکە"
+   ],
+   "source_name": "ئەنترۆپیک",
+   "signup": {
+    "url": "https://anthropic.skilljar.com/introduction-to-model-context-protocol",
+    "account": true,
+    "ckb": [
+     "پەڕەی کۆرسەکە بکەرەوە و دوگمەی Register دابگرە.",
+     "ئیمەیڵەکەت بنووسە و دوگمەی Sign Up دابگرە.",
+     "لە لیستی وانەکاندا یەکەم وانە (Welcome to the course) بکەرەوە."
+    ],
+    "kmr": [
+     "Rûpela kursê veke û li ser bişkoka Register bitikîne.",
+     "E-maila xwe binivîse û li ser Sign Up bitikîne.",
+     "Di lîsteya dersan de dersa yekem (Welcome to the course) veke."
+    ]
+   },
+   "slides": [
+    {
+     "title": "MCP چییە؟",
+     "photo": {
+      "file": "photos/02.jpg",
+      "credit": "Photo: modelcontextprotocol.io",
+      "source": "https://modelcontextprotocol.io/docs/getting-started/intro"
+     },
+     "points": [
+      "ژیریی دەستکرد بە ئامراز و زانیارییەکانەوە دەبەستێتەوە",
+      "کلۆد (Claude) لە ڕێگەیەوە خزمەتی دەرەکی بەکار دەهێنێت",
+      "سێ بەشی سەرەکیی هەیە: ئامراز، سەرچاوە و پرۆمپت"
+     ]
+    },
+    {
+     "title": "بۆ کێیە و چی پێویستە؟",
+     "points": [
+      "بۆ ئەو بەرنامەسازانەیە کە سێرڤەری MCP دروست دەکەن",
+      "ناسینی JSON و HTTP پێویستە",
+      "بۆ پرۆژەکە کلیلی API پێویستە"
+     ]
+    }
+   ],
+   "caption": "🎓.\nلە زنجیرەی کۆرسەکانی ژیریی دەستکرددا، دوای کۆرسی ئەیجێنتەکانی مایکرۆسۆفت، ئەمجارە کۆرسی «ناساندنی MCP» (Introduction to Model Context Protocol)ی ئەنترۆپیک (Anthropic) دەناسێنین. ئەنترۆپیک کۆمپانیای دروستکەری کلۆد (Claude)ە.\n\nMCP چییە؟\nMCP ڕێگەیەکی یەکگرتووە بۆ بەستنەوەی بەرنامەکانی ژیریی دەستکرد بە ئامراز و زانیارییەکانی دەرەوە. بەم ڕێگەیە کلۆد خزمەتی دەرەکی بەکار دەهێنێت و بەرنامەساز پێویستی بە نووسینی کۆدێکی زۆر نییە.\n\nچی فێر دەبیت؟\n• سێرڤەر و کلاینتی MCP بە پایتۆن (Python) دروست دەکەیت.\n• سێ بەشە سەرەکییەکەی MCP دەناسیت: ئامراز (tools)، سەرچاوە (resources) و پرۆمپت (prompts)، و دەزانیت کەی کامەیان بەکار بهێنیت.\n• سێرڤەرەکەت بە ئامرازی Server Inspector لە وێبگەڕدا تاقی دەکەیتەوە.\n• پرۆژەیەکی بچووک دروست دەکەیت: چەتبۆتێک کە بەڵگەنامە دەخوێنێتەوە و دەستکارییان دەکات.\n\nبۆ کێیە؟\nبۆ ئەو بەرنامەسازانەیە کە دەیانەوێت سێرڤەری MCP دروست بکەن. دەبێت پایتۆن بزانیت و بنەماکانی JSON و HTTP بناسیت. ئەگەر هێشتا پایتۆن نازانیت، سەرەتا کۆرسی CS50 Python بخوێنە کە پێشتر ناساندمان.\n\nکات و تێچوو:\nکۆرسەکە 4 بەشە، زۆربەی وانەکانی ڤیدیۆن و لە کۆتاییدا تاقیکردنەوەیەکی هەیە. تۆمارکردن پارەی لێ وەرناگیرێت. پەڕەی کۆرسەکە کاتێکی دیاریکراو ناڵێت. بۆ پرۆژەکە کلیلی API (API key)ی ئەنترۆپیک پێویستە؛ نرخی بەکارهێنانەکەی لە ماڵپەڕی ئەنترۆپیک بپشکنە. کۆرسەکە بە ئینگلیزییە.\n\nچۆن خۆت تۆمار دەکەیت؟\n1. بچۆ anthropic.skilljar.com و کۆرسی Introduction to Model Context Protocol بکەرەوە.\n2. دوگمەی Register دابگرە.\n3. ئیمەیڵەکەت بنووسە و دوگمەی Sign Up دابگرە.\n\nهەنگاوی دواتر لە هەمان ماڵپەڕدا کۆرسی Model Context Protocol: Advanced Topicsە.\n\nتاقی بکەوە: ئەمڕۆ وانەی Introducing MCP ببینە و لە یەک ڕستەدا بنووسە MCP چ کێشەیەک چارەسەر دەکات.\n\n#ژیریی_دەستکرد #بەرنامەسازی #هوش_مصنوعی #آموزش_پایتون #کلاد",
+   "layout": "panel",
+   "look": "d"
+  },
+  {
+   "slug": "course-anthropic-mcp",
+   "category": "learn",
+   "subject": "course",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: modelcontextprotocol.io",
+    "source": "https://modelcontextprotocol.io/"
+   },
+   "source_url": "https://anthropic.skilljar.com/introduction-to-model-context-protocol",
+   "source_name_orig": "Anthropic",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Anthropic çêkirina serverên MCP hîn dike",
+   "points": [
+    "Bi e-mailekê xwe tomar bike",
+    "Pêşî Pythonê hîn bibe",
+    "Di dawiyê de ezmûnê temam bike"
+   ],
+   "source_name": "Anthropic",
+   "slides": [
+    {
+     "title": "MCP çi ye?",
+     "photo": {
+      "file": "photos/02.jpg",
+      "credit": "Photo: modelcontextprotocol.io",
+      "source": "https://modelcontextprotocol.io/docs/getting-started/intro"
+     },
+     "points": [
+      "Jîriya çêkirî bi amûr û agahiyan ve girê dide",
+      "Claude bi wê xizmetên derve bi kar tîne",
+      "Sê beşên wê yên sereke hene: amûr, çavkanî û prompt"
+     ]
+    },
+    {
+     "title": "Ji bo kê ye û çi pêwîst e?",
+     "points": [
+      "Kurs ji bo bernamesazan e",
+      "Zanîna JSON û HTTPê pêwîst e",
+      "Ji bo projeyê kilîta API pêwîst e"
+     ]
+    }
+   ],
+   "caption": "🎓.\nDi rêzeya kursên Jîriya Çêkirî de, piştî kursa agentan a Microsoftê, vê carê kursa «Destpêka MCP» (Introduction to Model Context Protocol) ya Anthropicê dinasînin. Anthropic şirketa ku Claude çêkiriye ye.\n\nMCP çi ye?\nMCP rêyeke standard e ku bernameyên jîriya çêkirî bi amûr û agahiyên derve ve girê dide. Bi vê rêyê Claude xizmetên derve bi kar tîne û bernamesaz ne mecbûr e gelek kodan binivîse.\n\nTu çi hîn dibî?\n• Tu bi Pythonê server û klîentên MCP çêdikî.\n• Tu sê beşên sereke yên MCP nas dikî: amûr (tools), çavkanî (resources) û prompt (prompts), û tu dizanî kengî kîjanê bi kar bînî.\n• Tu serverê xwe bi amûra Server Inspector di gerokê de diceribînî.\n• Tu projeyeke biçûk çêdikî: chatbotek ku belgeyan dixwîne û diguherîne.\n\nJi bo kê ye?\nJi bo bernamesazên ku dixwazin serverên MCP çêkin. Divê tu Pythonê bizanibî û bingehên JSON û HTTPê nas bikî. Heke tu hê Pythonê nizanî, pêşî kursa CS50 Python bixwîne, ku me berê dabû nasîn.\n\nDem û biha:\nKurs ji 4 beşan pêk tê, piraniya dersan vîdyo ne û di dawiyê de ezmûnek heye. Ji bo qeydkirinê pere nayê standin. Rûpela kursê demeke diyar nabêje. Ji bo projeyê kilîta API (API key) ya Anthropicê pêwîst e; bihayê bikaranîna wê li ser malpera Anthropicê kontrol bike. Kurs bi îngilîzî ye.\n\nTu çawa xwe tomar dikî?\n1. Here anthropic.skilljar.com û kursa Introduction to Model Context Protocol veke.\n2. Li ser bişkoka Register bitikîne.\n3. E-maila xwe binivîse û li ser Sign Up bitikîne.\n\nGava piştî vê, li ser heman malperê, kursa Model Context Protocol: Advanced Topics e.\n\nBiceribîne: Îro li dersa Introducing MCP temaşe bike û di hevokekê de binivîse ka MCP kîjan pirsgirêkê çareser dike.\n\n#JîriyaÇêkirî #Bernamesazî #YapayZeka #Claude #Yazılım",
+   "layout": "panel",
+   "look": "d"
+  }
+ ]
+}
