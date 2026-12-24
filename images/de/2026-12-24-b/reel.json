@@ -1,0 +1,132 @@
+{
+ "video": "01-weihnachten-in-alman.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "frame",
+ "theme": "brick",
+ "move": "zoom",
+ "music": {
+  "mood": "warm",
+  "seed": 24
+ },
+ "source": "deutschland.de",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/dd-23122025_tdt_regionale-kuriositaten_b1.jpg",
+   "pos": "40% 50%",
+   "credit": "deutschland.de",
+   "t": "لە ئاڵمان کریسمس *ئەمشەو* دەست پێ دەکات",
+   "b": "نەک بەیانیی 25ی دیسەمبەر",
+   "kmr": {
+    "t": "Li Alman Noel *îşev* dest pê dike",
+    "b": "Ne sibeha 25ê Dîsêmbir"
+   }
+  },
+  {
+   "photo": "photos/dd2-563815739.jpg",
+   "pos": "45% 50%",
+   "credit": "deutschland.de",
+   "t": "نزیکەی *80%* کریسمس دەگێڕن",
+   "b": "بۆ زۆربەی خەڵک جەژنی خێزانە، نەک تەنیا ئایینی.",
+   "bars": [
+    [
+     "کریسمس دەگێڕن",
+     "80%",
+     0.8
+    ],
+    [
+     "لە 2024 چوونە کڵێسا",
+     "16%",
+     0.16
+    ]
+   ],
+   "kmr": {
+    "t": "Nêzîkî *80%* Noelê pîroz dikin",
+    "b": "Ji bo piraniya xelkê cejna malbatê ye, ne tenê ya olî.",
+    "bars": [
+     [
+      "Noelê pîroz dikin",
+      "80%",
+      0.8
+     ],
+     [
+      "Di 2024an de çûn dêrê",
+      "16%",
+      0.16
+     ]
+    ]
+   }
+  },
+  {
+   "photo": "photos/dd2-daiga-ellaby-2nfroch24c0-unsplash.jpg",
+   "pos": "55% 60%",
+   "credit": "deutschland.de",
+   "t": "ئێوارەی 24ی دیسەمبەر",
+   "l": [
+    "خێزان کۆ دەبێتەوە",
+    "پێکەوە نان دەخۆن",
+    "پاشان دیاری دەکەنەوە"
+   ],
+   "kmr": {
+    "t": "Êvara 24ê Dîsêmbir",
+    "l": [
+     "Malbat li hev dicive",
+     "Bi hev re şîv dixwin",
+     "Paşê diyariyan vedikin"
+    ]
+   }
+  },
+  {
+   "photo": "photos/ck-nbg.jpg",
+   "pos": "50% 30%",
+   "credit": "Stadt Nürnberg / Christine Dierenbach",
+   "t": "کێ دیارییەکان دەهێنێت؟",
+   "l": [
+    "لە باشوور و ڕۆژاوای ئاڵمان: *Christkind*",
+    "لە باکوور و ڕۆژهەڵاتی ئاڵمان: *Weihnachtsmann*"
+   ],
+   "kmr": {
+    "t": "Kî diyariyan tîne?",
+    "l": [
+     "Li başûr û rojavayê Alman: *Christkind*",
+     "Li bakur û rojhilatê Alman: *Weihnachtsmann*"
+    ]
+   }
+  },
+  {
+   "photo": "photos/ks-to.jpg",
+   "pos": "40% 50%",
+   "credit": "t-online.de",
+   "t": "زەڵاتەی پەتاتە و *سۆسیس*",
+   "b": "لە هەندێک ناوچەی ئاڵمان ئەمە خواردنی ئێوارەی 24ی دیسەمبەرە.",
+   "kmr": {
+    "t": "Selateya kartolan û *sosîs*",
+    "b": "Li hin herêmên Alman ev xwarina êvara 24ê Dîsêmbir e."
+   }
+  },
+  {
+   "photo": "photos/dd-Weihnachtsgans.jpg",
+   "pos": "55% 50%",
+   "credit": "deutschland.de",
+   "t": "پشووی *25 و 26ی دیسەمبەر*",
+   "b": "لە هەموو ئاڵمان پشووی فەرمین. لە زۆر ماڵدا ڕۆژی 25 قاز دەخۆن.",
+   "kmr": {
+    "t": "Betlaneya *25 û 26ê Dîsêmbir*",
+    "b": "Li seranserê Alman betlaneya fermî ne. Gelek malbat roja 25an qaz dixwin."
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/wm-to.jpg",
+   "pos": "40% 50%",
+   "credit": "t-online.de",
+   "t": "تۆ و خێزانەکەت ئەم پشووە چۆن بەسەر دەبەن؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Tu û malbata xwe vê betlaneyê çawa derbas dikin?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
