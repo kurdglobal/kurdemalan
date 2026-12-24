@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-24",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "figure-the-loop-robots",
+   "subject": "news",
+   "category": "ai-news",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Figure",
+    "source": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+   },
+   "source_url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+   "source_name_orig": "Figure",
+   "lang": "ckb",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "400 ڕۆبۆتی فیگەر (Figure) پێکەوە فێری قاپ شوشتن دەبن",
+   "points": [
+    "هەموو 5 خولەک جارێک ئەزموونی خۆیان دەنێرن",
+    "لە سەرکەوتن و هەڵەی یەکتر فێر دەبن",
+    "مۆدێلی نوێکراوە بۆ هەموویان دەنێردرێتەوە"
+   ],
+   "source_name": "فیگەر",
+   "caption": "🤖.\nکۆمپانیای فیگەر (Figure) لە 22ی دیسەمبەردا شوێنێکی نوێی توێژینەوەی بە ناوی «The Loop» ناساند. لەوێ 400 ڕۆبۆتی «فیگەر 03» کە لە شێوەی مرۆڤن، شەو و ڕۆژ لە شوێنی وەک چێشتخانەی ماڵدا کار دەکەن: قاپ دەشۆن و دەیانخەنە ناو ئامێری قاپشۆرەوە. فیگەر دەڵێت ئەمە گەورەترین شوێنی توێژینەوەی لەم جۆرەیە.\n\nچۆن فێر دەبن؟\n• هەموو 5 خولەک جارێک هەر 400 ڕۆبۆتەکە ئەزموونی خۆیان، سەرکەوتن و هەڵەکانیان، بۆ یەک شوێن دەنێرن.\n• فیگەر بەو زانیارییانە گەورەترین مۆدێلەکانی خۆی ڕادەهێنێت.\n• پاشان مۆدێلە نوێکراوەکان لە دوورەوە بۆ هەموو ڕۆبۆتەکان دەنێردرێنەوە و ئەم کارە دیسان دووبارە دەبێتەوە. ناوی «The Loop» (بازنەکە) لێرەوە هاتووە.\n\nبۆچی گرنگە؟\nمرۆڤ بە تاقیکردنەوە و هەڵە فێر دەبێت. فیگەر دەڵێت ڕۆبۆتیش دەتوانێت وا فێر ببێت، بەڵام ڕۆبۆتەکان دەتوانن ئەزموونی خۆیان لەگەڵ یەکتر بەش بکەن: هەتا ژمارەیان زیاتر بێت، زیاتر لە یەکتر فێر دەبن. کۆمپانیاکە دەڵێت ئەگەر ڕێگەی دروستی فێربوون بۆ 400 ڕۆبۆت لە یەک بینادا بدۆزێتەوە، ڕەنگە بۆ 400 ڕۆبۆت لە 400 ماڵیشدا بە کار بێت.\n\nسنوورەکان:\nئەمە هێشتا توێژینەوەیە. فیگەر لە ڕاگەیەندراوەکەیدا هیچ ژمارەیەکی دەربارەی سەرکەوتن یان هەڵەی ڕۆبۆتەکان بڵاو نەکردووەتەوە.\n\n#ژیریی_دەستکرد #ڕۆبۆت #هوش_مصنوعی #رباتیک #ربات_انسان_نما",
+   "look": "d",
+   "layout": "panel"
+  },
+  {
+   "slug": "figure-the-loop-robots",
+   "subject": "news",
+   "category": "ai-news",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Figure",
+    "source": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+   },
+   "source_url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+   "source_name_orig": "Figure",
+   "lang": "kmr",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "400 robotên Figure bi hev re fêrî şuştina firaxan dibin",
+   "points": [
+    "Her 5 deqîqeyan ezmûna xwe dişînin",
+    "Ji serkeftin û şaşiyên hev fêr dibin",
+    "Modela nûkirî ji hemûyan re tê şandin"
+   ],
+   "source_name": "Figure",
+   "caption": "🤖 Şirketa Figure di 22ê Dîsêmbir de navendeke nû ya lêkolînê bi navê «The Loop» da nasîn. Li wir 400 robotên «Figure 03», ku bi şiklê mirovan in, şev û roj li cihên wek mitbexa malê dixebitin: firaxan dişon û dixin makîneya firaxan. Figure dibêje ev navenda herî mezin a lêkolînê ya vî cûreyî ye.\n\nÇawa fêr dibin?\n• Her 5 deqîqeyan hemû 400 robot ezmûna xwe, serkeftin û şaşiyên xwe, dişînin heman cihî.\n• Figure bi van daneyan modelên xwe yên herî mezin perwerde dike.\n• Paşê modelên nûkirî ji dûr ve ji hemû robotan re tên şandin û ev çerx dîsa dest pê dike. Navê «The Loop» (çerx) ji vir tê.\n\nÇima girîng e?\nMirov bi ceribandin û şaşiyan fêr dibe. Figure dibêje robot jî dikarin wisa fêr bibin, lê ew dikarin ezmûna xwe bi hev re parve jî bikin: çiqas hejmara wan zêdetir be, ew ewqas zêdetir ji hev fêr dibin. Şirket dibêje eger rêya rast a fêrbûnê ji bo 400 robotan di avahiyekê de bibîne, dibe ku ew ji bo 400 robotan di 400 malan de jî bi kar bê.\n\nSînor:\nEv hîn lêkolîn e. Figure di daxuyaniya xwe de tu hejmar li ser serkeftin an şaşiyên robotan neweşandiye.\n\n#JîriyaÇêkirî #Teknolojî #YapayZeka #Robotik #İnsansıRobot",
+   "look": "d",
+   "layout": "panel"
+  }
+ ]
+}
