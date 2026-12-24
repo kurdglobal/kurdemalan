@@ -2,7 +2,7 @@
 
 **Read bot/DAILY3.md first: one run = ONE story; a post, a carousel and a Reel every day. It wins over this file.**
 
-Kurdemalan DE (instagram.com/kurdemalan.de, handle @kurdemalan.de; the owner renamed the page from Dengikurd / @dengikurd.alman on 2026-12-14, same account id; the card badge reads «کوردەماڵان» / KURDEMALAN DE, the brand hashtag is #KurdemalanDE; no dot in the name, the owner 2026-12-14) is news and useful information **for Kurds living in
+Kurdemalan DE (instagram.com/kurdemalan.de, handle @kurdemalan.de; the owner renamed the page from Dengikurd / @dengikurd.alman on 2026-12-14, same account id; the card badge reads «کوردەماڵان» / KURDEMALAN DE, no brand hashtag since 2026-12-24; no dot in the name, the owner 2026-12-14) is news and useful information **for Kurds living in
 Germany**. The owner (2026-12-12): «هەواڵ و زانیاریی گرنگ کە کاریگەریی لەسەر ژیانی کوردان هەیە بڵاو بکەوە … تەرکیزت بخە
 سەر ئەو ناوچانەی کە کوردی زۆرتریان لێیە» and «شێوازی هەواڵەکان با بە هەمان شێوەی کوردەماڵان بێت بەڵام بە ڕەنگ و ڕووی
 ئەڵمانیا». So it is Kurdemalan, made for Germany: the same kind of stories, the same card layouts and the same caption
@@ -194,9 +194,10 @@ One text per dialect (since 2026-12-21 there is no Telegram: everything goes in 
   3. ONE Sorani tag: the topic in Sorani when people use it (#هەواڵی_ئاڵمان, #تەندروستی, #وەرزش) or #کوردانی_ئاڵمان;
      words joined with «_», never a zero-width joiner;
   4. ONE Kurmanji tag with its own letters: #KurdênAlman, #Kurdî, or the topic (#Tenduristî, #Werzîş, #Nûçe);
-  5. #KurdemalanDE, last.
-  Example: `#Kindergeld #Deutschland #کوردانی_ئاڵمان #KurdênAlman #KurdemalanDE`. Never a "free" tag. wordcheck.py (via
-  hashtags.py) stops the run if one of the three languages is missing or #KurdemalanDE is not last.
+  5. A big tag of the Kurdish community: #Kurdistan, #Kurdish, #Kurd, #کوردستان or #کورد (vary it).
+  **NO brand tag (the owner, 2026-12-24):** never #KurdemalanDE or #کوردەماڵان; only tags that many people really use.
+  Example: `#Kindergeld #Deutschland #کوردستان #KurdênAlman #Kurdish`. Never a "free" tag. wordcheck.py (via
+  hashtags.py) stops the run if one of the three languages is missing or a brand tag is there.
   Put the searchable words (city, German term) in the first two lines of the caption.
 
 ## 5. Check, render, publish (Instagram is live)

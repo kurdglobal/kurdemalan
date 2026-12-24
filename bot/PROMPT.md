@@ -506,8 +506,8 @@ Example: images/2026-12-14-duo/posts.json (the first 12 two-dialect posts, appro
   photo credit, «— — —», then the Kurmanji part with «Çavkanî: …». Together they must fit in Instagram's 2200 characters: about
   900 characters of Sorani and 850 of Kurmanji. Write the opening (what happened, for whom, when) in full and leave out the least
   important paragraph; the longer text may go in `telegram` / `kmr.telegram` (Telegram has room for it).
-- **Hashtags**: only at the very end of `kmr.caption` (the end of the whole caption), at most 5 (rules below), with ONE brand tag
-  last: #کوردەماڵان. No hashtags in the Sorani `caption`.
+- **Hashtags**: only at the very end of `kmr.caption` (the end of the whole caption), at most 5 (rules below), NO brand tag
+  (never #کوردەماڵان). No hashtags in the Sorani `caption`.
 - **Telegram**: the card plus the full text of both dialects (section 5c).
 
 **Fit the photo to the text: the photo must be clearly seen, never a face under the text** (owner, 2026-12-14:
@@ -547,7 +547,7 @@ Caption format (max 2,200 characters):
 سەرچاوە: <outlet name>
 🔗 <source_url>          ← ONLY for non-Kurdish-news sources; for Rudaw, Kurdistan24, NRT, Kurdsat... write the name only
 
-<at most 5 hashtags, most useful first, #کوردەماڵان last: see «Hashtags» below>
+<at most 5 hashtags, most useful first, no brand tag: see «Hashtags» below>
 ```
 ### Hashtags (the owner, 2026-12-11): at most 5, chosen to be FOUND
 Instagram allows at most 5 hashtags per post (since December 2025) and says a few specific tags beat many general ones.
@@ -561,14 +561,16 @@ are still important. People search by hashtags.»).** At the end of `kmr.caption
 3. ONE Sorani tag, words joined with «_» (never a zero-width joiner): the topic (#هەواڵی_کەنەدا, #تەندروستی, #کۆچ,
    #کار, #وەرزش) or the event (#شەوی_یەلدا).
 4. ONE Kurmanji tag with its own letters (ê î û ç ş): #Nûçe, #Kurdî, #Tenduristî, #Werzîş, #ŞevaYeldayê, #ŞewÇile.
-5. ONE brand tag, last: #کوردەماڵان (no more #کوردانی_کەنەدا / #KurdênKanadayê next to it; #Kurdemalan belonged to the
-   stopped page @kurdemalan.ca_k).
-Example: `#Vancouver #CanadaImmigration #هەواڵی_کەنەدا #Nûçe #کوردەماڵان`. wordcheck.py (via hashtags.py) stops the run if
-English, Sorani or Kurmanji is missing or #کوردەماڵان is not last.
+5. A big tag of the Kurdish community: #Kurdistan, #Kurdish, #Kurd, #کوردستان or #کورد (vary it).
+**NO brand tag (the owner, 2026-12-24: «لە هەشتەگەکاندا کوردەماڵان مەنووسە. هەشتەگێک دابنێ کە خەڵک زۆر بەکاری دەهێنن»):** never
+#کوردەماڵان, #Kurdemalan or #KurdemalanDE. Every tag must be one that many people really use: for B.C. e.g. #Vancouver, #VancouverBC,
+#ExploreBC, #BritishColumbia, #Canada. No tags you made up yourself.
+Example: `#Vancouver #CanadaImmigration #کوردستان #Kurdî #Kurdish`. wordcheck.py (via hashtags.py) stops the run if
+English, Sorani or Kurmanji is missing or a brand tag is there.
 Never a "free" tag (#بەخۆڕایی, #بەلاش, #Belaş, #Free). Also put the searchable words in the first two lines of the
 caption: the city, the topic and, where it helps, the English name in brackets («لە ڤانکووڤەر (Vancouver)»).
 Before choosing, read the newest reports/reach-*.md if there is one, and prefer the tags and topics that reached most people.
-bot/wordcheck.py stops a post with more than 5 hashtags, two brand tags or a "free" tag; publish.py refuses more than 5.
+bot/wordcheck.py stops a post with more than 5 hashtags, a brand tag or a "free" tag; publish.py refuses more than 5.
 
 **Alignment rule (always):** Instagram mis-aligns a Kurdish line that starts with an emoji, symbol or Latin text.
 So a line may only start with a Kurdish word. If a paragraph opens with an emoji, write the emoji and a dot on

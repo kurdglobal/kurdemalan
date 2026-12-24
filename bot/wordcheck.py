@@ -293,7 +293,7 @@ def main():
             n = len(re.findall(FREE_RX, " ".join(t for _, t in texts(p))))
             if n > 2:
                 print(f'WARN {p.get("slug")}: "free" {n} times -> {FREE_MSG}')
-    # Hashtags (the owner, 2026-12-11): at most 5, one brand tag, no "free" tag; see bot/hashtags.py
+    # Hashtags (the owner, 2026-12-11): at most 5, no brand tag, no "free" tag; see bot/hashtags.py
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import hashtags
     if data.get("posts"):

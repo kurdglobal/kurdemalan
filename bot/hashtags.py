@@ -7,14 +7,16 @@ So every caption ends with at most 5 hashtags, most useful first:
   2. the event's or programme's own name when there is one (#ŞevaHenarî, #CanadaChildBenefit)
   3. a Kurdish-community or topic tag people really use (#Kurdish, #KurdishCanadian, #KurdishCulture, #AI)
   4. a seasonal tag only in its season (#ŞewÇile and #YaldaNight in December, #Newroz in March)
-  5. ONE brand tag, last: #کوردەماڵان (Sorani page), #Kurdemalan (Kurmanji page)
+  5. a big tag of the Kurdish community, last: #Kurdistan, #Kurdish, #Kurd, #کوردستان, #کورد
+NO BRAND TAG on any page (the owner, 2026-12-24: «لە هەشتەگەکاندا کوردەماڵان مەنووسە. هەشتەگێک دابنێ کە خەڵک زۆر بەکاری دەهێنن»):
+never #کوردەماڵان, #Kurdemalan, #KurdemalanDE: nobody searches for them. Only tags that many people really use.
 AI4Kurdistan (the owner, 2026-12-21, replaces the fixed line of 2026-12-11): Kurdish and Farsi hashtags chosen for EACH
 story, never the same line every time; 4 or 5 tags, at most 2 of them general AI tags, the rest about this story's own
 subject. Sorani posts: Sorani + Farsi. Kurmanji posts: Kurmanji + Turkish (the owner, 2026-12-22). See AI4K_PROMPT.md §5.
 Dengikurd (owner, 2026-12-14): a mix of the three languages, exactly like
-  #Kindergeld #Deutschland #کوردانی_ئاڵمان #KurdênAlman #KurdemalanDE
-  (German topic or place tags first, then one Sorani tag, one Kurmanji tag, #KurdemalanDE last (Kurdemalan DE, renamed from Dengikurd 2026-12-14)).
-Never a "free" hashtag (#بەخۆڕایی, #بەلاش, #Belaş, #Free), never two brand tags.
+  #Kindergeld #Deutschland #کوردستان #KurdênAlman #Kurdistan
+  (German topic or place tags first, then one Sorani tag, one Kurmanji tag, a big Kurdish tag last).
+Never a "free" hashtag (#بەخۆڕایی, #بەلاش, #Belaş, #Free), never a brand tag.
 
     python bot/hashtags.py check posts.json      # what wordcheck.py runs
     python bot/hashtags.py retro ckb|kmr [OUT.md]
@@ -25,7 +27,8 @@ import json, pathlib, re, sys
 
 MAX = 5
 TAG = re.compile(r"#[^\s#]+")
-BRAND = {"ckb": "#کوردەماڵان", "kmr": "#Kurdemalan", "ai4k": "#AI4Kurdistan", "de": "#KurdemalanDE", "se": "#KurdemalanSE"}
+BIG_KU = ["#Kurdistan", "#کوردستان", "#Kurdish", "#Kurd", "#کورد"]   # the most used tags of the Kurdish community
+KU_LATIN = {"#kurdistan", "#kurd", "#kurdi", "#kurdish"}
 OLD_BRAND = {"#کوردەماڵان", "#کوردانی_کەنەدا", "#Kurdemalan", "#KurdênKanadayê", "#AI4Kurdistan", "#Dengikurd", "#KurdemalanDE", "#KurdemalanSE"}
 BANNED = {"#بەخۆڕایی", "#بەلاش", "#بێبەرامبەر", "#belaş", "#free", "#freeevent", "#freeevents"}
 DEFAULT_EN = {"ckb": "#Canada", "kmr": "#Canada", "de": "#Deutschland", "se": "#Sverige"}
@@ -155,38 +158,34 @@ def problems(caption, edition, duo=False):
     if bad:
         err.append(f"no 'free' hashtag: {' '.join(bad)}")
     brands = [t for t in ts if t in OLD_BRAND]
-    if len(brands) > 1:
-        err.append(f"one brand tag only ({BRAND.get(edition, brands[0])}), not {' '.join(brands)}")
+    if brands:
+        err.append(f"no brand tag (the owner, 2026-12-24), not {' '.join(brands)}: use a tag many people use, e.g. {' '.join(BIG_KU)}")
     if edition in ("de", "se"):  # Kurdemalan SE (2026-12-14): the same mix with Swedish tags. Dengikurd (owner, 2026-12-14): «تێکەڵێک لە هەشتەگی سۆرانی و کرمانجی و ئەڵمانی»
         body = [t for t in ts if t not in OLD_BRAND]
         ck = [t for t in body if re.search(r"[\u0600-\u06ff]", t)]
-        km = [t for t in body if re.search(r"[êîûçşÊÎÛÇŞ]", t)]
+        km = [t for t in body if re.search(r"[êîûçşÊÎÛÇŞ]", t) or t.lower() in KU_LATIN]
         de = [t for t in body if latin(t) and t not in km]
         local = ("German (e.g. #Kindergeld, #Köln, #Deutschland)" if edition == "de" else
                  "Swedish (e.g. #Sverige, #Stockholm, #Migrationsverket)")
-        for name, got in (("Sorani (e.g. #کوردانی_ئاڵمان)", ck), ("Kurmanji, with ê î û ç ş (e.g. #KurdênAlman)", km),
+        for name, got in (("Sorani (e.g. #کوردانی_ئاڵمان)", ck), ("Kurmanji (e.g. #KurdênAlman, #Kurdistan)", km),
                           (local, de)):
             if not got:
                 err.append(f"{'Kurdemalan DE' if edition == 'de' else 'Kurdemalan SE'} mixes Sorani, Kurmanji and "
                            f"{'German' if edition == 'de' else 'Swedish'} hashtags: add a {name} tag")
-        if ts and ts[-1] != BRAND[edition]:
-            err.append(f"{BRAND[edition]} comes last")
         if any("\u200c" in t for t in ck):
             err.append("no zero-width joiner inside a Sorani hashtag (Instagram cuts the tag there): use «_» between words")
         return err, warn
     if edition == "ckb" and duo:
         # the owner, 2026-12-14: «Make sure to use different language hashtags … People search by hashtags.»
-        # Kurdemalan Canada two-dialect posts: English + one Sorani + one Kurmanji tag, #کوردەماڵان last
+        # Kurdemalan Canada two-dialect posts: English + one Sorani + one Kurmanji tag (or #Kurdistan, #Kurd ...), no brand tag
         body = [t for t in ts if t not in OLD_BRAND]
         ck = [t for t in body if re.search(r"[\u0600-\u06ff]", t)]
-        km = [t for t in body if re.search(r"[êîûçşÊÎÛÇŞ]", t)]
+        km = [t for t in body if re.search(r"[êîûçşÊÎÛÇŞ]", t) or t.lower() in KU_LATIN]
         en = [t for t in body if latin(t) and t not in km]
         for name, got in (("English (e.g. #Vancouver, #Toronto, #CanadaImmigration)", en),
-                          ("Sorani (e.g. #هەواڵی_کەنەدا, #تەندروستی)", ck), ("Kurmanji, with ê î û ç ş (e.g. #Nûçe, #Tenduristî)", km)):
+                          ("Sorani (e.g. #هەواڵی_کەنەدا, #تەندروستی)", ck), ("Kurmanji (e.g. #Tenduristî, #Kurdistan, #Kurd)", km)):
             if not got:
                 err.append(f"Kurdemalan mixes English, Sorani and Kurmanji hashtags: add a {name} tag")
-        if ts and ts[-1] != BRAND["ckb"]:
-            err.append(f"{BRAND['ckb']} comes last")
         return err, warn
     if ts and not any(latin(t) for t in ts if t not in OLD_BRAND):
         warn.append("no English hashtag: add the most searched English tag for the place or topic")
@@ -201,16 +200,16 @@ def new_line(old, edition, caption=""):
     if not en:
         en = [DEFAULT_EN[edition]]
     pick = (en[:3] + ku)[:MAX - 1]
-    return " ".join(pick + [BRAND[edition]])
+    return " ".join(pick + [next(t for t in BIG_KU if t.lower() not in {x.lower() for x in pick})])
 
 
 def edition_of(data, p):
     if data.get("brand") == "ai4k" or p.get("account") == "ai4k":
         return "ai4k"
     if data.get("brand") == "se" or data.get("account") == "se":
-        return "se"  # Kurdemalan SE, @kurdemalan.se (owner, 2026-12-14): #KurdemalanSE last, Swedish search tags
+        return "se"  # Kurdemalan SE, @kurdemalan.se (owner, 2026-12-14): Swedish search tags
     if data.get("brand") == "de" or data.get("account") == "de":
-        return "de"  # Dengikurd, @kurdemalan.de (owner, 2026-12-12): #KurdemalanDE last, German search tags
+        return "de"  # Dengikurd, @kurdemalan.de (owner, 2026-12-12): German search tags
     return "kmr" if (p.get("lang") or data.get("lang")) == "kmr" else "ckb"
 
 
