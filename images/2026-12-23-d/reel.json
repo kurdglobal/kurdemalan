@@ -1,0 +1,110 @@
+{
+ "video": "01-king-tide-vancouver.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "full",
+ "theme": "pacific",
+ "move": "wipe",
+ "music": {
+  "mood": "pulse",
+  "seed": 31
+ },
+ "source": "Richmond News, DFO, CBC",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/ctv.jpg",
+   "pos": "35% 50%",
+   "credit": "CTV News",
+   "t": "ئەم هەفتەیە ئاوی دەریا *زۆر بەرز* دەبێتەوە",
+   "b": "لە کەنارەکانی ڤانکووڤەر ئاگادار بە",
+   "kmr": {
+    "t": "Vê hefteyê ava deryayê *pir bilind* dibe",
+    "b": "Li peravên Vancouverê hay ji xwe hebe"
+   }
+  },
+  {
+   "photo": "photos/twn.jpg",
+   "pos": "60% 50%",
+   "credit": "The Weather Network",
+   "num": {
+    "v": 5,
+    "pre": "",
+    "suf": "m"
+   },
+   "t": "یەکشەممە، 27ی دیسەمبەر",
+   "b": "ئاوی دەریا دەگاتە نزیکەی *5 میتر*، بەرزترین ئاوی ئەم زستانە.",
+   "p": "بەیانیان تا 29ی دیسەمبەر ئاو بەرزە",
+   "kmr": {
+    "t": "Yekşem, 27ê Dîsêmbir",
+    "b": "Ava deryayê digihêje nêzîkî *5 metreyî*, ava herî bilind a vê zivistanê.",
+    "p": "Heta 29ê Dîsêmbir sibehan av bilind e"
+   }
+  },
+  {
+   "photo": "photos/rn2.jpg",
+   "pos": "50% 50%",
+   "credit": "Vancouver Is Awesome",
+   "t": "ڕێگای کەناری *ستانلی پارک* داخرا",
+   "b": "بەشێکی ڕێگاکە بەهۆی ئاوی بەرز و زریانەوە داخراوە. لەوانەیە تا جانیوەری نەکرێتەوە.",
+   "kmr": {
+    "t": "Rêya peravê ya *Stanley Parkê* hat girtin",
+    "b": "Ji ber ava bilind û bahozê beşek ji rêyê hatiye girtin. Dibe ku heta Cenyûwerî venebe."
+   }
+  },
+  {
+   "photo": "photos/moon.jpg",
+   "pos": "50% 22%",
+   "credit": "Global News",
+   "t": "بۆچی ئاو ئەوەندە بەرز دەبێتەوە؟",
+   "b": "کاتێک مانگ لە زەوی نزیکترە و مانگ و خۆر لە یەک لای زەوین، ئاو زیاتر بەرز دەبێتەوە.",
+   "kmr": {
+    "t": "Çima av ewqas bilind dibe?",
+    "b": "Dema hîv nêzîkî erdê ye û hîv û roj li heman aliyê erdê ne, av bêtir bilind dibe."
+   }
+  },
+  {
+   "photo": "photos/ria.jpg",
+   "pos": "35% 55%",
+   "credit": "Vancouver Is Awesome",
+   "t": "ئاوی بەرز و بای بەهێز: *مەترسیی لافاو*",
+   "b": "هەر شوێنێک ئاوی بەرز و بای بەهێزی تێدا بێت، لەوانەیە ئاو کەنارەکان دابگرێت.",
+   "kmr": {
+    "t": "Ava bilind û bayê xurt: *xetera lehiyê*",
+    "b": "Li her derê ku ava bilind û bayê xurt hebe, dibe ku av peravan bigire."
+   }
+  },
+  {
+   "photo": "photos/dh1.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "چی بکەیت؟",
+   "mark": "ok",
+   "l": [
+    "کاتێک ئاو بەرزە، لە کەنار دوور بکەوە",
+    "مەچۆ سەر ڕێگا داخراوەکانی کەنار",
+    "ئاگاداری هەواڵی کەشوهەوا بە"
+   ],
+   "kmr": {
+    "t": "Tu çi bikî?",
+    "l": [
+     "Dema av bilind e, ji peravê dûr bikeve",
+     "Neçe ser rêyên girtî yên peravê",
+     "Li nûçeyên rewşa hewayê binêre"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/cbc1.jpg",
+   "pos": "35% 50%",
+   "credit": "CBC",
+   "t": "تۆ ئاوی دەریات ئاوا بەرز بینیوە؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Te ava deryayê ewqas bilind dîtiye?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
