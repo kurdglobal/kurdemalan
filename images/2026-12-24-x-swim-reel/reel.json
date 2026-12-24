@@ -1,0 +1,117 @@
+{
+ "video": "01-polar-bear-swim-vancouver.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "panel",
+ "theme": "snow",
+ "move": "rise",
+ "music": {
+  "mood": "bright",
+  "seed": 57
+ },
+ "source": "City of Vancouver",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/crowd.jpg",
+   "pos": "45% 60%",
+   "credit": "Curiocity",
+   "t": "لە یەکەم ڕۆژی ساڵدا *هەزاران کەس* خۆیان لە ئاوی سارد دەدەن",
+   "b": "نەریتێکی کۆنی ڤانکووڤەرە",
+   "kmr": {
+    "t": "Di roja yekem a salê de *bi hezaran kes* dikevin ava sar",
+    "b": "Kevneşopiya kevn a Vancouverê"
+   }
+  },
+  {
+   "photo": "photos/cold.jpg",
+   "pos": "62% 50%",
+   "credit": "Destination Vancouver",
+   "num": {
+    "v": 7,
+    "pre": "",
+    "suf": "°C"
+   },
+   "t": "ئاوی زەریا *زۆر ساردە*",
+   "b": "لە دوو ساڵی ڕابردوودا 7 پلە بوو.",
+   "kmr": {
+    "t": "Ava okyanûsê *pir sar e*",
+    "b": "Di du salên borî de 7 pile bû."
+   }
+  },
+  {
+   "photo": "photos/1930.jpg",
+   "pos": "50% 45%",
+   "credit": "Smithsonian Magazine",
+   "t": "لە *10 کەسەوە* دەستی پێ کرد",
+   "b": "لە 1920دا {Peter Pantages} و نزیکەی 10 کەس چوونە ناو ئاو. لە 2025دا 13,265 کەس ناویان نووسی.",
+   "kmr": {
+    "t": "Bi *10 kesan* dest pê kir",
+    "b": "Di 1920an de Peter Pantages û nêzîkî 10 kesan ketin avê. Di 2025an de 13,265 kesan navê xwe nivîsand."
+   }
+  },
+  {
+   "photo": "photos/bay.jpg",
+   "pos": "22% 60%",
+   "credit": "annietravelmindset.com",
+   "t": "هەینی، *1ی جانیوەری 2027*",
+   "l": [
+    "کەناری ئینگلیش بەی",
+    "بۆنەکە: 11:30ی بەیانی تا 4ی ئێوارە",
+    "مەلەی سەرەکی: 2:30ی دوانیوەڕۆ"
+   ],
+   "kmr": {
+    "t": "Înî, *1ê Cenyûwerî 2027an*",
+    "l": [
+     "Peravê English Bay",
+     "Bûyer: 11:30ê sibehê heta 4ê êvarê",
+     "Avjeniya sereke: 2:30ê piştî nîvro"
+    ]
+   },
+   "mark": "ok"
+  },
+  {
+   "photo": "photos/costume.jpg",
+   "pos": "35% 40%",
+   "credit": "CBC",
+   "t": "پێشبڕکێی *جلی سەیر*",
+   "b": "کاتژمێر 1:20 لەسەر شانۆ بەڕێوە دەچێت. مۆسیقا و خواردنیش لەوێ دەبێت.",
+   "kmr": {
+    "t": "Pêşbaziya *cilên balkêş*",
+    "b": "Saet 1:20 li ser dikê tê lidarxistin. Muzîk û xwarin jî li wir hene."
+   }
+  },
+  {
+   "photo": "photos/lifeguard.jpg",
+   "pos": "48% 60%",
+   "credit": "CTV News",
+   "t": "بۆ *سەلامەتیی* بەشداربووان",
+   "mark": "ok",
+   "l": [
+    "لە ئاودا کەمتر لە 15 خولەک بمێنەرەوە",
+    "منداڵ دەبێت کەسێکی گەورەی لەگەڵ بێت",
+    "ئەگەر نەخۆشیی دڵت هەیە، باشترە بەشداری نەکەیت"
+   ],
+   "kmr": {
+    "t": "Ji bo *ewlehiya* beşdaran",
+    "l": [
+     "Di avê de ji 15 deqeyan kêmtir bimîne",
+     "Divê mezinek bi zarokan re be",
+     "Heke nexweşiya te ya dil hebe, çêtir e tu beşdar nebî"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/beach.jpg",
+   "pos": "85% 50%",
+   "credit": "Destination Vancouver",
+   "t": "تا ئێستا لە زستاندا چوویتەتە ناو ئاوی دەریا؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Tu qet di zivistanê de ketiyî ava deryayê?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
