@@ -54,10 +54,34 @@ Fluent, clear, simple, natural: «ڕەوان، ڕوون، سادە، نەچرا�
 - Then the checks as before: PROMPT.md §3d, `bot/wordcheck.py`, `bot/dict.py`. For a Reel also `python bot/wordcheck.py $WORK/reel.json`
   (it checks the words on the screen).
 
+## 3a. The headline is NEWS, never an order (the owner, 2026-12-24: every page, both dialects)
+The owner took down a post for its headline «لە 2027دا 7,500 دۆلاری تر بێ باج پاشەکەوت بکە» and wrote: «سەردێڕی هەواڵەکان وەکو دەستوردان
+مەینووسە: پاشەکەوت بکە، مەلە بکە … سەردێڕی هەواڵە، گاڵتەجاڕ نییە … سەردێڕەکان ڕسمی و ڕێکۆپێک بنووسە، یان سەرنجڕاکێش بنووسە بێ ئەوەی کە
+سووک و تڕۆ بێت.» As the model the owner sent the headline of a Persian page about the New Year's swim: "Thousands in Vancouver plunge
+into the cold ocean". Ours about the same event was «یەکەم ڕۆژی 2027 لە ئاوی ساردی ڤانکووڤەر مەلە بکە».
+- **Third person, a full news sentence:** who or what + does what + where / when / how much. The verb is «دەبێت، دەگات، دەکرێتەوە، دەدات،
+  کۆتایی دێت …» (Kurmanji «dibe, digihîje, vedibe, dide, bi dawî dibe …»), never «بکە، ببینە، بنووسە، لەدەست مەدە، ئاگادار بە» («bike, bibîne,
+  ji dest nede»). Also when the story is a service, a deadline, a place, a course or a safety tip.
+- **Formal or attractive, never cheap.** What attracts is the fact itself: people, a number, a place, a vivid verb. No street talk, no
+  jokes, no slogans, no advertising («!» is not needed), no «بەفر باری؟ …» chatting with the reader.
+- What the reader should do goes in the caption and in the later slides or scenes, politely.
+
+| never | write |
+|---|---|
+| یەکەم ڕۆژی 2027 لە ئاوی ساردی ڤانکووڤەر مەلە بکە | هەزاران کەس لە یەکەم ڕۆژی 2027دا خۆیان لە ئاوی ساردی ڤانکووڤەر دەدەن |
+| لە 2027دا 7,500 دۆلاری تر بێ باج پاشەکەوت بکە | سنووری ساڵانەی پاشەکەوتی بێ باج دەگاتە 7,500 دۆلار |
+| تا 31ی دیسەمبەر داوای گەڕاندنەوەی باجی 2022 بکە | ماوەی داواکردنی گەڕاندنەوەی باجی 2022 لە 31ی دیسەمبەردا کۆتایی دێت |
+| لە ڕۆبسن سکوێری ڤانکووڤەر خلیسکێن بکە | گۆڕەپانی خلیسکێنی ڕۆبسن سکوێر لە ناوەڕاستی ڤانکووڤەر کراوەیە |
+| Di 2027an de 7,500 dolar zêdetir bê bac berhev bike | Sînorê salane yê berhevkirina bê bac digihîje 7,500 dolarî |
+| CV-ya xwe bi Gemini baştir bike | Gemini di amadekirina CVyê de alîkariya karxwazan dike |
+
+`bot/wordcheck.py` FAILS on an order in a title or in a Reel's first scene. The patterns are only a net: read every headline once more
+and ask «would a serious newspaper print this?».
+
 ## 4. How to make the Reel
 No voice: our own music and text that moves. `bot/reel_make.py` makes the whole video; its first lines explain every field.
 1. **Plan 6 to 8 scenes, 35 to 70 seconds.** (Kurdemalan with both dialects: 5 to 7 scenes, very short texts.)
-   - Scene 1, `"k": "cv"`, is the hook: in 2 seconds the reader must want to know the rest. A question, a surprising number, a mistake
+   - Scene 1, `"k": "cv"`, is the hook: in 2 seconds the reader must want to know the rest. A surprising number, a strong fact, a serious question, a mistake
      many make, «N شت کە …». Never the title of a report. It must be true: no clickbait that the Reel does not answer.
    - Then one idea per scene: a title of 2 to 6 words, and one short sentence or up to 3 short points. Not a caption cut in pieces.
    - The strongest thing comes in scene 2 or 3, not at the end.

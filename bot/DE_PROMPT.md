@@ -28,6 +28,8 @@ style, in Germany's colours (render.py brand "de": graphite, the black-red-gold 
   `"telegram"` / `kmr.telegram`, and never mention Telegram in a caption.
 - Never publish a separate Kurmanji post again, and never a story twice.
 
+**A headline is news in the third person, NEVER an order («… بکە», «… bike»), formal or attractive but never cheap (the owner, 2026-12-24): read bot/DAILY3.md §3a before writing any title, also for guides, courses and safety tips.**
+
 **Headlines must be clear and mean something (the owner, 2026-12-13).** The owner deleted run 2026-12-13-b partly for
 its headlines: «زیادەی منداڵ» (a word-for-word «Kinderzuschlag», meaningless in Kurdish) and «شەمەندەفەری یەدەگ لە دژی
 دواکەوتن» (a phrase with no clear meaning). A headline is a complete Kurdish sentence that says WHO does WHAT, for WHOM,

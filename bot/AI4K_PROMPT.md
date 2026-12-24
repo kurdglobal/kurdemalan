@@ -172,6 +172,7 @@ every day, as a **learn** post, one course per post.
 - Company and product names stay as they are (Claude, ChatGPT, Gemini…), written in Kurdish letters in Sorani text: «کلۆد»، «چەت جی‌پی‌تی»، «جێمینای».
 - **Tech words (the owner, 2026-12-21):** machine learning = «فێربوونی ماشین», software = «نەرمامراز», hardware = «سەختامراز». Never «فێربوونی ئامێر», «نەرمەکاڵا» or «نەرمامێر»; wordcheck.py fails on them. Look a term up on ckb.wikipedia.org first (the owner: «پشت بە ویکیپیدیای کوردی ببەستە»); the owner's own word always wins over Wikipedia's.
 - **«توانایی», «کافە» (the owner, 2026-12-21):** skill/ability (noun) = «توانایی» («گرنگترین توانایی»، «تواناییەکانی کارمەندان»); «توانا» is an adjective. Café = «کافە», never «کافێ». wordcheck.py fails on «تواناکان»، «توانای ...» and «کافێ».
+- **A headline is news in the third person, NEVER an order («… بکە», «… bike»), formal or attractive but never cheap (the owner, 2026-12-24): read bot/DAILY3.md §3a before writing any title, also for guides, courses and safety tips.**
 - **Headline = the strongest fact (the owner, 2026-12-21):** the first card's title carries the most important, concrete news («تا ساڵی 2032 لە جیهاندا 217 ملیۆن کاری نوێ دروست دەبێت و 128 ملیۆن کاریش نامێنێت»), not a summary or a softer number.
 - **Paid = «پارەیی» or «بەپارە» (the owner, 2026-12-13):** «پلانی پارەیی» / «پلانی بەپارە», never «پارەدار». wordcheck.py fails on it.
 - **«چەت», not «چات»; acronyms joined by a short space (the owner, 2026-12-13).** "Chat" is «چەت» in Sorani: «چەت جی‌پی‌تی (ChatGPT)»،

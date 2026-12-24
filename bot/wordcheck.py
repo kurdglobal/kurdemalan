@@ -137,8 +137,40 @@ KMR_WARN += [
 
 FREE_RX = r"(?i)(?:بە[ ‌]?)?خۆڕایی[ؠ-ۿ]*|بەلاش[ؠ-ۿ]*|بێ[ ‌]?پارە[ؠ-ۿ]*|\bbelaş\w*|\bbê[ ‌]?pere\w*|\bfree\b"
 FREE_MSG = ("not so much «free» (owner, 2026-12-09: it makes the community look like beggars). Never in the headline; "
-            "say it another way: «بۆ هەمووان کراوەیە», «لەدەست مەدە», «پارەی لێ وەرناگیرێت» / «ji bo hemûyan vekirî ye», "
-            "«ji dest nede». One mention lower down («چوونە ژوورەوە بەخۆڕاییە») is fine.")
+            "say it another way: «بۆ هەمووان کراوەیە», «پارەی لێ وەرناگیرێت» / «ji bo hemûyan vekirî ye», "
+            "never an order such as «لەدەست مەدە». One mention lower down («چوونە ژوورەوە بەخۆڕاییە») is fine.")
+
+
+# A headline tells the news; it never gives the reader an order (the owner, 2026-12-24, about «... پاشەکەوت بکە» and «... مەلە بکە»:
+# «سەردێڕی هەواڵەکان وەکو دەستوردان مەینووسە … سەردێڕەکان ڕسمی و ڕێکۆپێک بنووسە، یان سەرنجڕاکێش بێ ئەوەی کە سووک بێت»).
+_IMP_CKB = set("""بکە مەکە نەکە بکەرەوە مەکەرەوە بیکە ببە مەبە بدە مەدە بنووسە ببینە بزانە بناسە بگرە وەربگرە وەرگرە ڕابگرە هەڵبگرە
+داگرە دابگرە بگۆڕە بگۆڕەوە بیگۆڕە بنێرە بپشکنە بپارێزە بپرسە بخوێنە بخوێنەوە بدۆزەوە بهێنە مەهێنە بەکاربهێنە بخە مەخە بیخە دابنێ
+دامەنێ بگەڕێ بڕۆ مەڕۆ بچۆ مەچۆ وەرە بکڕە مەکڕە بفرۆشە بخۆ مەخۆ هەڵبژێرە هەڵمەبژێرە دابەزێنە داببەزێنە بپێوە بسڕەوە لێبدە""".split())
+_IMP_KMR = set("""bike neke meke bibe nebe bide nede bibîne binivîse bixwîne bistîne bigire negire biparêze biguherîne biguhere bixwaze
+bipirse bişîne biaxive bifikire bizane hilbijêre biceribîne bikire nekire bigere bîne bîne neyne bihêle here neçe were bikişîne veke
+veneke deyne rake daxe bişo bixwe nexwe""".split())
+# after these words the same Kurmanji form is a subjunctive («dixwaze ... zêde bike»), not an order
+_KMR_SUBJ = r"(?i)\b(?:di?xwaz\w*|naxwaz\w*|dikar\w*|nikar\w*|divê|dibe|dê|wê|ku|bila|gelo|kî|mecbûr|neçar\w*|amade|soz|maf\w*|hewl\w*|payîn)\b"
+ORDER_MSG = ("the headline is an ORDER to the reader (the owner, 2026-12-24: never). Tell the news in the third person: who or what "
+             "does what, where, how much. Not «... مەلە بکە» but «هەزاران کەس ... خۆیان لە ئاوی ساردی ڤانکووڤەر دەدەن»; see DAILY3.md §3a")
+
+
+def order_in_title(t, kmr=False):
+    """The command word if a headline gives an order, else None."""
+    words = re.findall(r"[^\s:؛،,.!؟?«»()\[\]…]+", t or "")
+    if not words:
+        return None
+    if not kmr:
+        hit = next((w for w in words if w in _IMP_CKB), None)
+        return hit or ("بە" if words[-1] == "بە" and len(words) > 1 else None)     # «ئاگادار بە»، «فێر بە»
+    for part in re.split(r"[:؛;?!.](?:\s|$)", t):
+        if re.search(_KMR_SUBJ, re.sub(r"(?i)\bberî ku\b", "", part)):
+            continue
+        for clause in re.split(r",| û ", part):
+            w = re.findall(r"[^\W\d_]+", clause.lower())
+            if len(w) > 1 and w[-1] in _IMP_KMR:
+                return w[-1]
+    return None
 
 
 # The suffix after a number follows how the number is SAID (the owner, 2026-12-12): 2004 = «دوو هەزار و چوار», ends in
@@ -241,6 +273,12 @@ def main():
             for rx, msg in (KMR_WARN if plang == "kmr" else CKB_WARN):
                 for m in re.finditer(rx, unq if msg is _WARN_ST else t):
                     print(f'WARN {p.get("slug")} {where}: «{m.group(0)}» -> {msg}')
+        # No orders in a headline, on any page (the owner, 2026-12-24). A Reel's hook = scene 1; its later scenes and the
+        # steps inside a guide may tell the reader what to do.
+        w = order_in_title(p.get("title", ""), plang == "kmr")
+        if w and not re.match(r"scene (?!1\b)", p.get("slug") or ""):
+            bad += 1
+            print(f'{p.get("slug")} title: «{w}» in «{p["title"]}» -> {ORDER_MSG}')
         # Kurdemalan (owner, 2026-12-09): do not fill the page with "free". Never in the headline (title / caption's
         # first line): «ئاهەنگی سەری ساڵ ... بۆ هەمووان کراوەیە», «چێژی خلیسکێن لە ... لەدەست مەدە». Once lower down is fine.
         if data.get("brand") != "ai4k" and p.get("account") != "ai4k":

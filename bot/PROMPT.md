@@ -72,11 +72,11 @@ Do not fill the page with «بەخۆڕایی / بەلاش» (Kurmanji «belaş»
 like beggars living on handouts. A free thing is still worth posting; say it another way:
 - **Never in the headline** (card title, highlight, the caption's first line). Write what the reader gets or can do:
   «ئاهەنگی سەری ساڵ لە کەناراوەکانی تۆرۆنتۆ بۆ هەمووان کراوەیە» (not «… بەخۆڕاییە»),
-  «چێژی خلیسکێن لە تۆهۆی مۆنتریاڵ لەدەست مەدە» (not «خلیسکێن لە … بەخۆڕاییە»);
-  Kurmanji «Şahiya sersalê … ji bo hemûyan vekirî ye», «Kêfa patînajê li TOHUyê ji dest nede».
+  «گۆڕەپانی خلیسکێنی تۆهۆ لە مۆنتریاڵ کراوەیە» (not «خلیسکێن لە … بەخۆڕاییە», and never an order such as «… لەدەست مەدە»);
+  Kurmanji «Şahiya sersalê … ji bo hemûyan vekirî ye», «Qada patînajê ya TOHUyê li Montrealê vekirî ye».
 - **Lower down, once is fine**: a point or a sentence such as «چوونە ژوورەوە بەخۆڕاییە» / «Ketin belaş e».
-- Vary it: «بۆ هەمووان کراوەیە»، «پارەی لێ وەرناگیرێت»، «لەدەست مەدە»، «سەردانی بکە»; Kurmanji «ji bo hemûyan vekirî ye»,
-  «pere jê nayê standin», «ji dest nede». Never «بێبەرامبەر».
+- Vary it (in the caption): «بۆ هەمووان کراوەیە»، «پارەی لێ وەرناگیرێت»; Kurmanji «ji bo hemûyan vekirî ye»,
+  «pere jê nayê standin». Never «بێبەرامبەر».
 - bot/wordcheck.py fails on a «free» word in the title, highlight or caption's first line, and warns when a post has it
   more than twice.
 
@@ -581,6 +581,8 @@ their own line, then the text on the next line:
 Do not start a line with a Latin word or number either (write «بەپێی IRCC ...», not «IRCC ...»).
 
 ### 3d. Language check (the owner reads every word; spelling mistakes in names and common words are NOT acceptable)
+- **A headline is news in the third person, NEVER an order («… بکە», «… bike»), formal or attractive but never cheap (the owner,
+  2026-12-24, every page): read bot/DAILY3.md §3a before writing any title.**
 - **Headlines must be clear and mean something (the owner, 2026-12-13, every page).** A title is a complete sentence
   that says who does what, for whom; never a word-for-word translation of a programme name or a vague slogan. Bad
   (deleted by the owner): «زیادەی منداڵ»، «شەمەندەفەری یەدەگ لە دژی دواکەوتن». Good: «بۆ منداڵی خێزانی کەمداهات
