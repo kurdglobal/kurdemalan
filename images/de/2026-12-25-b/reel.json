@@ -1,0 +1,119 @@
+{
+ "video": "01-silvester-in-alman.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "full",
+ "theme": "steel",
+ "move": "slide",
+ "music": {
+  "mood": "bright",
+  "seed": 61
+ },
+ "source": "deutschland.de",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/fw-tor.jpg",
+   "pos": "35% 50%",
+   "credit": "joyn.de",
+   "t": "*5 نەریتی* شەوی سەری ساڵ لە ئاڵمان",
+   "b": "شەوی 31ی دیسەمبەر پێی دەڵێن Silvester",
+   "kmr": {
+    "t": "*5 kevneşopiyên* şeva sersalê li Alman",
+    "b": "Ji şeva 31ê Dîsêmbir re dibêjin Silvester"
+   }
+  },
+  {
+   "photo": "photos/dinner.jpg",
+   "pos": "70% 40%",
+   "credit": "inside-digital.de",
+   "n": 1,
+   "t": "کورتە فیلمی {Dinner for One}",
+   "b": "کۆمیدیایەکی ئینگلیزیی 1963یە. شەوی سەری ساڵ *زیاتر لە 20 جار* لە تەلەفزیۆن پیشان دەدرێت.",
+   "kmr": {
+    "t": "Fîlma kurt {Dinner for One}",
+    "b": "Komediyeke Îngilîzî ya 1963an e. Şeva sersalê *zêdetir ji 20 caran* li televizyonê tê nîşandan."
+   }
+  },
+  {
+   "photo": "photos/raclette.jpg",
+   "pos": "35% 55%",
+   "credit": "zdfheute.de",
+   "n": 2,
+   "t": "*ڕاکلێت* و شۆربای نیسک",
+   "l": [
+    "لە زۆر ماڵدا ڕاکلێت دەخۆن",
+    "هەر دەنکە نیسکێک نیشانەی پارەیە"
+   ],
+   "kmr": {
+    "t": "*Raclette* û şorbeya nîskê",
+    "l": [
+     "Gelek malbat raclette dixwin",
+     "Her libek nîsk nîşana pereyan e"
+    ]
+   }
+  },
+  {
+   "photo": "photos/glueck.jpg",
+   "pos": "100% 50%",
+   "credit": "deutsche-handwerks-zeitung.de",
+   "n": 3,
+   "t": "دیاریی *بەخت*",
+   "b": "هاوڕێکان دیاریی بچووکی وەک بەراز و نالی ئەسپ بە یەکتر دەدەن.",
+   "kmr": {
+    "t": "Diyariyên *bextê*",
+    "b": "Heval diyariyên biçûk ên wek beraz û nalan didin hev."
+   }
+  },
+  {
+   "photo": "photos/wachs.jpg",
+   "pos": "50% 50%",
+   "credit": "t-online.de",
+   "n": 4,
+   "t": "*مۆم* لە ناو ئاوی سارددا",
+   "l": [
+    "مۆم لەسەر کەوچک دەتوێننەوە",
+    "دەیڕێژنە ناو ئاوی سارد",
+    "لە شێوەکەیدا فاڵی ساڵی نوێ دەگرنەوە"
+   ],
+   "kmr": {
+    "t": "*Mûm* di ava sar de",
+    "l": [
+     "Mûmê li ser kevçî dihelînin",
+     "Dirêjin nav ava sar",
+     "Ji şiklê wê fala sala nû digirin"
+    ]
+   }
+  },
+  {
+   "photo": "photos/sekt.jpg",
+   "pos": "75% 50%",
+   "credit": "heidelberg24.de",
+   "n": 5,
+   "t": "پیرۆزبایی پێش و دوای *نیوەشەو*",
+   "l": [
+    "پێش نیوەشەو: *{Guten Rutsch}*",
+    "دوای نیوەشەو: *{Frohes neues Jahr}*"
+   ],
+   "kmr": {
+    "t": "Pîrozbayî berî û piştî *nîvê şevê*",
+    "l": [
+     "Berî nîvê şevê: *Guten Rutsch*",
+     "Piştî nîvê şevê: *Frohes neues Jahr*"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/tor-party.jpg",
+   "pos": "40% 50%",
+   "credit": "berliner-kurier.de",
+   "t": "لە ماڵی ئێوە شەوی سەری ساڵ چ نەریتێکی کوردی هەیە؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Li mala we şeva sersalê kîjan kevneşopiya kurdî heye?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
