@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-25",
+ "posts": [
+  {
+   "slug": "vancouver-christmas-tree-recycling-jan-2027",
+   "category": "events",
+   "region": "bc",
+   "topic": 26,
+   "subject": "season",
+   "kind": "guide",
+   "source_name": "شارەوانیی ڤانکووڤەر",
+   "source_name_orig": "City of Vancouver",
+   "source_url": "https://vancouver.ca/home-property-development/christmas-tree-disposal.aspx",
+   "photo": {
+    "file": "photos/01.jpg",
+    "pos": "70% 50%",
+    "credit": "Photo: Daily Hive",
+    "source": "https://dailyhive.com/vancouver/vancouver-christmas-tree-disposal-2026"
+   },
+   "title": "دارەکانی کریسمس لە ڤانکووڤەر دەکرێنە پەین",
+   "highlight": "دەکرێنە پەین",
+   "caption": "🎄.\nدوای جەژن، شارەوانیی ڤانکووڤەر (Vancouver) دارە ڕاستەقینەکانی کریسمس کۆ دەکاتەوە و دەیانکاتە پەینی سروشتی (کۆمپۆست).\n\nپێش هەموو شتێک گڵۆپ و ڕازاندنەوەکانی دارەکە بکەرەوە. داری دەستکرد وەرناگیرێت.\n\nوردکردن: 9 و 10ی جانیوەری، لە 10ی بەیانی تا 4ی ئێوارە، لە چوار شوێنی شار، لەوانە Trout Lake و کەناری کیتسیلانۆ.\nبەردەم ماڵ: ئەو ماڵانەی زبڵدانی سەوزی شارەوانییان هەیە، دارەکە تا 7ی بەیانیی دووشەممە، 11ی جانیوەری، بە لادا و بێ کیسە دادەنێن.\nزبڵدانی سەوز: دارەکە پارچە پارچە دەکرێت، کەمتر لە 50 سانتیمیتر.\nبردن: تا 31ی جانیوەری پارە وەرناگیرێت لە Vancouver South Transfer Station و Vancouver Landfill.\n\nئەگەر لە شارێکی تر دەژیت، ماڵپەڕی شارەوانییەکەت ببینە.",
+   "kmr": {
+    "title": "Darên Noelê li Vancouverê dibin kompost",
+    "highlight": "dibin kompost",
+    "source_name": "City of Vancouver",
+    "caption": "🎄\nPiştî cejnê, şaredariya Vancouverê darên Noelê yên rastîn kom dike û wan dike kompost (zibilê xwezayî ji bo axê).\n\nBerî her tiştî çira û xemlên darê jê rake. Darên destçêkirî nayên wergirtin.\n\nHûrkirin: 9 û 10ê Cenyûwerî, ji 10ê sibehê heta 4ê piştî nîvro, li çar cihên bajêr, di nav de Trout Lake û Kitsilano Beach.\nLi ber malê: malên ku sindoqa kesk a şaredariyê hene, darê heta 7ê sibeha Duşemê, 11ê Cenyûwerî, li ser aliyê wê û bê tûrik datînin.\nSindoqa kesk: dar perçe perçe tê kirin, ji 50 santîmetreyan kurttir.\nBirin: heta 31ê Cenyûwerî li Vancouver South Transfer Station û Vancouver Landfillê pere nayê standin.\n\nHeke tu li bajarekî din dijî, li malpera şaredariya xwe binêre.\n\n#Vancouver #ChristmasTree #ژینگە #Jîngeh #Kurdish",
+    "telegram": "🎄\nPiştî cejnê, şaredariya Vancouverê darên Noelê yên rastîn kom dike. Dar li Vancouver Landfillê dibin kompost (zibilê xwezayî ji bo axê). Ev kompost ji baxçevan û parkan re tê firotin.\n\nBerî her tiştî çira, xemil û tinsel ji darê rake. Darên destçêkirî û darên ku berfa destçêkirî li wan hatiye reşandin nayên wergirtin.\n\nÇar rê hene:\nHûrkirin: Şemî û Yekşemê, 9 û 10ê Cenyûwerî, ji 10ê sibehê heta 4ê piştî nîvro, li çar cihan: King George Secondary, Kitsilano Beach, Kerrisdale Ice Arena û Trout Lake. Pere û xwarinên ku xera nabin tên wergirtin û ji rêxistinên xêrxwaz ên herêmê re tên şandin.\nLi ber malê: malên ku sindoqa kesk a şaredariyê hene, darê heta 7ê sibehê ya Duşemê, 11ê Cenyûwerî, li cihê sindoqan datînin. Dar li ser aliyê xwe tê danîn, bê tûrik û bê ben. Berhevkirin heta 31ê Cenyûwerî berdewam dike û ji bo tu kolanê rojeke diyar nîne.\nSindoqa kesk: dar perçe perçe tê kirin; her perçe ji 50 santîmetreyan kurttir û ji 10 santîmetreyan ziravtir be.\nBirin: heta 31ê Cenyûwerî dar dikare bê birin Vancouver South Transfer Station an Vancouver Landfillê û pere jê nayê standin.\n\nEv rêbaz yên bajarê Vancouverê ne. Heke tu li bajarekî din dijî, li malpera şaredariya xwe binêre."
+   },
+   "slides": [
+    {
+     "title": "ئامادەکردنی دار",
+     "text": "گڵۆپ و ڕازاندنەوەکانی لێ بکەرەوە",
+     "kmr": {
+      "title": "Amadekirina darê",
+      "text": "Çira û xemlên wê jê rake"
+     },
+     "photo": {
+      "file": "photos/02.jpg",
+      "pos": "50% 50%",
+      "credit": "Photo: Global News",
+      "source": "https://globalnews.ca/news/3941949/christmas-tree-recycling-metro-vancouver"
+     }
+    },
+    {
+     "title": "وردکردن",
+     "text": "9 و 10ی جانیوەری، لە 4 شوێنی شار",
+     "kmr": {
+      "title": "Hûrkirin",
+      "text": "9 û 10ê Cenyûwerî, li 4 cihên bajêr"
+     },
+     "photo": {
+      "file": "photos/03.jpg",
+      "pos": "50% 50%",
+      "credit": "Photo: CTV News",
+      "source": "https://bc.ctvnews.ca/christmas-tree-chipping-events-held-around-vancouver-1.7165145"
+     }
+    },
+    {
+     "title": "بەردەم ماڵ",
+     "text": "دار تا 7ی بەیانیی 11ی جانیوەری دادەنرێت",
+     "kmr": {
+      "title": "Li ber malê",
+      "text": "Dar heta 7ê sibeha 11ê Cenyûwerî tê danîn"
+     },
+     "photo": {
+      "file": "photos/04.jpg",
+      "pos": "50% 50%",
+      "credit": "Photo: CTV News / Rob Cooper",
+      "source": "https://www.ctvnews.ca/vancouver/article/curbside-pickup-and-charitable-chipping-options-for-christmas-tree-recycling-in-metro-vancouver/"
+     }
+    },
+    {
+     "title": "بردن بۆ زبڵخانە",
+     "text": "تا 31ی جانیوەری پارەی لێ وەرناگیرێت",
+     "kmr": {
+      "title": "Birin ji bo cihê zibilan",
+      "text": "Heta 31ê Cenyûwerî pere nayê standin"
+     },
+     "photo": {
+      "file": "photos/05.jpg",
+      "pos": "40% 50%",
+      "credit": "Photo: CBC News",
+      "source": "https://amp.cbc.ca/news/canada/british-columbia/christmas-tree-chipping-underway-in-metro-vancouver-here-s-where-to-go-1.4964179"
+     }
+    }
+   ],
+   "telegram": "🎄.\nدوای جەژن، شارەوانیی ڤانکووڤەر (Vancouver) دارە ڕاستەقینەکانی کریسمس کۆ دەکاتەوە. دارەکان لە زبڵخانەی ڤانکووڤەر (Vancouver Landfill) دەکرێنە پەینی سروشتی (کۆمپۆست). ئەم پەینە بە باخچەوانان و پارکەکان دەفرۆشرێت.\n\nپێش هەموو شتێک گڵۆپ و ڕازاندنەوە و پووڵەکەی (tinsel) دارەکە بکەرەوە. داری دەستکرد و ئەو دارانەی بەفری دەستکردیان لێ پرژێنراوە وەرناگیرێن.\n\nچوار ڕێگا هەیە:\nوردکردن: شەممە و یەکشەممە، 9 و 10ی جانیوەری، لە 10ی بەیانی تا 4ی ئێوارە، لە چوار شوێن: King George Secondary، کەناری کیتسیلانۆ (Kitsilano Beach)، Kerrisdale Ice Arena و Trout Lake. پارە و ئەو خواردنانەی خراپ نابن وەردەگیرێن و دەدرێن بە ڕێکخراوە خێرخوازییەکانی ناوچەکە.\nبەردەم ماڵ: ئەو ماڵانەی زبڵدانی سەوزی شارەوانییان هەیە، دارەکە تا 7ی بەیانیی دووشەممە، 11ی جانیوەری، لە شوێنی زبڵدانەکان دادەنێن. دار بە لادا دادەنرێت، بێ کیسە و بێ پەت. کۆکردنەوە تا 31ی جانیوەری بەردەوام دەبێت و هیچ شەقامێک ڕۆژی دیاریکراوی نییە.\nزبڵدانی سەوز: دارەکە پارچە پارچە دەکرێت، هەر پارچەیەک کەمتر لە 50 سانتیمیتر درێژ و کەمتر لە 10 سانتیمیتر ئەستوور.\nبردن: تا 31ی جانیوەری دەکرێت دارەکە ببرێتە Vancouver South Transfer Station یان Vancouver Landfill و پارەی لێ وەرناگیرێت.\n\nئەم ڕێکارانە هی شاری ڤانکووڤەرن. ئەگەر لە شارێکی تر دەژیت، ماڵپەڕی شارەوانییەکەت ببینە."
+  }
+ ]
+}
