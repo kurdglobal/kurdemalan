@@ -1,0 +1,83 @@
+{
+ "video": "02-google-deepfake-video-calls-kmr.mp4",
+ "brand": "ai4k",
+ "lang": "kmr",
+ "look": "panel",
+ "theme": "sun",
+ "move": "zoom",
+ "music": {
+  "mood": "pulse",
+  "seed": 44
+ },
+ "source": "Google",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/s1_faceswap.jpg",
+   "pos": "50% 50%",
+   "credit": "The Independent",
+   "t": "*Banga vîdyoyî* êdî ne delîl e",
+   "b": "Google dibêje xapînok bi jîriya çêkirî rûyê xwe diguherînin"
+  },
+  {
+   "photo": "photos/s2_hearts.jpg",
+   "pos": "50% 50%",
+   "credit": "GMA News",
+   "t": "Peyamên evînê bi *jîriya çêkirî*",
+   "b": [
+    "Xapînok temen, kar û teserûfa qurbaniyê didin jîriya çêkirî.",
+    "Ew jî bi hefteyan peyamên taybet jê re dinivîse."
+   ]
+  },
+  {
+   "photo": "photos/s3_setup.jpg",
+   "pos": "60% 50%",
+   "credit": "404 Media",
+   "t": "Rû û dengê *dizî*",
+   "b": [
+    "Heke tu banga vîdyoyî bixwazî, ew amade ne:",
+    "rû û dengê kesekî din bi kar tînin."
+   ]
+  },
+  {
+   "photo": "photos/s4_border.jpg",
+   "pos": "45% 50%",
+   "credit": "AP / Al Jazeera",
+   "t": "Li pişt wan torên *mezin* hene",
+   "b": "Google ev yek li navendên xapandinê yên Başûrê Rojhilatê Asyayê û Rojavayê Afrîkayê dîtiye.",
+   "p": "Nîvê duyem ê 2026an"
+  },
+  {
+   "photo": "photos/s5_share.jpg",
+   "pos": "50% 50%",
+   "credit": "ESET",
+   "t": "Ev nîşanên *xapandinê* ne",
+   "mark": "no",
+   "l": [
+    "Dixwaze sohbetê bibe sepaneke din",
+    "Dixwaze ekrana telefona te bibîne",
+    "Ji bo veberhênanê pere dixwaze"
+   ]
+  },
+  {
+   "photo": "photos/s6_call.jpg",
+   "pos": "35% 50%",
+   "credit": "Getty Images / CBS News",
+   "t": "Wê demê çi bikî?",
+   "mark": "ok",
+   "l": [
+    "Sohbetê bi dawî bîne",
+    "Koda yekcarî (OTP) nede kesî",
+    "Hejmara piştgiriyê ji malpera fermî bigire"
+   ]
+  },
+  {
+   "k": "end",
+   "photo": "photos/s8_heart.jpg",
+   "pos": "50% 50%",
+   "credit": "Bitdefender",
+   "t": "Heta niha kesekî nenas li ser înternetê ji te pere xwestiye?",
+   "b": "Ezmûna xwe di şîroveyan de binivîse"
+  }
+ ]
+}
