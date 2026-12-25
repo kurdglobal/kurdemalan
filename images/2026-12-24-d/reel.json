@@ -1,0 +1,124 @@
+{
+ "video": "01-holiday-lights-metro-vancouver.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "frame",
+ "theme": "cedar",
+ "move": "zoom",
+ "music": {
+  "mood": "warm",
+  "seed": 83
+ },
+ "source": "Vancouver, Coquitlam, Noël Surrey, Capilano",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/vd2.jpg",
+   "pos": "50% 60%",
+   "credit": "Destination Vancouver",
+   "t": "کریسمس تەواو دەبێت، بەڵام *ڕووناکییەکان* دەمێننەوە",
+   "b": "4 فێستیڤاڵی ڕووناکی هێشتا کراوەن",
+   "kmr": {
+    "t": "Noel diqede, lê *ronahî* dimînin",
+    "b": "4 festîvalên ronahiyê hîn vekirî ne"
+   }
+  },
+  {
+   "photo": "photos/laf3.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "لافارج لە کۆکیتلام: *بێ بلیت*",
+   "mark": "ok",
+   "l": [
+    "ڕێگایەکی 1.6 کیلۆمیتری پڕ لە ڕووناکی",
+    "هەموو شەوێک تا 16ی فێبروەری"
+   ],
+   "kmr": {
+    "t": "Lafarge li Coquitlamê: *bê bilêt*",
+    "l": [
+     "Rêyeke 1.6 kîlometreyî ya tijî ronahî",
+     "Her şev heta 16ê Febrûwerî"
+    ]
+   }
+  },
+  {
+   "photo": "photos/vd4.jpg",
+   "pos": "50% 50%",
+   "credit": "Curiocity",
+   "t": "ڤاندوسن: *زیاتر لە ملیۆنێک* گڵۆپ",
+   "l": [
+    "تا 3ی جانیوەری، 4ی ئێوارە تا 10ی شەو",
+    "گەورەساڵ 29$، منداڵی 5 تا 12 ساڵ 12$"
+   ],
+   "kmr": {
+    "t": "VanDusen: *zêdetirî milyonek* lampe",
+    "l": [
+     "Heta 3ê Cenyûwerî, 4ê êvarê heta 10ê şevê",
+     "Mezin 29$, zarokên 5 heta 12 salî 12$"
+    ]
+   }
+  },
+  {
+   "photo": "photos/bn.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "برایت نایتس ئێستا لە *سەری*یە",
+   "b": "زیاتر لە 25 ساڵ لە ستانلی پارک بوو.",
+   "l": [
+    "26 تا 29ی دیسەمبەر، 3 تا 9:30ی ئێوارە",
+    "بلیتی گەورەساڵ لە 24$ەوە"
+   ],
+   "kmr": {
+    "t": "Bright Nights niha li *Surreyê* ye",
+    "b": "Zêdetirî 25 salan li Stanley Parkê bû.",
+    "l": [
+     "26 heta 29ê Dîsêmbir, 3 heta 9:30ê êvarê",
+     "Bilêta mezinan ji 24$ pê ve"
+    ]
+   }
+  },
+  {
+   "photo": "photos/canyon2.jpg",
+   "pos": "50% 45%",
+   "credit": "Capilano Suspension Bridge Park",
+   "t": "کانیەن لایتس لە *نۆرس ڤانکووڤەر*",
+   "b": "پردە هەڵواسراوەکەی کاپیلانۆ و دارستانەکەی ڕووناک کراون.",
+   "p": "تا 10ی جانیوەری، 11ی بەیانی تا 10ی شەو",
+   "kmr": {
+    "t": "Canyon Lights li *North Vancouverê*",
+    "b": "Pira daleqandî ya Capilanoyê û daristana wê hatine ronîkirin.",
+    "p": "Heta 10ê Cenyûwerî, 11ê sibehê heta 10ê şevê"
+   }
+  },
+  {
+   "photo": "photos/canyon1.jpg",
+   "pos": "50% 50%",
+   "credit": "Capilano Suspension Bridge Park",
+   "t": "پێش ئەوەی *بچیت*",
+   "mark": "ok",
+   "l": [
+    "بلیتی ڤاندوسن و سەری بۆ کاتێکی دیاریکراوە",
+    "کاپیلانۆ: بلیتی یەک ڕۆژ بۆ دانیشتووانی بی‌سی دەبێتە کارتی ساڵانە"
+   ],
+   "kmr": {
+    "t": "Berî ku tu *biçî*",
+    "l": [
+     "Bilêtên VanDusen û Surreyê ji bo demeke diyar in",
+     "Capilano: ji bo niştecihên BCyê bilêta rojekê dibe karta salane"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/vd3.jpg",
+   "pos": "50% 50%",
+   "credit": "Destination Vancouver",
+   "t": "تا ئێستا سەردانی کامیانت کردووە؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Te heta niha serdana kîjanê kiriye?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
