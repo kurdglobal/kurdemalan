@@ -1,0 +1,125 @@
+{
+ "video": "01-bc-gift-cards-expiry-rules.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "panel",
+ "theme": "maple",
+ "move": "slide",
+ "music": {
+  "mood": "calm",
+  "seed": 214
+ },
+ "source": "Consumer Protection BC",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/rack.jpg",
+   "pos": "50% 50%",
+   "credit": "CTV News",
+   "t": "زۆربەی کارتە دیارییەکان لە بی‌سی *بەسەر ناچن*",
+   "b": "بەڵام 3 جۆری کارت جیاوازن",
+   "kmr": {
+    "t": "Dema piraniya kartên diyariyê li BCyê *naqede*",
+    "b": "Lê 3 cureyên kartê cuda ne"
+   }
+  },
+  {
+   "photo": "photos/cards50.jpg",
+   "pos": "15% 70%",
+   "credit": "Global News",
+   "t": "کارتی *50 دۆلاری* بەسەر ناچێت",
+   "mark": "ok",
+   "l": [
+    "دوای چەند ساڵێکیش هەر بەکار دێت",
+    "دوکان بۆی نییە مانگانە پارەی لێ کەم بکاتەوە"
+   ],
+   "kmr": {
+    "t": "Dema karta *50 dolarî* naqede",
+    "l": [
+     "Piştî çend salan jî dikare were bikaranîn",
+     "Dikan nikare her meh pere jê kêm bike"
+    ]
+   }
+  },
+  {
+   "photo": "photos/bonus.jpg",
+   "pos": "50% 50%",
+   "credit": "CTV News",
+   "t": "ئەم 3 کارتە *دەکرێت* بەسەر بچن",
+   "mark": "no",
+   "l": [
+    "کارتی خزمەتێکی دیاریکراو، وەک مانیکۆر",
+    "کارتی داشکاندن یان بۆنەس",
+    "کارتی خێرخوازی"
+   ],
+   "kmr": {
+    "t": "Dema van 3 kartan *dikare* biqede",
+    "l": [
+     "Karta xizmeteke diyar, wek manîkurê",
+     "Karta bi daxistinê an karta bonûsê",
+     "Karta ji bo xêrxwaziyê"
+    ]
+   }
+  },
+  {
+   "photo": "photos/metrotown.jpg",
+   "pos": "50% 60%",
+   "credit": "Metropolis at Metrotown",
+   "t": "کارتی *مۆڵ* جیاوازە",
+   "b": "لە چەند دوکانێکی جیاوازدا کار دەکات و کرێی لەسەرە.",
+   "l": [
+    "لە کاتی کڕیندا تا 1.50$",
+    "ئەگەر 15 مانگ بەکاری نەهێنیت، مانگانە تا 2.50$"
+   ],
+   "kmr": {
+    "t": "Karta *navenda kirînê* cuda ye",
+    "b": "Li gelek dikanên cuda derbas dibe û heqê wê heye.",
+    "l": [
+     "Dema kirînê heta 1.50$",
+     "Heke 15 mehan bi kar neynî, her meh heta 2.50$"
+    ]
+   }
+  },
+  {
+   "photo": "photos/store.jpg",
+   "pos": "50% 50%",
+   "credit": "MobileSyrup",
+   "t": "*کرێدیتی دوکان* کارتی دیاری نییە",
+   "b": "بۆ کاڵایەک کە پارەکەی نادرێتەوە، کرێدیتەکە دەکرێت بەسەر بچێت.",
+   "kmr": {
+    "t": "*Krediya dikanê* ne karta diyariyê ye",
+    "b": "Ji bo tiştekî ku pereyê wî nayê vegerandin, dema krediyê dikare biqede."
+   }
+  },
+  {
+   "photo": "photos/vancouver.jpg",
+   "pos": "50% 50%",
+   "credit": "Consumer Protection BC",
+   "t": "کارتەکەت *بەسەر چوو*؟",
+   "mark": "num",
+   "l": [
+    "بە فۆرمی {Consumer Protection BC} دوکانەکە ئاگادار بکەرەوە",
+    "ئەگەر چارەسەر نەبوو، سکاڵا تۆمار بکە"
+   ],
+   "kmr": {
+    "t": "Dema karta te *qediya*?",
+    "l": [
+     "Bi forma Consumer Protection BCyê dikanê agahdar bike",
+     "Heke çareser nebû, gilî tomar bike"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/table.jpg",
+   "pos": "50% 40%",
+   "credit": "CTV News",
+   "t": "تا ئێستا کارتێکی دیاریت لە بیر چووە؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Qet karteke diyariyê ji bîra te çûye?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
