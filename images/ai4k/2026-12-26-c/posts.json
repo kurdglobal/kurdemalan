@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-26",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "course-deeplearningai-genai-for-everyone",
+   "category": "learn",
+   "subject": "course",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: NBC News",
+    "source": "https://www.nbcnews.com/tech/innovation/andrew-ng-says-ai-limited-wont-replace-humans-anytime-soon-rcna246074"
+   },
+   "source_url": "https://www.deeplearning.ai/courses/generative-ai-for-everyone/",
+   "source_name_orig": "DeepLearning.AI",
+   "layout": "panel",
+   "lang": "ckb",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "ئەندرو ئێنگ (Andrew Ng) ژیریی دەستکردی بەرهەمهێن بە 32 وانە فێر دەکات",
+   "points": [
+    "بۆ سەرەتاکارانە و بەرنامەسازیی پێویست نییە",
+    "ڤیدیۆکان نزیکەی 5 کاتژمێرن و بۆ هەمووان کراوەن",
+    "تەنها بڕوانامە و تاقیکردنەوەکان بەپارەن"
+   ],
+   "source_name": "دیپ لێرنینگ ئەی‌ئای",
+   "signup": {
+    "url": "https://www.deeplearning.ai/courses/generative-ai-for-everyone/",
+    "account": true,
+    "course_url": "https://www.deeplearning.ai/courses/generative-ai-for-everyone/",
+    "ckb": [
+     "پەڕەی deeplearning.ai/courses/generative-ai-for-everyone بکەرەوە و دوگمەی Enroll Now دابگرە.",
+     "دوگمەی Log In دابگرە، پاشان Create account یان Continue with Google هەڵبژێرە.",
+     "دوای چوونەژوورەوە، ڤیدیۆی Welcome لە هەفتەی یەکەمدا ببینە."
+    ],
+    "kmr": [
+     "Rûpela deeplearning.ai/courses/generative-ai-for-everyone veke û li ser bişkoka Enroll Now bitikîne.",
+     "Li ser Log In bitikîne, paşê Create account an Continue with Google hilbijêre.",
+     "Piştî ku tu ketî hesabê xwe, li vîdyoya Welcome ya hefteya yekem temaşe bike."
+    ]
+   },
+   "slides": [
+    {
+     "title": "چی فێر دەبیت؟",
+     "photo": {
+      "file": "photos/02.jpg",
+      "credit": "Photo: DeepLearning.AI",
+      "source": "https://www.deeplearning.ai/blog/inside-ai-dev-25-nyc"
+     },
+     "points": [
+      "دەزانیت ژیریی دەستکردی بەرهەمهێن چۆن کار دەکات",
+      "فێر دەبیت چۆن داوای ڕوون بنووسیت",
+      "کاریگەرییەکەی لەسەر کار و کۆمەڵگە دەناسیت"
+     ]
+    },
+    {
+     "title": "چۆن دەست پێ دەکەیت؟",
+     "photo": {
+      "file": "photos/03.jpg",
+      "credit": "Photo: DeepLearning.AI",
+      "source": "https://www.deeplearning.ai/courses/generative-ai-for-everyone/"
+     },
+     "points": [
+      "لە ماڵپەڕی کۆرسەکە دوگمەی Enroll Now دابگرە",
+      "هەژمارێک دروست بکە یان بە گووگڵ بچۆ ژوورەوە",
+      "لە هەفتەی یەکەمەوە ڤیدیۆکان ببینە"
+     ]
+    }
+   ],
+   "caption": "🎓.\nلە زنجیرەی کۆرسەکانی ژیریی دەستکرددا، ئەمجارە کۆرسی «ژیریی دەستکردی بەرهەمهێن بۆ هەمووان» (Generative AI for Everyone) دەناسێنین. ئەندرو ئێنگ (Andrew Ng) خۆی وانەکان دەڵێتەوە. ئەو دامەزرێنەری دیپ لێرنینگ ئەی‌ئای (DeepLearning.AI) و یەکێک لە دامەزرێنەرانی کۆرسێرا (Coursera)یە.\n\nچی فێر دەبیت؟\n• ژیریی دەستکردی بەرهەمهێن (generative AI) چۆن کار دەکات، چی پێ دەکرێت و چی پێ ناکرێت.\n• چۆن لە کاری ڕۆژانەدا بەکاری بهێنیت و چۆن داوای ڕوون (prompt) بنووسیت.\n• کاریگەریی ئەم تەکنەلۆژیایە لەسەر کار، بازرگانی و کۆمەڵگە.\nکۆرسەکە سێ هەفتەیە: هەفتەی یەکەم ناساندنی ژیریی دەستکردی بەرهەمهێنە، هەفتەی دووەم پڕۆژەکانی و هەفتەی سێیەم کاریگەرییەکەی لەسەر بازرگانی و کۆمەڵگە.\n\nبۆ کێیە؟\nبۆ هەموو کەسێکە: کارمەند، خوێندکار، مامۆستا و خاوەنکار. ماڵپەڕی کۆرسەکە دەڵێت هیچ زانیارییەکی پێشووی ژیریی دەستکرد و بەرنامەسازی پێویست نییە.\n\nکات و تێچوو:\nکۆرسەکە 32 وانەی ڤیدیۆیی هەیە و کۆی ڤیدیۆکان نزیکەی 5 کاتژمێرە. ماڵپەڕەکە دەڵێت بە 3 هەفتە تەواو دەبێت، هەفتەی 1 تا 2 کاتژمێر. هەموو ڤیدیۆکان بە هەژمارێکی ئاسایی دەبینرێن و پارەیان لێ وەرناگیرێت. تاقیکردنەوەکان، 6 ئەرکی نمرەدار و بڕوانامەی کۆتایی تەنها لە پلانی پارەیی پرۆ (Pro)دان. کۆرسەکە بە ئینگلیزییە؛ بۆ خوێندنەوەی ماڵپەڕەکە دوگمەی وەرگێڕانی وێبگەڕ بەکار بهێنە.\n\nچۆن دەست پێ دەکەیت؟ (هەژمار پێویستە)\n1. بچۆ deeplearning.ai/courses/generative-ai-for-everyone و دوگمەی Enroll Now دابگرە.\n2. دوگمەی Log In دابگرە، پاشان Create account یان Continue with Google هەڵبژێرە.\n3. دوای چوونەژوورەوە، ڤیدیۆی Welcome لە هەفتەی یەکەمدا ببینە.\n\nهەنگاوی دواتر: ئەگەر دواتر ویستت بەرنامەسازی فێر بیت، کۆرسی CS50 Pythonی زانکۆی هارڤارد کە پێشتر ناساندمان، دەستپێکێکی باشە.\n\nتاقی بکەوە: ئەمڕۆ ڤیدیۆی یەکەم ببینە، پاشان داوا لە چەتبۆتێک بکە وتارێکی کوردی لە سێ ڕستەدا کورت بکاتەوە.\n\n#ژیریی_دەستکرد #هوش_مصنوعی #فێربوون #هوش_مصنوعی_مولد #پرامپت_نویسی",
+   "telegram": "🎓.\nلە زنجیرەی کۆرسەکانی ژیریی دەستکرددا، ئەمجارە کۆرسی «ژیریی دەستکردی بەرهەمهێن بۆ هەمووان» (Generative AI for Everyone) دەناسێنین. ئەندرو ئێنگ (Andrew Ng) خۆی وانەکان دەڵێتەوە. ئەو دامەزرێنەری دیپ لێرنینگ ئەی‌ئای (DeepLearning.AI) و یەکێک لە دامەزرێنەرانی کۆرسێرا (Coursera)یە.\n\nچی فێر دەبیت؟\n• ژیریی دەستکردی بەرهەمهێن (generative AI) چۆن کار دەکات، چی پێ دەکرێت و چی پێ ناکرێت.\n• چۆن لە کاری ڕۆژانەدا بەکاری بهێنیت و چۆن داوای ڕوون (prompt) بنووسیت.\n• کاریگەریی ئەم تەکنەلۆژیایە لەسەر کار، بازرگانی و کۆمەڵگە.\nکۆرسەکە سێ هەفتەیە: هەفتەی یەکەم ناساندنی ژیریی دەستکردی بەرهەمهێنە، هەفتەی دووەم پڕۆژەکانی و هەفتەی سێیەم کاریگەرییەکەی لەسەر بازرگانی و کۆمەڵگە.\n\nبۆ کێیە؟\nبۆ هەموو کەسێکە: کارمەند، خوێندکار، مامۆستا و خاوەنکار. ماڵپەڕی کۆرسەکە دەڵێت هیچ زانیارییەکی پێشووی ژیریی دەستکرد و بەرنامەسازی پێویست نییە.\n\nکات و تێچوو:\nکۆرسەکە 32 وانەی ڤیدیۆیی هەیە و کۆی ڤیدیۆکان نزیکەی 5 کاتژمێرە. ماڵپەڕەکە دەڵێت بە 3 هەفتە تەواو دەبێت، هەفتەی 1 تا 2 کاتژمێر. هەموو ڤیدیۆکان بە هەژمارێکی ئاسایی دەبینرێن و پارەیان لێ وەرناگیرێت. تاقیکردنەوەکان، 6 ئەرکی نمرەدار و بڕوانامەی کۆتایی تەنها لە پلانی پارەیی پرۆ (Pro)دان. کۆرسەکە بە ئینگلیزییە؛ بۆ خوێندنەوەی ماڵپەڕەکە دوگمەی وەرگێڕانی وێبگەڕ بەکار بهێنە.\n\nهەنگاوی دواتر: ئەگەر دواتر ویستت بەرنامەسازی فێر بیت، کۆرسی CS50 Pythonی زانکۆی هارڤارد کە پێشتر ناساندمان، دەستپێکێکی باشە.\n\nتاقی بکەوە: ئەمڕۆ ڤیدیۆی یەکەم ببینە، پاشان داوا لە چەتبۆتێک بکە وتارێکی کوردی لە سێ ڕستەدا کورت بکاتەوە.",
+   "look": "d"
+  },
+  {
+   "slug": "course-deeplearningai-genai-for-everyone",
+   "category": "learn",
+   "subject": "course",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: NBC News",
+    "source": "https://www.nbcnews.com/tech/innovation/andrew-ng-says-ai-limited-wont-replace-humans-anytime-soon-rcna246074"
+   },
+   "source_url": "https://www.deeplearning.ai/courses/generative-ai-for-everyone/",
+   "source_name_orig": "DeepLearning.AI",
+   "layout": "panel",
+   "lang": "kmr",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Andrew Ng bi 32 dersan jîriya çêkirî ya afirîner hîn dike",
+   "points": [
+    "Ji bo destpêkeran e, bernamesazî naxwaze",
+    "Nêzî 5 saet vîdyo ji bo hemûyan vekirî ye",
+    "Tenê sertîfîka û ezmûn bi pere ne"
+   ],
+   "source_name": "DeepLearning.AI",
+   "slides": [
+    {
+     "title": "Tu çi hîn dibî?",
+     "photo": {
+      "file": "photos/02.jpg",
+      "credit": "Photo: DeepLearning.AI",
+      "source": "https://www.deeplearning.ai/blog/inside-ai-dev-25-nyc"
+     },
+     "points": [
+      "Tu dibînî ka jîriya çêkirî ya afirîner çawa dixebite",
+      "Tu hîn dibî ka daxwazên zelal çawa tên nivîsîn",
+      "Tu bandora wê li ser kar û civakê nas dikî"
+     ]
+    },
+    {
+     "title": "Tu çawa dest pê dikî?",
+     "photo": {
+      "file": "photos/03.jpg",
+      "credit": "Photo: DeepLearning.AI",
+      "source": "https://www.deeplearning.ai/courses/generative-ai-for-everyone/"
+     },
+     "points": [
+      "Li malpera kursê li ser Enroll Now bitikîne",
+      "Hesabekî çêke an bi Googleê têkeve",
+      "Ji hefteya yekem ve li vîdyoyan temaşe bike"
+     ]
+    }
+   ],
+   "caption": "🎓.\nDi rêzeya kursên jîriya çêkirî de, vê carê kursa «Jîriya Çêkirî ya Afirîner ji bo Hemûyan» (Generative AI for Everyone) dinasînin. Dersan bi xwe Andrew Ng dide, damezrînerê DeepLearning.AI û yek ji damezrînerên Courserayê.\n\nTu çi hîn dibî?\n• Jîriya çêkirî ya afirîner (generative AI) çawa dixebite, çi jê tê û çi jê nayê.\n• Tu çawa di karê rojane de bi kar tînî û çawa daxwazên zelal (prompt) dinivîsî.\n• Bandora vê teknolojiyê li ser kar, bazirganî û civakê.\nKurs sê hefte ye: hefteya yekem jîriya çêkirî ya afirîner dide nasîn, hefteya duyem projeyên wê û hefteya sêyem bandora wê li ser bazirganî û civakê.\n\nJi bo kê ye?\nJi bo her kesî ye: karmend, xwendekar, mamoste û xwedîkar. Malpera kursê dibêje ku zanîna berê ya jîriya çêkirî û bernamesaziyê ne pêwîst e.\n\nDem û biha:\nDi kursê de 32 dersên vîdyoyî hene û hemû vîdyo bi hev re nêzî 5 saetan in. Malper dibêje ku kurs di 3 hefteyan de diqede, hefteyê 1 heta 2 saetan. Hemû vîdyo bi hesabekî asayî têne temaşekirin û pere jê nayê standin. Ezmûn, 6 erkên bi not û sertîfîkaya dawiyê tenê di plana Pro ya bi pere de ne. Kurs bi îngilîzî ye; ji bo xwendina malperê bişkoka wergerê ya gerokê bi kar bîne.\n\nTu çawa dest pê dikî? (Hesab pêwîst e)\n1. Here deeplearning.ai/courses/generative-ai-for-everyone û li ser Enroll Now bitikîne.\n2. Li ser Log In bitikîne, paşê Create account an Continue with Google hilbijêre.\n3. Piştî ku tu ketî hesabê xwe, li vîdyoya Welcome ya hefteya yekem temaşe bike.\n\nGava piştî vê: heke paşê tu bixwazî bernamesaziyê hîn bibî, kursa CS50 Python ya Zanîngeha Harvardê ku me berê da nasîn, destpêkeke baş e.\n\nBiceribîne: Îro li vîdyoya yekem temaşe bike, paşê ji chatbotekê bixwaze ku gotareke kurdî di sê hevokan de kurt bike.\n\n#JîriyaÇêkirî #YapayZeka #Fêrbûn #ÜretkenYapayZeka #PromptMühendisliği",
+   "telegram": "🎓.\nDi rêzeya kursên jîriya çêkirî de, vê carê kursa «Jîriya Çêkirî ya Afirîner ji bo Hemûyan» (Generative AI for Everyone) dinasînin. Dersan bi xwe Andrew Ng dide, damezrînerê DeepLearning.AI û yek ji damezrînerên Courserayê.\n\nTu çi hîn dibî?\n• Jîriya çêkirî ya afirîner (generative AI) çawa dixebite, çi jê tê û çi jê nayê.\n• Tu çawa di karê rojane de bi kar tînî û çawa daxwazên zelal (prompt) dinivîsî.\n• Bandora vê teknolojiyê li ser kar, bazirganî û civakê.\nKurs sê hefte ye: hefteya yekem jîriya çêkirî ya afirîner dide nasîn, hefteya duyem projeyên wê û hefteya sêyem bandora wê li ser bazirganî û civakê.\n\nJi bo kê ye?\nJi bo her kesî ye: karmend, xwendekar, mamoste û xwedîkar. Malpera kursê dibêje ku zanîna berê ya jîriya çêkirî û bernamesaziyê ne pêwîst e.\n\nDem û biha:\nDi kursê de 32 dersên vîdyoyî hene û hemû vîdyo bi hev re nêzî 5 saetan in. Malper dibêje ku kurs di 3 hefteyan de diqede, hefteyê 1 heta 2 saetan. Hemû vîdyo bi hesabekî asayî têne temaşekirin û pere jê nayê standin. Ezmûn, 6 erkên bi not û sertîfîkaya dawiyê tenê di plana Pro ya bi pere de ne. Kurs bi îngilîzî ye; ji bo xwendina malperê bişkoka wergerê ya gerokê bi kar bîne.\n\nGava piştî vê: heke paşê tu bixwazî bernamesaziyê hîn bibî, kursa CS50 Python ya Zanîngeha Harvardê ku me berê da nasîn, destpêkeke baş e.\n\nBiceribîne: Îro li vîdyoya yekem temaşe bike, paşê ji chatbotekê bixwaze ku gotareke kurdî di sê hevokan de kurt bike.",
+   "look": "d"
+  }
+ ]
+}
