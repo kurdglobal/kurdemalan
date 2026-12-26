@@ -1,0 +1,89 @@
+{
+ "video": "02-ai-fake-police-deepfake-kmr.mp4",
+ "brand": "ai4k",
+ "look": "frame",
+ "theme": "forest",
+ "move": "slide",
+ "music": {
+  "mood": "pulse",
+  "seed": 73
+ },
+ "lang": "kmr",
+ "source": "Philstar û FBI",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/s1_fakecop.jpg",
+   "pos": "72% 70%",
+   "credit": "Business Today",
+   "t": "Ev *polîs* ne polîsekî rastîn e",
+   "b": "Xapînok bi jîriya çêkirî rû û dengê polîsan çêdikin"
+  },
+  {
+   "photo": "photos/s2_nbi.jpg",
+   "pos": "50% 50%",
+   "credit": "Philstar",
+   "t": "Toreke wiha li *Fîlîpînê* hat girtin",
+   "b": "6 gumanbar hatin girtin û 22 kes hatin rizgarkirin.",
+   "p": "Dîsêmbir 2026"
+  },
+  {
+   "photo": "photos/s3_badges.jpg",
+   "pos": "40% 50%",
+   "credit": "Daily Tribune",
+   "t": "«Te qanûn şikandiye, *pere bide*»",
+   "b": "Bi rû û dengê çêkirî xwe wek efserên FBI nîşan didan.",
+   "p": "Nasnameyên sexte, Novêmbir"
+  },
+  {
+   "photo": "photos/s4_fbi.jpg",
+   "pos": "45% 50%",
+   "credit": "Wikimedia Commons",
+   "num": {
+    "v": 61000
+   },
+   "t": "gilî li ser polîs û karbidestên *sexte*",
+   "b": "Ziyan: zêdetirî 1.6 milyar dolar",
+   "p": "FBI, di 19 mehan de"
+  },
+  {
+   "photo": "photos/s5_hub.jpg",
+   "pos": "50% 50%",
+   "credit": "ABS-CBN News",
+   "t": "Karekî *sexte* li derveyî welêt",
+   "b": "Karkerek dibêje bi soza meaşê 1,200 dolarî hat anîn û pasaporta wî jê girtin."
+  },
+  {
+   "photo": "photos/s6_kiosk.jpg",
+   "pos": "70% 50%",
+   "credit": "Dallas Express",
+   "mark": "no",
+   "t": "FBI: polîs van tiştan *nake*",
+   "l": [
+    "Bi telefonê pere naxwaze",
+    "Bi diravê dîjîtal pere naxwaze",
+    "Agahiyên te yên taybet napirse"
+   ]
+  },
+  {
+   "photo": "photos/s7_police.jpg",
+   "pos": "50% 40%",
+   "credit": "Getty Images / Al Jazeera",
+   "t": "Heke bang li te kirin",
+   "mark": "ok",
+   "l": [
+    "Bangê qut bike",
+    "Hejmara fermî bi xwe bibîne",
+    "Li cem polîsan gilî bike"
+   ]
+  },
+  {
+   "k": "end",
+   "photo": "photos/s8_phone.jpg",
+   "pos": "50% 40%",
+   "credit": "Yle",
+   "t": "Heta niha kesekî bi navê polîs bang li te kiriye?",
+   "b": "Ezmûna xwe di şîroveyan de binivîse"
+  }
+ ]
+}
