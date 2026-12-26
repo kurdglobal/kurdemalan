@@ -1,0 +1,107 @@
+{
+ "video": "01-sternsinger-in-alman.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "panel",
+ "theme": "gold",
+ "move": "rise",
+ "music": {
+  "mood": "warm",
+  "seed": 137
+ },
+ "source": "sternsinger.de",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/sts-altoetting.jpg",
+   "pos": "50% 40%",
+   "credit": "muenchen.de",
+   "t": "لەم ڕۆژانەدا منداڵانێک بە *تاج و ئەستێرە* لە دەرگا دەدەن",
+   "b": "پێیان دەڵێن {Sternsinger}",
+   "kmr": {
+    "t": "Van rojan zarok bi *tac û stêrk* li deriyan dixin",
+    "b": "Ji wan re dibêjin Sternsinger"
+   }
+  },
+  {
+   "photo": "photos/sts-kirche.jpg",
+   "pos": "50% 50%",
+   "credit": "schwaebische.de",
+   "t": "*300 هەزار* منداڵ و گەنج",
+   "b": "لە 27ی دیسەمبەرەوە تا ناوەڕاستی جانیوەری ماڵ بە ماڵ دەگەڕێن",
+   "kmr": {
+    "t": "*300 hezar* zarok û ciwan",
+    "b": "Ji 27ê Dîsêmbir heta nîvê Cenyûwerî mal bi mal digerin"
+   }
+  },
+  {
+   "photo": "photos/sts-neumarkt.jpg",
+   "pos": "40% 50%",
+   "credit": "DALIBRI / Wikimedia Commons",
+   "n": 1,
+   "t": "وەک *3 پاشاکە* جل دەپۆشن",
+   "b": "ئەستێرەیەک هەڵدەگرن و لە بەر دەرگا گۆرانی دەڵێن",
+   "kmr": {
+    "t": "Wek *3 padîşahan* cil li xwe dikin",
+    "b": "Stêrkekê hildigirin û li ber deriyan stranan dibêjin"
+   }
+  },
+  {
+   "photo": "photos/sts-tuer.jpg",
+   "pos": "100% 20%",
+   "credit": "Triplec85 / Wikimedia Commons",
+   "n": 2,
+   "t": "نووسینی *{C+M+B}* لەسەر دەرگا",
+   "l": [
+    "واتە «مەسیح بەرەکەت بخاتە ئەم ماڵەوە»",
+    "تەنیا ئەگەر خاوەن ماڵ بیەوێت"
+   ],
+   "kmr": {
+    "t": "Nivîsa *C+M+B* li ser derî",
+    "l": [
+     "Yanî «Bila Mesîh bereketê bide vê malê»",
+     "Tenê heke xwediyê malê bixwaze"
+    ]
+   },
+   "size": "125%"
+  },
+  {
+   "photo": "photos/sts-spende.jpg",
+   "pos": "35% 50%",
+   "credit": "baden-wuerttemberg.de",
+   "n": 3,
+   "t": "پارە بۆ *منداڵانی هەژار*",
+   "b": "پارەکە دەچێتە نزیکەی 600 پڕۆژەی منداڵان لە جیهاندا",
+   "p": "ساڵی 2026: زیاتر لە 47 ملیۆن یۆرۆ",
+   "kmr": {
+    "t": "Pere ji bo *zarokên hejar*",
+    "b": "Pere diçe nêzîkî 600 projeyên zarokan li cîhanê",
+    "p": "Sala 2026an: zêdetirî 47 mîlyon euro"
+   }
+  },
+  {
+   "photo": "photos/sts-6jan.jpg",
+   "pos": "60% 50%",
+   "credit": "volksstimme.de",
+   "n": 4,
+   "t": "*6ی جانیوەری*: جەژنی 3 پاشاکە",
+   "b": "لە بادن-ڤورتەمبێرگ، بایەرن و زاکسن-ئانهاڵت پشووی فەرمییە",
+   "kmr": {
+    "t": "*6ê Cenyûwerî*: cejna 3 padîşahan",
+    "b": "Li Baden-Württemberg, Bayern û Sachsen-Anhalt betlaneya fermî ye"
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/sts-heidelberg.jpg",
+   "pos": "50% 50%",
+   "credit": "heidelberg.de / Philipp Rothe",
+   "t": "ئایا {Sternsinger} هاتوونەتە بەر دەرگای ماڵی ئێوە؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Gelo Sternsinger hatine ber deriyê mala we?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
