@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-27",
+ "account": "ai4k",
+ "brand": "ai4k",
+ "posts": [
+  {
+   "slug": "course-microsoft-genai-beginners",
+   "category": "learn",
+   "subject": "course",
+   "lang": "ckb",
+   "look": "e",
+   "photo": {
+    "file": "photos/01.jpg",
+    "pos": "12% 50%",
+    "credit": "Photo: Microsoft / GitHub",
+    "source": "https://github.com/microsoft/generative-ai-for-beginners"
+   },
+   "source_url": "https://github.com/microsoft/generative-ai-for-beginners",
+   "source_name_orig": "Microsoft",
+   "source_name": "مایکرۆسۆفت",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "کۆرسی مایکرۆسۆفت (Microsoft) بە 21 وانە دروستکردنی ئەپی ژیریی دەستکرد فێر دەکات",
+   "points": [
+    "وانەکان لە گیتهەب (GitHub)دا بۆ هەمووان کراوەن",
+    "7 وانە بۆ ئەو کەسانەیە کە کۆد نانووسن",
+    "وانەکان بە فارسی و تورکیش وەرگێڕدراون"
+   ],
+   "signup": {
+    "url": "https://github.com/microsoft/generative-ai-for-beginners",
+    "account": false,
+    "course_url": "https://github.com/microsoft/generative-ai-for-beginners",
+    "ckb": [
+     "پەڕەی کۆرسەکە بکەرەوە؛ بۆ خوێندنەوە هەژمار پێویست نییە.",
+     "لە خشتەی Lessons وانەی 01 (Introduction to Generative AI and LLMs) بکەرەوە.",
+     "بۆ تاقیکردنەوەی کۆدەکان هەژمارێکی گیتهەب (GitHub) دروست بکە و دوگمەی Fork دابگرە."
+    ],
+    "kmr": [
+     "Rûpela kursê veke; ji bo xwendinê hesab ne pêwîst e.",
+     "Di tabloya Lessons de dersa 01 (Introduction to Generative AI and LLMs) veke.",
+     "Ji bo ceribandina kodan hesabekî GitHubê çêke û li ser bişkoka Fork bitikîne."
+    ]
+   },
+   "slides": [
+    {
+     "title": "پێنج وانەی یەکەم چی فێر دەکەن؟",
+     "photo": {
+      "file": "photos/02.jpg",
+      "credit": "Photo: Microsoft / GitHub",
+      "source": "https://github.com/microsoft/generative-ai-for-beginners/tree/main/04-prompt-engineering-fundamentals"
+     },
+     "points": [
+      "ژیریی دەستکردی بەرهەمهێن دەناسێنن",
+      "جیاوازیی نێوان مۆدێلەکان ڕوون دەکەنەوە",
+      "نووسینی داوای باش (prompt) فێر دەکەن"
+     ]
+    },
+    {
+     "title": "چۆن دەست پێ دەکەیت؟",
+     "photo": {
+      "file": "photos/03.jpg",
+      "credit": "Photo: botmonster.com",
+      "source": "https://botmonster.com/ai/microsoft-generative-ai-for-beginners-course/"
+     },
+     "points": [
+      "پەڕەی کۆرسەکە لە گیتهەب بکەرەوە",
+      "لە وانەی یەکەمەوە دەست پێ بکە",
+      "بۆ کۆدنووسین هەژمارێک دروست بکە"
+     ]
+    }
+   ],
+   "caption": "🎓.\nڕۆژی 23ی دیسەمبەر کۆرسی ئەیجێنتی مایکرۆسۆفتمان ناساند. پەڕەی ئەو کۆرسە دەڵێت ئەگەر بۆ یەکەم جار بە ژیریی دەستکرد شتێک دروست دەکەیت، سەرەتا کۆرسی «ژیریی دەستکردی بەرهەمهێن بۆ سەرەتاکاران» (Generative AI for Beginners) بخوێنە. ئەمڕۆ ئەم کۆرسەی مایکرۆسۆفت (Microsoft) دەناسێنین.\n\nچی فێر دەبیت؟\nکۆرسەکە 21 وانەیە و وانەیەکی ئامادەکاریشی هەیە. هەندێک وانە بیرۆکەیەک ڕوون دەکەنەوە (Learn) و هەندێکیان بە نموونەی کۆدی پایتۆن (Python) و تایپسکریپت (TypeScript) شتێک دروست دەکەن (Build). فێر دەبیت ژیریی دەستکردی بەرهەمهێن چییە و مۆدێلە زمانییە گەورەکان چۆن کار دەکەن، چۆن داوای باش (prompt) دەنووسیت، چۆن بە بەرپرسیارییەوە بەکاری دەهێنیت، و چۆن ئەپی چەت، گەڕان و دروستکردنی وێنە دروست دەکەیت. 18 وانە ڤیدیۆیەکی کورتیشیان هەیە.\n\nبۆ کێیە؟\nڕێنمایی کۆرسەکە 7 وانە بۆ ئەوانە پێشنیار دەکات کە کۆد نانووسن یان کەم دەنووسن. بۆ وانەکانی دروستکردن، زانینی سەرەتایی پایتۆن یان تایپسکریپت یارمەتیت دەدات.\n\nکات و تێچوو:\nمایکرۆسۆفت ئەمەی بە کۆرسێکی خۆڕایی ناساندووە و بۆ خوێندنەوەی وانەکان هەژماریش پێویست نییە. پەڕەکە باسی کاتی دیاریکراو و بڕوانامە ناکات. ئەگەر کۆدەکان بە مۆدێلێکی هەوری کار پێ بکەیت، لەوانەیە ئەو کۆمپانیایە پارە وەربگرێت. کۆرسەکە بە ئینگلیزییە، بەڵام وەرگێڕانی فارسی و تورکیشی هەیە.\n\nچۆن دەست پێ دەکەیت؟ (بۆ خوێندنەوە هەژمار پێویست نییە)\n1. بچۆ github.com/microsoft/generative-ai-for-beginners.\n2. لە خشتەی Lessons وانەی 01 (Introduction to Generative AI and LLMs) بکەرەوە.\n3. بۆ تاقیکردنەوەی کۆدەکان، هەژمارێکی گیتهەب (GitHub) دروست بکە و دوگمەی Fork دابگرە.\n\nهەنگاوی دواتر: دوای ئەم کۆرسە، کۆرسی ئەیجێنتی مایکرۆسۆفت کە پێشتر ناساندمان، باشترین هەنگاوە.\n\nتاقی بکەوە: ئەمڕۆ ڤیدیۆی وانەی یەکەم ببینە، پاشان بە سێ ڕستە بنووسە مۆدێلی زمانیی گەورە چییە.\n\n#ژیریی_دەستکرد #هوش_مصنوعی #مایکروسافت #آموزش_هوش_مصنوعی #پایتون",
+   "telegram": "🎓.\nڕۆژی 23ی دیسەمبەر کۆرسی ئەیجێنتی مایکرۆسۆفتمان ناساند. پەڕەی ئەو کۆرسە دەڵێت ئەگەر بۆ یەکەم جار بە ژیریی دەستکرد شتێک دروست دەکەیت، سەرەتا کۆرسی «ژیریی دەستکردی بەرهەمهێن بۆ سەرەتاکاران» (Generative AI for Beginners) بخوێنە. ئەمڕۆ ئەم کۆرسەی مایکرۆسۆفت (Microsoft) دەناسێنین.\n\nچی فێر دەبیت؟\nکۆرسەکە 21 وانەیە و وانەیەکی ئامادەکاریشی هەیە. هەندێک وانە بیرۆکەیەک ڕوون دەکەنەوە (Learn) و هەندێکیان بە نموونەی کۆدی پایتۆن (Python) و تایپسکریپت (TypeScript) شتێک دروست دەکەن (Build). فێر دەبیت ژیریی دەستکردی بەرهەمهێن چییە و مۆدێلە زمانییە گەورەکان چۆن کار دەکەن، چۆن داوای باش (prompt) دەنووسیت، چۆن بە بەرپرسیارییەوە بەکاری دەهێنیت، و چۆن ئەپی چەت، گەڕان و دروستکردنی وێنە دروست دەکەیت. 18 وانە ڤیدیۆیەکی کورتیشیان هەیە.\n\nبۆ کێیە؟\nڕێنمایی کۆرسەکە 7 وانە بۆ ئەوانە پێشنیار دەکات کە کۆد نانووسن یان کەم دەنووسن. بۆ وانەکانی دروستکردن، زانینی سەرەتایی پایتۆن یان تایپسکریپت یارمەتیت دەدات.\n\nکات و تێچوو:\nمایکرۆسۆفت ئەمەی بە کۆرسێکی خۆڕایی ناساندووە و بۆ خوێندنەوەی وانەکان هەژماریش پێویست نییە. پەڕەکە باسی کاتی دیاریکراو و بڕوانامە ناکات. ئەگەر کۆدەکان بە مۆدێلێکی هەوری کار پێ بکەیت، لەوانەیە ئەو کۆمپانیایە پارە وەربگرێت. کۆرسەکە بە ئینگلیزییە، بەڵام وەرگێڕانی فارسی و تورکیشی هەیە.\n\nهەنگاوی دواتر: دوای ئەم کۆرسە، کۆرسی ئەیجێنتی مایکرۆسۆفت کە پێشتر ناساندمان، باشترین هەنگاوە.\n\nتاقی بکەوە: ئەمڕۆ ڤیدیۆی وانەی یەکەم ببینە، پاشان بە سێ ڕستە بنووسە مۆدێلی زمانیی گەورە چییە.",
+   "layout": "panel"
+  },
+  {
+   "slug": "course-microsoft-genai-beginners",
+   "category": "learn",
+   "subject": "course",
+   "lang": "kmr",
+   "look": "e",
+   "photo": {
+    "file": "photos/01.jpg",
+    "pos": "12% 50%",
+    "credit": "Photo: Microsoft / GitHub",
+    "source": "https://github.com/microsoft/generative-ai-for-beginners"
+   },
+   "source_url": "https://github.com/microsoft/generative-ai-for-beginners",
+   "source_name_orig": "Microsoft",
+   "source_name": "Microsoft",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Kursa Microsoftê bi 21 dersan çêkirina sepanên jîriya çêkirî hîn dike",
+   "points": [
+    "Ders li GitHubê ji bo hemûyan vekirî ne",
+    "7 ders ji bo kesên ne bernamesaz in",
+    "Ders bi farisî û tirkî hatine wergerandin"
+   ],
+   "slides": [
+    {
+     "title": "Pênc dersên pêşîn çi hîn dikin?",
+     "photo": {
+      "file": "photos/02.jpg",
+      "credit": "Photo: Microsoft / GitHub",
+      "source": "https://github.com/microsoft/generative-ai-for-beginners/tree/main/04-prompt-engineering-fundamentals"
+     },
+     "points": [
+      "Jîriya çêkirî ya afirîner didin nasîn",
+      "Ferqa di navbera modelan de rave dikin",
+      "Nivîsîna daxwazên baş (prompt) hîn dikin"
+     ]
+    },
+    {
+     "title": "Tu çawa dest pê dikî?",
+     "photo": {
+      "file": "photos/03.jpg",
+      "credit": "Photo: botmonster.com",
+      "source": "https://botmonster.com/ai/microsoft-generative-ai-for-beginners-course/"
+     },
+     "points": [
+      "Rûpela kursê li GitHubê veke",
+      "Ji dersa yekem dest pê bike",
+      "Ji bo ceribandina kodê hesabekî çêke"
+     ]
+    }
+   ],
+   "caption": "🎓.\nMe di 23ê Dîsêmbir de kursa agentan ya Microsoftê da nasîn. Rûpela wê kursê dibêje heke cara te ya yekem e ku bi jîriya çêkirî tiştekî çêdikî, pêşî kursa «Jîriya Çêkirî ya Afirîner ji bo Destpêkeran» (Generative AI for Beginners) bixwîne. Îro em vê kursa Microsoftê didin nasîn.\n\nTu çi hîn dibî?\nKurs ji 21 dersan û dersekê amadekariyê pêk tê. Hin ders ramanekê rave dikin (Learn), hinên din jî bi mînakên kodê yên Python û TypeScript tiştekî çêdikin (Build). Tu hîn dibî jîriya çêkirî ya afirîner çi ye û modelên mezin ên zimanî çawa dixebitin, tu çawa daxwazên baş (prompt) dinivîsî, çawa bi berpirsiyarî bi kar tînî, û çawa sepanên chatê, lêgerînê û çêkirina wêneyan ava dikî. 18 dersan vîdyoyeke kurt jî heye.\n\nJi bo kê ye?\nRêbera kursê 7 dersan ji bo kesên ku kod nanivîsin an kêm dinivîsin pêşniyar dike. Ji bo dersên Build, zanîna destpêkê ya Python an TypeScriptê alîkariya te dike.\n\nDem û biha:\nMicrosoft ev kurs wek kurseke belaş daye nasîn û ji bo xwendina dersan hesab jî ne pêwîst e. Rûpel behsa demeke diyar û sertîfîkayê nake. Heke tu kodan bi modeleke ewrî bixebitînî, dibe ku ew şirket pere bixwaze. Kurs bi îngilîzî ye, lê wergera wê ya farisî û tirkî jî heye.\n\nTu çawa dest pê dikî? (Ji bo xwendinê hesab ne pêwîst e)\n1. Here github.com/microsoft/generative-ai-for-beginners.\n2. Di tabloya Lessons de dersa 01 (Introduction to Generative AI and LLMs) veke.\n3. Ji bo ceribandina kodan, hesabekî GitHubê çêke û li ser bişkoka Fork bitikîne.\n\nGava piştî vê: piştî vê kursê, kursa agentan ya Microsoftê ku me berê da nasîn, gava herî baş e.\n\nBiceribîne: Îro li vîdyoya dersa yekem temaşe bike, paşê di sê hevokan de binivîse ka modeleke mezin a zimanî çi ye.\n\n#JîriyaÇêkirî #Fêrbûn #YapayZeka #YapayZekaEğitimi #Microsoft",
+   "telegram": "🎓.\nMe di 23ê Dîsêmbir de kursa agentan ya Microsoftê da nasîn. Rûpela wê kursê dibêje heke cara te ya yekem e ku bi jîriya çêkirî tiştekî çêdikî, pêşî kursa «Jîriya Çêkirî ya Afirîner ji bo Destpêkeran» (Generative AI for Beginners) bixwîne. Îro em vê kursa Microsoftê didin nasîn.\n\nTu çi hîn dibî?\nKurs ji 21 dersan û dersekê amadekariyê pêk tê. Hin ders ramanekê rave dikin (Learn), hinên din jî bi mînakên kodê yên Python û TypeScript tiştekî çêdikin (Build). Tu hîn dibî jîriya çêkirî ya afirîner çi ye û modelên mezin ên zimanî çawa dixebitin, tu çawa daxwazên baş (prompt) dinivîsî, çawa bi berpirsiyarî bi kar tînî, û çawa sepanên chatê, lêgerînê û çêkirina wêneyan ava dikî. 18 dersan vîdyoyeke kurt jî heye.\n\nJi bo kê ye?\nRêbera kursê 7 dersan ji bo kesên ku kod nanivîsin an kêm dinivîsin pêşniyar dike. Ji bo dersên Build, zanîna destpêkê ya Python an TypeScriptê alîkariya te dike.\n\nDem û biha:\nMicrosoft ev kurs wek kurseke belaş daye nasîn û ji bo xwendina dersan hesab jî ne pêwîst e. Rûpel behsa demeke diyar û sertîfîkayê nake. Heke tu kodan bi modeleke ewrî bixebitînî, dibe ku ew şirket pere bixwaze. Kurs bi îngilîzî ye, lê wergera wê ya farisî û tirkî jî heye.\n\nGava piştî vê: piştî vê kursê, kursa agentan ya Microsoftê ku me berê da nasîn, gava herî baş e.\n\nBiceribîne: Îro li vîdyoya dersa yekem temaşe bike, paşê di sê hevokan de binivîse ka modeleke mezin a zimanî çi ye.",
+   "layout": "panel"
+  }
+ ]
+}
