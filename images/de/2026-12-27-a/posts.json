@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-27",
+ "brand": "de",
+ "account": "de",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "winterreifenpflicht-bussgeld-alpine-symbol-guide",
+   "category": "germany",
+   "region": "de",
+   "subject": "law",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: ruv.de",
+    "source": "https://www.ruv.de/kfz-versicherung/magazin/rund-ums-auto/winterreifen-drohende-bussgelder-und-probleme-mit-der-versicherung"
+   },
+   "source_url": "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/winterreifenpflicht/",
+   "source_name_orig": "ADAC",
+   "source_name": "یانەی ئۆتۆمبێلی ئاڵمان (ADAC)",
+   "sources": [
+    "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/winterreifenpflicht/"
+   ],
+   "title": "شۆفێری بێ تایەی زستانە لەسەر بەفر 60 یۆرۆ غەرامە دەکرێت",
+   "highlight": "60 یۆرۆ",
+   "caption": "❄️.\nلە ئاڵمان (Deutschland) کاتێک بەفر، شەختە یان بەفری تواوە لەسەر ڕێگایە، تایەی زستانە (Winterreifen) بە یاسا پێویستە. ئەم یاسایە بە بەروار نییە، بە باری ڕێگایە. قسەی «لە ئۆکتۆبەرەوە تا ئیستەر» تەنیا ئامۆژگارییە.\n\nهەر 4 تایەکە دەبێت تایەی زستانە بن. تایەی هەموو وەرزەکانیش (Ganzjahresreifen) ڕێگەپێدراوە، بەو مەرجەی نیشانەی چیا و بەفری (Alpine-Symbol) لەسەر بێت. ئەو تایانەی تەنیا نیشانەی M+Sیان لەسەرە بەس نین.\n\nغەرامە:\nشۆفێر: 60 یۆرۆ و 1 خاڵی سزا (Punkt in Flensburg)\nئەگەر ڕێگای لە کەسانی تر گرت: 80 یۆرۆ و 1 خاڵ\nخاوەنی ئۆتۆمبێلیش (Halter) دەتوانرێت بە 75 یۆرۆ و 1 خاڵ غەرامە بکرێت.\n\nئەگەر بە تایەی هاوینە ڕووداوێکت کرد، بیمەی کاسکۆ (Kasko) دەتوانێت پارەی کەمتر بدات. ئەگەر تاوانی ڕووداوەکەش هی تۆ نەبوو، لەوانەیە بیمەی لایەنەکەی تر بەشێک لە تاوانەکە بخاتە سەر تۆ.\n\nیاسا لانیکەم 1.6 میلیمیتر قووڵیی هێڵەکانی تایە دەخوازێت، بەڵام ADAC بۆ زستان لانیکەم 4 میلیمیتر پێشنیار دەکات، و گۆڕینی تایەی زستانە دوای 6 ساڵ.",
+   "kmr": {
+    "title": "Ajotina bê tekerên zivistanê li ser berfê 60 euro ceza ye",
+    "highlight": "60 euro",
+    "source_name": "ADAC",
+    "caption": "❄️.\nLi Alman (Deutschland) dema ku berf, qeşa an berfa heliyayî li ser rê be, tekerên zivistanê (Winterreifen) bi qanûnê pêwîst in. Ev ne bi rojjimêrê ve, bi rewşa rê ve girêdayî ye. Gotina «ji Oktobirê heta Paskalyayê» tenê şîretek e.\n\nDivê her 4 teker jî yên zivistanê bin. Tekerên hemû demsalan (Ganzjahresreifen) jî dibin, bi şertê ku nîşana çiya û berfê (Alpine-Symbol) li ser wan hebe. Tekerên ku tenê nîşana M+S li ser wan heye têrê nakin.\n\nCeza:\nAjokar: 60 euro û 1 xala cezayê (Punkt in Flensburg)\nHeke rê li kesên din bigire: 80 euro û 1 xal\nXwediyê otomobîlê (Halter) jî dikare bi 75 euro û 1 xalê were cezakirin.\n\nHeke tu bi tekerên havînê bibî sedema qezayekê, sîgorteya Kasko dikare kêmtir pere bide. Heke qeza ne ji ber te be jî, dibe ku sîgorteya aliyê din beşekê ji sûcê bixe ser te.\n\nQanûn kûrahiya profîla tekerê herî kêm 1.6 mm dixwaze, lê ADAC ji bo zivistanê herî kêm 4 mm pêşniyar dike, û guhertina tekerên zivistanê piştî 6 salan.\n\n#Winterreifen #Deutschland #کوردانی_ئاڵمان #KurdênAlman #Kurd"
+   },
+   "slides": [
+    {
+     "title": "کەی پێویستە؟",
+     "text": "لە بەفر و شەختەدا، هەر 4 تایە",
+     "kmr": {
+      "title": "Kengî pêwîst e?",
+      "text": "Di berf û qeşayê de, her 4 teker"
+     },
+     "photo": {
+      "file": "photos/02.jpg",
+      "credit": "Photo: netzwelt.de",
+      "source": "https://www.netzwelt.de/autoreifen/alpine-symbol-erklaert.html"
+     }
+    },
+    {
+     "title": "کام تایە؟",
+     "text": "تەنیا بە نیشانەی چیا و بەفر",
+     "kmr": {
+      "title": "Kîjan teker?",
+      "text": "Tenê bi nîşana çiya û berfê"
+     },
+     "photo": {
+      "file": "photos/03.jpg",
+      "pos": "96% 50%",
+      "credit": "Photo: ADAC",
+      "source": "https://www.adac.de/news/auto-winterreifen-neue-regel-oktober/"
+     }
+    },
+    {
+     "title": "غەرامە",
+     "text": "شۆفێر 60، خاوەنی ئۆتۆمبێل 75 یۆرۆ",
+     "kmr": {
+      "title": "Ceza",
+      "text": "Ajokar 60, xwediyê otomobîlê 75 euro"
+     },
+     "photo": {
+      "file": "photos/04.jpg",
+      "credit": "Photo: autobild.de",
+      "source": "https://www.autobild.de/artikel/winterreifenpflicht-regeln-und-strafen-1271774.html"
+     }
+    },
+    {
+     "title": "قووڵیی هێڵەکانی تایە",
+     "text": "بە یاسا 1.6، باشتر 4 میلیمیتر",
+     "kmr": {
+      "title": "Kûrahiya profîla tekerê",
+      "text": "Qanûn 1.6 mm, baştir 4 mm"
+     },
+     "photo": {
+      "file": "photos/05.jpg",
+      "credit": "Photo: t-online.de",
+      "source": "https://www.t-online.de/mobilitaet/reifen/id_100070812/mindestprofiltiefe-bei-reifen-das-muessen-sie-wissen.html"
+     }
+    }
+   ]
+  }
+ ]
+}
