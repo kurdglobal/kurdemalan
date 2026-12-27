@@ -1,0 +1,104 @@
+{
+ "video": "01-translink-new-years-eve-2026.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "frame",
+ "theme": "snow",
+ "move": "zoom",
+ "music": {
+  "mood": "lift",
+  "seed": 3112
+ },
+ "source": "TransLink",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/gate.jpg",
+   "pos": "50% 60%",
+   "credit": "Wikimedia Commons",
+   "t": "شەوی سەری ساڵ دەروازەکانی سکایترەین *کراوە* دەمێننەوە",
+   "b": "پێنجشەممە 31ی دیسەمبەر، لە 5ی ئێوارەوە تا 5ی بەیانی",
+   "kmr": {
+    "t": "Şeva sersalê deriyên SkyTrainê *vekirî* dimînin",
+    "b": "Pêncşem 31ê Dîsêmbir, ji 5ê êvarê heta 5ê sibê"
+   }
+  },
+  {
+   "photo": "photos/bus.jpg",
+   "pos": "50% 50%",
+   "credit": "Wikimedia Commons",
+   "num": {
+    "v": 63,
+    "pre": "",
+    "suf": ""
+   },
+   "t": "*ئۆتۆبوسی زیاتر* دێنە سەر ڕێگا",
+   "b": "پارەی سواربوون لە هیچ کەسێک وەرناگیرێت و پێویستت بە کارتی کۆمپاس نییە.",
+   "kmr": {
+    "t": "*Otobusên zêdetir* derdikevin rê",
+    "b": "Pereyê siwarbûnê ji kesî nayê standin û pêwîstî bi karta Compassê nîne."
+   }
+  },
+  {
+   "photo": "photos/train.jpg",
+   "pos": "60% 50%",
+   "credit": "Wikimedia Commons",
+   "t": "*دوایین* سکایترەین لە واتەرفرۆنتەوە",
+   "l": [
+    "کینگ جۆرج: 2:16ی بەیانی",
+    "ڕیچمەند: 2:15ی بەیانی",
+    "فڕۆکەخانە: 2:05ی بەیانی"
+   ],
+   "kmr": {
+    "t": "SkyTraina *dawî* ji Waterfrontê",
+    "l": [
+     "King George: 2:16ê sibê",
+     "Richmond: 2:15ê sibê",
+     "Balafirgeh: 2:05ê sibê"
+    ]
+   }
+  },
+  {
+   "photo": "photos/seabus4.jpg",
+   "pos": "55% 40%",
+   "credit": "Wikimedia Commons",
+   "t": "*سیبەس* تا 2:22ی بەیانی",
+   "l": [
+    "تا 1:22 هەر 15 خولەک جارێک",
+    "پاشان هەر نیو کاتژمێر جارێک"
+   ],
+   "p": "دوای ئەوە ئۆتۆبوسەکانی شەو کار دەکەن",
+   "kmr": {
+    "t": "*SeaBus* heta 2:22ê sibê",
+    "l": [
+     "Heta 1:22ê her 15 deqeyan carekê",
+     "Paşê her nîv saetê carekê"
+    ],
+    "p": "Paşê otobusên şevê dixebitin"
+   }
+  },
+  {
+   "photo": "photos/seabus3.jpg",
+   "pos": "50% 40%",
+   "credit": "Wikimedia Commons",
+   "t": "*کارمەندی زیاتر* لە وێستگەکاندا",
+   "b": "کارمەندانی سکایترەین و پۆلیسی هاتوچۆی گشتی یارمەتیی سەرنشینان دەدەن.",
+   "kmr": {
+    "t": "*Karmendên zêdetir* li stasyonan",
+    "b": "Karmendên SkyTrainê û polîsên veguhestina giştî alîkariya rêwiyan dikin."
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/skyline.jpg",
+   "pos": "50% 50%",
+   "credit": "Wikimedia Commons",
+   "t": "شەوی سەری ساڵ لە کوێ دەبیت؟",
+   "b": "بۆمان لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Şeva sersalê tu yê li ku bî?",
+    "b": "Ji me re di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
