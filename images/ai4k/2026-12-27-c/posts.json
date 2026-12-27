@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-27",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "openai-bsd-full-proof",
+   "subject": "news",
+   "category": "ai-news",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Dado Ruvic / Reuters / latintimes.com",
+    "source": "https://www.latintimes.com/openai-bsd-proof-48-software-checks-603201"
+   },
+   "source_url": "https://github.com/openai/math/blob/main/history.md",
+   "source_name_orig": "OpenAI",
+   "look": "d",
+   "lang": "ckb",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "ئۆپن ئەی‌ئای (OpenAI) بەڵگەی مەسەلەیەکی ملیۆن دۆلاریی بیرکاری بڵاو کردەوە",
+   "points": [
+    "مۆدێلێکی ژیریی دەستکرد بەڵگەکەی نووسیوە",
+    "پەیمانگای کلەی (Clay) خەڵاتی یەک ملیۆن دۆلاری بۆ داناوە",
+    "پسپۆڕانی بیرکاری هێشتا هەڵیان نەسەنگاندووە"
+   ],
+   "source_name": "ئۆپن ئەی‌ئای",
+   "caption": "🧮.\nئۆپن ئەی‌ئای (OpenAI) ئەم هەفتەیە هەشت نووسراوی نوێی بیرکاریی بڵاو کردەوە. دەڵێت مۆدێلێکی بڵاونەکراوەی خۆی بەڵگەی تەواوی «گریمانەی بێرچ و سوینەرتن دایەر»ی (Birch and Swinnerton-Dyer) نووسیوە.\n\nئەم گریمانەیە یەکێکە لەو حەوت مەسەلە گەورەیەی بیرکاری کە پەیمانگای کلەی (Clay) لە ساڵی 2000ەوە خەڵاتی یەک ملیۆن دۆلاری بۆ چارەسەری هەر یەکەیان داناوە. تا ئێستا تەنها یەکێکیان بە فەرمی چارەسەر کراوە.\n\nمەسەلەکە چییە؟\nباسی جۆرێک هاوکێشەی بیرکاری دەکات کە پێی دەڵێن چەماوەی ئێلیپتیکی (elliptic curve)، وەک y² = x³ + ax + b. گریمانەکە دەڵێت ڕێگایەکی تایبەت هەیە بۆ ئەوەی بزانرێت ئایا هاوکێشەکە چارەسەری بێ کۆتای بە ژمارەی کەرتی هەیە یان نا.\n\nچی نوێیە؟\nلە 19ی دیسەمبەردا کۆمپانیاکە بەڵگەی بەشی یەکەمی گریمانەکەی بڵاو کردبووەوە. ئێستا دەڵێت بەشی دووەمیشی سەلماندووە، هەم بۆ ئەم هاوکێشانە و هەم بۆ جۆرێکی فراوانتریان.\n\nچی پشتڕاست کراوەتەوە؟\nهەروەها بەڵگەکان بە زمانی لین (Lean) نووسراونەتەوە، کە کۆمپیوتەر دەتوانێت هەنگاو بە هەنگاو بیانپشکنێت. بەڵام ئۆپن ئەی‌ئای خۆی دەڵێت یەکێک لە هەنگاوەکانی کارە نوێیەکە پشت بە ئەنجامێک دەبەستێت کە لە دەرەوەی لین ماوەتەوە. نووسراوەکانیشی بە «داتای خاوی توێژینەوە» ناو دەبات و بڕیاری کۆتایی بۆ پسپۆڕانی بیرکاری بەجێ دەهێڵێت.\n\nبیرکاریزانی پۆڵەندی بارتۆش ناسکرێنتسکی (Bartosz Naskręcki) دوای بەشی یەکەم بە گۆڤاری کوانتای (Quanta) گوتبوو ئەمە «قووڵترین دۆزینەوەی تیۆری ژمارەکانە لە چەندین ساڵدا».\n\nخەڵاتەکە:\nپەیمانگای کلەی بۆ پێدانی خەڵاتەکە سێ مەرجی هەیە: بەڵگەکە لە شوێنێکی پەسەندکراو بڵاو بکرێتەوە، لانیکەم دوو ساڵ تێپەڕێت و پسپۆڕانی بیرکاریی جیهان بە گشتی قبووڵی بکەن.\n\nبۆچی گرنگە؟\nئەگەر پسپۆڕان بەڵگەکە پشتڕاست بکەنەوە، ژیریی دەستکرد وەڵامی یەکێک لە گەورەترین پرسیارەکانی بیرکاریی داوەتەوە. ئەمەش نیشان دەدات کە ژیریی دەستکرد لە توێژینەوەی زانستیدا دەبێتە هاوکارێکی بەهێز.\n\n#ژیریی_دەستکرد #بیرکاری #هوش_مصنوعی #ریاضیات #ریاضی",
+   "layout": "panel"
+  },
+  {
+   "slug": "openai-bsd-full-proof",
+   "subject": "news",
+   "category": "ai-news",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Dado Ruvic / Reuters / latintimes.com",
+    "source": "https://www.latintimes.com/openai-bsd-proof-48-software-checks-603201"
+   },
+   "source_url": "https://github.com/openai/math/blob/main/history.md",
+   "source_name_orig": "OpenAI",
+   "look": "d",
+   "lang": "kmr",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "OpenAI îspata pirseke matematîkê ya milyon dolarî weşand",
+   "points": [
+    "Modeleke jîriya çêkirî îspat nivîsandiye",
+    "Enstîtuya Clay yek milyon dolar xelat daniye",
+    "Pisporên matematîkê hê îspat nenirxandiye"
+   ],
+   "source_name": "OpenAI",
+   "caption": "🧮.\nOpenAI vê hefteyê heşt nivîsarên nû yên matematîkê weşandin. Dibêje ku modeleke wê ya hê neweşandî îspata temam a «texmîna Birch û Swinnerton-Dyer» nivîsandiye.\n\nEv texmîn yek ji wan heft pirsên mezin ên matematîkê ye ku Enstîtuya Clay ji sala 2000an ve ji bo çareseriya her yekê xelateke yek milyon dolarî daniye. Heta niha tenê yek ji wan bi fermî hatiye çareserkirin.\n\nPirs çi ye?\nBehsa cureyekî hevkêşeyên matematîkê dike ku jê re «kevana elîptîk» (elliptic curve) tê gotin, wek y² = x³ + ax + b. Li gorî texmînê, rêyeke taybet heye ku mirov bizane ka hevkêşe bêdawî çareseriyên bi hejmarên kesrî hene an na.\n\nÇi nû ye?\nDi 19ê Dîsêmbir de şirketê îspata beşa yekem a texmînê weşandibû. Niha dibêje ku beşa duyem jî îspat kiriye, hem ji bo van hevkêşeyan hem jî ji bo cureyekî firehtir.\n\nÇi hatiye piştrastkirin?\nÎspat bi zimanê Lean jî hatine nivîsandin, ku kompîtur dikare gav bi gav kontrol bike. Lê OpenAI bi xwe dibêje ku yek ji gavên karê nû xwe dispêre encamekê ku li derveyî Lean maye. Ew nivîsarên xwe wek «daneyên xav ên lêkolînê» bi nav dike û biryara dawî ji pisporên matematîkê re dihêle.\n\nMatematîkzanê Polonî Bartosz Naskręcki piştî beşa yekem ji kovara Quanta re gotibû ku ev «kûrtirîn vedîtina teoriya hejmaran e di gelek salan de».\n\nXelat:\nJi bo xelatê, Enstîtuya Clay sê şertan datîne: divê îspat li cihekî pejirandî were weşandin, herî kêm du sal derbas bibin û pisporên matematîkê yên cîhanê bi giştî wê qebûl bikin.\n\nÇima girîng e?\nEger pispor îspatê piştrast bikin, wê demê jîriya çêkirî bersiva yek ji mezintirîn pirsên matematîkê daye. Ev jî nîşan dide ku jîriya çêkirî di lêkolînên zanistî de dibe hevkarekî bihêz.\n\n#JîriyaÇêkirî #Matematîk #YapayZeka #Matematik #OpenAI",
+   "layout": "panel"
+  }
+ ]
+}
