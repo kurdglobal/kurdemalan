@@ -1,14 +1,16 @@
 [
  {
   "slug": "01-course-microsoft-genai-beginners",
-  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/fd4ab2e25dc6c74bb6955cc08843d9faa978f771/images/ai4k/2026-12-27-a/01-course-microsoft-genai-beginners.jpg",
-  "image_url_2": null,
-  "published": false
+  "media_id": "17885963364543193",
+  "permalink": "https://www.instagram.com/p/DhclOEiCWVg/",
+  "source_url": "https://github.com/microsoft/generative-ai-for-beginners",
+  "lang": "ckb"
  },
  {
   "slug": "02-course-microsoft-genai-beginners",
-  "image_url": "https://raw.githubusercontent.com/kurdglobal/kurdemalan/fd4ab2e25dc6c74bb6955cc08843d9faa978f771/images/ai4k/2026-12-27-a/02-course-microsoft-genai-beginners.jpg",
-  "image_url_2": null,
-  "published": false
+  "media_id": "18035306474924278",
+  "permalink": "https://www.instagram.com/p/DhclTA8lZeZ/",
+  "source_url": "https://github.com/microsoft/generative-ai-for-beginners",
+  "lang": "kmr"
  }
 ]
