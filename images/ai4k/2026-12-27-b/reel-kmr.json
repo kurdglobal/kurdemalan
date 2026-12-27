@@ -1,0 +1,77 @@
+{
+ "video": "02-playstation-ai-training-privacy-kmr.mp4",
+ "brand": "ai4k",
+ "look": "panel",
+ "theme": "night",
+ "move": "rise",
+ "music": {
+  "mood": "hope",
+  "seed": 211
+ },
+ "lang": "kmr",
+ "source": "Sony",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/s3_hands.jpg",
+   "pos": "40% 50%",
+   "credit": "PlayStation",
+   "t": "Sony dikare agahiyên te ji bo perwerdekirina *jîriya çêkirî* bi kar bîne",
+   "b": "Siyaseta nû ya nepeniyê ya PlayStationê wisa dibêje"
+  },
+  {
+   "photo": "photos/s4_ps5.jpg",
+   "pos": "50% 50%",
+   "credit": "PlayStation",
+   "t": "Sony *çi* li ser te dizane?",
+   "l": [
+    "Nav, e-mail û roja te ya jidayikbûnê",
+    "Ew lîstikên ku tu dilîzî",
+    "Tiştên ku tu li ser konsolê dikî"
+   ]
+  },
+  {
+   "photo": "photos/s2_email.jpg",
+   "pos": "50% 92%",
+   "credit": "Inven Global",
+   "t": "Rêyeke *rasterast* ji bo rawestandinê tune",
+   "b": "Di mîhengan de tu bişkok tune ku vî karî rawestîne."
+  },
+  {
+   "photo": "photos/s5_chat.jpg",
+   "pos": "50% 50%",
+   "credit": "PlayStation",
+   "t": "Peyam û sohbetên te jî *tên tomarkirin*",
+   "b": "Sony dibêje ji bo kontrolkirina qaîdeyan dikare peyam û sohbetên dengî tomar bike.",
+   "p": "Agahiyên taybet nenivîse"
+  },
+  {
+   "photo": "photos/s6_privacy.jpg",
+   "pos": "40% 50%",
+   "credit": "PlayStation",
+   "t": "Van di *mîhengan* de biguherîne",
+   "mark": "ok",
+   "l": [
+    "Limited Data hilbijêre",
+    "Reklamên taybet bigire",
+    "Berhevkirina deng bigire"
+   ],
+   "p": "Konsol, sepan an malper"
+  },
+  {
+   "photo": "photos/s7_family.jpg",
+   "pos": "50% 45%",
+   "credit": "PlayStation",
+   "t": "Ji bo hesabê *zarokên te*",
+   "b": "Dê û bav dikarin sohbeta zarokên xwe rêk bixin an bigirin."
+  },
+  {
+   "k": "end",
+   "photo": "photos/s8_dualsense.jpg",
+   "pos": "50% 50%",
+   "credit": "PlayStation",
+   "t": "Te mîhengên nepeniyê yên PlayStationê guhertine?",
+   "b": "Ezmûna xwe di şîroveyan de binivîse"
+  }
+ ]
+}
