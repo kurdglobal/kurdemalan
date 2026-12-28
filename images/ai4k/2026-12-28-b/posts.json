@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-28",
+ "account": "ai4k",
+ "brand": "ai4k",
+ "posts": [
+  {
+   "slug": "course-deeplearningai-chatgpt-prompt-eng",
+   "category": "learn",
+   "subject": "course",
+   "lang": "ckb",
+   "look": "d",
+   "photo": {
+    "file": "photos/01.jpg",
+    "pos": "50% 50%",
+    "credit": "Photo: DeepLearning.AI",
+    "source": "https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/"
+   },
+   "source_url": "https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/",
+   "source_name_orig": "DeepLearning.AI",
+   "source_name": "دیپ لێرنینگ (DeepLearning.AI)",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "کۆرسێکی ئۆپن ئەی‌ئای (OpenAI) لە 100 خولەکدا نووسینی داوای باش بۆ ژیریی دەستکرد فێر دەکات",
+   "points": [
+    "ئەندرو ئێنگ (Andrew Ng) و ئیزا فولفۆرد وانەکان دەڵێنەوە",
+    "کۆرسەکە پێویستی بە زانینی سەرەتایی پایتۆن (Python) هەیە",
+    "کۆرسەکە ئێستا بۆ ماوەیەکی دیاریکراو خۆڕاییە"
+   ],
+   "signup": {
+    "url": "https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/",
+    "account": true,
+    "course_url": "https://www.deeplearning.ai/courses/chatgpt-prompt-eng/lesson/dfbds/introduction",
+    "ckb": [
+     "پەڕەی کۆرسەکە بکەرەوە و دوگمەی Learn for Free دابگرە.",
+     "دوگمەی Log In دابگرە، پاشان Create account یان Continue with Google هەڵبژێرە.",
+     "دوای چوونەژوورەوە، یەکەم وانە (Introduction) ببینە."
+    ],
+    "kmr": [
+     "Rûpela kursê veke û li ser bişkoka Learn for Free bitikîne.",
+     "Li ser Log In bitikîne, paşê Create account an Continue with Google hilbijêre.",
+     "Piştî ku tu ketî hesabê xwe, li dersa yekem (Introduction) temaşe bike."
+    ]
+   },
+   "slides": [
+    {
+     "title": "وانەکان چی فێر دەکەن؟",
+     "photo": {
+      "file": "photos/02.jpg",
+      "pos": "70% 40%",
+      "credit": "Photo: DeepLearning.AI",
+      "source": "https://www.deeplearning.ai/courses/chatgpt-prompt-eng/lesson/dfbds/introduction"
+     },
+     "points": [
+      "دوو بنەمای سەرەکیی نووسینی داوا ڕوون دەکەنەوە",
+      "کورتکردنەوە و گۆڕینی دەق پیشان دەدەن",
+      "دروستکردنی چەتبۆتێکی تایبەت فێر دەکەن"
+     ]
+    },
+    {
+     "title": "چۆن دەست پێ دەکەیت؟",
+     "photo": {
+      "file": "photos/03.jpg",
+      "pos": "50% 50%",
+      "credit": "Photo: DeepLearning.AI",
+      "source": "https://www.deeplearning.ai/courses/chatgpt-prompt-eng/lesson/dfbds/introduction"
+     },
+     "points": [
+      "دوگمەی Learn for Free دابگرە",
+      "Create account یان Continue with Google هەڵبژێرە",
+      "لە وانەی یەکەمەوە دەست پێ بکە"
+     ]
+    }
+   ],
+   "caption": "🎓.\nئەمڕۆ کۆرسێکی کورت دەناسێنین کە ئۆپن ئەی‌ئای (OpenAI)، خاوەنی چەت جی‌پی‌تی (ChatGPT)، لەگەڵ دیپ لێرنینگ (DeepLearning.AI) دروستی کردووە. ناوی کۆرسەکە «نووسینی داوای باش بۆ چەت جی‌پی‌تی بۆ بەرنامەسازان»ە (ChatGPT Prompt Engineering for Developers). ئیزا فولفۆرد لە ئۆپن ئەی‌ئای و ئەندرو ئێنگ (Andrew Ng) وانەکان دەڵێنەوە.\n\nچی فێر دەبیت؟\nکۆرسەکە 9 وانەی ڤیدیۆییە و 7یان نموونەی کۆدیان تێدایە. فێر دەبیت دوو بنەمای سەرەکیی نووسینی داوای باش (prompt) چین، چۆن داواکەت هەنگاو بە هەنگاو باشتر دەکەیت، و چۆن بە مۆدێلی زمانیی گەورە دەقێک کورت دەکەیتەوە، لێی تێدەگەیت، دەیگۆڕیت یان درێژی دەکەیتەوە. لە وانەی هەشتەمدا چەتبۆتێکی تایبەت بە خۆت دروست دەکەیت.\n\nبۆ کێیە؟\nپەڕەی کۆرسەکە دەڵێت بۆ سەرەتاکارانە، بەڵام زانینی سەرەتایی پایتۆن (Python) پێویستە.\n\nکات و تێچوو:\nهەموو کۆرسەکە 1 کاتژمێر و 40 خولەک دەخایەنێت. دیپ لێرنینگ دەڵێت لە ماوەی تاقیکردنەوەی پلاتفۆرمە نوێیەکەیدا، کۆرسەکە بۆ ماوەیەکی دیاریکراو خۆڕاییە. تاقیکردنەوەی کۆتایی و بەڵگەی تەواوکردنی کۆرس تەنها لە پلانی پارەیی پرۆ (Pro)دان. کۆرسەکە بە ئینگلیزییە؛ دەقی قسەکانی هەر ڤیدیۆیەک بە دوگمەی Show Transcript دەبینیت و دەتوانیت بە دوگمەی وەرگێڕانی وێبگەڕ بیخوێنیتەوە.\n\nچۆن دەست پێ دەکەیت؟ (هەژمار پێویستە)\n1. بچۆ deeplearning.ai و کۆرسی ChatGPT Prompt Engineering for Developers بدۆزەوە، پاشان دوگمەی Learn for Free دابگرە.\n2. دوگمەی Log In دابگرە، پاشان Create account یان Continue with Google هەڵبژێرە.\n3. دوای چوونەژوورەوە، یەکەم وانە (Introduction) ببینە.\n\nهەنگاوی دواتر: دوای ئەم کۆرسە، کۆرسی «ژیریی دەستکردی بەرهەمهێن بۆ سەرەتاکاران»ی مایکرۆسۆفت کە دوێنێ ناساندمان، باشترین هەنگاوە.\n\nتاقی بکەوە: داوایەک بۆ چەتبۆتێک بنووسە و تێیدا بە ڕوونی بڵێ وەڵامەکە چەند ڕستە بێت و بۆ کێ بێت. پاشان وەڵامەکە لەگەڵ وەڵامی داوایەکی کورت بەراورد بکە.\n\n#ژیریی_دەستکرد #هوش_مصنوعی #مهندسی_پرامپت #چەت_جی_پی_تی #آموزش_چت_جی_پی_تی",
+   "layout": "panel"
+  },
+  {
+   "slug": "course-deeplearningai-chatgpt-prompt-eng",
+   "category": "learn",
+   "subject": "course",
+   "lang": "kmr",
+   "look": "d",
+   "photo": {
+    "file": "photos/01-kmr.jpg",
+    "pos": "50% 50%",
+    "credit": "Photo: DeepLearning.AI",
+    "source": "https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/"
+   },
+   "source_url": "https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/",
+   "source_name_orig": "DeepLearning.AI",
+   "source_name": "DeepLearning.AI",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Kursa OpenAIyê di 100 deqeyan de nivîsîna daxwazên baş ji bo jîriya çêkirî hîn dike",
+   "points": [
+    "Andrew Ng û Isa Fulford dersan didin",
+    "Kurs zanîna destpêkê ya Pythonê dixwaze",
+    "Kurs niha ji bo demeke diyar belaş e"
+   ],
+   "slides": [
+    {
+     "title": "Ders çi hîn dikin?",
+     "photo": {
+      "file": "photos/02.jpg",
+      "pos": "70% 40%",
+      "credit": "Photo: DeepLearning.AI",
+      "source": "https://www.deeplearning.ai/courses/chatgpt-prompt-eng/lesson/dfbds/introduction"
+     },
+     "points": [
+      "Du bingehên sereke yên nivîsîna daxwazê rave dikin",
+      "Kurtkirin û guhertina nivîsan nîşan didin",
+      "Çêkirina chatbotekî taybet hîn dikin"
+     ]
+    },
+    {
+     "title": "Tu çawa dest pê dikî?",
+     "photo": {
+      "file": "photos/03.jpg",
+      "pos": "50% 50%",
+      "credit": "Photo: DeepLearning.AI",
+      "source": "https://www.deeplearning.ai/courses/chatgpt-prompt-eng/lesson/dfbds/introduction"
+     },
+     "points": [
+      "Li ser bişkoka Learn for Free bitikîne",
+      "Create account an Continue with Google hilbijêre",
+      "Ji dersa yekem dest pê bike"
+     ]
+    }
+   ],
+   "caption": "🎓.\nÎro em kurseke kurt didin nasîn ku OpenAI, xwediyê ChatGPTyê, bi DeepLearning.AI re amade kiriye. Navê wê «ChatGPT Prompt Engineering for Developers» e, ango nivîsîna daxwazên baş ji bo bernamesazan. Isa Fulford ji OpenAIyê û Andrew Ng dersan didin.\n\nTu çi hîn dibî?\nKurs ji 9 dersên vîdyoyî pêk tê û di 7an de mînakên kodê hene. Tu hîn dibî du bingehên sereke yên nivîsîna daxwazeke baş (prompt) çi ne, tu çawa daxwaza xwe gav bi gav baştir dikî, û tu çawa bi modeleke mezin a zimanî nivîsekê kurt dikî, jê fam dikî, diguherînî an dirêj dikî. Di dersa heştemîn de tu chatbotekî taybet ji bo xwe çêdikî.\n\nJi bo kê ye?\nRûpela kursê dibêje ji bo destpêkeran e, lê zanîna destpêkê ya Pythonê pêwîst e.\n\nDem û biha:\nHemû kurs 1 saet û 40 deqe ye. DeepLearning.AI dibêje di dema ceribandina platforma xwe ya nû de, kurs ji bo demeke diyar belaş e. Ezmûna dawîn û belgeya temamkirina kursê tenê di plana bi pere Pro de ne. Kurs bi îngilîzî ye; tu dikarî nivîsa her vîdyoyê bi bişkoka Show Transcript bibînî û bi bişkoka wergerê ya gerokê bixwînî.\n\nTu çawa dest pê dikî? (Hesab pêwîst e)\n1. Here deeplearning.ai, kursa ChatGPT Prompt Engineering for Developers bibîne û li ser Learn for Free bitikîne.\n2. Li ser Log In bitikîne, paşê Create account an Continue with Google hilbijêre.\n3. Piştî ku tu ketî hesabê xwe, li dersa yekem (Introduction) temaşe bike.\n\nGava piştî vê: piştî vê kursê, kursa «Generative AI for Beginners» ya Microsoftê ku me duh da nasîn, gava herî baş e.\n\nBiceribîne: Ji chatbotekê re daxwazekê binivîse û tê de bi zelalî bibêje bersiv divê çend hevok be û ji bo kê be. Paşê wê bersivê bi bersiva daxwazeke kurt re bide ber hev.\n\n#JîriyaÇêkirî #YapayZeka #PromptMühendisliği #ChatGPT #Bernamesazî",
+   "layout": "panel"
+  }
+ ]
+}
