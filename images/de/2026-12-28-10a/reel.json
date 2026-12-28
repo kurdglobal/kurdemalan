@@ -1,0 +1,116 @@
+{
+ "video": "01-beratungshilfe-15-euro.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "panel",
+ "theme": "steel",
+ "move": "slide",
+ "music": {
+  "mood": "hope",
+  "seed": 1228
+ },
+ "source": "Justiz Bayern / BerHG",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/ba-beratung.jpg",
+   "pos": "50% 40%",
+   "credit": "berliner-mieterverein.de",
+   "t": "ڕاوێژی پارێزەر بە *15 یۆرۆ* بۆ کەسانی کەمداهات دابین دەکرێت",
+   "b": "پێی دەگوترێت {Beratungshilfe}",
+   "kmr": {
+    "t": "Şêwra parêzer bi *15 euroyan* ji bo kesên kêmdahat tê dabînkirin",
+    "b": "Navê wê Beratungshilfe ye"
+   }
+  },
+  {
+   "photo": "photos/ba-widerspruch.jpg",
+   "pos": "12% 50%",
+   "credit": "gegen-hartz.de",
+   "mark": "ok",
+   "t": "بۆ *هەموو بوارەکانی* یاسا",
+   "l": [
+    "کێشەی کار",
+    "کێشە لەگەڵ فەرمانگەکان",
+    "یارمەتیی کۆمەڵایەتی و {Jobcenter}"
+   ],
+   "kmr": {
+    "t": "Ji bo *hemû warên* qanûnê",
+    "l": [
+     "Pirsgirêkên kar",
+     "Pirsgirêk bi daîreyan re",
+     "Alîkariya civakî û Jobcenter"
+    ]
+   }
+  },
+  {
+   "photo": "photos/ba-jobcenter.jpg",
+   "pos": "50% 40%",
+   "credit": "berliner-zeitung.de",
+   "t": "بۆ *کێیە*؟",
+   "b": [
+    "بۆ ئەو کەسانەی پارەی پارێزەریان نییە",
+    "داهات و پاشەکەوتیان کەمە"
+   ],
+   "kmr": {
+    "t": "Ji bo *kê* ye?",
+    "b": [
+     "Ji bo kesên ku pereyê parêzer tune ne",
+     "Dahat û pereyê wan ê berhevkirî kêm e"
+    ]
+   }
+  },
+  {
+   "photo": "photos/ba-amtsgericht.jpg",
+   "pos": "50% 45%",
+   "credit": "Wikimedia Commons",
+   "n": 1,
+   "t": "داواکاری لە *دادگای ناوچە*",
+   "b": [
+    "دادگای ناوچەی شوێنی نیشتەجێبوون",
+    "دادگا بەڵگەی ڕێگەپێدانت پێ دەدات"
+   ],
+   "p": "بە فۆڕمی فەرمی، بە نامە یان ڕاستەوخۆ",
+   "kmr": {
+    "t": "Serlêdan li *dadgeha herêmî*",
+    "b": [
+     "Li Amtsgericht a cihê niştecihbûnê",
+     "Dadgeh belgeya destûrê dide te"
+    ],
+    "p": "Bi forma fermî, bi nameyê an rasterast"
+   }
+  },
+  {
+   "photo": "photos/ba-anwalt.jpg",
+   "pos": "50% 35%",
+   "credit": "berliner-zeitung.de",
+   "n": 2,
+   "t": "بە بەڵگەکە بۆ لای *پارێزەر*",
+   "b": [
+    "پارێزەرەکە خۆت هەڵی دەبژێریت",
+    "بۆ هەر کێشەیەک دەتوانێت *15 یۆرۆ* وەربگرێت"
+   ],
+   "p": "ئەگەر یەکەم جار چوویتە لای پارێزەر، داواکاری تا 4 هەفتە دەکرێت",
+   "kmr": {
+    "t": "Bi belgeyê biçe ba *parêzer*",
+    "b": [
+     "Tu parêzer bi xwe hildibijêrî",
+     "Ji bo her pirsgirêkekê dikare *15 euro* bistîne"
+    ],
+    "p": "Heke pêşî çûyî ba parêzer, serlêdan heta 4 hefteyan dibe"
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/ba-justitia.jpg",
+   "pos": "50% 60%",
+   "credit": "Wikimedia Commons",
+   "t": "تا ئێستا لە ئاڵمان پێویستت بە ڕاوێژی یاسایی بووە؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Heta niha li Alman pêwîstiya te bi şêwra qanûnî çêbûye?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
