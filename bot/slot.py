@@ -8,7 +8,8 @@ PUBLISHED one at a time, at the page's own hours. See bot/DAILY9.md.
 
 The line = images/**/queue.json: {"page","form","state": waiting|publishing|published|skipped|failed|expired,"added","first","until",…}.
 --first: news that must not wait goes before the others. --until (the page's local time): after that the story is not posted any more.
-A Reel's video waits on its own side branch claude/reel-media-q-<page>-<folder> (*.mp4 is git-ignored) and the branch goes away when it is live.
+A Reel's video waits on a side branch claude/reel-media-q-<page>-<number> (*.mp4 is git-ignored); the next video takes the place of one that is live
+(the cloud may not delete branches, so the places are used again).
 A story is claimed (state "publishing", pushed to main) before it is posted, so two runs can never post it twice. Nothing is ever retried
 by itself: "failed" stays in the list for a person or a maker run to look at. Never print, log or search for any token.
 """
@@ -120,9 +121,11 @@ def add(d, first, until):
     if reel:
         import reel as rl
         v = d / p["video"]
-        q["branch"] = f"claude/reel-media-q-{page}-{d.name}"
+        busy = {x.get("branch") for _, x in items(page) if x["state"] in ("waiting", "publishing", "failed")}
+        key = next(f"q-{page}-{n}" for n in range(1, 99) if f"claude/reel-media-q-{page}-{n}" not in busy)   # a free place, used again and again
+        q["branch"] = f"claude/reel-media-{key}"
         q["sha256"] = hashlib.sha256(v.read_bytes()).hexdigest()
-        rl.host(str(ROOT), v, f"q-{page}-{d.name}")
+        rl.host(str(ROOT), v, key)
     save(d, q); push(f"line: {page} {form} {p['slug']}", d)
     print(f"IN THE LINE: {page} {form} {p['slug']} ({len([1 for _, x in items(page) if x['state'] == 'waiting'])} waiting)")
 
@@ -180,8 +183,6 @@ def publish_one(page, dry, now=None):
             q["telegram"] = json.loads(tl.read_text(encoding="utf-8"))[0].get("link") if tl.exists() else None
             print("Telegram:", q["telegram"] or "NOT POSTED\n" + out[-800:]); bad = int(not q["telegram"])
         save(d, q); push(f"line: published {q['slug']}", d / "queue.json")
-        if q.get("branch"):
-            git("push", "-q", "origin", "--delete", f"refs/heads/{q['branch']}")      # our own waiting copy; the video is on Instagram now
         return bad
     print(head, "-> THE LINE IS EMPTY: a maker run is needed"); return 0
 
