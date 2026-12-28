@@ -1,11 +1,14 @@
 {
  "page": "ca",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "bc-power-outage-winter-safety",
  "added": "2026-12-28T16:27:27+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-ca-1",
- "sha256": "2f1a8a9cd6f67fb6e381d5e7c88bbe1b7b30d1952cb05c495e25111a188fa512"
+ "sha256": "2f1a8a9cd6f67fb6e381d5e7c88bbe1b7b30d1952cb05c495e25111a188fa512",
+ "published_at": "2026-12-28T21:11:30+00:00",
+ "permalink": "https://www.instagram.com/reel/Dhgb9nRhkI4/",
+ "telegram": "https://t.me/kurdemalan_ca/848"
 }
