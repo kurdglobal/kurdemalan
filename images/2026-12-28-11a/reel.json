@@ -1,0 +1,112 @@
+{
+ "video": "01-grouse-mountain-new-years-eve-2027.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "full",
+ "theme": "snow",
+ "move": "zoom",
+ "music": {
+  "mood": "bright",
+  "seed": 2812
+ },
+ "source": "Grouse Mountain",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/1-peak-fireworks.jpg",
+   "pos": "35% 50%",
+   "credit": "Shutterstock / curiocity.com",
+   "t": "گراوس ماونتن بە *دوو ئاگربازی* پێشوازی لە 2027 دەکات",
+   "b": "شەوی 31ی دیسەمبەر، لە نۆرس ڤانکووڤەر",
+   "kmr": {
+    "t": "Grouse Mountain bi *du agirbaziyan* pêşwaziya 2027an dike",
+    "b": "Şeva 31ê Dîsêmbir, li North Vancouverê"
+   }
+  },
+  {
+   "photo": "photos/2-fireworks-crowd.jpg",
+   "pos": "50% 30%",
+   "credit": "Grouse Mountain / Daily Hive",
+   "t": "*7ی ئێوارە* و *نیوەشەو*",
+   "b": "دوو جار ئاسمانی سەر شاخەکە ڕووناک دەبێتەوە.",
+   "kmr": {
+    "t": "*Saet 7ê êvarê* û *nîvê şevê*",
+    "b": "Du caran ezmanê ser çiyê ronî dibe."
+   }
+  },
+  {
+   "photo": "photos/3-skating-pond.jpg",
+   "pos": "70% 50%",
+   "credit": "BC Magazine",
+   "t": "خلیسکێن لەگەڵ *مۆسیقای دی‌جەی*",
+   "l": [
+    "لە 5ی ئێوارەوە تا 1ی شەو",
+    "لەسەر سەهۆڵەکە دەبێت کڵاشی خلیسکێن لە پێ بێت"
+   ],
+   "kmr": {
+    "t": "Patînaj bi *muzîka DJ* re",
+    "l": [
+     "Ji 5ê êvarê heta 1ê şevê",
+     "Li ser cemedê divê patîn di pê de bin"
+    ]
+   }
+  },
+  {
+   "photo": "photos/4-light-walk.jpg",
+   "pos": "55% 50%",
+   "credit": "Destination Vancouver",
+   "t": "ڕێڕەوی *ڕووناکی*",
+   "b": "لە 5ی ئێوارەوە تا نیوەشەو. ئەوانەی گەڕانەکە تەواو دەکەن، دەچنە تیروپشکی خەڵاتەوە.",
+   "p": "{Light Walk}",
+   "kmr": {
+    "t": "Rêya *ronahiyê*",
+    "b": "Ji 5ê êvarê heta nîvê şevê. Kesên ku lêgerînê diqedînin, dikevin tîrûpişka xelatan.",
+    "p": "Light Walk"
+   }
+  },
+  {
+   "photo": "photos/5-gondola.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "*بلیت* پێویستە",
+   "l": [
+    "چالاکییەکان بە بلیتی {Mountain Admission} دەبن",
+    "باشترە بلیت پێشوەختە بکڕدرێت",
+    "کە شوێن پڕ بوو، فرۆشتن ڕادەگیرێت"
+   ],
+   "kmr": {
+    "t": "*Bilêt* pêwîst e",
+    "l": [
+     "Çalakî bi bilêta Mountain Admission in",
+     "Çêtir e bilêt ji berê ve bê kirîn",
+     "Dema cih tije bibe, firotin radiweste"
+    ]
+   }
+  },
+  {
+   "photo": "photos/6-seabus.jpg",
+   "pos": "50% 50%",
+   "credit": "TransLink",
+   "t": "ئۆتۆبوسی شاتڵ *تا 2ی شەو*",
+   "b": "لە کەنەدا پلەیسەوە بۆ شاخەکە، بۆ ئەوانەی بلیتیان هەیە.",
+   "p": "یان سی‌باس و پاشان ئۆتۆبوسی 236",
+   "kmr": {
+    "t": "Otobusa shuttle *heta 2yê şevê*",
+    "b": "Ji Canada Placeê ber bi çiyê ve, ji bo kesên ku bilêta wan heye.",
+    "p": "An SeaBus û paşê otobusa 236"
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/7-night-view.jpg",
+   "pos": "60% 50%",
+   "credit": "Destination Vancouver",
+   "t": "شەوی سەری ساڵ لە کوێ بەسەر دەبەن؟",
+   "b": "ئەزموونی خۆتان لە کۆمێنتدا بنووسن",
+   "kmr": {
+    "t": "Hûn şeva sersalê li ku derbas dikin?",
+    "b": "Ezmûna xwe di şîroveyan de binivîsin"
+   }
+  }
+ ]
+}
