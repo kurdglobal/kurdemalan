@@ -1,0 +1,98 @@
+{
+ "video": "01-bc-health-connect-registry-family-doctor.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "frame",
+ "theme": "cedar",
+ "move": "slide",
+ "music": {
+  "mood": "hope",
+  "seed": 2816
+ },
+ "source": "HealthLink BC",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/1-clinician.jpg",
+   "pos": "35% 30%",
+   "credit": "DIAC images / Wikimedia Commons",
+   "t": "لە بی‌سی بۆ *دکتۆری خێزان* لیستێکی چاوەڕوانی هەیە",
+   "b": "ئەم لیستە بە {Health Connect Registry} ناسراوە",
+   "kmr": {
+    "t": "Li British Columbiayê ji bo *bijîşkê malbatê* lîsteyeke çaverêkirinê heye",
+    "b": "Navê lîsteyê Health Connect Registry ye"
+   }
+  },
+  {
+   "photo": "photos/2-call.jpg",
+   "pos": "70% 40%",
+   "credit": "HealthLink BC",
+   "num": {
+    "v": 130,
+    "pre": "+",
+    "suf": ""
+   },
+   "t": "*زمان* لە تەلەفۆنی 8-1-1دا",
+   "b": "شەو و ڕۆژ. لە 8-1-1 داوای زمانی خۆت بکە و وەرگێڕ دێتە سەر خەت.",
+   "kmr": {
+    "t": "*Ziman* li ser telefona 8-1-1ê",
+    "b": "Şev û roj. Li 8-1-1ê zimanê xwe bixwaze û wergêr tê ser xetê."
+   }
+  },
+  {
+   "photo": "photos/3-laptop.jpg",
+   "pos": "40% 50%",
+   "credit": "HealthLink BC",
+   "t": "*کەمتر لە 5 خولەک*",
+   "b": "ناونووسینی ئۆنلاین ئەوەندە کاتی دەوێت. ئەندامانی ماڵەکەشت دەتوانیت تۆمار بکەیت.",
+   "p": "{hcr.healthlinkbc.ca}",
+   "kmr": {
+    "t": "*Kêmtirî 5 deqîqeyan*",
+    "b": "Tomarkirina online ew qas wext dixwaze. Tu dikarî endamên malê jî tomar bikî.",
+    "p": "hcr.healthlinkbc.ca"
+   }
+  },
+  {
+   "photo": "photos/4-stethoscope.jpg",
+   "pos": "45% 50%",
+   "credit": "ctvnews.ca",
+   "t": "چی *پێویستە*؟",
+   "l": [
+    "ژمارەی تەندروستیی کەسی (PHN)",
+    "ناونیشان، ئیمەیڵ و تەلەفۆن"
+   ],
+   "p": "ژمارەکە لەسەر کارتی {BC Services Card} نووسراوە",
+   "kmr": {
+    "t": "Çi *pêwîst* e?",
+    "l": [
+     "Hejmara Tenduristiyê ya Kesane (PHN)",
+     "Navnîşan, e-name û telefon"
+    ],
+    "p": "Hejmar li ser karta BC Services Card e"
+   }
+  },
+  {
+   "photo": "photos/5-doctors.jpg",
+   "pos": "45% 40%",
+   "credit": "HealthLink BC",
+   "t": "کاتێک *دکتۆر* هەبوو",
+   "b": "تیمی تەندروستیی ناوچەکەت پەیوەندیت پێوە دەکات. زانیارییەکانت نوێ ڕابگرە.",
+   "kmr": {
+    "t": "Dema *bijîşk* hebe",
+    "b": "Tîma tenduristiyê ya herêma te bi te re têkilî dike. Agahiyên xwe nû bihêle."
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/1-clinician.jpg",
+   "pos": "50% 30%",
+   "credit": "DIAC images / Wikimedia Commons",
+   "t": "دکتۆری خێزانتان هەیە؟ چەند چاوەڕێتان کرد؟",
+   "b": "ئەزموونی خۆتان لە کۆمێنتدا بنووسن",
+   "kmr": {
+    "t": "Bijîşkê we yê malbatê heye? Hûn çiqas li bendê man?",
+    "b": "Ezmûna xwe di şîroveyan de binivîsin"
+   }
+  }
+ ]
+}
