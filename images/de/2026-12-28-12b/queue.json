@@ -1,9 +1,11 @@
 {
  "page": "de",
  "form": "carousel",
- "state": "publishing",
+ "state": "published",
  "slug": "gutscheine-2023-verjaehrung-31-dezember-2026",
  "added": "2026-12-28T12:50:09+00:00",
  "first": false,
- "until": "2026-12-31T18:00"
+ "until": "2026-12-31T18:00",
+ "published_at": "2026-12-28T16:12:46+00:00",
+ "permalink": "https://www.instagram.com/p/Dhf5zPIJXJ7/"
 }
