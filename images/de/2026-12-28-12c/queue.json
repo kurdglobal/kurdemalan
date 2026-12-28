@@ -1,11 +1,13 @@
 {
  "page": "de",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "kaeltehilfe-berlin-kaeltebus-waermebus-reel",
  "added": "2026-12-28T12:50:14+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-de-2",
- "sha256": "ace8af0f16372f37a127cb0ae704d9161135d4efaf17e993ac9a582bc26ff90f"
+ "sha256": "ace8af0f16372f37a127cb0ae704d9161135d4efaf17e993ac9a582bc26ff90f",
+ "published_at": "2026-12-28T17:11:27+00:00",
+ "permalink": "https://www.instagram.com/reel/DhgAe6-t0vf/"
 }
