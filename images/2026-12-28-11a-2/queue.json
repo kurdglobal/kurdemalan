@@ -1,0 +1,11 @@
+{
+ "page": "ca",
+ "form": "reel",
+ "state": "waiting",
+ "slug": "grouse-mountain-new-years-eve-fireworks-2027",
+ "added": "2026-12-28T11:37:45+00:00",
+ "first": false,
+ "until": "2026-12-31T16:00",
+ "branch": "claude/reel-media-q-ca-1",
+ "sha256": "4339c0439c77939952a3be57f8c05c11e8facacc2bfef8a2c229dc0460e2e3d2"
+}
