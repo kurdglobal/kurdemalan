@@ -1,0 +1,104 @@
+{
+ "video": "01-weihnachtsbaum-abholung-januar-2027.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "panel",
+ "theme": "brick",
+ "move": "zoom",
+ "music": {
+  "mood": "playful",
+  "seed": 7725
+ },
+ "source": "BSR · AWB Köln · Stadtreinigung Hamburg · aha",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/a1-baum-schnee.jpg",
+   "pos": "45% 60%",
+   "credit": "zdfheute.de",
+   "t": "شارەکانی ئاڵمان لە جانیوەریدا *داری کریسمس* لە بەردەم ماڵەکان کۆ دەکەنەوە",
+   "b": "هەر شارێک ڕۆژی تایبەتی خۆی هەیە",
+   "kmr": {
+    "t": "Bajarên Alman di Cenyûwerî de *darên Noelê* li ber malan berhev dikin",
+    "b": "Her bajarek roja xwe ya taybet heye"
+   }
+  },
+  {
+   "photo": "photos/a2-bsr-berlin.jpg",
+   "pos": "50% 45%",
+   "credit": "Berliner Kurier",
+   "t": "بەرلین: *9 تا 23ی جانیوەری*",
+   "b": "کۆمپانیای {BSR} دوو جار دێتە هەر گەڕەکێک",
+   "p": "ئێوارەی پێشتر یان تا 6ی بەیانی",
+   "kmr": {
+    "t": "Berlin: *9 heta 23ê Cenyûwerî*",
+    "b": "Şirketa BSR du caran tê her taxekê",
+    "p": "Êvara berê an heta 6ê sibê"
+   }
+  },
+  {
+   "photo": "photos/a3-awb-koeln.jpg",
+   "pos": "55% 50%",
+   "credit": "koeln.de",
+   "t": "کۆلن: *7 تا 22ی جانیوەری*",
+   "b": "دارەکە تا 7ی بەیانی لە بەردەم ماڵ دابنێ",
+   "p": "ڕۆژەکەت لە ڕۆژژمێری خاشاکی شارەکەدا دیارە",
+   "kmr": {
+    "t": "Köln: *7 heta 22ê Cenyûwerî*",
+    "b": "Darê heta 7ê sibê li ber malê deyne",
+    "p": "Roja te di salnameya zibilê ya bajêr de diyar e"
+   }
+  },
+  {
+   "photo": "photos/a4-aha-hannover.jpg",
+   "pos": "40% 50%",
+   "credit": "hannover.de",
+   "t": "هانۆفەر و هامبورگ: *لە 4ی جانیوەرییەوە*",
+   "b": [
+    "هانۆفەر: زیاتر لە 200 شوێنی کۆکردنەوە",
+    "هامبورگ: دوو ڕۆژ بۆ هەر گەڕەکێک"
+   ],
+   "kmr": {
+    "t": "Hannover û Hamburg: *ji 4ê Cenyûwerî ve*",
+    "b": [
+     "Hannover: zêdetirî 200 cihên berhevkirinê",
+     "Hamburg: du roj ji bo her taxekê"
+    ]
+   }
+  },
+  {
+   "photo": "photos/a5-lametta.jpg",
+   "pos": "40% 50%",
+   "credit": "volksstimme.de",
+   "t": "پێش دانان *هەموو ڕازاندنەوەکان* لابەرە",
+   "b": "لامێتاش (Lametta) نابێت بمێنێت",
+   "kmr": {
+    "t": "Berî danînê *hemû xemlan* jê bike",
+    "b": "Divê Lametta jî li ser nemîne"
+   }
+  },
+  {
+   "photo": "photos/a6-baeume-wand.jpg",
+   "pos": "50% 60%",
+   "credit": "oekotest.de",
+   "t": "دارەکە *پارچەپارچە* مەکە",
+   "b": "ئەگەر چاوەڕێ ناکەیت، بیبە بۆ ناوەندی ڕیسایکلینگ (Recyclinghof)",
+   "kmr": {
+    "t": "Darê *perçe perçe* neke",
+    "b": "Heke naxwazî li bendê bimînî, bibe navenda vezivirandinê (Recyclinghof)"
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/a7-kugel.jpg",
+   "pos": "30% 50%",
+   "credit": "utopia.de",
+   "t": "ئێوە بۆ سەری ساڵ داری کریسمس لە ماڵەوە دادەنێن؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "We ji bo serê salê dara Noelê li malê datînin?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
