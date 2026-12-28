@@ -1,0 +1,111 @@
+{
+ "video": "01-kaeltehilfe-berlin-kaeltebus.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "full",
+ "theme": "forest",
+ "move": "rise",
+ "music": {
+  "mood": "tender",
+  "seed": 5291
+ },
+ "source": "berlin.de",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/c1-kaeltebus-alex.jpg",
+   "pos": "35% 60%",
+   "credit": "Berliner Stadtmission",
+   "t": "لە شەوە ساردەکانی بەرلین *ئۆتۆبوسی یارمەتی* بە دوای کەسانی بێ‌لانەدا دەگەڕێت",
+   "b": "ئۆتۆبوسەکانی (Kältebus) هەموو شەوێک تا 31ی مارچ کار دەکەن",
+   "kmr": {
+    "t": "Di şevên sar ên Berlînê de *otobusên alîkariyê* li kesên bêmal digerin",
+    "b": "Otobusên Kältebusê her şev heta 31ê Març dixebitin"
+   }
+  },
+  {
+   "photo": "photos/c2-schnee.jpg",
+   "pos": "45% 50%",
+   "credit": "dpa / volksstimme.de",
+   "t": "زستانی ڕابردوو *1,784 کەس* گەیەنرانە شوێنێکی گەرم",
+   "b": "تیمەکانی ئۆتۆبوسەکە گەیشتنە لای 3,783 کەس",
+   "kmr": {
+    "t": "Zivistana borî *1,784 kes* hatin birin cihekî germ",
+    "b": "Tîmên otobusê gihîştin 3,783 kesan"
+   }
+  },
+  {
+   "photo": "photos/c3-gespraech.jpg",
+   "pos": "55% 50%",
+   "credit": "Berliner Stadtmission",
+   "t": "یەکەم هەنگاو: *قسە کردن*",
+   "b": "سەرەتا لە کەسەکە بپرسە ئایا یارمەتیی دەوێت",
+   "p": "ئەگەر ژیانی لە مەترسیدا بوو: 112",
+   "kmr": {
+    "t": "Gava yekem: *axaftin*",
+    "b": "Pêşî ji kesê bipirse ka alîkarî jê re divê an na",
+    "p": "Heke jiyana kesê di xeterê de be: 112"
+   }
+  },
+  {
+   "photo": "photos/c4-jacke.jpg",
+   "pos": "40% 50%",
+   "credit": "dpa / volksstimme.de",
+   "n": 1,
+   "t": "ئۆتۆبوسی *{Kältebus}*",
+   "b": "{030 690 333 690}",
+   "p": "هەموو شەوێک، 8ی ئێوارە تا 1:30ی شەو",
+   "kmr": {
+    "t": "Otobusa *Kältebus*",
+    "b": "030 690 333 690",
+    "p": "Her şev, ji 20:00 heta 01:30"
+   }
+  },
+  {
+   "photo": "photos/c5-waermebus.jpg",
+   "pos": "50% 50%",
+   "credit": "dpa / berlin.de",
+   "n": 2,
+   "t": "ئۆتۆبوسی *خاچی سوور*",
+   "b": [
+    "{Wärmebus}",
+    "{030 600 300 1010}"
+   ],
+   "p": "هەموو شەوێک، 6ی ئێوارە تا 12ی شەو",
+   "kmr": {
+    "t": "Otobusa *Xaça Sor*",
+    "b": [
+     "Wärmebus",
+     "030 600 300 1010"
+    ],
+    "p": "Her şev, ji 18:00 heta 24:00"
+   }
+  },
+  {
+   "photo": "photos/c6-schild.jpg",
+   "pos": "50% 50%",
+   "credit": "berlin.de",
+   "n": 3,
+   "t": "تەلەفۆنی *{Kältehilfe}*",
+   "b": "{030 343 971 40}",
+   "p": "هەموو ڕۆژێک، 7 تا 11ی شەو، تا کۆتایی ئەیپریڵ",
+   "kmr": {
+    "t": "Telefona *Kältehilfe*",
+    "b": "030 343 971 40",
+    "p": "Her roj, ji 19:00 heta 23:00, heta dawiya Eyprilê"
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/c7-kaffee.jpg",
+   "pos": "50% 40%",
+   "credit": "Berliner Stadtmission",
+   "t": "ئێوە تا ئێستا لە سەرمادا یارمەتیی کەسێکی بێ‌لانەتان داوە؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "We heta niha di sermayê de alîkariya kesekî bêmal kiriye?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
