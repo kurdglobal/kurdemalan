@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-28",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "gemini-cryptanalysis-safeguards",
+   "subject": "news",
+   "category": "ai-news",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: 9to5google.com",
+    "source": "https://9to5google.com/guides/gemini/"
+   },
+   "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source_name_orig": "Google DeepMind",
+   "look": "e",
+   "lang": "ckb",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "گووگڵ جێمینای (Gemini) لە شکاندنی شفرە قەدەغە دەکات",
+   "points": [
+    "شفرە پەیام و سیستەمی دارایی دەپارێزێت",
+    "ژیریی دەستکرد مەترسیی شکاندنی شفرە زیاد دەکات",
+    "جێمینای بۆ فێربوون و پاراستن هەر یارمەتی دەدات"
+   ],
+   "source_name": "گووگڵ دیپمایند",
+   "caption": "🔐.\nگووگڵ دیپمایند (Google DeepMind) لە 27ی دیسەمبەردا ڕایگەیاند کە ڕێگە نادات مۆدێلەکانی جێمینای (Gemini) بۆ شکاندنی ئەو شفرانە بەکار بهێنرێن کە لە جیهاندا زۆر بەکار دێن. ئەم ڕێگرییانە لە نوێترین مۆدێلەکانی جێمینایدا دادەنرێن، واتە کاربۆن (Carbon) و نیۆن (Neon).\n\nشفرەکردن چی دەپارێزێت؟\nبە گوتەی گووگڵ، شفرەکردن بناغەی ئاسایشی ئینتەرنێتە. پەیامی تایبەت، سیستەمی دارایی و نوێکردنەوەی نەرمامرازەکان دەپارێزێت.\n\nبۆچی ئێستا؟\nگووگڵ دەڵێت پێشکەوتنەکانی ئەم دواییە نیشانیان داوە کە هەندێک لەم شفرانە بەرامبەر هێرشبەرێک کە ژیریی دەستکرد یان کۆمپیوتەری کوانتۆم بەکار دەهێنێت، ئەوەندەی پێشتر وا دەزانرا پارێزراو نین. ژیریی دەستکردیش مەترسیی شکاندنیان بە خێرایی زیاد دەکات.\nلە 2ی دیسەمبەردا ئاژانسی ئاسایشی نیشتمانیی ئەمریکا (NSA) و دوو دامەزراوەی تری ئەمریکی داوایان کرد کە بە خێرایی بگوازرێنەوە بۆ شفرەیەکی نوێ کە بەرگەی کۆمپیوتەری کوانتۆم بگرێت. گووگڵ و حەوت کۆمپانیای تری ژیریی دەستکرد و ئینتەرنێت پشتگیریی خۆیان بۆ ئەم گواستنەوەیە ڕاگەیاند.\n\nچی هێشتا دەکرێت؟\n• پسپۆڕانی ئاسایش دەتوانن بە جێمینای سیستەمەکانیان بپارێزن و بۆ شفرەی نوێ بیانگوازنەوە.\n• خوێندن و فێربوونی شفرەکردن وەک خۆی دەمێنێتەوە.\n• یارمەتی لە بیرکاری و پرسیاری زانستیدا بەردەوام دەبێت.\nگووگڵ دەڵێت ڕێگرییەکان تەنها ژمارەیەکی کەم لە داوای زۆر تایبەت دەگرنەوە. بەڵام دان بەوەدا دەنێت کە جاری وایە داوایەکی ئاسایی بە هەڵە ڕەت دەکرێتەوە و کار بۆ کەمکردنەوەی ئەم هەڵانە دەکات.\n\nبۆ ئێمە چی دەگەیەنێت؟\nئەم هەنگاوە نیشان دەدات کە ژیریی دەستکرد ئەوەندە بەهێز بووە کە کۆمپانیاکان خۆیان سنووری بۆ دادەنێن. ئەگەر ڕۆژێک جێمینای وەڵامی پرسیارێکی ئاسایی دەربارەی شفرەکردنی نەدایەوە، لەوانەیە هۆکارەکەی ئەم ڕێگرییە نوێیە بێت.\n\n#ژیریی_دەستکرد #جێمینای #هوش_مصنوعی #امنیت_سایبری #رمزنگاری",
+   "layout": "panel"
+  },
+  {
+   "slug": "gemini-cryptanalysis-safeguards",
+   "subject": "news",
+   "category": "ai-news",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: 9to5google.com",
+    "source": "https://9to5google.com/guides/gemini/"
+   },
+   "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source_name_orig": "Google DeepMind",
+   "look": "e",
+   "lang": "kmr",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "Google nahêle Gemini şîfrekirinê bişkîne",
+   "points": [
+    "Şîfrekirin peyam û pergalên darayî diparêze",
+    "Jîriya çêkirî metirsiya şikandina şîfrekirinê zêde dike",
+    "Gemini ji bo fêrbûn û parastinê hê jî alîkarî dike"
+   ],
+   "source_name": "Google DeepMind",
+   "caption": "🔐.\nGoogle DeepMind di 27ê Dîsêmbir de ragihand ku êdî nahêle modelên wê yên Gemini ji bo şikandina wan şîfrekirinan werin bikaranîn ku li cîhanê pir belav in. Ev sînor li ser nûtirîn modelên Gemini, yanî Carbon û Neon, têne danîn.\n\nŞîfrekirin çi diparêze?\nLi gorî Google, şîfrekirin bingeha ewlehiya înternetê ye. Peyamên taybet, pergalên darayî û nûkirinên nermalavê diparêze.\n\nÇima niha?\nGoogle dibêje pêşketinên dawî nîşan dane ku hin ji van şîfrekirinan li hember êrîşkarekî ku jîriya çêkirî an kompîtura kuantûmê bi kar tîne, ne ewqas ewle ne ku berê dihat bawerkirin. Jîriya çêkirî jî metirsiya şikandina wan bi lez zêde dike.\nDi 2yê Dîsêmbir de Ajansa Ewlehiya Neteweyî ya Amerîkayê (NSA) û du saziyên din ên Amerîkî xwestin ku bi lez derbasî şîfrekirineke nû bibin ku li ber kompîtura kuantûmê xwe bigire. Google û heft şirketên din ên jîriya çêkirî û înternetê piştgiriya xwe ji vê guhertinê re ragihandin.\n\nÇi hê jî dibe?\n• Pisporên ewlehiyê dikarin bi Gemini pergalên xwe biparêzin û derbasî şîfrekirina nû bibin.\n• Xwendin û fêrbûna şîfrekirinê wek berê dimîne.\n• Alîkariya di matematîk û pirsên zanistî de berdewam dike.\nGoogle dibêje ev sînor tenê hejmareke kêm ji daxwazên pir taybet digire. Lê qebûl dike ku carinan daxwazeke asayî jî bi xeletî tê redkirin, û ji bo kêmkirina van xeletiyan dixebite.\n\nEv ji bo me tê çi wateyê?\nEv gav nîşan dide ku jîriya çêkirî ewqas bihêz bûye ku şirket bi xwe sînoran jê re datînin. Eger rojekê Gemini bersiva pirseke asayî ya li ser şîfrekirinê neda, dibe ku sedem ev sînorê nû be.\n\n#JîriyaÇêkirî #Şîfrekirin #YapayZeka #SiberGüvenlik #Gemini",
+   "layout": "panel"
+  }
+ ]
+}
