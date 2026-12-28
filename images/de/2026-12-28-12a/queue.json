@@ -1,11 +1,13 @@
 {
  "page": "de",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "spritpreisdeckel-6-januar-2027-reel",
  "added": "2026-12-28T12:49:44+00:00",
  "first": false,
  "until": "2027-01-05T21:00",
  "branch": "claude/reel-media-q-de-1",
- "sha256": "b9227ce97c9ea7c5148100a33b58d0e98be36884d79148c1a6e49447b6f63537"
+ "sha256": "b9227ce97c9ea7c5148100a33b58d0e98be36884d79148c1a6e49447b6f63537",
+ "published_at": "2026-12-28T15:11:22+00:00",
+ "permalink": "https://www.instagram.com/reel/DhfyuFCgsoB/"
 }
