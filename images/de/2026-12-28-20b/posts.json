@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-28",
+ "brand": "de",
+ "account": "de",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "krankenversicherung-zuzahlungen-2027-klinik-physio",
+   "category": "health",
+   "region": "de",
+   "subject": "law",
+   "photo": {
+    "file": "photos/01-bett.jpg",
+    "credit": "Photo: tagesschau.de",
+    "source": "https://www.tagesschau.de/inland/innenpolitik/gesundheitsreform-sparpaket-aenderungen-100.html",
+    "pos": "40% 30%"
+   },
+   "source_url": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html",
+   "source_name_orig": "tagesschau.de",
+   "source_name": "تاگێسشاو (tagesschau.de)",
+   "title": "لە نەخۆشخانە نەخۆش ڕۆژانە 15 یۆرۆ دەدات",
+   "highlight": "15 یۆرۆ",
+   "caption": "🏥.\nلە 1ی جانیوەری 2027ەوە، ئەو کەسانەی بیمەی تەندروستیی گشتییان (gesetzliche Krankenversicherung) هەیە، بۆ چەند خزمەتێک پارەی زیاتر لە گیرفانی خۆیان دەدەن.\n\nنەخۆشخانە: بۆ هەر ڕۆژێک 15 یۆرۆ، لە جیاتی 10 یۆرۆ. سنووری 28 ڕۆژ لە ساڵێکدا وەک خۆی دەمێنێتەوە. بۆ مانەوە لە ڕیهابیش (Reha) هەمان زیادبوون هەیە.\n\nفیزیۆتراپی، ماساژ و ئێرگۆتراپی: بۆ هەر ڕەچەتەیەک 15 یۆرۆ لە جیاتی 10 یۆرۆ، لەگەڵ 10%ی تێچووی چارەسەرەکە.\n\nدەرمان: بەشی نەخۆش لە نێوان 7.50 تا 15 یۆرۆ دەبێت.\n\nپارەی نەخۆشی (Krankengeld): ئەگەر کارەکەت لە کاتی نەخۆشیدا کۆتایی هات، پارەکە دەبێتە 60%ی مووچەی پاک (Netto)، و ئەگەر منداڵت هەبێت 67%.\n\nهۆمیۆپاسی: بیمەکان ئیتر پارەی چارەسەر و دەرمانی هۆمیۆپاسی نادەن.\n\nبەپێی حکوومەتی فیدراڵ، سنووری ساڵانە ناگۆڕێت: هیچ کەسێک زیاتر لە 2%ی داهاتی ساڵانەی ماڵەکەی (Brutto) نادات، و نەخۆشی درێژخایەن 1%. ڕێساکانی لێخۆشبوونیش (Zuzahlungsbefreiung) وەک خۆیان دەمێننەوە.",
+   "kmr": {
+    "title": "Nexweş li nexweşxaneyê rojê 15 euro dide",
+    "highlight": "15 euro",
+    "source_name": "tagesschau.de",
+    "caption": "🏥.\nJi 1ê Cenyûwerî 2027an ve, kesên xwedî sîgorteya tenduristiyê ya giştî (gesetzliche Krankenversicherung) ji bo hin xizmetan ji berîka xwe zêdetir pere didin.\n\nNexweşxane: ji bo her rojê 15 euro, li şûna 10 euroyan. Sînorê 28 rojan di salekê de wek xwe dimîne. Ji bo mayîna li Rehayê jî heman zêdebûn heye.\n\nFîzyoterapî, masaj û ergoterapî: ji bo her reçeteyê 15 euro li şûna 10 euroyan, û 10% ji lêçûna dermankirinê.\n\nDerman: para nexweş di navbera 7.50 û 15 euroyan de ye.\n\nPereyê nexweşiyê (Krankengeld): heke karê te di dema nexweşiyê de biqede, pere dibe 60% ji mûçeya net, û heke zarokê te hebe 67%.\n\nHomeopatî: sîgorte êdî pereyê dermankirin û dermanên homeopatiyê nadin.\n\nLi gorî Hikûmeta Federal sînorê salane naguhere: kes ji 2% ji dahata salane ya malê (Brutto) zêdetir nade, nexweşên kronîk jî 1%. Qaydeyên azadkirinê (Zuzahlungsbefreiung) jî wek xwe dimînin.\n\n#Krankenkasse #Deutschland #تەندروستی #Tenduristî #Kurdistan"
+   },
+   "slides": [
+    {
+     "title": "نەخۆشخانە: 15 یۆرۆ لە ڕۆژێکدا",
+     "text": "تا 28 ڕۆژ لە ساڵێکدا",
+     "kmr": {
+      "title": "Nexweşxane: rojê 15 euro",
+      "text": "Heta 28 rojan di salê de"
+     },
+     "photo": {
+      "file": "photos/02-station.jpg",
+      "credit": "Photo: tagesschau.de",
+      "source": "https://www.tagesschau.de/inland/innenpolitik/krankenkassen-kritik-krankenhaus-reform-100.html",
+      "pos": "50% 50%"
+     }
+    },
+    {
+     "title": "فیزیۆتراپی: 15 یۆرۆ",
+     "text": "بۆ هەر ڕەچەتەیەک و 10%ی تێچوو",
+     "kmr": {
+      "title": "Fîzyoterapî: 15 euro",
+      "text": "Ji bo her reçeteyê û 10% ji lêçûnê"
+     },
+     "photo": {
+      "file": "photos/03-physio.jpg",
+      "credit": "Photo: Edward Muntinga / Unsplash / aok.de",
+      "source": "https://www.aok.de/pp/gg/magazine/gesundheit-gesellschaft-07-2026/heilmittel-report/",
+      "pos": "45% 50%"
+     }
+    },
+    {
+     "title": "پارەی نەخۆشی: 60%ی مووچە",
+     "text": "ئەگەر کار لە نەخۆشیدا تەواو بێت",
+     "kmr": {
+      "title": "Pereyê nexweşiyê: 60%",
+      "text": "Heke kar di nexweşiyê de biqede"
+     },
+     "photo": {
+      "file": "photos/04-krank.jpg",
+      "credit": "Photo: tagesschau.de",
+      "source": "https://www.tagesschau.de/inland/innenpolitik/unklarheit-zum-ende-der-telefonischen-krankschreibung-100.html",
+      "pos": "60% 50%"
+     }
+    },
+    {
+     "title": "زیاتر لە 2%ی داهات نادرێت",
+     "text": "نەخۆشی درێژخایەن: 1%",
+     "kmr": {
+      "title": "Herî zêde 2% ji dahatê tê dayîn",
+      "text": "Nexweşiya kronîk: 1%"
+     },
+     "photo": {
+      "file": "photos/05-apotheke.jpg",
+      "credit": "Photo: echo24.de",
+      "source": "https://www.echo24.de/leben/verbraucher/fuer-diese-leistungen-zahlen-krankenversicherte-2027-mehr-zr-94628751.html",
+      "pos": "55% 40%"
+     }
+    }
+   ]
+  }
+ ]
+}
