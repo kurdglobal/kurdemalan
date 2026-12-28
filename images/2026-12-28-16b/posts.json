@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-28",
+ "account": "ckb",
+ "posts": [
+  {
+   "slug": "bc-rental-heating-emergency-repair",
+   "category": "housing",
+   "region": "bc",
+   "topic": 8,
+   "subject": "law",
+   "kind": "guide",
+   "source_name": "حکوومەتی بریتش کۆلۆمبیا",
+   "source_name_orig": "Government of British Columbia",
+   "source_url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/during-a-tenancy/repairs-and-maintenance",
+   "photo": {
+    "file": "photos/02.jpg",
+    "pos": "45% 50%",
+    "credit": "Photo: Global News",
+    "source": "https://globalnews.ca/news/10245987/abbotsford-bc-apartment-no-heat"
+   },
+   "title": "تێکچوونی گەرمکەرەوەی خانووی کرێ چاککردنەوەی بەپەلەی دەوێت",
+   "highlight": "چاککردنەوەی بەپەلەی",
+   "caption": "🔥.\nلە بریتش کۆلۆمبیا (British Columbia)، ئەگەر گەرمکەرەوەی سەرەکیی خانوویەکی بەکرێ تێک بچێت، چاککردنەوەکەی بە «چاککردنەوەی بەپەلە» دادەنرێت. زۆربەی چاککردنەوەکانی خانووی کرێ کاری خاوەنماڵن.\n\nچاککردنەوەی بەپەلە چییە؟\nکێشەیەکە کە پەلەیە، بۆ تەندروستی و سەلامەتیی خەڵک یان پاراستنی ماڵ پێویستە، و پەیوەندیی بە گەرمکەرەوەی سەرەکی، دزەی گەورەی ئاو، لوولەی ئاو و ئاوەڕۆ، کارەبا یان قفڵی دەرگاوە هەیە.\n\nهەنگاوەکان:\nیەکەم، کرێچی داوای چاککردنەوە لە خاوەنماڵ یان لەو کەسە دەکات کە خاوەنماڵ بۆ کاری بەپەلە دیاری کردووە. خاوەنماڵ دەبێت ناو و ژمارەی ئەو کەسە بە کرێچی بدات.\nدووەم، ئەگەر وەڵام نەبوو، کرێچی دوو جار تەلەفۆن بۆ ژمارە بەپەلەکە دەکات و ماوەیەکی گونجاو چاوەڕێ دەکات.\nسێیەم، دوای ئەوە دەتوانێت بە نرخێکی گونجاو کەسێک بۆ چاککردنەوەکە بهێنێت.\nچوارەم، هەموو پسوولەکان و کورتەیەکی نووسراو لەسەر ئەوەی ڕووی داوە دەدات بە خاوەنماڵ. خاوەنماڵ دەبێت پارەکە بداتەوە.\n\nئەگەر خاوەنماڵ پارەکەی نەدایەوە، کرێچی دەتوانێت ئەو بڕە لە کرێ کەم بکاتەوە و نووسراوێک لەگەڵ کرێکەدا بنێرێت.\n\nئەگەر کرێچی پارە یان کاتی چاککردنەوەی نەبوو، دەتوانێت لە Residential Tenancy Branch داوای بڕیاری چاککردنەوە بکات. بۆ کێشەی سەلامەتی، دانیشتنی خێرا (expedited hearing) هەیە.",
+   "kmr": {
+    "title": "Xerabûna germkera xaniyê kirê tamîra lezgîn dixwaze",
+    "highlight": "tamîra lezgîn",
+    "source_name": "Government of British Columbia",
+    "caption": "🔥\nLi British Columbiayê, heke pergala germkirinê ya sereke ya xaniyekî kirê xera bibe, tamîra wê wek «tamîra lezgîn» tê hesibandin. Piraniya tamîrên xaniyê kirê karê xwediyê xanî ne.\n\nTamîra lezgîn çi ye?\nPirsgirêkek e ku lezgîn e, ji bo tenduristî û ewlehiya mirovan an parastina malê pêwîst e, û bi germkirina sereke, rijandina mezin a avê, boriyên av û kanalîzasyonê, elektrîk an kilîdên deriyan ve girêdayî ye.\n\nGav:\nYekem, kirêdar ji xwediyê xanî an ji wî kesê ku xwediyê xanî ji bo karên lezgîn diyar kiriye, tamîrê dixwaze. Xwediyê xanî divê nav û hejmara wî kesî bide kirêdar.\nDuyem, heke bersiv tune be, kirêdar du caran li hejmara lezgîn telefon dike û demeke maqûl li bendê dimîne.\nSêyem, piştî wê dikare bi bihayekî maqûl kesekî ji bo tamîrê bîne.\nÇarem, hemû fîşan û kurteyeke nivîskî ya tiştê ku qewimî dide xwediyê xanî. Xwediyê xanî divê pere vegerîne.\n\nHeke xwediyê xanî pere venegerand, kirêdar dikare wê mîqdarê ji kirê kêm bike û notekê bi kirê re bişîne.\n\nHeke pere an wextê kirêdar ji bo tamîrê tune be, ew dikare ji Residential Tenancy Branch biryara tamîrê bixwaze. Ji bo pirsgirêkên ewlehiyê, rûniştina bilez (expedited hearing) heye.\n\n#BritishColumbia #Vancouver #خانوو #Xanî #Kurdish"
+   },
+   "slides": [
+    {
+     "title": "خاوەنماڵ وەڵامی نەدایەوە؟",
+     "text": "دوو جار تەلەفۆنی بۆ دەکرێت",
+     "kmr": {
+      "title": "Xwedî bersiv neda?",
+      "text": "Du caran telefon jê re tê kirin"
+     },
+     "photo": {
+      "file": "photos/01.jpg",
+      "pos": "60% 50%",
+      "credit": "Photo: Global News",
+      "source": "https://globalnews.ca/news/11028270/residents-vernon-apartment-building-without-heat"
+     }
+    },
+    {
+     "title": "وەستا بە نرخی گونجاو",
+     "text": "پسوولەکان دەدرێنە خاوەنماڵ",
+     "kmr": {
+      "title": "Hosta bi bihayekî maqûl",
+      "text": "Fîş ji xwediyê xanî re tên şandin"
+     },
+     "photo": {
+      "file": "photos/03.jpg",
+      "pos": "50% 50%",
+      "credit": "Photo: Global News",
+      "source": "https://globalnews.ca/news/9259736/vancouver-tenants-shivering-no-heat"
+     }
+    },
+    {
+     "title": "پارەکە نەدرایەوە؟",
+     "text": "لە کرێ کەم دەکرێتەوە، لەگەڵ نووسراوێک",
+     "kmr": {
+      "title": "Pere nehat vegerandin?",
+      "text": "Ji kirê tê kêmkirin, bi notekê re"
+     },
+     "photo": {
+      "file": "photos/04.jpg",
+      "pos": "50% 50%",
+      "credit": "Photo: Global News",
+      "source": "https://globalnews.ca/news/10715921/august-cold-spell-seniors-bc-apartment-no-heat"
+     }
+    }
+   ]
+  }
+ ]
+}
