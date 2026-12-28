@@ -1,9 +1,11 @@
 {
  "page": "de",
  "form": "carousel",
- "state": "publishing",
+ "state": "published",
  "slug": "elektronische-wohnsitzanmeldung-bundesweit-2027",
  "added": "2026-12-28T10:46:24+00:00",
  "first": false,
- "until": null
+ "until": null,
+ "published_at": "2026-12-28T13:11:35+00:00",
+ "permalink": "https://www.instagram.com/p/DhflEWoFQoH/"
 }
