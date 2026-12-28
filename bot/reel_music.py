@@ -2,7 +2,14 @@
 
     python bot/reel_music.py OUT.wav SECONDS MOOD SEED        # listen / test
 
-MOOD: calm | bright | warm | pulse | lift | hope. Every SEED gives another key, chord order, melody pattern and sound, so
+MOOD (choose it by the FEELING of the story; the owner, 2026-12-28: «لە مووزیکی جیاواز بەپێی هەیەجانی هەواڵەکە کەڵک وەربگرە»):
+  urgent  = something happens now: a storm, a strike, a deadline in a few days      tense = a warning, a scam, a danger
+  pulse   = a serious new rule, a fine, a legal duty                                calm  = a guide, steps, how a thing works
+  hope    = help, support, a way out of a problem                                   lift  = an opportunity: jobs, grants, open doors
+  epic    = big nature, history, a record, a big decision                           bright = a season, a city event, winter lights
+  feast   = a Kurdish occasion, Newroz, a festival (frame drum and saz)              playful = customs, curious facts, children, food
+  warm    = people, neighbours, family life                                         tender = old age, illness, loneliness, remembrance
+Every SEED gives another key, chord order, melody pattern and sound, so
 two Reels never have the same music. make(seconds, mood, seed, cuts) returns (samples, sample rate); `cuts` = the seconds
 where the picture changes (a soft whoosh is put there). beat_of(mood, seed) = seconds per beat: reel_make.py cuts on it.
 """
@@ -18,6 +25,20 @@ MOODS = {
     "pulse":  dict(bpm=(100, 108), prog=["m:0 m:0 M:-4 M:-2", "m:0 M:3 M:-2 m:5"], drums="tight", lead=("pluck", "epiano"), pad=.032),
     "lift":   dict(bpm=(116, 124), prog=["m:9 M:5 M:0 M:7", "M:5 M:7 m:9 M:0"], drums="four", lead=("marimba", "bell"), pad=.026),
     "hope":   dict(bpm=(92, 102),  prog=["M:0 m:4 M:5 M:7", "M:0 M:7 M:5 M:7"], drums="soft", lead=("epiano", "pluck"), pad=.034),
+    "urgent":  dict(bpm=(126, 134), prog=["m:0 M:-4 m:5 M:-2", "m:0 m:0 m:5 M:-5"], drums="drive", lead=("pluck", "epiano"), pad=.030),
+    "tense":   dict(bpm=(92, 98),   prog=["m:0 m:0 M:1 m:0", "m:0 M:-4 m:0 M:1"], drums="tick", lead=("bell", "epiano"), pad=.045),
+    "epic":    dict(bpm=(80, 88),   prog=["m:0 M:-4 M:3 M:-2", "m:0 M:3 M:-4 M:-2"], drums="epic", lead=("strings", "epiano"), pad=.050),
+    "feast":   dict(bpm=(104, 114), prog=["m:0 M:1 m:0 m:-2", "m:0 m:-2 M:1 m:0"], drums="daf", lead=("saz", "saz"), pad=.022),
+    "playful": dict(bpm=(118, 126), prog=["M:0 m:9 m:2 M:7", "M:0 M:5 M:0 M:7"], drums="skip", lead=("marimba", "pluck"), pad=.018),
+    "tender":  dict(bpm=(66, 74),   prog=["M7:0 m7:4 M7:5 M:0", "m7:9 M7:5 M:0 M:7"], drums="none", lead=("epiano", "bell"), pad=.040),
+}
+# drums: kick beats, kick level, snare/clap beats, snare level, hats per bar, bass beats
+DRUMS = {
+    "soft": ((0, 2), .46, (1, 3), .06, 8, (0, 1.5, 2.5)), "four": ((0, 1, 2, 3), .46, (1, 3), .06, 8, (.5, 1.5, 2.5, 3.5)),
+    "tight": ((0, 1.5, 2), .46, (1, 3), .06, 16, (0, 1.5, 2.5)), "brush": ((0, 2), .3, (1, 3), .035, 8, (0, 1.5, 2.5)),
+    "drive": ((0, 1, 2, 3), .5, (1, 3), .07, 16, (0, .5, 1, 1.5, 2, 2.5, 3, 3.5)), "tick": ((0,), .5, (), 0, 4, (0,)),
+    "epic": ((0, 1.5, 2, 3.5), .62, (2,), .05, 0, (0, 2)), "daf": ((0, 1.5, 2), .55, (1, 2.75, 3, 3.5), .07, 16, (0, 2)),
+    "skip": ((0, 2.5), .4, (1, 3), .05, 8, (0, 1, 2, 3)), "none": ((), 0, (), 0, 0, (0,)),
 }
 CH = {"M": (0, 4, 7, 12), "m": (0, 3, 7, 12), "M7": (0, 4, 7, 11), "m7": (0, 3, 7, 10)}
 ARPS = [[0, 2, 1, 3, 2, 1, 3, 2], [0, 1, 2, 3, 1, 2, 3, 1], [3, 1, 2, 0, 3, 2, 1, 2], [0, 3, 1, 3, 2, 3, 1, 3],
@@ -37,6 +58,12 @@ def note(kind, m, d=.9):
         return (np.sin(w) + .35 * np.sin(2.76 * w) * np.exp(-7 * t) + .2 * np.sin(5.4 * w) * np.exp(-12 * t)) * np.exp(-3.4 * t) * a * .8
     if kind == "marimba":
         return (np.sin(w) + .3 * np.sin(4 * w) * np.exp(-22 * t)) * np.exp(-8 * t) * a * 1.25
+    if kind == "saz":                             # a long-necked lute: bright, with a quick second stroke
+        x = sum(np.sin(k * w * (1 + .0004 * k * k)) * np.exp(-(3.2 + 1.5 * k) * t) / k ** 1.35 for k in range(1, 7))
+        k = int(.07 * SR); x[k:] += .4 * x[:-k].copy()
+        return x * a * .55
+    if kind == "strings":
+        return sum(np.sin(k * w + .25 * np.sin(2 * np.pi * 5.2 * t)) / k ** 1.4 for k in (1, 2, 3, 4)) * np.minimum(1, t / .16) * np.minimum(1, (d - t) / .3) * .6
     if kind == "epiano":
         return np.sin(w + 1.1 * np.sin(w) * np.exp(-5 * t)) * np.exp(-3 * t) * a * .9
     return (np.sin(w) + .5 * np.sin(2 * w) * np.exp(-6 * t) + .25 * np.sin(3 * w) * np.exp(-10 * t)) * np.exp(-5 * t) * a
@@ -83,20 +110,19 @@ def make(seconds, mood="calm", seed=1, cuts=()):
         arp, brk = arps[(b // 4) % 3], b % 16 in (14, 15)
         for k, i in enumerate(arp):
             if i is not None:
-                add(note(lead, ch[i] + 12), t0 + k * beat / 2, .13 if k % 4 else .17, -.35 if k % 2 else .35)
+                add(note(lead, ch[i] + 12, 1.6 if lead == "strings" else .9), t0 + k * beat / 2, .13 if k % 4 else .17, -.35 if k % 2 else .35)
                 add(note(lead, ch[i] + 12), t0 + (k / 2 + .75) * beat, .035, .5 if k % 2 else -.5)
         if brk:
             continue
-        for k in (0, 1.5, 2.5) if M["drums"] != "four" else (.5, 1.5, 2.5, 3.5):
-            add(bass(ch[0] - 24, beat * .9), t0 + k * beat, .28)
-        d = M["drums"]
-        for k in (0, 1, 2, 3) if d == "four" else (0, 1.5, 2) if d == "tight" else (0, 2):
-            add(kick, t0 + k * beat, .3 if d == "brush" else .46)
-        for k in (1, 3):
-            add(noise(.16, 32), t0 + k * beat, .035 if d == "brush" else .06)
-        for k in range(16 if d == "tight" else 8):
-            s = 4 if d == "tight" else 2
-            add(noise(.06, 70), t0 + k * beat / s, .035 if k % 2 else .016, .25)
+        kicks, kg, snares, sg, hats, basses = DRUMS[M["drums"]]
+        for k in basses:
+            add(bass(ch[0] - 24, beat * .9), t0 + k * beat, .28 if len(basses) < 8 else .2)
+        for k in kicks:
+            add(kick, t0 + k * beat, kg)
+        for k in snares:
+            add(noise(.16, 32), t0 + k * beat, sg)
+        for k in range(hats):
+            add(noise(.06, 70), t0 + k * 4 * beat / hats, .035 if k % 2 or hats == 4 else .016, .25)
     for c in cuts:                                # a soft whoosh under every picture change
         t = T(.6); x = noise(.6, 0); x = np.convolve(x, np.ones(6) / 6, "same") * np.sin(np.pi * t / .6) ** 3
         add(x, max(0, c - .25), .12)

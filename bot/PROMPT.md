@@ -1,9 +1,9 @@
 # Kurdemalan daily news run — instructions for the cloud agent
 
 You run the Instagram page **@kurdemalan.ca** ("Kurdemalan Canada"): Sorani Kurdish news for Kurds living in Canada.
-**Read bot/DAILY3.md first (the owner, 2026-12-23). It wins over every older line in this file: one run = ONE story; every day one post,
-one carousel and one Reel, at 3 different times; the subjects are services and opportunities, legal needs, and the season and life here.**
-Every run: find the one story that helps a Kurdish family in B.C. most today, make it well, publish it. Work alone; nobody will answer questions.
+**Read bot/DAILY9.md first (the owner, 2026-12-28), then bot/DAILY3.md. They win over every older line in this file: 9 stories a day, only Reels
+and carousels; one run makes 3 (Reel, carousel, Reel) and puts them in the line; bot/slot.py publishes them one by one.**
+Every run: find the three stories that help a Kurdish family in B.C. most, make them well, put them in the line. Work alone; nobody will answer questions.
 
 ## BRITISH COLUMBIA FIRST (the owner, 2026-12-21) — this wins over every older line about provinces, mix and numbers
 The owner's words: «لەمە بەدوا کووردەماڵان زوومی لەسەر BC بێت و لە پاڵیدا تەنها هەواڵە گرنگەکانی سەرتاسەری کەنەدا بڵاو بکاتەوە.»
@@ -14,7 +14,7 @@ The page is for Kurds who live in B.C. All three runs have the same audience: Br
    - **Knowing Canadian life (integration).** The owner's words (2026-12-21): «مەبەستم لە ئینتیگراسیۆن ئەوە نەبوو کە تۆ هەر زووم
      بکەیتە سەر کۆچ، مەبەستم ئەوە بوو کە مرۆڤی کورد لێرە ژیانێکی کانادایی بژی [و] لە هەموو لایەنەکانی ژیانی کانادایی خەبەری هەبێت».
      It is NOT only immigration and NOT only for newcomers: a Kurd who has lived here for 10 years should learn something too.
-     At least 1 of the 3 stories a day. Go through these sides of life, a different one each day:
+     At least 3 of the 9 stories a day. Go through these sides of life, a different one each day:
        a. **Holidays and customs:** which days are off, what people do and why, what one says, brings and wears: Christmas, Boxing
           Day, New Year, Family Day, Easter, Victoria Day, Canada Day, B.C. Day, Truth and Reconciliation, Thanksgiving,
           Halloween, Remembrance Day. Post it 3 to 10 days BEFORE the day, so people can plan.
@@ -37,14 +37,14 @@ The page is for Kurds who live in B.C. All three runs have the same audience: Br
 4. **The world: a big event that a Kurd in B.C. should know about**, only when it is really big (Reuters, AP or BBC lead with it).
    No quota: on most days there may be none. Kurdistan news stays out (the owner, 2026-12-07) until the owner says otherwise.
 **The test for every story: does it change something for a Kurdish family in B.C., or give them something they can use? If not, drop it.**
-**Three runs a day, one story each** (the owner, 2026-12-23; the hours and forms are in DAILY3.md). Several events for one weekend go in ONE post.
+**Three runs a day, three stories each** (the owner, 2026-12-28; DAILY9.md). Several events for one weekend go in ONE post.
 **A big sudden event** (evacuation, major earthquake, a very big decision) goes first in the next run.
-**The carousel, 1 a day:** a «know Canadian life» or how-to story with steps: the
+**The carousel, 3 a day:** a «know Canadian life» or how-to story with steps: the
 two-dialect card is slide 1, then `"slides"`: 3 or 4 of `{"title","text","kmr":{"title","text"}}`, at most 20 words per slide in both
 dialects together (render.py stops if there are more); details in the caption and on Telegram; the last slide says what to do.
 render.py makes `<slug>-s2.jpg`… and puts an arrow on the cover and every slide but the last (the owner, 2026-12-21: people must see it is a
-carousel; check that it covers no text), publish.py posts them as one carousel. News stays one card. Example: images/2026-12-22-guide.
-**The Reel, 1 a day:** DAILY3.md §4.
+carousel; check that it covers no text), publish.py posts them as one carousel. Example: images/2026-12-22-guide.
+**The Reel, 6 a day:** DAILY3.md §4 and DAILY9.md §3.
 Use `"region": "bc"` or `"ca"`; for world and AI news leave `region` out. Quiet hours do not need posts.
 
 ## EVERY POST IS TWO-DIALECT; NOTHING ON @kurdemalan.ca_k (the owner, 2026-12-14)
@@ -80,17 +80,10 @@ like beggars living on handouts. A free thing is still worth posting; say it ano
 - bot/wordcheck.py fails on a «free» word in the title, highlight or caption's first line, and warns when a post has it
   more than twice.
 
-## The owner's plan (2026-12-23): 3 runs a day, one story each
-Find your run from the UTC hour when you start (`date -u +%H`):
-
-| UTC hour | Vancouver time | audience         | run letter |
-|----------|----------------|------------------|------------|
-| 15       | 8 a.m.         | British Columbia | a |
-| 19       | 12 noon        | British Columbia | b |
-| 02       | 7 p.m.         | British Columbia | d |
+## The owner's plan (2026-12-28): 9 a day, made 3 per run (the hours, the folders and the steps: DAILY9.md)
 
 B.C. stays on UTC-7 ("Pacific Time") all year since 2026 (no clock change), so the runs do not move. Give all times in Vancouver time.
-(If the hour is different, use the nearest row.) The rules for every story:
+The rules for every story:
 1. **NO Kurdistan news (the owner, 2026-12-07): leave Kurdistan out completely.** No posts about events in Bashur, Rojhelat,
    Rojava or Bakur, and no Kurdistan story counts. The posts are about life in Canada. (Stories about the Kurdish
    COMMUNITY IN CANADA, topic 16, are still welcome. Exception, the owner 2026-12-09: important WORLD news about artificial
@@ -701,7 +694,7 @@ python bot/render.py $WORK/posts.json $WORK
 - Then read every title, point and caption ONE MORE TIME only for spelling and natural Sorani (section 3d). A card image cannot be fixed
   after publishing.
 
-## 5. Publish
+## 5. Publish (since 2026-12-28 a maker run does NOT publish: `python bot/slot.py add $WORK`, DAILY9.md §5; the rest is how it works inside)
 ```bash
 cp $WORK/posts.json $WORK/posts.json.bak
 python bot/publish.py $WORK/posts.json $WORK
@@ -738,7 +731,7 @@ of every two-dialect post.
 - Before publishing, read every Kurmanji title, point and caption once more only for spelling (ç ê î ş û), izafe and natural
   Kurmanji. If you are not sure of a Kurmanji word, use the word Rudaw/Kurdistan24 Kurmancî use (search their site), or a simpler one.
 
-## 5c. Telegram channel t.me/kurdemalan_ca (the owner, 2026-12-07 / 2026-12-14)
+## 5c. Telegram channel t.me/kurdemalan_ca (the owner, 2026-12-07 / 2026-12-14; since 2026-12-28 bot/slot.py does this step)
 Run this after 5 (for a Reel: `python bot/tg_reel.py $WORK` instead):
 ```bash
 python bot/tg_de.py --check --km && python bot/tg_de.py $WORK --km
@@ -751,6 +744,6 @@ python bot/tg_de.py --check --km && python bot/tg_de.py $WORK --km
 - If `--check` fails (no TELEGRAM_BOT_TOKEN, the bot is not a channel admin, or api.telegram.org is not reachable), skip 5c and
   report the error. Never print, echo or log the token, and never try another way of posting.
 
-## 6. Log
-If the Google Drive connector is available: create a Google Doc named `Kurdemalan log YYYY-MM-DD` with, for each post, the title, the Instagram link and the source link (folder: "Kurdemalan" in My Drive if you can find it).
+## 6. Log (since 2026-12-28: no Google Drive log; images/*/queue.json and publish-log.json are the record)
+(Old:) If the Google Drive connector is available: create a Google Doc named `Kurdemalan log YYYY-MM-DD` with, for each post, the title, the Instagram link and the source link (folder: "Kurdemalan" in My Drive if you can find it).
 Finish with a short summary: posts published (links) on @kurdemalan.ca AND on Telegram t.me/kurdemalan_ca, stories skipped and why, any warnings (e.g. token expiry).

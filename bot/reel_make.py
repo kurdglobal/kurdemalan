@@ -11,7 +11,7 @@ reel.json:
  "look": "panel" | "full" | "frame",       # photo above a panel | photo on the whole screen | photo in a tilted frame
  "theme": one of THEMES[brand],            # colours
  "move": "slide" | "zoom" | "rise" | "wipe",   # how a scene comes in
- "music": {"mood": "calm|bright|warm|pulse|lift|hope", "seed": 1},
+ "music": {"mood": one of MOODS in reel_music.py (chosen by the FEELING of the story), "seed": 1},
  "source": "ZDNET",                        # written on the last scene
  "scenes": [
   {"k": "cv", "photo": "photos/a.jpg", "pos": "50% 40%", "credit": "cbc.ca", "t": "the hook", "b": "one short line",
@@ -100,6 +100,8 @@ def prepare(path, tmp):
     mine = [r for r in others if r.get("brand") == brand]
     if mine and (mine[-1].get("look"), mine[-1].get("theme")) == (d["look"], d["theme"]):
         stop(f"the page's last Reel had the same look and theme ({d['look']}, {d['theme']}): change one of them")
+    if brand != "ai4k" and mine and (mine[-1].get("music") or {}).get("mood") == mu["mood"]:   # the owner, 2026-12-28
+        stop(f"the page's last Reel also had «{mu['mood']}» music: take the next mood that fits this story's feeling (reel_music.py)")
     S = d["scenes"]
     if S[0].get("k") != "cv" or S[-1].get("k") != "end":
         stop('the first scene must be {"k": "cv"} and the last one {"k": "end"}')

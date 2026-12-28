@@ -12,9 +12,12 @@ DIRS = {"ai4k": ROOT / "ai4k", "de": ROOT / "de", "ca": ROOT}
 SUBJECTS = {"ai4k": {"news": ("ai-news", "ai-kurdistan"), "course": ("learn",), "safety": ("safety",)}}
 
 
-def day(page):
-    """The page's own date: Vancouver for ca (UTC-7 all year), UTC for the others."""
-    now = datetime.datetime.now(datetime.timezone.utc)
+def day(page, now=None):
+    """The page's own date: Vancouver for ca (UTC-7 all year), Germany for de, UTC for ai4k."""
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    if page == "de":
+        from slot import local
+        return local("de", now).date()
     return (now - datetime.timedelta(hours=7 if page == "ca" else 0)).date()
 
 
@@ -39,8 +42,22 @@ def stories(page, first):
             key = p.get("slug", "").removesuffix("-kmr")
             if p.get("extra"):          # made on the owner's request, on top of the day's three
                 continue
+            if (d / "queue.json").exists():        # the 9-a-day line (bot/slot.py): the day it went live, or still waiting
+                q = json.loads((d / "queue.json").read_text(encoding="utf-8"))
+                if not q.get("published_at"):
+                    continue
+                when = day(page, datetime.datetime.fromisoformat(q["published_at"]))
             if when >= first and (when, key) not in seen and (d / "publish-log.json").exists():
                 seen.add((when, key)); yield when, d.name, form(data, p), p
+
+
+def waiting(page):
+    """Stories that are made but not live yet: (folder, form, post, state)."""
+    for _, d, data in runs(page):
+        if (d / "queue.json").exists():
+            q = json.loads((d / "queue.json").read_text(encoding="utf-8"))
+            if q["state"] in ("waiting", "publishing", "failed"):
+                yield d.name, form(data, data["posts"][0]), data["posts"][0], q["state"]
 
 
 def subject(page, p):
@@ -81,11 +98,32 @@ def missing_twins():
     return [(d, u) for u, d in ckb.items() if u not in kmr]
 
 
+def nine(page, t, now):
+    """@kurdemalan.ca and @kurdemalan.de: 9 a day (bot/DAILY9.md), made 3 per run, published by bot/slot.py."""
+    line = list(waiting(page)); n = sum(x[3] == "waiting" for x in line)
+    print(f"== {page}, {t}: {len(now)} of 9 stories live today, {n} waiting in the line")
+    for _, d, f, p in now:
+        print(f"  live      {f:8} {subject(page, p) or '-':8} {p.get('slug')}  ({d})")
+    for d, f, p, st in line:
+        print(f"  {st:9} {f:8} {subject(page, p) or '-':8} {p.get('slug')}  ({d})")
+    both = [subject(page, x[3]) for x in now] + [subject(page, x[2]) for x in line]
+    print("Subjects so far (today + the line):", ", ".join(f"{s} {both.count(s)}" for s in ("service", "law", "season", "news")))
+    print("TO MAKE IN THIS RUN:", "nothing: 6 or more are waiting. Say so and stop." if n >= 6 else "2 Reels and 1 carousel, in this order: Reel, carousel, Reel")
+    print("== last 14 days (never repeat a story; an old subject only with something really new)")
+    for when, _, f, p in stories(page, t - datetime.timedelta(days=14)):
+        print(f"  {when:%m-%d} {f[0]} {p.get('slug')}: {(p.get('title') or '')[:60]}")
+    print("== last Reels (look, theme, move, music): the next must differ from the last one in look or theme, and in the mood of the music")
+    for d, r in reels(page)[-8:]:
+        print(f"  {d.name}: {r.get('look')}, {r.get('theme')}, {r.get('move')}, {(r.get('music') or {}).get('mood')} #{(r.get('music') or {}).get('seed')}")
+
+
 def main():
     page = sys.argv[1] if len(sys.argv) > 1 else ""
     if page not in DIRS:
         raise SystemExit("use: python bot/today.py ai4k | ca | de")
     t = day(page); now = [x for x in stories(page, t) if x[0] == t]
+    if page != "ai4k":
+        return nine(page, t, now)
     print(f"== {page}, {t}: {len(now)} of 3 stories live")
     for _, d, f, p in now:
         print(f"  {f:8} {subject(page, p) or '-':8} {p.get('slug')}  ({d})")

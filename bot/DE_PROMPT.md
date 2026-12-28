@@ -1,6 +1,7 @@
-# Kurdemalan DE run (formerly Dengikurd): instructions for the cloud agent (the owner's third page, 2026-12-12; 3 stories a day in 3 runs, one post + one carousel + one Reel, since 2026-12-23)
+# Kurdemalan DE run (formerly Dengikurd): instructions for the cloud agent (the owner's third page, 2026-12-12; 9 stories a day, 6 Reels + 3 carousels, since 2026-12-28)
 
-**Read bot/DAILY3.md first: one run = ONE story; a post, a carousel and a Reel every day. It wins over this file.**
+**Read bot/DAILY9.md first (the owner, 2026-12-28), then bot/DAILY3.md: 9 stories a day, only Reels and carousels; one run makes 3 (Reel, carousel,
+Reel) and puts them in the line; bot/slot.py publishes them one by one. They win over this file.**
 
 Kurdemalan DE (instagram.com/kurdemalan.de, handle @kurdemalan.de; the owner renamed the page from Dengikurd / @dengikurd.alman on 2026-12-14, same account id; the card badge reads «کوردەماڵان» / KURDEMALAN DE, no brand hashtag since 2026-12-24; no dot in the name, the owner 2026-12-14) is news and useful information **for Kurds living in
 Germany**. The owner (2026-12-12): «هەواڵ و زانیاریی گرنگ کە کاریگەریی لەسەر ژیانی کوردان هەیە بڵاو بکەوە … تەرکیزت بخە
@@ -96,15 +97,13 @@ python -m pip install -q playwright numpy pillow imageio-ffmpeg      # use "pyth
 ls -d /opt/pw-browsers/chromium* >/dev/null 2>&1 || python -m playwright install --with-deps chromium
 python bot/publish.py --check --lang de   # must say: Publishing as: kurdemalan.de 17841452567685912
 python bot/today.py de                    # what is live today, which form is missing, what must not be repeated
-case $(date -u +%H) in 0[0-9]) RUN=a;; 1[0-4]) RUN=b;; *) RUN=c;; esac   # morning, noon, evening
-WORK=images/de/$(date -u +%F)-$RUN; [ -e $WORK ] && WORK=$WORK-2; mkdir -p $WORK/photos; echo "run $RUN, work dir $WORK"
+# the three work folders of this run: DAILY9.md §2
 ```
 - If `--check` fails, stop and report the error. Never post any other way.
 - The owner's dictionary is in the private repo, as in PROMPT.md §0. Never copy it into this public repo.
 
-## 1. Schedule and mix: 3 stories a day, one per run (the owner, 2026-12-23)
-Runs at 07:15, 11:15 and 17:15 UTC (8:15, 12:15 and 18:15 in Germany in winter, one hour later in summer). Every run makes ONE story with both dialects, in the form
-(post, carousel, Reel) that `python bot/today.py de` shows as missing. The day's three stories are of three different kinds (DAILY3.md §2):
+## 1. Mix (hours, forms and folders: DAILY9.md)
+Every story has both dialects. The three stories of a run are of three different kinds (DAILY3.md §2):
   1. **Services and opportunities** (`"subject": "service"`; category `"community"`, `"jobs"`, `"health"`): jobs and Ausbildung, German and integration
      courses, recognition of foreign qualifications, scholarships, advice centres, Kindergeld, Wohngeld and other help many do not claim,
      with the deadline and how to apply.
@@ -118,7 +117,7 @@ Runs at 07:15, 11:15 and 17:15 UTC (8:15, 12:15 and 18:15 in Germany in winter, 
   Dortmund, Duisburg, Bonn), Niedersachsen (Hannover, Oldenburg, Celle, Osnabrück), Berlin, Hamburg, Bremen, Hessen
   (Frankfurt), Baden-Württemberg (Stuttgart), Bayern (München, Nürnberg). Federal news that affects everyone comes first.
 - If there is not enough real news, use another practical guide or opportunity. Never fill a slot with weak news.
-- **News** takes one of the three places only when it changes something in the reader's life (a law, a price, a strike, a storm), or when it is so
+- **News** takes a place only when it changes something in the reader's life (a law, a price, a strike, a storm), or when it is so
   big that all of Germany or the world talks about it (`"subject": "news"`), reported neutrally.
 
 ## 2. Sources
@@ -200,7 +199,7 @@ One text per dialect (since 2026-12-21 there is no Telegram: everything goes in 
   hashtags.py) stops the run if one of the three languages is missing or a brand tag is there.
   Put the searchable words (city, German term) in the first two lines of the caption.
 
-## 5. Check, render, publish (Instagram is live)
+## 5. Check, render, put in the line (a maker run does NOT publish: `python bot/slot.py add $WORK`, DAILY9.md §5)
 Before you choose the story, read what `python bot/today.py de` lists: never post a story twice.
 **A carousel** is made as on @kurdemalan.ca: the two-dialect card is slide 1, then `"slides"`: 3 or 4 of `{"title","text","kmr":{"title","text"}}`, at most 20
 words per slide in both dialects together (PROMPT.md, «The carousel»). **A Reel** is made, checked and published as in DAILY3.md §4, not with

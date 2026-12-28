@@ -155,6 +155,13 @@ ORDER_MSG = ("the headline is an ORDER to the reader (the owner, 2026-12-24: nev
              "does what, where, how much. Not «... مەلە بکە» but «هەزاران کەس ... خۆیان لە ئاوی ساردی ڤانکووڤەر دەدەن»; see DAILY3.md §3a")
 
 
+# A headline does not speak to one person either (the owner, 2026-12-28: «سەردێڕەکانیش با فەرمی بن و بەشێوەی ئەمری و تاکەکەسی نەبن»)
+_YOU_CKB = r"(?<!\w)(?:تۆ|ئێوە|خۆت|خۆتان|دەتوانیت)(?!\w)|\w+(?:ەکەت|ەکانت|ەکەتان|ەکانتان)(?!\w)"
+_YOU_KMR = r"(?i)\b(?:tu|te|hûn|we|dikarî)\b"
+YOU_MSG = ("the headline speaks to one person («you, your»); the owner, 2026-12-28: formal, not personal. Say who it is about: not "
+           "«پارەی بانکەکەت ...» but «پارەی ناو بانک ...» / «خاوەن هەژمار ...»; see DAILY9.md §4")
+
+
 def order_in_title(t, kmr=False):
     """The command word if a headline gives an order, else None."""
     words = re.findall(r"[^\s:؛،,.!؟?«»()\[\]…]+", t or "")
@@ -279,6 +286,11 @@ def main():
         if w and not re.match(r"scene (?!1\b)", p.get("slug") or ""):
             bad += 1
             print(f'{p.get("slug")} title: «{w}» in «{p["title"]}» -> {ORDER_MSG}')
+        if "ai4k" not in (data.get("brand"), data.get("account")) and not re.match(r"scene (?!1\b)", p.get("slug") or ""):
+            y = re.search(_YOU_KMR if plang == "kmr" else _YOU_CKB, p.get("title", ""))
+            if y:
+                bad += 1
+                print(f'{p.get("slug")} title: «{y.group(0)}» in «{p["title"]}» -> {YOU_MSG}')
         # Kurdemalan (owner, 2026-12-09): do not fill the page with "free". Never in the headline (title / caption's
         # first line): «ئاهەنگی سەری ساڵ ... بۆ هەمووان کراوەیە», «چێژی خلیسکێن لە ... لەدەست مەدە». Once lower down is fine.
         if data.get("brand") != "ai4k" and p.get("account") != "ai4k":

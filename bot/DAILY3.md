@@ -1,3 +1,7 @@
+**@kurdemalan.ca and @kurdemalan.de: since 2026-12-28 these two pages have 9 stories a day (Reels and carousels only). Read bot/DAILY9.md: it
+wins over §1 and the number and form lines of §2 here. The rest of this file (§2 subjects, §3, §3a, §4) still holds for them.
+AI4Kurdistan stays exactly as written here: 3 a day.**
+
 # Three a day, on every page (the owner, 2026-12-23): this file wins over every older line in PROMPT.md, DE_PROMPT.md and AI4K_PROMPT.md about how many posts, when, and in which form
 
 The owner's words: «لەمەبەدوا لە هەریەکەیان ڕۆژانە سێ پۆست دابنێ … دانێکیان پۆست، دانێکیان کارۆسێڵ و دانێکیان ڕیڵز. بۆ ڕیڵزەکەیش وێنە و
