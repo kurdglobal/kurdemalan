@@ -1,9 +1,12 @@
 {
  "page": "ca",
  "form": "carousel",
- "state": "publishing",
+ "state": "published",
  "slug": "bc-new-years-day-statutory-holiday-pay-2027",
  "added": "2026-12-28T11:35:42+00:00",
  "first": false,
- "until": "2027-01-01T18:00"
+ "until": "2027-01-01T18:00",
+ "published_at": "2026-12-28T14:11:26+00:00",
+ "permalink": "https://www.instagram.com/p/Dhfr6wWCVFD/",
+ "telegram": "https://t.me/kurdemalan_ca/834"
 }
