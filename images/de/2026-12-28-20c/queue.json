@@ -1,0 +1,11 @@
+{
+ "page": "de",
+ "form": "reel",
+ "state": "waiting",
+ "slug": "bildungszeit-berlin-5-tage-reel",
+ "added": "2026-12-28T20:54:33+00:00",
+ "first": false,
+ "until": null,
+ "branch": "claude/reel-media-q-de-2",
+ "sha256": "29e5affff261834df85742c81a598d89378c71208905a9cac5cb33da2af29622"
+}

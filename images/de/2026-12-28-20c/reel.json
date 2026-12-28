@@ -1,0 +1,113 @@
+{
+ "video": "01-bildungszeit-berlin-5-tage.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "frame",
+ "theme": "steel",
+ "move": "slide",
+ "music": {
+  "mood": "lift",
+  "seed": 11654
+ },
+ "source": "berlin.de (Senatsverwaltung für Arbeit)",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/c1-kampagne.jpg",
+   "pos": "50% 40%",
+   "credit": "berlin.de",
+   "t": "لە بەرلین بۆ هەر کارمەندێک ساڵانە *5 ڕۆژ* مۆڵەتی فێربوون هەیە",
+   "b": "لەو ڕۆژانەدا مووچەکەی وەک خۆی دەدرێت",
+   "kmr": {
+    "t": "Li Berlinê ji bo her karmendî salê *5 roj* destûra fêrbûnê heye",
+    "b": "Di wan rojan de mûçeya wî wek xwe tê dayîn"
+   }
+  },
+  {
+   "photo": "photos/c2-haende.jpg",
+   "pos": "50% 50%",
+   "credit": "berlin.de",
+   "t": "کێ *مافی* هەیە؟",
+   "l": [
+    "کاتی تەواو و نیوەکات",
+    "فێرخوازی ئاوسبیلدونگ (Ausbildung)",
+    "دوای 6 مانگ لە کارەکەدا"
+   ],
+   "mark": "ok",
+   "kmr": {
+    "t": "Mafê kê *heye*?",
+    "l": [
+     "Dema tevahî û nîvdem",
+     "Şagirtên Ausbildungê",
+     "Piştî 6 mehan li ser kar"
+    ]
+   }
+  },
+  {
+   "photo": "photos/c3-seminar.jpg",
+   "pos": "40% 40%",
+   "credit": "berlin.de",
+   "t": "*سێ جۆر* کۆرس",
+   "l": [
+    "کۆرسی پیشەیی",
+    "پەروەردەی سیاسی",
+    "ئامادەکاری بۆ کاری خۆبەخشی"
+   ],
+   "kmr": {
+    "t": "*Sê cure* kurs",
+    "l": [
+     "Kursên pîşeyî",
+     "Perwerdeya siyasî",
+     "Amadekarî ji bo karê dilxwazî"
+    ]
+   }
+  },
+  {
+   "photo": "photos/c4-lernen.jpg",
+   "pos": "35% 50%",
+   "credit": "berlin.de",
+   "t": "تا *10 ڕۆژ* لە یەک ساڵدا",
+   "b": "بە ڕەزامەندیی کارفەرما، ڕۆژەکانی دوو ساڵ پێکەوە دەگیرێن",
+   "kmr": {
+    "t": "Heta *10 roj* di salekê de",
+    "b": "Bi razîbûna kardêr, rojên du salan bi hev re tên girtin"
+   }
+  },
+  {
+   "photo": "photos/c5-antrag.jpg",
+   "pos": "55% 50%",
+   "credit": "berlin.de",
+   "t": "*6 هەفتە* پێش کۆرس داوا بکە",
+   "b": "داواکاری بۆ کارفەرما، لەگەڵ بەڵگەی پەسەندکردنی کۆرسەکە",
+   "p": "بەڵگەکە لە شوێنی کۆرسەکە وەردەگیرێت",
+   "kmr": {
+    "t": "*6 hefte* berî kursê serlêdanê bike",
+    "b": "Serlêdan ji kardêr re, bi belgeya pejirandina kursê",
+    "p": "Belge ji cihê kursê tê wergirtin"
+   }
+  },
+  {
+   "photo": "photos/c6-notizen.jpg",
+   "pos": "50% 50%",
+   "credit": "berlin.de",
+   "t": "پارەی کۆرس *لەسەر خۆتە*",
+   "b": "ڕۆژە بەکارنەهێنراوەکانی ساڵی ڕابردوو بەسەر دەچن",
+   "kmr": {
+    "t": "Pereyê kursê *li ser te ye*",
+    "b": "Rojên salên borî yên ku nehatine bikaranîn betal dibin"
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/c7-vhs-laptop.jpg",
+   "pos": "50% 50%",
+   "credit": "VHS Friedrichshain-Kreuzberg",
+   "t": "ئێوە تا ئێستا لە کاتی کاردا کۆرسێکتان خوێندووە؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "We heta niha di dema kar de kursek xwendiye?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
