@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-28",
+ "brand": "de",
+ "account": "de",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "elektronische-wohnsitzanmeldung-bundesweit-2027",
+   "category": "germany",
+   "region": "de",
+   "subject": "law",
+   "photo": {
+    "file": "photos/01.jpg",
+    "pos": "55% 50%",
+    "credit": "Photo: berliner-zeitung.de",
+    "source": "https://www.berliner-zeitung.de/article/wohnsitz-in-berlin-anmelden-ab-16-oktober-auch-online-moeglich-2262329"
+   },
+   "source_url": "https://www.bundesregierung.de/breg-de/aktuelles/digitale-wohnsitz-anmeldung-2459770",
+   "source_name_orig": "Die Bundesregierung",
+   "source_name": "حکوومەتی فیدراڵی ئاڵمان",
+   "sources": [
+    "https://www.bundesregierung.de/breg-de/aktuelles/digitale-wohnsitz-anmeldung-2459770",
+    "https://service.berlin.de/dienstleistung/120686/",
+    "https://www.nuernberg.de/presse/mitteilungen/pm_23999.html"
+   ],
+   "title": "ماڵی نوێ لە هەموو ئاڵمان بە ئۆنلاین تۆمار دەکرێت",
+   "highlight": "ئۆنلاین",
+   "caption": "🏠.\nتۆمارکردنی ماڵی نوێ بە ئۆنلاین (Elektronische Wohnsitzanmeldung) لە هەموو ئاڵمان\n\nحکوومەتی فیدراڵی لە 4ی نۆڤەمبەر بڕیاری دا هەموو فەرمانگەکانی تۆمارکردنی دانیشتووان (Meldebehörde) تۆمارکردنی ماڵ بە ئۆنلاین وەربگرن. ئەم ڕێسایە لە 1ی جانیوەری 2027ەوە کار دەکات.\n\nدوای گواستنەوە بۆ ماڵی نوێ، تۆمارکردن لە ماڵپەڕی wohnsitzanmeldung.gov.de دەکرێت و پێویست ناکات بچیتە فەرمانگە.\n\nبەپێی ماڵپەڕی خزمەتەکانی بەرلین ئەمانە پێویستن: ناسنامەی ئاڵمانی (Personalausweis) یان کارتی ئەلیکترۆنیی هاووڵاتیانی یەکێتیی ئەورووپا لەگەڵ کۆدی PIN، ئەکاونتی BundID، مۆبایلێکی NFCدار یان ئامێری خوێندنەوەی کارت، ئەپی AusweisApp و بەڵگەی خاوەن ماڵ (Wohnungsgeberbestätigung).\n\nخاوەنی کارتی ئەلیکترۆنیی مانەوە (eAT) ناتوانن ئۆنلاین تۆمار بکەن و هێشتا دەچنە فەرمانگە (Bürgeramt).\n\nتۆمارکردن پارەی لێ وەرناگیرێت و دەبێت لە ماوەی 14 ڕۆژ دوای گواستنەوە بکرێت.",
+   "kmr": {
+    "title": "Mala nû li seranserê Alman bi awayê online tê tomarkirin",
+    "highlight": "online",
+    "source_name": "Die Bundesregierung",
+    "caption": "🏠.\nTomarkirina mala nû bi awayê online (Elektronische Wohnsitzanmeldung) li seranserê Alman\n\nHikûmeta Federal di 4ê Novêmbirê de biryar da ku hemû daîreyên tomarkirina niştecihan (Meldebehörde) tomarkirina malê bi awayê online qebûl bikin. Ev rêzik ji 1ê Cenyûwerî 2027an ve dikeve meriyetê.\n\nPiştî barkirina mala nû, tomarkirin li malpera wohnsitzanmeldung.gov.de tê kirin û ne pêwîst e mirov biçe daîreyê.\n\nLi gorî malpera xizmetên Berlînê ev tişt pêwîst in: nasnameya Alman (Personalausweis) an karta elektronîk a hemwelatiyên Yekîtiya Ewropayê bi koda PIN, hesabê BundID, mobîleke bi NFC an amûreke xwendina kartê, sepana AusweisApp û belgeya xwediyê malê (Wohnungsgeberbestätigung).\n\nXwediyên karta elektronîk a mayînê (eAT) nikarin online tomar bikin û hê jî diçin daîreyê (Bürgeramt).\n\nJi bo tomarkirinê pere nayê standin. Divê ew di nava 14 rojan de piştî barkirinê were kirin.\n\n#Bürgeramt #Deutschland #کوردانی_ئاڵمان #KurdênAlman #Kurdistan"
+   },
+   "slides": [
+    {
+     "title": "کێ دەتوانێت؟",
+     "text": "هاووڵاتیانی ئاڵمان و یەکێتیی ئەورووپا",
+     "kmr": {
+      "title": "Kî dikare?",
+      "text": "Hemwelatiyên Alman û Yekîtiya Ewropayê"
+     },
+     "photo": {
+      "file": "photos/02.jpg",
+      "pos": "60% 50%",
+      "credit": "Photo: heise.de",
+      "source": "https://heise.de/-6061584"
+     }
+    },
+    {
+     "title": "چی پێویستە؟",
+     "text": "ناسنامە و کۆدی PIN و بەڵگەی خاوەن ماڵ",
+     "kmr": {
+      "title": "Çi pêwîst e?",
+      "text": "Nasname, koda PIN û belgeya xwediyê malê"
+     },
+     "photo": {
+      "file": "photos/03.jpg",
+      "pos": "50% 60%",
+      "credit": "Photo: verbraucherzentrale.de",
+      "source": "https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/onlineausweisfunktion-so-nutzen-sie-die-vorteile-des-epersonalausweises-98801"
+     }
+    },
+    {
+     "title": "خاوەنی کارتی مانەوە",
+     "text": "ئۆنلاین ناتوانن؛ دەچنە Bürgeramt",
+     "kmr": {
+      "title": "Xwediyên karta mayînê",
+      "text": "Online nikarin; diçin Bürgeramtê"
+     },
+     "photo": {
+      "file": "photos/04.jpg",
+      "pos": "50% 50%",
+      "credit": "Photo: hannover.de",
+      "source": "https://www.hannover.de/Service/Presse-Medien/Landeshauptstadt-Hannover/Meldungsarchiv-f%C3%BCr-das-Jahr-2025/Wohnsitzanmeldung-in-Hannover-jetzt-online-m%C3%B6glich"
+     }
+    },
+    {
+     "title": "لە ماوەی 14 ڕۆژدا",
+     "text": "wohnsitzanmeldung.gov.de",
+     "kmr": {
+      "title": "Di nava 14 rojan de",
+      "text": "wohnsitzanmeldung.gov.de"
+     },
+     "photo": {
+      "file": "photos/05.jpg",
+      "pos": "50% 50%",
+      "credit": "Photo: zdfheute.de",
+      "source": "https://www.zdfheute.de/politik/deutschland/digitale-wohnsitzanmeldung-deutschland-100.html"
+     }
+    }
+   ]
+  }
+ ]
+}
