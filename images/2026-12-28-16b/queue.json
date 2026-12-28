@@ -1,9 +1,12 @@
 {
  "page": "ca",
  "form": "carousel",
- "state": "publishing",
+ "state": "published",
  "slug": "bc-rental-heating-emergency-repair",
  "added": "2026-12-28T16:26:09+00:00",
  "first": false,
- "until": null
+ "until": null,
+ "published_at": "2026-12-28T19:11:08+00:00",
+ "permalink": "https://www.instagram.com/p/DhgONvMDNPi/",
+ "telegram": "https://t.me/kurdemalan_ca/843"
 }
