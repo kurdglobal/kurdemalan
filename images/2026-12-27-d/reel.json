@@ -1,0 +1,118 @@
+{
+ "video": "01-squamish-bald-eagles-winter.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "panel",
+ "theme": "cedar",
+ "move": "rise",
+ "music": {
+  "mood": "hope",
+  "seed": 2712
+ },
+ "source": "BC Parks · Explore Squamish",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/eagle-wings.jpg",
+   "pos": "50% 35%",
+   "credit": "iNaturalist / roadiegirl",
+   "t": "هەموو زستانێک نزیکەی *1,300 هەڵۆ* لە سکوامیش کۆ دەبنەوە",
+   "b": "70 کیلۆمیتر لە باکووری ڤانکووڤەر",
+   "kmr": {
+    "t": "Her zivistan nêzîkî *1,300 eylo* li Squamishê kom dibin",
+    "b": "70 kîlometre li bakurê Vancouverê"
+   }
+  },
+  {
+   "photo": "photos/eagle-young.jpg",
+   "pos": "80% 50%",
+   "credit": "iNaturalist / Emma Menchions",
+   "num": {
+    "v": 3769,
+    "pre": "",
+    "suf": ""
+   },
+   "t": "*ڕیکۆردی جیهانی*",
+   "b": "لە 9ی جانیوەری 1994دا ئەم هەموو هەڵۆیە لێرە ژمێردران.",
+   "kmr": {
+    "t": "*Rekora cîhanê*",
+    "b": "Di 9ê Cenyûwerî 1994an de ev qas eylo li vir hatin jimartin."
+   }
+  },
+  {
+   "photo": "photos/chum.jpg",
+   "pos": "50% 50%",
+   "credit": "iNaturalist / Caitie McCullough",
+   "t": "*ماسیی سەلمۆن* هەڵۆکان ڕادەکێشێت",
+   "b": "سەلمۆنی چەم (chum) دێتە ڕووبارەکانی سکوامیش و هەڵۆکان لێی دەخۆن.",
+   "kmr": {
+    "t": "*Masiyê salmon* eyloyan dikişîne",
+    "b": "Salmonê chum tê çemên Squamishê û eylo wî dixwin."
+   }
+  },
+  {
+   "photo": "photos/eagle-run.jpg",
+   "pos": "40% 50%",
+   "credit": "Destination Vancouver",
+   "t": "*{Eagle Run}* باشترین شوێنە",
+   "b": "ڕێگای پیادەی کەناری ڕووبار لە برەکێندەیڵ",
+   "p": "پارکەکە خۆی زستانان داخراوە",
+   "kmr": {
+    "t": "*Eagle Run* cihê herî baş e",
+    "b": "Rêya peyayan li qeraxa çem li Brackendaleê",
+    "p": "Park bi xwe zivistanê girtî ye"
+   }
+  },
+  {
+   "photo": "photos/eagle-branch.jpg",
+   "pos": "50% 30%",
+   "credit": "iNaturalist / jmclatchie",
+   "t": "*کاتی* بینینیان",
+   "l": [
+    "زۆرترینیان لە نۆڤەمبەر و دیسەمبەردان",
+    "تا سەرەتای جانیوەریش دەمێننەوە",
+    "بەیانیان زوو بە دوای خواردندا دەگەڕێن"
+   ],
+   "kmr": {
+    "t": "*Dema* dîtina wan",
+    "l": [
+     "Piraniya wan di Novêmbir û Dîsêmbirê de ne",
+     "Heta destpêka Cenyûwerî jî dimînin",
+     "Sibeha zû li xwarinê digerin"
+    ]
+   }
+  },
+  {
+   "photo": "photos/river-bars.jpg",
+   "pos": "50% 50%",
+   "credit": "iNaturalist / davinadube",
+   "t": "*لە دوورەوە* تەماشایان بکە",
+   "l": [
+    "لە هەڵۆی سەر خواردن نزیک مەبەوە",
+    "درۆن مەفڕێنە",
+    "مەچۆ سەر چەوی ناو ڕووبار"
+   ],
+   "mark": "no",
+   "kmr": {
+    "t": "Ji *dûr ve* li wan binêre",
+    "l": [
+     "Nêzîkî eyloyê li ser xwarinê nebe",
+     "Dron nefirîne",
+     "Neçe ser xîz û kevirên nav çem"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/eagle-river.jpg",
+   "pos": "50% 40%",
+   "credit": "iNaturalist / Georgina Harrington",
+   "t": "تا ئێستا هەڵۆت لە نزیکەوە بینیوە؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Te qet eylo ji nêzîk ve dîtiye?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
