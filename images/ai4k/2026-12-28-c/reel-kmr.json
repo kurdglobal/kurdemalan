@@ -1,0 +1,111 @@
+{
+ "video": "02-uae-ai-tsunami-video-kmr.mp4",
+ "lang": "kmr",
+ "source": "The Express Tribune",
+ "brand": "ai4k",
+ "look": "full",
+ "theme": "olive",
+ "move": "wipe",
+ "music": {
+  "mood": "tense",
+  "seed": 317
+ },
+ "scenes": [
+  {
+   "photo": "photos/s1_wave.jpg",
+   "pos": "50% 50%",
+   "credit": "Gulf News",
+   "k": "cv",
+   "t": "Vîdyoya tsunamiya Emîratan bi *jîriya çêkirî* hatibû çêkirin",
+   "b": "Li ser X ji du mîlyonî zêdetir car hat temaşekirin"
+  },
+  {
+   "photo": "photos/s2_xphone.jpg",
+   "pos": "50% 0%",
+   "credit": "Digital Trends",
+   "t": "Tenê postek *1.9 mîlyon* caran hat temaşekirin",
+   "bars": [
+    [
+     "Posta yekem",
+     "1.9 mîlyon",
+     1.0
+    ],
+    [
+     "Posta duyem",
+     "343,700",
+     0.18
+    ],
+    [
+     "Posta sêyem",
+     "28,000",
+     0.03
+    ]
+   ],
+   "size": "auto 62%"
+  },
+  {
+   "photo": "photos/s3_dubai.jpg",
+   "pos": "35% 50%",
+   "credit": "Emirates 24|7",
+   "t": "Postan çi digotin?",
+   "mark": "no",
+   "l": [
+    "Dubai bi tevahî di bin avê de ye",
+    "Rewşa awarte hatiye ragihandin"
+   ],
+   "p": "Yek jê jî ne rast bû"
+  },
+  {
+   "photo": "photos/s4_beach.jpg",
+   "pos": "50% 50%",
+   "credit": "The National",
+   "t": "Hişyarî ji bo *pêlên bilind* bû, ne ji bo tsunamiyê",
+   "b": "Berpirsekî meteorolojiya Emîratan dibêje Kendav ne cihê tsunamiyê ye."
+  },
+  {
+   "photo": "photos/s5_xlogo.jpg",
+   "pos": "50% 50%",
+   "credit": "Getty Images / Tubefilter",
+   "t": "Vîdyo ji *Cûnê* ve tê belavkirin",
+   "b": "Di 21ê Cûna 2026an de wek lehiya Dubaiyê hatibû belavkirin."
+  },
+  {
+   "photo": "photos/s6_aivideo.jpg",
+   "pos": "50% 40%",
+   "credit": "Popular Science",
+   "t": "Amûrên kontrolê her tim *heman bersivê* nadin",
+   "bars": [
+    [
+     "{Deepfake-o-meter}",
+     "100%",
+     1.0
+    ],
+    [
+     "{Zhuque}",
+     "40.95%",
+     0.41
+    ]
+   ]
+  },
+  {
+   "photo": "photos/s7_lens.jpg",
+   "pos": "50% 50%",
+   "credit": "Google / PetaPixel",
+   "t": "Berî ku tu vîdyoyekê *parve* bikî",
+   "mark": "ok",
+   "l": [
+    "Li medyaya naskirî bigere",
+    "Wêneyekî vîdyoyê bi {Google Lens} kontrol bike",
+    "Bibîne cara yekem kengî hatiye weşandin"
+   ]
+  },
+  {
+   "photo": "photos/s8_google.jpg",
+   "pos": "60% 50%",
+   "credit": "Tom's Guide",
+   "k": "end",
+   "t": "Te qet vîdyoyeke sexte dîtiye û bawerî pê aniye?",
+   "b": "Ezmûna xwe di şîroveyan de binivîse"
+  }
+ ]
+}
