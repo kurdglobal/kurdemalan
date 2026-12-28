@@ -1,0 +1,121 @@
+{
+ "video": "01-bc-power-outage-winter-safety.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "panel",
+ "theme": "snow",
+ "move": "wipe",
+ "music": {
+  "mood": "tense",
+  "seed": 2817
+ },
+ "source": "PreparedBC",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/1-fridge.jpg",
+   "pos": "50% 50%",
+   "credit": "The Weather Network",
+   "t": "لە کاتی بڕانی کارەبادا خواردنی یەخچاڵ بەزۆری تا *4 کاتژمێر* سەلامەتە",
+   "b": "ڕێنماییەکانی حکوومەتی بی‌سی بۆ زستان",
+   "kmr": {
+    "t": "Dema elektrîk qut dibe, xwarina sarincê bi gelemperî heta *4 saetan* saxlem e",
+    "b": "Rêberiyên hikûmeta British Columbiayê ji bo zivistanê"
+   }
+  },
+  {
+   "photo": "photos/2-freezer.jpg",
+   "pos": "50% 50%",
+   "credit": "ctvnews.ca",
+   "t": "فریزەر: *24 تا 48 کاتژمێر*",
+   "b": "خواردنی فریزەر بەزۆری ئەوەندە سەلامەت دەمێنێت. دەرگای یەخچاڵ و فریزەر داخراو بهێڵە.",
+   "kmr": {
+    "t": "Frîzer: *24 heta 48 saet*",
+    "b": "Xwarina frîzerê bi gelemperî ew qas saxlem dimîne. Deriyê sarincê û frîzerê girtî bihêle."
+   }
+  },
+  {
+   "photo": "photos/3-generator.jpg",
+   "pos": "30% 95%",
+   "credit": "Maksym Kozlenko / Wikimedia Commons",
+   "t": "مۆلیدە *تەنها لە دەرەوە*",
+   "l": [
+    "مەنقەڵ لە ناو ماڵدا",
+    "گازی سەفەر لە ناو ماڵدا"
+   ],
+   "mark": "no",
+   "kmr": {
+    "t": "Jenerator *tenê li derve*",
+    "b": "Jenerator û mangala gazê li derve û dûrî pencereyan tên bikaranîn.",
+    "l": [
+     "Mangal di hundirê malê de",
+     "Sobeya kampê di hundirê malê de"
+    ]
+   },
+   "b": "مۆلیدە و مەنقەڵی گاز لە دەرەوە و دوور لە پەنجەرە بەکار دەهێنرێن."
+  },
+  {
+   "photo": "photos/4-dark-room.jpg",
+   "pos": "60% 50%",
+   "credit": "artistmac / Wikimedia Commons",
+   "t": "مەترسیی *کاربۆن مۆنۆکسید*",
+   "l": [
+    "گەرمکردنەوەی ماڵ بە تەباخ و فڕنی گاز",
+    "هیتەری پرۆپانی دەرەوە لە ناو ماڵدا"
+   ],
+   "mark": "no",
+   "p": "ئاژیرەکە لێی دا؟ بچۆ دەرەوە و 9-1-1 بگرە",
+   "kmr": {
+    "t": "Metirsiya *karbon monoksîtê*",
+    "l": [
+     "Germkirina malê bi ocax û firna gazê",
+     "Germkera propanê ya derve di hundirê malê de"
+    ],
+    "p": "Alarm lê da? Derkeve û telefonî 9-1-1ê bike"
+   }
+  },
+  {
+   "photo": "photos/5-storm-window.jpg",
+   "pos": "40% 50%",
+   "credit": "Technical Safety BC",
+   "t": "*پێش* بڕانی کارەبا",
+   "l": [
+    "4 لیتر ئاو بۆ هەر کەسێک لە ڕۆژێکدا",
+    "خواردن و ئاو بۆ 3 ڕۆژ تا 2 هەفتە",
+    "چرای دەستی و ڕادیۆی پاتری"
+   ],
+   "mark": "ok",
+   "kmr": {
+    "t": "*Berî* qutbûna elektrîkê",
+    "l": [
+     "4 lître av ji bo her kesî di rojekê de",
+     "Xwarin û av ji bo 3 rojan heta 2 hefteyan",
+     "Çiraya destan û radyoya bi pîl"
+    ]
+   }
+  },
+  {
+   "photo": "photos/6-bchydro.jpg",
+   "pos": "10% 50%",
+   "credit": "ctvnews.ca",
+   "t": "نەخشەی *بڕانی کارەبا*",
+   "b": "شوێنە پشتڕاستکراوەکانی بڕانی کارەبا لەسەر نەخشەی {BC Hydro} و {FortisBC} دیارن.",
+   "kmr": {
+    "t": "Nexşeya *qutbûna elektrîkê*",
+    "b": "Cihên piştrastkirî yên qutbûna elektrîkê li ser nexşeya BC Hydro û FortisBC xuya dibin."
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/7-storm.jpg",
+   "pos": "55% 50%",
+   "credit": "Global News",
+   "t": "کۆتا جار کە کارەبای ماڵەکەتان بڕا، چیتان کرد؟",
+   "b": "ئەزموونی خۆتان لە کۆمێنتدا بنووسن",
+   "kmr": {
+    "t": "Cara dawî ku elektrîka mala we qut bû, we çi kir?",
+    "b": "Ezmûna xwe di şîroveyan de binivîsin"
+   }
+  }
+ ]
+}
