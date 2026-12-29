@@ -1,9 +1,11 @@
 {
  "page": "de",
  "form": "carousel",
- "state": "publishing",
+ "state": "published",
  "slug": "fuehrerscheinreform-fahrschule-juli-2027",
  "added": "2026-12-29T13:02:38+00:00",
  "first": false,
- "until": null
+ "until": null,
+ "published_at": "2026-12-29T17:11:22+00:00",
+ "permalink": "https://www.instagram.com/p/DhilTjED1Zy/"
 }
