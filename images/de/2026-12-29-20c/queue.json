@@ -1,0 +1,11 @@
+{
+ "page": "de",
+ "form": "reel",
+ "state": "waiting",
+ "slug": "schulanmeldung-weiterfuehrende-schule-dortmund-berlin-2027-reel",
+ "added": "2026-12-29T21:04:30+00:00",
+ "first": false,
+ "until": null,
+ "branch": "claude/reel-media-q-de-2",
+ "sha256": "52edbc39063211b4565a5ef5ee22edd2c9071ee16c21e1c69e79c3645b3b7f44"
+}

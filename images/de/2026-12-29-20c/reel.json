@@ -1,0 +1,106 @@
+{
+ "video": "01-schulanmeldung-klasse-5-7-dortmund-berlin-2027.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "full",
+ "theme": "gold",
+ "move": "slide",
+ "music": {
+  "mood": "calm",
+  "seed": 29233
+ },
+ "source": "dortmund.de / berlin.de",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/s8.jpg",
+   "pos": "45% 30%",
+   "credit": "Radler22 / Wikimedia Commons",
+   "t": "ناونووسین بۆ قوتابخانەی دوای سەرەتایی لە *فێبروەری و مارچ* دەبێت",
+   "b": "لە دۆرتموند و بەرلین، بۆ ساڵی خوێندنی 2027/28",
+   "kmr": {
+    "t": "Qeydkirina dibistana piştî seretayî di *Febrûwerî û Març* de ye",
+    "b": "Li Dortmund û Berlinê, ji bo sala xwendinê 2027/28"
+   }
+  },
+  {
+   "photo": "photos/s7.jpg",
+   "pos": "50% 30%",
+   "credit": "Spacekid / Wikimedia Commons",
+   "t": "فۆرمەکە لەگەڵ *کارنامەی نیوەی ساڵ* دێت",
+   "b": [
+    "دۆرتموند: پۆلی 4",
+    "بەرلین: پۆلی 6"
+   ],
+   "kmr": {
+    "t": "Form bi *karneya nîvsalê* re tê",
+    "b": [
+     "Dortmund: pola 4",
+     "Berlin: pola 6"
+    ]
+   }
+  },
+  {
+   "photo": "photos/s6.jpg",
+   "pos": "50% 50%",
+   "credit": "Joehawkins / Wikimedia Commons",
+   "t": "دۆرتموند: *12 تا 18ی فێبروەری*",
+   "b": "ئەو قوتابخانانەی هەموو ئاستەکانیان تێدایە (Gesamtschule)",
+   "kmr": {
+    "t": "Dortmund: *12 heta 18ê Febrûwerî*",
+    "b": "Qeydkirin li dibistanên Gesamtschule"
+   }
+  },
+  {
+   "photo": "photos/s9.jpg",
+   "pos": "30% 50%",
+   "credit": "Joehawkins / Wikimedia Commons",
+   "t": "دۆرتموند: *1 تا 5ی مارچ*",
+   "b": "بۆ جۆرەکانی تری قوتابخانە، وەک گیمنازیۆم",
+   "kmr": {
+    "t": "Dortmund: *1 heta 5ê Març*",
+    "b": "Ji bo cureyên din ên dibistanê, wek Gymnasium"
+   }
+  },
+  {
+   "photo": "photos/s11.jpg",
+   "pos": "40% 40%",
+   "credit": "Radler22 / Wikimedia Commons",
+   "t": "بەرلین: *3 تا 11ی مارچ*",
+   "b": [
+    "ناونووسین بۆ پۆلی 7",
+    "گیمنازیۆم لە پۆلی 5ەوە: 9 تا 12ی فێبروەری"
+   ],
+   "kmr": {
+    "t": "Berlin: *3 heta 11ê Març*",
+    "b": [
+     "Qeydkirin ji bo pola 7",
+     "Gymnasium ji pola 5: 9 heta 12ê Febrûwerî"
+    ]
+   }
+  },
+  {
+   "photo": "photos/s10.jpg",
+   "pos": "50% 50%",
+   "credit": "Joehawkins / Wikimedia Commons",
+   "t": "دایک و باوک *لەگەڵ منداڵەکەیان* دەچن",
+   "b": "لە دۆرتموند ناونووسین بە زۆری بە ئامادەبوونی خۆیانە",
+   "kmr": {
+    "t": "Dê û bav *bi zarokê xwe re* diçin",
+    "b": "Li Dortmundê qeydkirin bi piranî bi xwe tê kirin"
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/s6.jpg",
+   "pos": "50% 50%",
+   "credit": "Joehawkins / Wikimedia Commons",
+   "t": "ئێوە چۆن قوتابخانەی منداڵەکەتان هەڵدەبژێرن؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Hûn dibistana zarokê xwe çawa hildibijêrin?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
