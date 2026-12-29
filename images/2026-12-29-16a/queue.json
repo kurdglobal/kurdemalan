@@ -1,11 +1,14 @@
 {
  "page": "ca",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "bc-holiday-wrapping-recycling-rules",
  "added": "2026-12-29T16:22:14+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-ca-1",
- "sha256": "7b0abff6772b9e83c8c1dbf17a6780ea6d6c66d0e28761f725417344c8e36773"
+ "sha256": "7b0abff6772b9e83c8c1dbf17a6780ea6d6c66d0e28761f725417344c8e36773",
+ "published_at": "2026-12-29T19:11:06+00:00",
+ "permalink": "https://www.instagram.com/reel/Dhiy_emB356/",
+ "telegram": null
 }
