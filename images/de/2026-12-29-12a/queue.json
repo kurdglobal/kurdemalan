@@ -1,11 +1,13 @@
 {
  "page": "de",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "ko-tropfen-mindeststrafe-5-jahre-reel",
  "added": "2026-12-29T13:02:27+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-de-1",
- "sha256": "d0d7cf65c23a3d12bce702e64c7b4a4c2511964dd8ab079056e1affe9b8af4ab"
+ "sha256": "d0d7cf65c23a3d12bce702e64c7b4a4c2511964dd8ab079056e1affe9b8af4ab",
+ "published_at": "2026-12-29T15:12:18+00:00",
+ "permalink": "https://www.instagram.com/reel/DhiXowlh7OL/"
 }
