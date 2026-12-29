@@ -1,11 +1,14 @@
 {
  "page": "ca",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "pacific-rim-storm-watching-season",
  "added": "2026-12-29T08:26:16+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-ca-2",
- "sha256": "40aa71c055270e13f4701edbbe3e11fbfda3bbd48cb79be68df6b87e9b5fb7e9"
+ "sha256": "40aa71c055270e13f4701edbbe3e11fbfda3bbd48cb79be68df6b87e9b5fb7e9",
+ "published_at": "2026-12-29T18:12:09+00:00",
+ "permalink": "https://www.instagram.com/reel/DhisOAnuJDq/",
+ "telegram": "https://t.me/kurdemalan_ca/866"
 }
