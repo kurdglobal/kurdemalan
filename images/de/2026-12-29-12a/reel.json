@@ -1,0 +1,140 @@
+{
+ "video": "01-ko-tropfen-mindeststrafe-5-jahre.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "panel",
+ "theme": "brick",
+ "move": "slide",
+ "music": {
+  "mood": "pulse",
+  "seed": 29121
+ },
+ "source": "bundesrat.de / adac.de",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/k1.jpg",
+   "pos": "35% 50%",
+   "credit": "adac.de",
+   "t": "سزای تاوان بە دڵۆپی بێهۆشکەر *لانیکەم 5 ساڵ* زیندان دەبێت",
+   "b": "ئەنجومەنی ویلایەتەکانی ئاڵمان لە 18ی دیسەمبەر یاساکەی پەسەند کرد",
+   "kmr": {
+    "t": "Cezayê sûcên bi dilopên bêhişker *herî kêm 5 sal* girtîgeh e",
+    "b": "Encumena eyaletan (Bundesrat) di 18ê Dîsêmbir de qanûn pejirand"
+   }
+  },
+  {
+   "photo": "photos/m4.jpg",
+   "pos": "40% 50%",
+   "credit": "nordkurier.de",
+   "t": "کەمترین سزا لە 3 ساڵەوە دەبێتە *5 ساڵ*",
+   "bars": [
+    [
+     "پێشتر",
+     "3 ساڵ",
+     0.6
+    ],
+    [
+     "یاسای نوێ",
+     "5 ساڵ",
+     1.0
+    ]
+   ],
+   "kmr": {
+    "t": "Cezayê herî kêm ji 3 salan dibe *5 sal*",
+    "bars": [
+     [
+      "Berê",
+      "3 sal",
+      0.6
+     ],
+     [
+      "Qanûna nû",
+      "5 sal",
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "photo": "photos/k7.jpg",
+   "pos": "50% 50%",
+   "credit": "Andreas Praefcke / Wikimedia Commons",
+   "t": "بۆ دەستدرێژیی سێکسی و *دزی بە زۆر*",
+   "b": [
+    "تا ئێستا دادگا ئەم دڵۆپانەی بە چەک دانەدەنا",
+    "یاسای نوێ وەک چەک سەیریان دەکات"
+   ],
+   "kmr": {
+    "t": "Ji bo destdirêjiya zayendî û *diziya bi zorê*",
+    "b": [
+     "Heta niha dadgehê ev dilop wek çek nedihesibandin",
+     "Qanûna nû wan wek çek dibîne"
+    ]
+   }
+  },
+  {
+   "photo": "photos/k3.jpg",
+   "pos": "50% 50%",
+   "credit": "oekotest.de",
+   "t": "دڵۆپەکان *ڕەنگ و بۆنیان نییە*",
+   "b": "دوای نزیکەی 15 خولەک کار دەکەن",
+   "kmr": {
+    "t": "Ev dilop *bê reng û bê bîn* in",
+    "b": "Piştî nêzîkî 15 deqîqeyan bandor dikin"
+   }
+  },
+  {
+   "photo": "photos/m5.jpg",
+   "pos": "50% 40%",
+   "credit": "utopia.de",
+   "t": "*چۆن* خۆمان بپارێزین؟",
+   "l": [
+    "خواردنەوەکەت بە تەنیا بەجێ مەهێڵە",
+    "لە کەسی نەناس خواردنەوە وەرمەگرە",
+    "لەگەڵ هاوڕێکانت پێکەوە بگەڕێنەوە"
+   ],
+   "mark": "ok",
+   "kmr": {
+    "t": "Em *çawa* xwe biparêzin?",
+    "l": [
+     "Vexwarina xwe bi tenê nehêle",
+     "Ji kesên nenas vexwarin negire",
+     "Bi hevalên xwe re bi hev re vegerin"
+    ]
+   }
+  },
+  {
+   "photo": "photos/m3.jpg",
+   "pos": "50% 50%",
+   "credit": "volksstimme.de",
+   "t": "ئەگەر *گومانت* هەبوو",
+   "l": [
+    "پەیوەندی بە 110 یان 112وە بکە",
+    "زوو خوێن و میز بپشکنە",
+    "هەندێک ماددە تەنیا 12 کاتژمێر دەدۆزرێتەوە"
+   ],
+   "mark": "num",
+   "kmr": {
+    "t": "Heke *guman* hebe",
+    "l": [
+     "Telefonî 110 an 112 bike",
+     "Zû xwîn û mîzê bide kontrolkirin",
+     "Hin madde tenê 12 saetan têne dîtin"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/m6.jpg",
+   "pos": "50% 50%",
+   "credit": "leinetal24.de",
+   "t": "لە ئاهەنگەکاندا چۆن ئاگاداری هاوڕێکانت دەبیت؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Di şahiyan de tu çawa li hevalên xwe miqate dibî?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
