@@ -1,0 +1,136 @@
+{
+ "video": "01-eisflaechen-15-zentimeter-dlrg.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "full",
+ "theme": "steel",
+ "move": "wipe",
+ "music": {
+  "mood": "tense",
+  "seed": 29133
+ },
+ "source": "DLRG Bayern",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/i6.jpg",
+   "pos": "50% 45%",
+   "credit": "daswetter.com",
+   "t": "ڕزگارکەرانی ئاو: سەهۆڵی تەنکتر لە *15 سانتیمیتر* مەترسیدارە",
+   "b": "ئامۆژگاریی ڕێکخراوی ڕزگارکردنی ژیان لە ئاودا بۆ زستان",
+   "kmr": {
+    "t": "Rizgarkerên avê: qeşaya ji *15 santîmetreyan* ziravtir xeternak e",
+    "b": "Şîretên rêxistina rizgarkirinê ya avê (DLRG) ji bo zivistanê"
+   }
+  },
+  {
+   "photo": "photos/i4.jpg",
+   "pos": "50% 60%",
+   "credit": "web.de",
+   "t": "ئەستووریی سەهۆڵ لانیکەم *15 سانتیمیتر*",
+   "b": [
+    "ئەستوورییەکەی لە شوێنێک بۆ شوێنێک جیاوازە",
+    "سەهۆڵ تەنیا دوای چەند ڕۆژ سەرمای زۆر بەهێز دەبێت"
+   ],
+   "kmr": {
+    "t": "Stûrahiya qeşayê herî kêm *15 santîmetre*",
+    "b": [
+     "Stûrahî ji cihekî bo cihekî diguhere",
+     "Qeşa tenê piştî çend rojên pir sar xurt dibe"
+    ]
+   }
+  },
+  {
+   "photo": "photos/i5.jpg",
+   "pos": "50% 50%",
+   "credit": "t-online.de",
+   "t": "*یاساکانی* سەر سەهۆڵ",
+   "l": [
+    "هەرگیز بە تەنیا مەچۆ سەر سەهۆڵ",
+    "منداڵ تەنیا لەگەڵ کەسێکی گەورە",
+    "ئەگەر سەهۆڵ دەنگی دا، یەکسەر بگەڕێوە"
+   ],
+   "mark": "ok",
+   "kmr": {
+    "t": "*Qaydeyên* li ser qeşayê",
+    "l": [
+     "Qet bi tenê neçe ser qeşayê",
+     "Zarok tenê bi kesekî mezin re",
+     "Heke qeşa deng bide, yekser vegere"
+    ]
+   }
+  },
+  {
+   "photo": "photos/i9.jpg",
+   "pos": "50% 60%",
+   "credit": "neckaralb.dlrg.de",
+   "t": "شوێنە *مەترسیدارەکان*",
+   "l": [
+    "شوێنی تێڕژان و دەرچوونی ئاو",
+    "کانی و قەراغی پڕ لە گژوگیا",
+    "شوێنی کراوە و بێ سەهۆڵ"
+   ],
+   "mark": "no",
+   "kmr": {
+    "t": "Cihên *xeternak*",
+    "l": [
+     "Cihên ku av tê de diherike û jê derdikeve",
+     "Kanî û peravên bi giya",
+     "Cihên vekirî yên bê qeşa"
+    ]
+   }
+  },
+  {
+   "photo": "photos/i2.jpg",
+   "pos": "50% 50%",
+   "credit": "leinetal24.de",
+   "t": "ئەگەر کەسێک *کەوتە ناو ئاو*",
+   "l": [
+    "یەکسەر پەیوەندی بە 112وە بکە",
+    "خۆت مەچۆ سەر سەهۆڵ",
+    "شاڵ، لق یان پەت بۆی درێژ بکە، نەک دەست"
+   ],
+   "mark": "num",
+   "kmr": {
+    "t": "Heke kesek *ket nav avê*",
+    "l": [
+     "Yekser telefonî 112 bike",
+     "Bi xwe neçe ser qeşayê",
+     "Şal, şax an werîs dirêj bike, ne destê xwe"
+    ]
+   }
+  },
+  {
+   "photo": "photos/i7.jpg",
+   "pos": "50% 60%",
+   "credit": "volksstimme.de",
+   "t": "ئەگەر *خۆت* کەوتیتە ناو ئاو",
+   "l": [
+    "ئارام بە و هاوار بکە",
+    "لەسەر سەهۆڵ ڕاکشێ و دەستەکانت بکەرەوە",
+    "بە خشکە بەرەو قەراغ بڕۆ"
+   ],
+   "mark": "num",
+   "kmr": {
+    "t": "Heke *tu bi xwe* ketî nav avê",
+    "l": [
+     "Aram be û gazî bike",
+     "Li ser qeşayê dirêj bibe û destên xwe veke",
+     "Bi xişkî ber bi peravê ve here"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/i3.jpg",
+   "pos": "50% 50%",
+   "credit": "tagesspiegel.de",
+   "t": "تۆ و منداڵەکانت لە کوێ خلیسکێن دەکەن؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Tu û zarokên xwe li ku derê patînajê dikin?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
