@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-28",
+ "account": "ckb",
+ "posts": [
+  {
+   "slug": "bc-rent-increase-limit-2027-2-2",
+   "category": "housing",
+   "region": "bc",
+   "topic": 8,
+   "subject": "law",
+   "kind": "guide",
+   "source_name": "حکوومەتی بریتش کۆلۆمبیا",
+   "source_name_orig": "Government of British Columbia",
+   "source_url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/rent-rtb/rent-increases",
+   "photo": {
+    "file": "photos/01.jpg",
+    "pos": "50% 40%",
+    "credit": "Photo: Daily Hive",
+    "source": "https://dailyhive.com/vancouver/bc-rent-increase-cap-2027"
+   },
+   "title": "سنووری زیادکردنی کرێ لە بی‌سی دەبێتە 2.2%",
+   "highlight": "2.2%",
+   "caption": "🏠.\nلە 1ی جانیوەری 2027ەوە، سنووری زیادکردنی ساڵانەی کرێی خانوو لە بریتش کۆلۆمبیا (British Columbia) دەبێتە 2.2%. ئەم سنوورە لە 2026دا 2.3% بوو.\n\nنموونە: کرێی مانگانەی 2,000 دۆلار بە لایەنی زۆرەوە 44 دۆلار زیاد دەکرێت.\n\nیاساکە چی دەڵێت؟\nکرێ لە هەر 12 مانگدا تەنها یەک جار زیاد دەکرێت.\nخاوەنماڵ دەبێت 3 مانگی تەواو پێشتر بە نووسراو ئاگاداری کرێچی بکاتەوە. ئەم نووسراوە لەسەر فۆرمی RTB-7 (Notice of Rent Increase) دەبێت، و بڕی زیادکردنەکە بە دۆلار و ڕۆژی دەستپێکردنی تێدا دەنووسرێت.\nئەگەر خاوەنماڵ داوای زیاتر لە سنوورەکە بکات، کرێچی ناچار نییە ڕازی بێت. هەر ڕێککەوتنێک بۆ زیاتر لە سنوورەکە دەبێت نووسراو و واژۆکراو بێت.\nکرێچی ناچار نییە ئەو زیادکردنە بدات کە لە سنووری یاسا زیاترە. ئەگەر پێشتر پارەی زیادەی داوە، دەتوانێت ئەو بڕە لە کرێی داهاتوو کەم بکاتەوە و هۆکارەکەی بە نووسراو بڵێت.\n\nسەرەتا کرێچی لەگەڵ خاوەنماڵ قسە دەکات. ئەگەر کێشەکە چارەسەر نەبوو، دەتوانێت لە Residential Tenancy Branch داوای چارەسەری ناکۆکی (dispute resolution) بکات.\nلە ماڵپەڕی حکوومەت حیسابکەری کرێ (rent increase calculator) هەیە، کە دەڵێت کرێ کەی و چەند زیاد دەکرێت.",
+   "kmr": {
+    "title": "Li BCyê sînorê zêdekirina kirê dibe 2.2%",
+    "highlight": "2.2%",
+    "source_name": "Government of British Columbia",
+    "caption": "🏠\nJi 1ê Cenyûwerî 2027an ve, sînorê salane yê zêdekirina kirêya xaniyan li British Columbiayê dibe 2.2%. Ev sînor di 2026an de 2.3% bû.\n\nMînak: kirêya mehane ya 2,000 dolarî herî zêde 44 dolar zêde dibe.\n\nQanûn çi dibêje?\nKirê her 12 mehan tenê carekê zêde dibe.\nXwediyê xanî divê 3 mehên tam berê bi nivîskî kirêdar agahdar bike. Ev nivîs li ser forma RTB-7 (Notice of Rent Increase) e, û mîqdara zêdekirinê bi dolar û roja destpêkê tê de tê nivîsîn.\nHeke xwediyê xanî ji sînor zêdetir bixwaze, kirêdar ne mecbûr e razî bibe. Her peymanek ji bo zêdetirî sînor divê nivîskî û îmzekirî be.\nKirêdar ne mecbûr e zêdekirina ji sînorê qanûnê zêdetir bide. Heke berê pereyê zêde dabe, dikare wê mîqdarê ji kirêya pêş kêm bike û sedemê bi nivîskî bibêje.\n\nPêşî kirêdar bi xwediyê xanî re diaxive. Heke pirsgirêk çareser nebû, dikare ji Residential Tenancy Branch çareseriya nakokiyê (dispute resolution) bixwaze.\nLi ser malpera hikûmetê hesabkera kirêyê (rent increase calculator) heye, ku dibêje kirê kengî û çiqas zêde dibe.\n\n#VancouverRentals #BCHousing #کرێی_خانوو #Kirê #Kurd"
+   },
+   "slides": [
+    {
+     "title": "تەنها ساڵی جارێک",
+     "text": "لە هەر 12 مانگدا یەک جار",
+     "kmr": {
+      "title": "Tenê salê carekê",
+      "text": "Her 12 mehan carekê"
+     },
+     "photo": {
+      "file": "photos/02.jpg",
+      "pos": "50% 50%",
+      "credit": "Photo: CTV News",
+      "source": "https://www.ctvnews.ca/vancouver/article/heres-how-much-bc-landlords-can-increase-rent-in-2027/"
+     }
+    },
+    {
+     "title": "3 مانگی تەواو پێشتر",
+     "text": "بە نووسراو و لەسەر فۆرمی تایبەت",
+     "kmr": {
+      "title": "3 mehên tam berê",
+      "text": "Bi nivîskî, li ser forma RTB-7"
+     },
+     "photo": {
+      "file": "photos/03.jpg",
+      "pos": "40% 50%",
+      "credit": "Photo: Global News",
+      "source": "https://globalnews.ca/news/10803280/canada-rent-growth-slows-international-student-enrolment-drops/"
+     }
+    },
+    {
+     "title": "زیاتر لە سنوورەکە؟",
+     "text": "کرێچی ناچار نییە بیدات",
+     "kmr": {
+      "title": "Ji sînor zêdetir?",
+      "text": "Kirêdar ne mecbûr e wê bide"
+     },
+     "photo": {
+      "file": "photos/04.jpg",
+      "pos": "60% 50%",
+      "credit": "Photo: CJDC",
+      "source": "https://www.cjdctv.com/news/article/province-caps-2027-rent-increase-at-22-what-it-mean-for-renters-in-fort-st-john-and-dawson-creek/"
+     }
+    }
+   ]
+  }
+ ]
+}
