@@ -1,0 +1,104 @@
+{
+ "video": "01-bc-education-savings-grant-learning-bond.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "frame",
+ "theme": "maple",
+ "move": "rise",
+ "music": {
+  "mood": "lift",
+  "seed": 2901
+ },
+ "source": "Government of Canada / Gov. of B.C.",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/1-family.jpg",
+   "pos": "50% 45%",
+   "credit": "NerdWallet",
+   "t": "حکوومەتی بی‌سی *1,200 دۆلار* بۆ خوێندنی منداڵانی 6 تا 8 ساڵ دادەنێت",
+   "b": "پێویست ناکات خێزان خۆی پارە دابنێت",
+   "kmr": {
+    "t": "Hikûmeta BCyê *1,200 dolar* ji bo xwendina zarokên 6 heta 8 salî datîne",
+    "b": "Ne pêwîst e malbat bi xwe pere deyne"
+   }
+  },
+  {
+   "photo": "photos/2-piggy.jpg",
+   "pos": "20% 60%",
+   "credit": "Global News",
+   "t": "*1,200 دۆلار*، یەک جار",
+   "b": [
+    "بۆ منداڵێک کە لە 2006 یان دواتر لە دایک بووە.",
+    "دایک یان باوک و منداڵەکە دەبێت دانیشتووی بی‌سی بن."
+   ],
+   "kmr": {
+    "t": "*1,200 dolar*, carekê",
+    "b": [
+     "Ji bo zarokê ku di 2006an de an piştî wê hatiye dinyayê.",
+     "Dêûbav û zarok divê li BCyê bijîn."
+    ]
+   }
+  },
+  {
+   "photo": "photos/3-banks.jpg",
+   "pos": "50% 50%",
+   "credit": "Global News",
+   "t": "داواکاری لە *بانک*",
+   "b": "دایک یان باوک لە بانکێکی بەشداربوو حیسابی RESP بۆ منداڵەکە دەکاتەوە و داواکارییەکە پڕ دەکاتەوە.",
+   "p": "لە 6 ساڵی تا ڕۆژێک پێش 9 ساڵی",
+   "kmr": {
+    "t": "Serlêdan li *bankê*",
+    "b": "Dêûbav li bankeke beşdar ji bo zarokê hesabeke RESPê vedikin û serlêdanê tijî dikin.",
+    "p": "Ji 6 saliyê heta rojek berî 9 saliyê"
+   }
+  },
+  {
+   "photo": "photos/4-loonie.jpg",
+   "pos": "30% 50%",
+   "credit": "Global News",
+   "t": "تا *2,000 دۆلاری* تر",
+   "b": "پارەی {Canada Learning Bond} بۆ منداڵی خێزانی کەمداهاتە: 500 دۆلار لە ساڵی یەکەمدا، پاشان ساڵانە 100 دۆلار تا 15 ساڵی.",
+   "p": "خێزانی 1 تا 3 منداڵ: داهات تا 58,523 دۆلار",
+   "kmr": {
+    "t": "Heta *2,000 dolarên* din",
+    "b": "Canada Learning Bond ji bo zarokên malbatên kêmdahat: sala yekem 500 dolar, paşê her sal 100 dolar heta 15 saliyê.",
+    "p": "Malbata 1 heta 3 zarokan: dahat heta 58,523 dolar"
+   }
+  },
+  {
+   "photo": "photos/5-student.jpg",
+   "pos": "50% 40%",
+   "credit": "Canada Life",
+   "t": "تا پێش *21 ساڵی*",
+   "b": "ئەگەر پارەی {Canada Learning Bond} وەرنەگیرابێت، گەنج خۆی تا پێش 21 ساڵی داوای دەکات.",
+   "kmr": {
+    "t": "Heta berî *21 saliyê*",
+    "b": "Heke pereyê Canada Learning Bond nehatibe wergirtin, ciwan bi xwe heta berî 21 saliyê daxwaz dike."
+   }
+  },
+  {
+   "photo": "photos/6-sfu.jpg",
+   "pos": "50% 50%",
+   "credit": "SFU",
+   "t": "بۆ *خوێندنی دوای قوتابخانە*",
+   "b": "زانکۆ، کۆلێج، قوتابخانەی پیشە و ڕاهێنانی پیشەیی. کرێ، پارەی خوێندن، کتێب، ئامراز و هاتوچۆش دەگرێتەوە.",
+   "kmr": {
+    "t": "Ji bo *xwendina piştî dibistanê*",
+    "b": "Zanîngeh, kolej, dibistanên pîşeyî û perwerdeya pîşeyî. Kirê, heqê xwendinê, pirtûk, amûr û hatûçûn jî tê de ne."
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/1-family.jpg",
+   "pos": "50% 30%",
+   "credit": "NerdWallet",
+   "t": "ئایا بۆ منداڵەکانتان حیسابی RESPتان کردووەتەوە؟",
+   "b": "ئەزموونی خۆتان لە کۆمێنتدا بنووسن",
+   "kmr": {
+    "t": "We ji bo zarokên xwe hesabeke RESPê vekiriye?",
+    "b": "Ezmûna xwe di şîroveyan de binivîsin"
+   }
+  }
+ ]
+}
