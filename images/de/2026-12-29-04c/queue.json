@@ -1,11 +1,13 @@
 {
  "page": "de",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "telefonseelsorge-24-stunden-reel",
  "added": "2026-12-29T04:50:11+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-de-3",
- "sha256": "07e110edfddf2b6709a07f7db2bd28ec61690ec8d4014b1bdc3638da664309ed"
+ "sha256": "07e110edfddf2b6709a07f7db2bd28ec61690ec8d4014b1bdc3638da664309ed",
+ "published_at": "2026-12-29T13:12:04+00:00",
+ "permalink": "https://www.instagram.com/reel/DhiJzPpoPvX/"
 }
