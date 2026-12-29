@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-29",
+ "account": "ai4k",
+ "brand": "ai4k",
+ "posts": [
+  {
+   "slug": "course-anthropic-ai-capabilities-limitations",
+   "category": "learn",
+   "subject": "course",
+   "look": "d",
+   "photo": {
+    "file": "photos/01.jpg",
+    "pos": "50% 50%",
+    "credit": "Photo: Claude Academy",
+    "source": "https://academy.claude.com/courses/ai-capabilities-and-limitations"
+   },
+   "source_url": "https://academy.claude.com/courses/ai-capabilities-and-limitations",
+   "source_name_orig": "Claude Academy",
+   "layout": "panel",
+   "lang": "ckb",
+   "source_name": "ئەکادیمیای کلۆد (Claude Academy)",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "کۆرسێکی خۆڕایی ئەنترۆپیک (Anthropic) هۆی هەڵەکانی ژیریی دەستکرد ڕوون دەکاتەوە",
+   "points": [
+    "کۆرسەکە 13 وانەیە و نزیکەی 3.5 کاتژمێر دەخایەنێت",
+    "فێرت دەکات کەی متمانە بە وەڵامەکانی بکەیت",
+    "پێویستی بە هیچ زانیارییەکی تەکنیکی نییە"
+   ],
+   "signup": {
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations",
+    "account": false,
+    "ckb": [
+     "پەڕەی کۆرسەکە بکەرەوە و دوگمەی Start course دابگرە.",
+     "یەکەم وانە ڕاستەوخۆ دەکرێتەوە و هەژمار پێویست نییە.",
+     "ئەگەر دەتەوێت ئەوەی خوێندووتە پاشەکەوت بێت، بە Sign in بچۆ ژوورەوە."
+    ],
+    "kmr": [
+     "Rûpela kursê veke û li ser bişkoka Start course bitikîne.",
+     "Dersa yekem yekser vedibe û hesab ne pêwîst e.",
+     "Heke tu dixwazî pêşveçûna te were tomarkirin, bi Sign in têkeve."
+    ]
+   },
+   "caption": "🎓.\nئەمڕۆ کۆرسێکی خۆڕایی ئەنترۆپیک (Anthropic)، کۆمپانیای دروستکەری کلۆد (Claude)، دەناسێنین. ناوی کۆرسەکە «توانا و سنوورەکانی ژیریی دەستکرد»ە (AI capabilities and limitations) و لە ئەکادیمیای کلۆد (Claude Academy) دایە.\n\nبۆچی گرنگە؟\nژیریی دەستکرد هەندێک جار لە چەند چرکەیەکدا کورتەیەکی ڕێکوپێکی ڕاپۆرتێکی درێژ دەنووسێت، بەڵام هەندێک جار بە دڵنیاییەوە سەرچاوەیەک دەهێنێتەوە کە هەر بوونی نییە. ئەم کۆرسە ڕوونی دەکاتەوە بۆچی وا دەبێت، تا بزانیت کەی متمانە بە وەڵامێک بکەیت و وەڵامێکی هەڵە چۆن چاک بکەیت.\n\nچی فێر دەبیت؟\nکۆرسەکە لەسەر چوار تایبەتمەندیی ژیریی دەستکرد دامەزراوە:\n• پێشبینیی پارچەی دواتری دەق (Next Token Prediction): وەڵامەکان لە کوێوە دێن و زانیاریی ساختە زیاتر لە کوێدا دروست دەبێت.\n• زانیاری (Knowledge): مۆدێل چی دەزانێت و بۆچی هەندێک جار بە دڵنیاییەوە هەڵە دەکات.\n• بیرگەی کار (Working Memory): لە ساتەدا سەرنجی لەسەر چییە و چی لە بیر دەکات.\n• ئاراستەکردن (Steerability): ڕێنماییەکانت تا چەند کۆنترۆڵی دەکەن.\nهەر بەشێک ڕوونکردنەوەیەکی کورت و ڕاهێنانێکی کرداریی تێدایە. بەشی کۆتایی فێرت دەکات هۆی وەڵامێکی خراپ بدۆزیتەوە و چارەیەکی گونجاو بۆی هەڵبژێریت.\n\nبۆ کێیە؟\nبۆ هەر کەسێکە کە بۆ کار یان خوێندن ژیریی دەستکرد بەکار دەهێنێت، یان خەریکە دەست پێ دەکات. هیچ زانیارییەکی تەکنیکی و هیچ ئەزموونێکی پێشوو پێویست نییە.\n\nکات و تێچوو:\nکۆرسەکە 13 وانەیە (خوێندنەوە و ڤیدیۆ، لەگەڵ 4 ڕاهێنانی کرداری) و تاقیکردنەوەیەکی کورتیشی لە کۆتاییدا هەیە. نزیکەی 3.5 کاتژمێر دەخایەنێت و خۆڕاییە. کۆرسەکە بە ئینگلیزییە؛ دەتوانیت بە دوگمەی وەرگێڕانی وێبگەڕ بیخوێنیتەوە.\n\nچۆن دەست پێ دەکەیت؟ (هەژمار پێویست نییە)\n1. بچۆ academy.claude.com و لە بەشی Courses کۆرسی AI capabilities and limitations بدۆزەوە، پاشان دوگمەی Start course دابگرە.\n2. یەکەم وانە ڕاستەوخۆ دەکرێتەوە.\n3. ئەگەر دەتەوێت ئەوەی خوێندووتە پاشەکەوت بێت، بە Sign in بچۆ ژوورەوە.\n\nهەنگاوی دواتر: ئەم کۆرسە تەواوکەری کۆرسی «AI Fluency»ی ئەنترۆپیکە کە لە 10ی دیسەمبەردا ناساندمان. ئەو کۆرسە تواناییەکانی مرۆڤ فێر دەکات و ئەمیان تایبەتمەندییەکانی ماشین. دەتوانیت هەردووکیان بە هەر ڕیزبەندییەک بخوێنیت.\n\nتاقی بکەوە: دەربارەی ڕووداوێکی ئەم هەفتەیە پرسیارێک لە چەتبۆتێک بکە، پاشان لێی بپرسە زانیارییەکانی تا کەی نوێن. وەڵامەکەی لەگەڵ هەواڵێکی ڕاستەقینە بەراورد بکە.\n\n#ژیریی_دەستکرد #هوش_مصنوعی #فێربوون #آموزش_هوش_مصنوعی #کلود"
+  },
+  {
+   "slug": "course-anthropic-ai-capabilities-limitations",
+   "category": "learn",
+   "subject": "course",
+   "look": "d",
+   "photo": {
+    "file": "photos/01-kmr.jpg",
+    "pos": "50% 50%",
+    "credit": "Photo: Claude Academy",
+    "source": "https://academy.claude.com/courses/ai-capabilities-and-limitations"
+   },
+   "source_url": "https://academy.claude.com/courses/ai-capabilities-and-limitations",
+   "source_name_orig": "Claude Academy",
+   "layout": "panel",
+   "lang": "kmr",
+   "source_name": "Claude Academy",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Kursa belaş a Anthropicê sedema şaşiyên jîriya çêkirî rave dike",
+   "points": [
+    "Kurs 13 ders e û nêzî 3.5 saetan dikişîne",
+    "Hîn dike ka kengî dikarî baweriyê bi bersivan bînî",
+    "Ti zanîna teknîkî naxwaze"
+   ],
+   "caption": "🎓.\nÎro em kurseke belaş a Anthropicê, şirketa ku Claude çêkiriye, didin nasîn. Navê kursê «AI capabilities and limitations» e, ango hêz û sînorên jîriya çêkirî, û ew li ser Claude Academy ye.\n\nÇima girîng e?\nJîriya çêkirî carinan di çend saniyeyan de kurteyeke xweş a raporeke dirêj dinivîse, lê carinan jî bi bawerî çavkaniyekê nîşan dide ku qet tune ye. Ev kurs rave dike ka çima wisa dibe, da ku tu bizanî kengî dikarî baweriyê bi bersivekê bînî û bersiveke şaş çawa rast bikî.\n\nTu çi hîn dibî?\nKurs li ser çar taybetiyên jîriya çêkirî hatiye avakirin:\n• Pêşbînkirina perçeya din a nivîsê (Next Token Prediction): bersiv ji ku tên û agahiyên sexte bêtir li ku derdikevin.\n• Zanîn (Knowledge): model çi dizane û çima carinan bi bawerî şaş dibe.\n• Bîra kar (Working Memory): niha bala wê li ser çi ye û çi ji bîr dike.\n• Rêvebirin (Steerability): rêwerzên te heta çi radeyê wê kontrol dikin.\nDi her beşê de ravekirineke kurt û rahênaneke pratîkî heye. Beşa dawî nîşan dide ka tu çawa sedema bersiveke xirab dibînî û çareyeke guncav hildibijêrî.\n\nJi bo kê ye?\nJi bo her kesê ku ji bo kar an xwendinê jîriya çêkirî bi kar tîne, an dixwaze dest pê bike. Ti zanîna teknîkî û ti ezmûna berê ne pêwîst e.\n\nDem û biha:\nKurs 13 ders e (xwendin û vîdyo, bi 4 rahênanên pratîkî re) û di dawiyê de ezmûneke kurt jî heye. Nêzî 3.5 saetan dikişîne û belaş e. Kurs bi îngilîzî ye; tu dikarî bi bişkoka wergerê ya gerokê bixwînî.\n\nTu çawa dest pê dikî? (Hesab ne pêwîst e)\n1. Here academy.claude.com, di beşa Courses de kursa AI capabilities and limitations bibîne û li ser Start course bitikîne.\n2. Dersa yekem yekser vedibe.\n3. Heke tu dixwazî pêşveçûna te were tomarkirin, bi Sign in têkeve.\n\nGava piştî vê: ev kurs temamkera kursa «AI Fluency» ya Anthropicê ye ku me di 10ê Dîsêmbir de da nasîn. Ew kurs jêhatîbûnên mirovan hîn dike, ev jî taybetiyên makîneyê. Tu dikarî her duyan bi her rêzê bixwînî.\n\nBiceribîne: Ji chatbotekê li ser bûyereke vê hefteyê bipirse, paşê jê bipirse ka agahiyên wê heta kengî nû ne. Bersiva wê bi nûçeyeke rastîn re bide ber hev.\n\n#JîriyaÇêkirî #YapayZeka #Fêrbûn #Claude #YapayZekaEğitimi"
+  }
+ ]
+}
