@@ -1,0 +1,102 @@
+{
+ "video": "01-telefonseelsorge-24-stunden.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "frame",
+ "theme": "forest",
+ "move": "slide",
+ "music": {
+  "mood": "tender",
+  "seed": 29077
+ },
+ "source": "telefonseelsorge.de, dpa / taz.de",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/c1-anruf.jpg",
+   "pos": "50% 45%",
+   "credit": "tagesspiegel.de",
+   "t": "نزیکەی *1.3 ملیۆن* پەیوەندی لە 2026دا گەیشتە هێڵی یارمەتیی تەلەفۆنی",
+   "b": "تەنیایی زۆرترین بابەتی قسەکانە",
+   "kmr": {
+    "t": "Di 2026an de nêzî *1.3 milyon* telefon gihîştin xeta alîkariyê",
+    "b": "Tenêtî mijara herî zêde ya axaftinan e"
+   }
+  },
+  {
+   "photo": "photos/c2-hoerer.jpg",
+   "pos": "50% 45%",
+   "credit": "volksstimme.de",
+   "t": "*24 کاتژمێر*، هەموو ڕۆژێک",
+   "kmr": {
+    "t": "*24 saet*, her roj",
+    "b": [
+     "0800 111 0 111",
+     "0800 111 0 222",
+     "116 123"
+    ]
+   },
+   "b": [
+    "{0800 111 0 111}",
+    "{0800 111 0 222}",
+    "{116 123}"
+   ]
+  },
+  {
+   "photo": "photos/c3-schatten.jpg",
+   "pos": "50% 50%",
+   "credit": "taz.de",
+   "t": "*بێ ناو* و نهێنی",
+   "l": [
+    "پێویست بە گوتنی ناو ناکات",
+    "قسەکان نهێنی دەمێننەوە",
+    "پەیوەندییەکە پارەی لێ وەرناگیرێت"
+   ],
+   "mark": "ok",
+   "kmr": {
+    "t": "*Bê nav* û veşartî",
+    "l": [
+     "Ne hewce ye tu navê xwe bibêjî",
+     "Axaftin veşartî dimînin",
+     "Telefon bê pere ye"
+    ]
+   }
+  },
+  {
+   "photo": "photos/c4-ehrenamt.jpg",
+   "pos": "35% 40%",
+   "credit": "volksstimme.de",
+   "t": "زیاتر لە *7,700* خۆبەخش وەڵام دەدەنەوە",
+   "b": "هەر یەکەیان نزیکەی ساڵێک ڕاهێنان دەبینێت",
+   "kmr": {
+    "t": "Zêdetirî *7,700* dilxwaz bersiv didin",
+    "b": "Her yek ji wan nêzî salekê perwerde dibîne"
+   }
+  },
+  {
+   "photo": "photos/c5-hand.jpg",
+   "pos": "50% 50%",
+   "credit": "schwaebische.de",
+   "t": "زمانی هێڵەکە *ئاڵمانییە*",
+   "b": "بۆ زمانی تورکی و عەرەبی هێڵی {MuTeS} هەیە",
+   "p": "{+49 30 44 35 09 821}",
+   "kmr": {
+    "t": "Zimanê xetê *Almanî* ye",
+    "b": "Ji bo zimanê Tirkî û Erebî xeta MuTeS heye",
+    "p": "+49 30 44 35 09 821"
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/c6-cafe.jpg",
+   "pos": "50% 50%",
+   "credit": "leinetal24.de",
+   "t": "لە ڕۆژە قورسەکاندا چی یارمەتیت دەدات؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Di rojên giran de çi alîkariya te dike?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
