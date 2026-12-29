@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-29",
+ "brand": "de",
+ "account": "de",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "fuehrerscheinreform-fahrschule-juli-2027",
+   "category": "germany",
+   "region": "de",
+   "subject": "law",
+   "photo": {
+    "file": "photos/d7.jpg",
+    "credit": "Photo: berliner-zeitung.de",
+    "source": "https://www.berliner-zeitung.de/article/10504566",
+    "pos": "50% 40%"
+   },
+   "source_url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html#top-42",
+   "source_name_orig": "Bundesrat",
+   "source_name": "ئەنجومەنی ویلایەتەکانی ئاڵمان (Bundesrat)",
+   "title": "لە جوولای 2027ەوە فێربوونی شۆفێری لە ئاڵمان دەگۆڕێت",
+   "highlight": "جوولای 2027",
+   "caption": "🚗.\nبەپێی ئەنجومەنی ویلایەتەکانی ئاڵمان (Bundesrat)، لە 1ی جوولای 2027ەوە فێربوونی شۆفێری لە قوتابخانەکانی شۆفێری (Fahrschule) بە شێوەیەکی نوێ دەبێت. ئەنجومەنەکە لە 18ی دیسەمبەر بە چەند مەرجێکەوە ڕێسا نوێیەکانی پەسەند کرد.\n\nتیۆری: قوتابی خۆی هەڵدەبژێرێت چۆن فێر بێت: لە پۆلدا یان بە ئۆنلاین، بە تەنیا یان لەگەڵ گرووپێک. قوتابخانەی شۆفێری ناچار نییە هەموو شێوازەکان پێشکەش بکات.\n\nڕاهێنان لەگەڵ کەسوکار: بۆ ماوەی 5 ساڵ بە شێوەی تاقیکاری، قوتابی دەتوانێت لە دەرەوەی قوتابخانەی شۆفێری لەگەڵ کەسێکی نزیکی خۆی، وەک دایک و باوک یان باپیر و داپیر، ڕاهێنان بکات. مەرجەکەی ئەوەیە تاقیکردنەوەی تیۆری دەرچووبێت و لانیکەم 6 وانەی پراکتیکیی وەرگرتبێت.\n\nیاوەرەکە دەبێت لانیکەم 30 ساڵ بێت، 7 ساڵ مۆڵەتی شۆفێریی پۆلی B هەبێت و پارە وەرنەگرێت. هەردووکیان پێشتر لە قوتابخانەی شۆفێری ڕێنمایی دەکرێن. ئۆتۆمبێلەکە نیشانەیەکی تایبەتی پێوە دەبێت و قوتابی تۆماری گەشتەکان دەنووسێت. هەر ویلایەتێک دەتوانێت ئەم تاقیکارییە لە خاکی خۆیدا جێبەجێ نەکات.\n\nسیمولەیتەر بۆ ڕاهێنان بەکار دێت، بەڵام لە جیاتی شۆفێریی دەرەوەی شار، ئۆتۆبان و شەو بەکار نایەت.",
+   "kmr": {
+    "title": "Ji Cûlaya 2027an ve fêrbûna ajotinê li Alman diguhere",
+    "highlight": "Cûlaya 2027an",
+    "source_name": "Bundesrat",
+    "caption": "🚗.\nLi gorî Encumena eyaletan a Alman (Bundesrat), ji 1ê Cûlaya 2027an ve fêrbûna ajotinê li dibistanên ajotinê (Fahrschule) bi awayekî nû dibe. Encumenê di 18ê Dîsêmbir de qaydeyên nû bi hin şertan pejirandin.\n\nTeorî: şagirt bi xwe hildibijêre ka çawa hîn bibe: li polê an online, bi tenê an bi komekê re. Dibistana ajotinê ne mecbûr e ku hemû awayan pêşkêş bike.\n\nAjotin bi malbatê re: 5 salan wek ceribandin, şagirt dikare li derveyî dibistana ajotinê bi kesekî nêzîk re, wek dê û bav an kal û pîr, pratîkê bike. Şert ev e: divê azmûna teorî derbas kiribe û herî kêm 6 dersên pratîkî girtibe.\n\nRêheval divê herî kêm 30 salî be, 7 sal destûra ajotinê ya pola B hebe û pere negire. Her du jî berê li dibistana ajotinê têne amadekirin. Li ser erebeyê nîşaneke taybet heye û şagirt rêwîtiyan dinivîse. Her eyalet dikare vê ceribandinê li ser axa xwe neke.\n\nSimulator ji bo perwerdeyê tê bikaranîn, lê cihê ajotina derveyî bajêr, otoban û şevê nagire.\n\n#Führerschein #Fahrschule #کوردانی_ئاڵمان #KurdênAlman #Kurd"
+   },
+   "slides": [
+    {
+     "title": "تیۆری: ئۆنلاین یان لە پۆلدا",
+     "text": "قوتابی خۆی هەڵدەبژێرێت",
+     "kmr": {
+      "title": "Teorî: online an li polê",
+      "text": "Şagirt bi xwe hildibijêre"
+     },
+     "photo": {
+      "file": "photos/d2.jpg",
+      "credit": "Photo: inside-digital.de",
+      "source": "https://www.inside-digital.de/news/fuehrerschein-reform-beschlossen-das-aendert-sich-ab-2027",
+      "pos": "40% 50%"
+     }
+    },
+    {
+     "title": "ڕاهێنان لەگەڵ کەسوکار",
+     "text": "دوای تاقیکردنەوەی تیۆری و 6 وانە",
+     "kmr": {
+      "title": "Ajotin bi malbatê re",
+      "text": "Piştî azmûna teorî û 6 dersan"
+     },
+     "photo": {
+      "file": "photos/d5.jpg",
+      "credit": "Photo: sparneuwagen.de",
+      "source": "https://www.sparneuwagen.de/news/fuehrerscheinreform-nimmt-letzte-huerde-neue-regeln-sollen-ab-juli-2027-gelten/",
+      "pos": "45% 50%"
+     }
+    },
+    {
+     "title": "یاوەری قوتابی",
+     "text": "لانیکەم 30 ساڵ و 7 ساڵ مۆڵەت",
+     "kmr": {
+      "title": "Rêhevalê şagirt",
+      "text": "Herî kêm 30 salî û 7 sal destûr"
+     },
+     "photo": {
+      "file": "photos/d8.jpg",
+      "credit": "Photo: leinetal24.de",
+      "source": "https://www.leinetal24.de/wirtschaft/reform-im-bundestag-wird-der-fuehrerschein-guenstiger-zr-94574695.html",
+      "pos": "60% 40%"
+     }
+    },
+    {
+     "title": "سیمولەیتەریش بەکار دێت",
+     "text": "بەڵام نەک بۆ ئۆتۆبان و شەو",
+     "kmr": {
+      "title": "Simulator jî tê bikaranîn",
+      "text": "Lê ne ji bo otoban û şevê"
+     },
+     "photo": {
+      "file": "photos/d9.jpg",
+      "credit": "Photo: Dietmar Rabich / Wikimedia Commons / CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Autobahn_43_(Borkener_Stra%C3%9Fe)_--_2016_--_0275.jpg",
+      "pos": "50% 60%"
+     }
+    }
+   ]
+  }
+ ]
+}
