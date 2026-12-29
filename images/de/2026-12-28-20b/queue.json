@@ -1,9 +1,11 @@
 {
  "page": "de",
  "form": "carousel",
- "state": "publishing",
+ "state": "published",
  "slug": "krankenversicherung-zuzahlungen-2027-klinik-physio",
  "added": "2026-12-28T20:54:04+00:00",
  "first": false,
- "until": null
+ "until": null,
+ "published_at": "2026-12-29T06:11:18+00:00",
+ "permalink": "https://www.instagram.com/p/DhhZxLHjGSd/"
 }
