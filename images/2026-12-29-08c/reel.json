@@ -1,0 +1,124 @@
+{
+ "video": "01-pacific-rim-storm-watching-season.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "full",
+ "theme": "pacific",
+ "move": "wipe",
+ "music": {
+  "mood": "epic",
+  "seed": 2909
+ },
+ "source": "Parks Canada",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/2-coast.jpg",
+   "pos": "55% 50%",
+   "credit": "Destination BC",
+   "t": "وەرزی *زریانی دەریا* لە پاسیفیک ڕیم تا مارچ درێژ دەبێتەوە",
+   "b": "بەهێزترین زریانەکان لە نۆڤەمبەرەوە تا مارچ دەبن",
+   "kmr": {
+    "t": "Demsala *bahozên deryayê* li Pacific Rimê heta Marçê dewam dike",
+    "b": "Bahozên herî xurt ji Novêmbirê heta Marçê ne"
+   }
+  },
+  {
+   "photo": "photos/1-wave.jpg",
+   "pos": "40% 50%",
+   "credit": "Georgia Straight",
+   "t": "*پاسیفیک ڕیم*",
+   "b": "پارکێکی نیشتمانییە لە کەناری ڕۆژاوای دوورگەی ڤانکووڤەر. بەشی لۆنگ بیچ هەموو ساڵ کراوەیە.",
+   "kmr": {
+    "t": "*Pacific Rim*",
+    "b": "Parkeke neteweyî ye li perava rojava ya Vancouver Islandê. Beşa Long Beach hemû salê vekirî ye."
+   }
+  },
+  {
+   "photo": "photos/6-deck.jpg",
+   "pos": "62% 50%",
+   "credit": "Destination BC",
+   "t": "سێ شوێنی *تەماشا*",
+   "l": [
+    "سەکۆی کویسیتیس لە کەناری ویکەنینیش",
+    "لە کویسیتیسەوە تا تۆتێمی کەناری لیزمەر",
+    "شوێنی تەماشای کەنداوی فلۆرێنسیا"
+   ],
+   "mark": "num",
+   "kmr": {
+    "t": "Sê cihên *temaşeyê*",
+    "l": [
+     "Platforma Kwisitis li Wickaninnish Beach",
+     "Ji Kwisitis heta Totem Pole li Lismer Beach",
+     "Cihê temaşeyê yê Florencia Bay"
+    ]
+   }
+  },
+  {
+   "photo": "photos/4-logs.jpg",
+   "pos": "40% 50%",
+   "credit": "Wikimedia Commons",
+   "t": "شەپۆلی گەورە و *دارە تلاوەکان*",
+   "b": "کاتێک ئاوی دەریا بەرزە، لە کەنار و سەر دارەکان مەمێننەوە.",
+   "kmr": {
+    "t": "Pêlên mezin û *darên ku diqelibin*",
+    "b": "Dema ava deryayê bilind e, li ser perav û daran nemînin."
+   }
+  },
+  {
+   "photo": "photos/5-rocks.jpg",
+   "pos": "50% 50%",
+   "credit": "Destination BC",
+   "t": "پێش *چوون*",
+   "l": [
+    "پێشبینیی کەشوهەوا و شەپۆل ببینن",
+    "خشتەی بەرزی و نزمیی ئاو ببینن",
+    "تابلۆی مەترسیی شەپۆل بخوێننەوە",
+    "داخستنە کاتییەکان ڕەچاو بکەن"
+   ],
+   "mark": "ok",
+   "kmr": {
+    "t": "Berî *çûnê*",
+    "l": [
+     "Pêşbîniya hewayê û pêlan bibînin",
+     "Tabela ava bilind û nizm bibînin",
+     "Tabela xetera pêlan bixwînin",
+     "Girtinên demkî bişopînin"
+    ]
+   }
+  },
+  {
+   "photo": "photos/7-yellow.jpg",
+   "pos": "50% 40%",
+   "credit": "Georgia Straight",
+   "t": "نرخی *چوونە ژوورەوە* بۆ ڕۆژێک",
+   "l": [
+    "گەورەساڵ: 12.25 دۆلار",
+    "کەسانی بەتەمەن: 10.75 دۆلار",
+    "خێزان یان گرووپ: 24.50 دۆلار",
+    "لاوان: بێ پارە"
+   ],
+   "kmr": {
+    "t": "Bihayê *ketinê* ji bo rojekê",
+    "l": [
+     "Mezin: 12.25 dolar",
+     "Kesên pîr: 10.75 dolar",
+     "Malbat an kom: 24.50 dolar",
+     "Ciwan: belaş"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/8-boardwalk.jpg",
+   "pos": "40% 50%",
+   "credit": "Wikimedia Commons",
+   "t": "تا ئێستا زریانی دەریاتان لە نزیکەوە بینیوە؟",
+   "b": "ئەزموونی خۆتان لە کۆمێنتدا بنووسن",
+   "kmr": {
+    "t": "We heta niha bahozeke deryayê ji nêzîk ve dîtiye?",
+    "b": "Ezmûna xwe di şîroveyan de binivîsin"
+   }
+  }
+ ]
+}
