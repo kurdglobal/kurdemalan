@@ -1,0 +1,117 @@
+{
+ "date": "2026-12-29",
+ "account": "ai4k",
+ "brand": "ai4k",
+ "posts": [
+  {
+   "slug": "claude-desktop-device-check",
+   "category": "safety",
+   "subject": "safety",
+   "lang": "ckb",
+   "photo": {
+    "file": "photos/01.jpg",
+    "pos": "50% 40%",
+    "credit": "Photo: Tom's Hardware",
+    "source": "https://tech.yahoo.com/ai/claude/articles/anthropic-disables-hidden-claude-desktop-150500060.html"
+   },
+   "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "source_name_orig": "Claude Help Center",
+   "source_name": "ئەنترۆپیک (Anthropic)",
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "title": "ئەپی کۆمپیوتەری کلۆد (Claude) زانیاریی ئامێری هەندێک بەکارهێنەری کۆ کردەوە",
+   "points": [
+    "تاقیکردنەوەکە لە 15 تا 27ی دیسەمبەر ئەنجام درا",
+    "کەمتر لە 10%ی هەژمارە کەسییەکانی گرتەوە",
+    "ئەنترۆپیک (Anthropic) تاقیکردنەوەکەی ڕاگرت"
+   ],
+   "slides": [
+    {
+     "title": "چ زانیارییەک کۆ کرایەوە؟",
+     "photo": {
+      "file": "photos/02.jpg",
+      "pos": "50% 50%",
+      "credit": "Photo: SQ Magazine",
+      "source": "https://sqmagazine.co.uk/anthropic-device-scanner-claude-desktop/"
+     },
+     "points": [
+      "ژمارەی ناسینەوەی ئامێر و جۆری پارچەکانی کۆ کرایەوە",
+      "باری ئەنتی ڤایرۆس و بەکارهێنانی VPN پشکنرا",
+      "گفتوگۆ و بەڵگەنامەکانت نەخوێندرانەوە"
+     ]
+    },
+    {
+     "title": "ئێستا چی بکەیت؟",
+     "photo": {
+      "file": "photos/03.jpg",
+      "pos": "50% 40%",
+      "credit": "Photo: XenoSpectrum",
+      "source": "https://xenospectrum.com/en/claude-desktop-device-check-test/"
+     },
+     "points": [
+      "ئەپی کلۆد لەسەر کۆمپیوتەرەکەت نوێ بکەرەوە",
+      "وەشانی 20.3155.2 یان نوێتر دابمەزرێنە",
+      "کاتێک نوێکردنەوەی ئەپی مۆبایل هات، دایبمەزرێنە"
+     ]
+    }
+   ],
+   "caption": "🔒.\nئەنترۆپیک (Anthropic)، کۆمپانیای خاوەنی کلۆد (Claude)، ڕایگەیاند کە لە ئەپی کۆمپیوتەری کلۆددا (Claude Desktop) تاقیکردنەوەیەکی بۆ ڕێگرتن لە فێڵ ئەنجام داوە و ئێستا ڕایگرتووە. تاقیکردنەوەکە لە 15 تا 27ی دیسەمبەر بوو و کەمتر لە 10%ی هەژمارە کەسییەکانی (Free، Pro، Max و Ultra) گرتەوە. هەژمارەکانی Team و Enterprise تێیدا نەبوون.\n\nبۆچی؟\nئەنترۆپیک دەڵێت لەم چەند مانگەدا هەژماری ساختە زۆر بووە: هەژمار بە کۆمەڵ دروست دەکرێن و بەو کەسانە دەفرۆشرێن کە ڕێگەیان لێ گیراوە، یان لە ناوچەیەکدا دەژین کە کلۆد لەوێ پێشکەش ناکرێت. تاقیکردنەوەکە بۆ دۆزینەوەی ئەم هەژمارانە بوو.\n\nچ زانیارییەک کۆ کرایەوە؟\nژمارەی ناسینەوەی ئامێر و ژمارەی زنجیرەیی سەختامراز (پێش ناردن بە کۆدێکی تێکدراو گۆڕدران)، جۆری پرۆسێسەر و بیرگە و کارتی گرافیک، وەشانی سیستەم، باری ئەنتی ڤایرۆس و شفرەکردنی دیسک، بەکارهێنانی VPN یان پرۆکسی، کاتی ناوچەیی و زمان و وڵات، و ئەوەی کە ئایا کۆمپیوتەرەکە لە دوورەوە بەکار هاتووە یان شوێنی کار یان قوتابخانە بەڕێوەی دەبات. ئەنترۆپیک دەڵێت گفتوگۆ و بەڵگەنامەکانت و ئەوەی نووسیوتە نەخوێندراونەتەوە.\n\nئەنترۆپیک دان بەوەدا دەنێت کە کۆدەکە لەوە فراوانتر بووە کە تاقیکردنەوەکە پێویستی پێی بووە. دەشڵێت ئەو زانیارییانە دەسڕێتەوە، جگە لەو حاڵەتانەی کە یاسا داوای هێشتنەوەیان دەکات. ئەپی ئایفۆن و ئەندرۆیدیش کۆدی تاقیکردنەوەیەکی هاوشێوەیان تێدا بووە، ئەویش ڕاگیراوە.\n\nئێستا چی بکەیت؟\n1. ئەپی کلۆد لەسەر کۆمپیوتەر نوێ بکەرەوە: وەشانی 20.3155.2 یان نوێتر. ئەپەکە خۆی نوێ دەبێتەوە، جگە لە لینوکس (Linux).\n2. لەسەر لینوکس: sudo apt update && sudo apt upgrade\n3. کاتێک نوێکردنەوەی ئەپی مۆبایل هات، لە ئەپ ستۆر یان گووگڵ پلەی دایبمەزرێنە.\n4. ئەگەر فایلێک بە ناوی Umber Finch لەسەر کۆمپیوتەرەکەت بینی، ئەوە بەو مانایە نییە کە زانیاریت لێ کۆ کراوەتەوە.\n\nپێش دامەزراندنی هەر ئەپێکی ژیریی دەستکرد، ڕێسای پرایڤەسییەکەی بخوێنەوە و ئەپەکانت هەمیشە نوێ بکەرەوە.\n\n#ژیریی_دەستکرد #هوش_مصنوعی #پرایڤەسی #حریم_خصوصی #امنیت_سایبری",
+   "layout": "panel",
+   "look": "e"
+  },
+  {
+   "slug": "claude-desktop-device-check",
+   "category": "safety",
+   "subject": "safety",
+   "lang": "kmr",
+   "photo": {
+    "file": "photos/01.jpg",
+    "pos": "50% 40%",
+    "credit": "Photo: Tom's Hardware",
+    "source": "https://tech.yahoo.com/ai/claude/articles/anthropic-disables-hidden-claude-desktop-150500060.html"
+   },
+   "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "source_name_orig": "Claude Help Center",
+   "source_name": "Claude Help Center",
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "title": "Sepana Claude ya komputerê agahiyên cîhaza hin bikarhêneran berhev kirin",
+   "points": [
+    "Ceribandin ji 15 heta 27ê Dîsêmbir hat kirin",
+    "Kêmtir ji 10%ê hesabên kesane tê de bûn",
+    "Anthropic ceribandin rawestand"
+   ],
+   "slides": [
+    {
+     "title": "Kîjan agahî hatin berhevkirin?",
+     "photo": {
+      "file": "photos/02.jpg",
+      "pos": "50% 50%",
+      "credit": "Photo: SQ Magazine",
+      "source": "https://sqmagazine.co.uk/anthropic-device-scanner-claude-desktop/"
+     },
+     "points": [
+      "Nasnameya cîhazê û modela parçeyan hatin berhevkirin",
+      "Rewşa antîvîrus û bikaranîna VPNê hatin kontrolkirin",
+      "Axaftin û belgeyên te nehatin xwendin"
+     ]
+    },
+    {
+     "title": "Niha divê tu çi bikî?",
+     "photo": {
+      "file": "photos/03.jpg",
+      "pos": "50% 40%",
+      "credit": "Photo: XenoSpectrum",
+      "source": "https://xenospectrum.com/en/claude-desktop-device-check-test/"
+     },
+     "points": [
+      "Sepana Claude li ser komputera xwe nû bike",
+      "Guhertoya 20.3155.2 an nûtir saz bike",
+      "Dema nûkirina sepana mobîlê hat, wê saz bike"
+     ]
+    }
+   ],
+   "caption": "🔒.\nAnthropic, şirketa ku Claude çêkiriye, ragihand ku di sepana Claude ya komputerê (Claude Desktop) de ceribandineke li dijî sextekariyê kiriye û niha ew rawestandiye. Ceribandin ji 15 heta 27ê Dîsêmbir hat kirin û kêmtir ji 10%ê hesabên kesane (Free, Pro, Max û Ultra) tê de bûn. Hesabên Team û Enterprise ne tê de bûn.\n\nÇima?\nLi gorî Anthropicê, di van çend mehên dawî de hesabên sexte zêde bûne: hesab bi komî têne vekirin û ji kesên ku hatine qedexekirin, an ji kesên ku li herêmên bê Claude dijîn re têne firotin. Armanca ceribandinê dîtina van hesaban bû.\n\nKîjan agahî hatin berhevkirin?\nNasnameya cîhazê û hejmarên rêzeyî yên parçeyan (berî şandinê bi kodeke tevlihev hatin guhertin), modela prosesor, bîr û karta grafîkê, guhertoya sîstemê, rewşa antîvîrus û şîfrekirina dîskê, bikaranîna VPN an proxyyê, dema herêmî, ziman û welat, û ka komputer ji dûr ve hatiye bikaranîn an ji aliyê cihê kar an dibistanê ve tê birêvebirin. Anthropic dibêje axaftin, belge û tiştên ku te nivîsîne nehatine xwendin.\n\nAnthropic qebûl dike ku kod ji ya ku ceribandinê hewce dikir firehtir bû. Dibêje ku ew ê van agahiyan jê bibe, ji bilî rewşên ku qanûn dixwaze werin parastin. Di sepanên iPhone û Androidê de jî koda ceribandineke wekhev hebû, ew jî hatiye rawestandin.\n\nNiha divê tu çi bikî?\n1. Sepana Claude li ser komputerê nû bike: guhertoya 20.3155.2 an nûtir. Sepan bi xwe nû dibe, ji bilî Linuxê.\n2. Li ser Linuxê: sudo apt update && sudo apt upgrade\n3. Dema nûkirina sepana mobîlê hat, wê ji App Store an Google Playê saz bike.\n4. Heke te pelek bi navê Umber Finch li ser komputera xwe dît, ev nayê wê wateyê ku agahî ji te hatine berhevkirin.\n\nBerî ku tu her sepaneke jîriya çêkirî saz bikî, qaîdeyên wê yên nepeniyê bixwîne û sepanên xwe her dem nû bike.\n\n#JîriyaÇêkirî #Nepenî #YapayZeka #SiberGüvenlik #Gizlilik",
+   "layout": "panel",
+   "look": "e"
+  }
+ ]
+}
