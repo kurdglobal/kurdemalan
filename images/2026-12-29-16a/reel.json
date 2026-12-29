@@ -1,0 +1,115 @@
+{
+ "video": "01-bc-holiday-wrapping-recycling-rules.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "frame",
+ "theme": "cedar",
+ "move": "zoom",
+ "music": {
+  "mood": "playful",
+  "seed": 2916
+ },
+ "source": "Recycle BC",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/1-wrap.jpg",
+   "pos": "50% 60%",
+   "credit": "CBC",
+   "t": "کاغەزی دیاریی جەژن: کامیان *ڕیسایکل* دەکرێت؟",
+   "b": "ڕێنمایی {Recycle BC} بۆ دوای جەژنەکان",
+   "kmr": {
+    "t": "Kaxezê diyariyan: kîjan *tê vezîvirandin*?",
+    "b": "Rêbera Recycle BC ji bo piştî cejnan"
+   }
+  },
+  {
+   "photo": "photos/2-paper.jpg",
+   "pos": "50% 50%",
+   "credit": "CBC",
+   "t": "تاقیکردنەوەی *دڕاندن*",
+   "b": "ئەگەر کاغەزەکە بە ئاسانی بە پەنجە بدڕێت، بەزۆری وەردەگیرێت.",
+   "kmr": {
+    "t": "Ceribandina *çirandinê*",
+    "b": "Heke kaxez bi tiliyan bi hêsanî biçire, bi piranî tê qebûlkirin."
+   }
+  },
+  {
+   "photo": "photos/3-gifts.jpg",
+   "pos": "45% 50%",
+   "credit": "CP24",
+   "t": "ڕازاندنەوەی *کەم*",
+   "num": {
+    "v": 10,
+    "pre": "",
+    "suf": "%"
+   },
+   "b": "بریقە، فۆیل یان قوماش ئەگەر کەمتر لە 10% بێت، کێشە نییە.",
+   "kmr": {
+    "t": "Xemilandina *kêm*",
+    "b": "Biriqok, foyl an qumaş heke ji 10% kêmtir be, ne pirsgirêk e."
+   }
+  },
+  {
+   "photo": "photos/4-ribbon.jpg",
+   "pos": "55% 50%",
+   "credit": "CBC",
+   "t": "ئەمانە *وەرناگیرێن*",
+   "l": [
+    "گرێی قوماش و دەسکی بەن",
+    "کاغەزی ڕووپۆشکراو بە فۆیل یان پلاستیک"
+   ],
+   "mark": "no",
+   "kmr": {
+    "t": "Ev *nayên qebûlkirin*",
+    "l": [
+     "Girêkên qumaşê û destikên ben",
+     "Kaxezê bi foyl an plastîk pêçayî"
+    ]
+   }
+  },
+  {
+   "photo": "photos/6-guide.jpg",
+   "pos": "50% 50%",
+   "credit": "Recycle BC / CTV News",
+   "t": "بۆ *بنکەی کۆکردنەوە*",
+   "l": [
+    "پاتری",
+    "زنجیرە گڵۆپی جەژن",
+    "فۆمی سپیی ڕەق"
+   ],
+   "mark": "ok",
+   "kmr": {
+    "t": "Ji bo *navenda berhevkirinê*",
+    "l": [
+     "Batarya",
+     "Zincîreyên ronahiyê yên cejnê",
+     "Foma spî ya hişk"
+    ]
+   }
+  },
+  {
+   "photo": "photos/5-fire.jpg",
+   "pos": "40% 50%",
+   "credit": "CTV News",
+   "t": "پاتری و *ئاگر*",
+   "b": "پاتری لە سندووقی شیندا زۆر جار دەبێتە هۆی ئاگر.",
+   "kmr": {
+    "t": "Batarya û *agir*",
+    "b": "Batarya di qutiya şîn de gelek caran dibe sedema agir."
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/7-truck.jpg",
+   "pos": "50% 50%",
+   "credit": "Global News",
+   "t": "ئێوە کاغەزی دیاری دووبارە بەکار دەهێننەوە؟",
+   "b": "ئەزموونی خۆتان لە کۆمێنتدا بنووسن",
+   "kmr": {
+    "t": "Hûn kaxezê diyariyan dîsa bi kar tînin?",
+    "b": "Ezmûna xwe di şîroveyan de binivîsin"
+   }
+  }
+ ]
+}
