@@ -1,11 +1,14 @@
 {
  "page": "ca",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "bc-foreign-driver-licence-90-days",
  "added": "2026-12-29T08:25:12+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-ca-1",
- "sha256": "eea9570dec9ec74eae24f82d4ec42802da878aeec84dd2068e4dae2688ab80e6"
+ "sha256": "eea9570dec9ec74eae24f82d4ec42802da878aeec84dd2068e4dae2688ab80e6",
+ "published_at": "2026-12-29T14:11:20+00:00",
+ "permalink": "https://www.instagram.com/reel/DhiQpUJo2oY/",
+ "telegram": "https://t.me/kurdemalan_ca/859"
 }
