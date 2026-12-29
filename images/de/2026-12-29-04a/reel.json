@@ -1,0 +1,140 @@
+{
+ "video": "01-mindestlohn-1460-januar-2027.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "panel",
+ "theme": "gold",
+ "move": "rise",
+ "music": {
+  "mood": "hope",
+  "seed": 29041
+ },
+ "source": "bundesregierung.de",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/a1-reinigung.jpg",
+   "pos": "50% 45%",
+   "credit": "zdfheute.de",
+   "t": "کەمترین مووچە لە ئاڵمان دەگاتە *14.60 یۆرۆ*",
+   "b": "لە 1ی جانیوەری 2027ەوە، بۆ هەر کاتژمێرێکی کار",
+   "kmr": {
+    "t": "Mûçeya herî kêm li Alman digihîje *14.60 euro*",
+    "b": "Ji 1ê Cenyûwerî 2027an ve, ji bo her saeteke kar"
+   }
+  },
+  {
+   "photo": "photos/a2-muenzen.jpg",
+   "pos": "50% 50%",
+   "credit": "deutsche-handwerks-zeitung.de",
+   "t": "*70 سەنت* زیاتر لە کاتژمێرێکدا",
+   "bars": [
+    [
+     "2026",
+     "13.90 یۆرۆ",
+     0.95
+    ],
+    [
+     "2027",
+     "14.60 یۆرۆ",
+     1.0
+    ]
+   ],
+   "kmr": {
+    "t": "Di saetekê de *70 sent* zêdetir",
+    "bars": [
+     [
+      "2026",
+      "13.90 euro",
+      0.95
+     ],
+     [
+      "2027",
+      "14.60 euro",
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "photo": "photos/a3-bau.jpg",
+   "pos": "45% 50%",
+   "credit": "tagesspiegel.de",
+   "t": "مووچەکە *بۆ کێیە*؟",
+   "l": [
+    "هەموو کرێکارێکی 18 ساڵ و سەرووتر",
+    "کاتی تەواو، نیوەکات و مینی جۆب"
+   ],
+   "mark": "ok",
+   "kmr": {
+    "t": "Ev mûçe *ji bo kê ye*?",
+    "l": [
+     "Hemû karkerên 18 salî û jortir",
+     "Dema tevahî, nîvdem û mînîjob"
+    ]
+   }
+  },
+  {
+   "photo": "photos/a4-lieferando.jpg",
+   "pos": "50% 40%",
+   "credit": "hessenschau.de",
+   "t": "سنووری مینی جۆب دەبێتە *633 یۆرۆ*",
+   "b": "مانگانە 30 یۆرۆ زیاتر لە ساڵی 2026",
+   "kmr": {
+    "t": "Sînorê mînîjobê dibe *633 euro*",
+    "b": "Mehê 30 euro ji sala 2026an zêdetir"
+   }
+  },
+  {
+   "photo": "photos/a5-figuren.jpg",
+   "pos": "60% 50%",
+   "credit": "deutsche-handwerks-zeitung.de",
+   "t": "کێ *نایگرێتەوە*؟",
+   "l": [
+    "فێرخوازی ئاوسبیلدونگ (Ausbildung)",
+    "کاری خۆبەخشی و کاری سەربەخۆ",
+    "بێکاری درێژخایەن لە 6 مانگی یەکەمی کاردا"
+   ],
+   "mark": "no",
+   "kmr": {
+    "t": "Ji bo kê *nîne*?",
+    "l": [
+     "Şagirtên Ausbildungê",
+     "Karê dilxwazî û karê serbixwe",
+     "Bêkarên demdirêj di 6 mehên pêşîn ên kar de"
+    ]
+   }
+  },
+  {
+   "photo": "photos/a6-zoll.jpg",
+   "pos": "50% 50%",
+   "credit": "zdfheute.de",
+   "t": "گومرگ (Zoll) *چاودێری* مووچەکە دەکات",
+   "b": [
+    "هێڵی تەلەفۆنی کەمترین مووچە:",
+    "{030 60 28 00 28}"
+   ],
+   "p": "دووشەممە تا پێنجشەممە، 8ی بەیانی تا 8ی ئێوارە",
+   "kmr": {
+    "t": "Gumrik (Zoll) *çavdêriya* mûçeyê dike",
+    "b": [
+     "Xeta telefonê ya mûçeya herî kêm:",
+     "030 60 28 00 28"
+    ],
+    "p": "Duşem heta Pêncşem, 8ê sibê heta 8ê êvarê"
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/a7-geld.jpg",
+   "pos": "50% 50%",
+   "credit": "zdfheute.de",
+   "t": "یەکەم کارت لە ئاڵمان چی بوو؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Karê te yê yekem li Alman çi bû?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}

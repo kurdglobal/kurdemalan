@@ -1,0 +1,11 @@
+{
+ "page": "de",
+ "form": "reel",
+ "state": "waiting",
+ "slug": "mindestlohn-1460-januar-2027-reel",
+ "added": "2026-12-29T04:49:49+00:00",
+ "first": false,
+ "until": null,
+ "branch": "claude/reel-media-q-de-1",
+ "sha256": "4ce4e003d8158507152922d60adbdb6e18967cf78d4029d5432568452d57d292"
+}
