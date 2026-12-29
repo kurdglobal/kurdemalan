@@ -1,0 +1,77 @@
+{
+ "video": "02-google-gemini-code-stolen-kmr.mp4",
+ "lang": "kmr",
+ "source": "Google",
+ "brand": "ai4k",
+ "look": "frame",
+ "theme": "night",
+ "move": "zoom",
+ "music": {
+  "mood": "pulse",
+  "seed": 422
+ },
+ "scenes": [
+  {
+   "photo": "photos/s1_campus.jpg",
+   "pos": "50% 50%",
+   "credit": "Engadget",
+   "k": "cv",
+   "t": "Koda du modelên Gemini di Noelê de *hat dizîn*",
+   "b": "Google bi xwe ev bûyer eşkere kir"
+  },
+  {
+   "photo": "photos/s2_dc.jpg",
+   "pos": "50% 60%",
+   "credit": "Google",
+   "t": "Êrîşkarek ket *jîngeha ceribandinê*",
+   "b": "Jîngeheke serbixwe bû û modelên Gemini tê de bûn.",
+   "p": "24 û 25ê Dîsêmbir"
+  },
+  {
+   "photo": "photos/s3_carbon.jpg",
+   "pos": "70% 50%",
+   "credit": "Google",
+   "t": "Çi *hat dizîn*?",
+   "l": [
+    "Gemini 4 Hydrogen",
+    "Gemini 4 Carbon"
+   ],
+   "b": "Êrîşkar kopiyên koda van her du modelan bir."
+  },
+  {
+   "photo": "photos/s4_key.jpg",
+   "pos": "50% 50%",
+   "credit": "Wikimedia Commons",
+   "t": "Derî bi *agahiyên karmendekî* vebû",
+   "b": "Êrîşkar kêmasiyek bi kar anî ku bi agahiyên têketinê yên karmendekî ve girêdayî bû."
+  },
+  {
+   "photo": "photos/s5_shield.jpg",
+   "pos": "50% 50%",
+   "credit": "Google",
+   "t": "Êrîşkar *hîn nehatiye naskirin*",
+   "b": "Google rêya wî girt û bi saziyên qanûnê re li wî digere."
+  },
+  {
+   "photo": "photos/s6_app.jpg",
+   "pos": "40% 50%",
+   "credit": "Digital Trends",
+   "t": "Nîşaneyek tune ku *ev* hatibin dizîn",
+   "mark": "ok",
+   "l": [
+    "Agahiyên bikarhêner û xerîdaran",
+    "Daneyên perwerdekirina modelan",
+    "Modelên Google yên nehatine weşandin"
+   ],
+   "p": "Gemini wek berê kar dike"
+  },
+  {
+   "photo": "photos/s8_phones.jpg",
+   "pos": "50% 50%",
+   "credit": "ITPro",
+   "k": "end",
+   "t": "Tu ji bo parastina hesabên xwe çi dikî?",
+   "b": "Ezmûna xwe di şîroveyan de binivîse"
+  }
+ ]
+}
