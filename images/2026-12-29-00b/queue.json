@@ -1,9 +1,12 @@
 {
  "page": "ca",
  "form": "carousel",
- "state": "publishing",
+ "state": "published",
  "slug": "bc-rent-increase-limit-2027-2-2",
  "added": "2026-12-29T00:27:02+00:00",
  "first": false,
- "until": null
+ "until": null,
+ "published_at": "2026-12-29T02:11:07+00:00",
+ "permalink": "https://www.instagram.com/p/Dhg-R7AkULb/",
+ "telegram": "https://t.me/kurdemalan_ca/852"
 }
