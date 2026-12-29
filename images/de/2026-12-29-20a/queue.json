@@ -1,11 +1,13 @@
 {
  "page": "de",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "pflege-entlastungsbetrag-393-euro-quartal-2027-reel",
  "added": "2026-12-29T21:03:19+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-de-1",
- "sha256": "94e6753e0cdba735d1371701f464a292d618e5a2b0e40a81e54c725d00d77527"
+ "sha256": "94e6753e0cdba735d1371701f464a292d618e5a2b0e40a81e54c725d00d77527",
+ "published_at": "2026-12-29T21:13:00+00:00",
+ "permalink": "https://www.instagram.com/reel/DhjA4OHKBQp/"
 }
