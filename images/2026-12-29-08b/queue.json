@@ -1,9 +1,12 @@
 {
  "page": "ca",
  "form": "carousel",
- "state": "publishing",
+ "state": "published",
  "slug": "bc-hydro-customer-crisis-fund-800",
  "added": "2026-12-29T08:26:11+00:00",
  "first": false,
- "until": null
+ "until": null,
+ "published_at": "2026-12-29T16:11:25+00:00",
+ "permalink": "https://www.instagram.com/p/Dhieb1ej61f/",
+ "telegram": "https://t.me/kurdemalan_ca/861"
 }
