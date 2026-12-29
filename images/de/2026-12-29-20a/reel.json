@@ -1,0 +1,103 @@
+{
+ "video": "01-pflege-entlastungsbetrag-393-euro-2027.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "panel",
+ "theme": "forest",
+ "move": "rise",
+ "music": {
+  "mood": "tender",
+  "seed": 29201
+ },
+ "source": "bundesgesundheitsministerium.de",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/c1.jpg",
+   "pos": "40% 40%",
+   "credit": "berliner-zeitung.de",
+   "t": "لە *1ی جانیوەرییەوە* یارمەتییەکانی چاودێری لە ماڵ دەگۆڕێن",
+   "b": "بۆ ئەو خێزانانەی کەسێکی پیر یان نەخۆش لە ماڵ چاودێری دەکەن",
+   "kmr": {
+    "t": "Ji *1ê Cenyûwerî* ve alîkariyên lênêrîna li malê diguherin",
+    "b": "Ji bo malbatên ku li malê li kesekî pîr an nexweş dinêrin"
+   }
+  },
+  {
+   "photo": "photos/c9.jpg",
+   "pos": "30% 50%",
+   "credit": "joyn.de",
+   "t": "*393 یۆرۆ* بۆ هەر 3 مانگ",
+   "b": [
+    "پێشتر مانگانە 131 یۆرۆ بوو",
+    "بۆ پلەی چاودێریی 2 تا 5"
+   ],
+   "kmr": {
+    "t": "*393 euro* ji bo her 3 mehan",
+    "b": [
+     "Berê her meh 131 euro bû",
+     "Ji bo pileyên lênêrînê 2 heta 5"
+    ]
+   }
+  },
+  {
+   "photo": "photos/c10.jpg",
+   "pos": "60% 50%",
+   "credit": "berliner-zeitung.de",
+   "t": "پارەی خەرجنەکراو *بۆ دواتر نامێنێتەوە*",
+   "b": "ئەوەی لە 3 مانگەکەدا خەرج نەکرێت، ناگوازرێتەوە",
+   "kmr": {
+    "t": "Pereyê nehatî xerckirin *ji bo paşê namîne*",
+    "b": "Ya ku di 3 mehan de neyê xerckirin, naçe demên din"
+   }
+  },
+  {
+   "photo": "photos/c12.jpg",
+   "pos": "50% 50%",
+   "credit": "Wegavision / Wikimedia Commons",
+   "t": "گۆڕان بۆ *پلەی چاودێریی 1*",
+   "kmr": {
+    "t": "Guhertin ji bo *pileya lênêrînê 1*",
+    "b": [
+     "Ji kesên nû yên pileya 1 re ev pere nayê dayîn",
+     "Ji bo kesên niha pileya 1 heta nîveka 2028an dimîne"
+    ]
+   },
+   "b": [
+    "کەسانی نوێی پلەی 1 ئەم پارەیەیان پێ نادرێت",
+    "بۆ کەسانی ئێستای پلەی 1 تا ناوەڕاستی 2028 دەمێنێتەوە"
+   ]
+  },
+  {
+   "photo": "photos/c6.jpg",
+   "pos": "50% 40%",
+   "credit": "berliner-zeitung.de",
+   "t": "تا *3,539 یۆرۆ* لە ساڵێکدا",
+   "b": [
+    "هەمووی بۆ مانەوەی کورت لە خانەی چاودێری",
+    "بەشێکی بۆ جێگرەوەی ئەو کەسەی لە ماڵ چاودێری دەکات"
+   ],
+   "p": "پلەی چاودێریی 2 تا 5",
+   "kmr": {
+    "t": "Heta *3,539 euro* di salekê de",
+    "b": [
+     "Hemû ji bo mayîna kurt li navenda lênêrînê",
+     "Beşek ji bo kesê ku şûna lênêrvanê malê digire"
+    ],
+    "p": "Pileyên lênêrînê 2 heta 5"
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/c13.jpg",
+   "pos": "50% 50%",
+   "credit": "Ikar.us / Wikimedia Commons",
+   "t": "ئێوە چۆن چاودێریی کەسە بەتەمەنەکانی خێزانەکەتان دەکەن؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Hûn li malê çawa li kal û pîrên malbata xwe dinêrin?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
