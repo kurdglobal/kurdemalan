@@ -1,11 +1,14 @@
 {
  "page": "ca",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "vancouver-surrey-fireworks-ban-new-years-eve",
  "added": "2026-12-30T08:25:41+00:00",
  "first": false,
  "until": "2026-12-31T20:00",
  "branch": "claude/reel-media-q-ca-1",
- "sha256": "2f7efb6efb00bc3e9e6d258bab87a79c061e496a5537280311962dd66ba80691"
+ "sha256": "2f7efb6efb00bc3e9e6d258bab87a79c061e496a5537280311962dd66ba80691",
+ "published_at": "2026-12-30T14:11:35+00:00",
+ "permalink": "https://www.instagram.com/reel/Dhk1eJYoq5P/",
+ "telegram": "https://t.me/kurdemalan_ca/884"
 }
