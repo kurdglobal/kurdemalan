@@ -1,0 +1,91 @@
+{
+ "video": "01-fuehrungszeugnis-pdf-bundid.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "frame",
+ "theme": "forest",
+ "move": "slide",
+ "music": {
+  "mood": "calm",
+  "seed": 30139
+ },
+ "source": "stadt-koeln.de / zdfheute.de",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/f1.jpg",
+   "pos": "50% 50%",
+   "credit": "zdfheute.de",
+   "t": "*بەڵگەنامەی تۆماری تاوان* لە چەند کاتژمێرێکدا بە ئۆنلاین دەگات",
+   "b": "بە پۆستە 2 تا 3 هەفتە دەخایەنێت",
+   "kmr": {
+    "t": "*Belgeya sicîla sûcan* di nava çend saetan de online tê",
+    "b": "Bi postê 2 heta 3 hefte dikişîne"
+   }
+  },
+  {
+   "photo": "photos/f2.jpg",
+   "pos": "50% 50%",
+   "credit": "zdfheute.de",
+   "t": "*بۆ کار*",
+   "b": "کارفەرما دەیەوێت بزانێت کەسەکە پێشتر سزا دراوە یان نا",
+   "kmr": {
+    "t": "*Ji bo kar*",
+    "b": "Kardêr dixwaze bizane ka kes berê ceza girtiye an na"
+   }
+  },
+  {
+   "photo": "photos/f3.jpg",
+   "pos": "50% 50%",
+   "credit": "tagesschau.de",
+   "t": "*کار لەگەڵ منداڵان*",
+   "b": "ئەوەی چاودێری منداڵان دەکات، جۆری فراوانی لێ داوا دەکرێت",
+   "kmr": {
+    "t": "*Kar bi zarokan re*",
+    "b": "Ji kesê ku li zarokan dinêre, belgeya berfireh tê xwestin"
+   }
+  },
+  {
+   "photo": "photos/f4.jpg",
+   "pos": "50% 50%",
+   "credit": "heise.de",
+   "t": "*چی پێویستە؟*",
+   "l": [
+    "ناسنامە یان کارتی مانەوەی ئەلیکترۆنی",
+    "مۆبایلێک کە کارتەکە دەخوێنێتەوە",
+    "هەژمارێکی {BundID}"
+   ],
+   "kmr": {
+    "t": "*Çi pêwîst e?*",
+    "l": [
+     "Nasname an karta rûniştinê ya elektronîk",
+     "Mobîleke ku kartê dixwîne",
+     "Hesabeke BundID"
+    ]
+   }
+  },
+  {
+   "photo": "photos/f5.jpg",
+   "pos": "50% 50%",
+   "credit": "tagesschau.de",
+   "t": "*13 یۆرۆ*",
+   "b": "بۆ کاری خۆبەخشانە پارەی لێ وەرناگیرێت",
+   "kmr": {
+    "t": "*13 euro*",
+    "b": "Ji bo karê bi dilxwazî pere jê nayê standin"
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/f6.jpg",
+   "pos": "50% 50%",
+   "credit": "zdfheute.de",
+   "t": "بۆ چ کارێک ئەم بەڵگەنامەیەتان پێویست بووە؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "We ev belge ji bo kîjan karî pêwîst bû?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
