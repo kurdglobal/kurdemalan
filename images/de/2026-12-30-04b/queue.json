@@ -1,9 +1,11 @@
 {
  "page": "de",
  "form": "carousel",
- "state": "publishing",
+ "state": "published",
  "slug": "arbeitsagentur-video-termin-erreichbarkeit-2027",
  "added": "2026-12-30T04:55:21+00:00",
  "first": false,
- "until": null
+ "until": null,
+ "published_at": "2026-12-30T11:11:30+00:00",
+ "permalink": "https://www.instagram.com/p/Dhkg6aTJXoM/"
 }
