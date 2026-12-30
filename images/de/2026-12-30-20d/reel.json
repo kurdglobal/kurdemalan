@@ -1,0 +1,113 @@
+{
+ "video": "01-energieberatung-verbraucherzentrale-50-euro.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "full",
+ "theme": "forest",
+ "move": "rise",
+ "music": {
+  "mood": "hope",
+  "seed": 30227
+ },
+ "source": "Verbraucherzentrale",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/s3.jpg",
+   "pos": "64% 15%",
+   "credit": "abendblatt.de",
+   "t": "ڕاوێژکاری وزە بە *لانیزۆر 50 یۆرۆ* دێتە ماڵەوە",
+   "b": "ڕاوێژی وزەی ناوەندی پاراستنی بەکاربەر لە ئاڵمان",
+   "kmr": {
+    "t": "Şêwirmendê enerjiyê bi *herî zêde 50 euro* tê malê",
+    "b": "Şêwirdariya enerjiyê ya Navenda Parastina Xerîdaran li Alman"
+   },
+   "size": "150%"
+  },
+  {
+   "photo": "photos/s2.jpg",
+   "pos": "50% 50%",
+   "credit": "n-tv.de",
+   "t": "تەلەفۆن، ئۆنلاین، ڤیدیۆ و بنکەکان",
+   "b": "ئەم ڕاوێژانە پارەیان لێ وەرناگیرێت",
+   "p": "0800809802400",
+   "kmr": {
+    "t": "Telefon, online, vîdeo û navend",
+    "b": "Ji van şêwirdariyan pere nayê standin",
+    "p": "0800 809 802 400"
+   }
+  },
+  {
+   "photo": "photos/s7.jpg",
+   "pos": "50% 50%",
+   "credit": "de.nachrichten.yahoo.com",
+   "t": "*سەردانی ماڵ*",
+   "l": [
+    "تا 2 کاتژمێر دەخایەنێت",
+    "ڕاپۆرتی نووسراو دوای نزیکەی 4 هەفتە",
+    "لانیزۆر 50 یۆرۆ"
+   ],
+   "kmr": {
+    "t": "*Serdana malê*",
+    "l": [
+     "Heta 2 saetan dajo",
+     "Rapora nivîskî piştî nêzî 4 hefteyan",
+     "Herî zêde 50 euro"
+    ]
+   }
+  },
+  {
+   "photo": "photos/s4.jpg",
+   "pos": "50% 50%",
+   "credit": "fr.de",
+   "t": "نرخی ڕاستەقینە *تا 524 یۆرۆ*",
+   "b": "خێزانی کەمداهات بە بەڵگەوە هیچ نادات",
+   "kmr": {
+    "t": "Nirxê rastî *heta 524 euro*",
+    "b": "Malbatên kêmdahat bi belgeyê tiştekî nadin"
+   }
+  },
+  {
+   "photo": "photos/s5.jpg",
+   "pos": "40% 50%",
+   "credit": "ingenieur.de",
+   "t": "پلەی گەرمیی *گونجاو*",
+   "l": [
+    "ژووری دانیشتن و چێشتخانە: 19 تا 21",
+    "حەمام: 21 تا 24",
+    "ژووری نووستن: نزیکەی 18"
+   ],
+   "kmr": {
+    "t": "Germahiya *guncav*",
+    "l": [
+     "Odeya rûniştinê û metbex: 19 heta 21",
+     "Hemam: 21 heta 24",
+     "Odeya razanê: nêzî 18"
+    ]
+   }
+  },
+  {
+   "photo": "photos/s6.jpg",
+   "pos": "50% 40%",
+   "credit": "adac.de",
+   "t": "یارمەتیی *دەوڵەت* بۆ نۆژەنکردنەوە",
+   "b": "ڕاوێژکاران یارمەتی دەدەن یارمەتیی دارایی بدۆزرێتەوە",
+   "kmr": {
+    "t": "Piştgiriya *dewletê* ji bo nûkirinê",
+    "b": "Şêwirmend alîkariyê didin ku piştgiriya darayî bê dîtin"
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/s1.jpg",
+   "pos": "50% 50%",
+   "credit": "berliner-zeitung.de",
+   "t": "ئەم زستانە گەرمکردنەوەی ماڵەکەتان چەندی تێدەچێت؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Vê zivistanê germkirina mala we çiqas diçe?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
