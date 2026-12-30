@@ -22,7 +22,7 @@ A source already in any images/de/*/telegram-log.json is skipped, so a run never
 Auth: env TELEGRAM_BOT_TOKEN, the same bot as t.me/kurdemalan_ca (never print it, never commit it).
 Channel: config.json editions.de.telegram_channel (a private channel: its id). The bot is an admin with "Post messages".
 """
-import json, pathlib, sys, time
+import json, pathlib, sys, time, re
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from publish import CONFIG, repo_root   # shared helpers
@@ -129,6 +129,20 @@ def save(d, log):
           else "Could not push the telegram log (saved locally).")
 
 
+def finish(d):
+    """The card is on the channel but its text is not (the connection broke in between): send the text now, as a reply to the card."""
+    f = pathlib.Path(d) / "telegram-log.json"; log = json.loads(f.read_text(encoding="utf-8"))
+    posts = {p["slug"]: p for p in json.loads((pathlib.Path(d) / "posts.json").read_text(encoding="utf-8"))["posts"]}
+    for e in log:
+        if e.get("text_id", 0) is not None:      # only an entry that says "text_id": null
+            continue
+        p = posts.get(e["slug"]) or posts[re.sub(r"^\d\d-", "", e["slug"])]
+        t = tg.api("sendMessage", {"chat_id": CHANNEL, "text": messages(p)[1], "parse_mode": "HTML",
+                                   "reply_parameters": {"message_id": e["message_id"]}, "link_preview_options": {"is_disabled": True}})
+        e["text_id"] = t["message_id"]; print("TEXT ADDED under", msg_link(e["message_id"]))
+        f.write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def main():
     if ED.get("telegram_stopped"):  # the owner, 2026-12-21: only t.me/kurdemalan_ca and t.me/AI4Kurdistan stay
         print(f"STOP: Telegram for edition {EDN!r} is stopped ({ED['telegram_stopped'][:10]}). Post nothing to Telegram."); return
@@ -143,6 +157,8 @@ def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--") and a != EDN]
     dry = "--dry-run" in sys.argv
     d = pathlib.Path(args[0])
+    if "--finish" in sys.argv:
+        finish(d); return
     posts = json.loads((d / "posts.json").read_text(encoding="utf-8"))["posts"]
     if not dry:
         check()
@@ -209,12 +225,13 @@ def main():
             else:
                 r = tg.api("sendPhoto", {"chat_id": CHANNEL, "caption": head, "parse_mode": "HTML"}, {"photo": card})
             time.sleep(2)
+            link = msg_link(r["message_id"])
+            log.append({"slug": slug, "source_url": src, "message_id": r["message_id"], "text_id": None,      # null = the text is still missing (--finish)
+                        "link": link, **({"duo": True} if KM else {})})
             t = tg.api("sendMessage", {"chat_id": CHANNEL, "text": text, "parse_mode": "HTML",
                                        "link_preview_options": {"is_disabled": True}})
-            link = msg_link(r["message_id"])
+            log[-1]["text_id"] = t["message_id"]
             print(f"PUBLISHED {slug}: {link}")
-            log.append({"slug": slug, "source_url": src, "message_id": r["message_id"], "text_id": t["message_id"],
-                        "link": link, **({"duo": True} if KM else {})})
             posted[src] = (r["message_id"], True) if KM else r["message_id"]
             time.sleep(4)
     finally:

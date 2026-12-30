@@ -10,8 +10,13 @@ The owner's words: «هەواڵ و زانیاریەکانی بی‌سی و کە�
 - **Two kinds of runs:**
   - a **maker run** (3 a day per page) makes THREE stories: Reel, carousel, Reel. It puts each one in the line and publishes nothing itself;
   - the **publisher run** (small, many times a day) only runs `python bot/slot.py publish`: it posts the next one from the line when its hour has come.
-- **Useful or nothing.** Nine places are no reason for weak filler. If you can verify only two good stories, make two and say so. A story
-  must change something in the reader's life or teach something they can use this week. When in doubt, drop it.
+- **The owner wants all nine («هەر 9 بێت», 2026-12-30, after a day with only 7 in Canada). Every run makes THREE stories.** When an idea falls away
+  (already posted, not verifiable), do not stop at two: take another SUBJECT, not another search for the same one. `bot/SPARE_IDEAS.md` has subjects with their
+  official page that are good on any day. Two is allowed only when three spare subjects in a row failed too; name them in the report.
+  This also replaces the sentence «two good stories are better than three weak ones» in the task's prompt.
+- When today.py says the day is short, make one Reel more (folder `d`).
+- **Useful, never filler.** A story must change something in the reader's life or teach something they can use. An everyday right or service explained
+  well is better than a weak news item.
 
 ## 2. The start of a maker run
 ```bash

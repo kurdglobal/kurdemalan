@@ -44,12 +44,14 @@ def main():
         v = tg.api("sendVideo", {"chat_id": tg_de.CHANNEL, "caption": head, "parse_mode": "HTML", "width": 1080,
                                  "height": 1920, "supports_streaming": "true"}, {"video": d / p["video"]})
         log = {"slug": p["slug"], "source_url": p.get("source_url", ""), "message_id": v["message_id"],
-               "link": tg_de.msg_link(v["message_id"]), "duo": True}
-        t = tg.api("sendMessage", {"chat_id": tg_de.CHANNEL, "text": text, "parse_mode": "HTML",
-                                   "link_preview_options": {"is_disabled": True}})
-        log["text_id"] = t["message_id"]
+               "link": tg_de.msg_link(v["message_id"]), "duo": True, "text_id": None}      # null = the text is still missing (tg_de.py --finish)
+        try:
+            t = tg.api("sendMessage", {"chat_id": tg_de.CHANNEL, "text": text, "parse_mode": "HTML",
+                                       "link_preview_options": {"is_disabled": True}})
+            log["text_id"] = t["message_id"]
+        finally:
+            tg_de.save(d, [log])
         print("PUBLISHED on Telegram:", tg_de.msg_link(v["message_id"]))
-        tg_de.save(d, [log])
 
 
 if __name__ == "__main__":

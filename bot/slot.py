@@ -181,10 +181,26 @@ def publish_one(page, dry, now=None):
             rc, out = run("bot/tg_reel.py", d) if q["form"] == "reel" else run("bot/tg_de.py", d, "--km")
             tl = d / "telegram-log.json"
             q["telegram"] = json.loads(tl.read_text(encoding="utf-8"))[0].get("link") if tl.exists() else None
-            print("Telegram:", q["telegram"] or "NOT POSTED\n" + out[-800:]); bad = int(not q["telegram"])
+            print("Telegram:", q["telegram"] or "NOT POSTED", "\n" + out[-800:] if rc or not q["telegram"] else ""); bad = int(bool(rc) or not q["telegram"])
         save(d, q); push(f"line: published {q['slug']}", d / "queue.json")
         return bad
     print(head, "-> THE LINE IS EMPTY: a maker run is needed"); return 0
+
+
+def finish_telegram(dry):
+    """A story of the last 2 days whose card is on t.me/kurdemalan_ca without its text (the connection broke): add the text."""
+    if not HOURS[0] <= local("ca").hour <= 22:      # no message at night
+        return
+    for d, q in items("ca"):
+        tl = d / "telegram-log.json"
+        if q["state"] != "published" or not tl.exists() or dt.datetime.now(UTC) - dt.datetime.fromisoformat(q["published_at"]) > dt.timedelta(days=2):
+            continue
+        if any(e.get("text_id", 0) is None for e in json.loads(tl.read_text(encoding="utf-8"))):
+            print("Telegram: the text is missing under", q["telegram"], "-> adding it")
+            if not dry:
+                rc, out = run("bot/tg_de.py", d, "--km", "--finish"); print(out[-400:])
+                if not rc:
+                    push(f"telegram text {q['slug']}", tl)
 
 
 def main():
@@ -200,6 +216,10 @@ def main():
                           + (f" ERROR {q.get('error', '')[-120:]}" if q["state"] == "failed" else ""))
     elif a[:1] == ["publish"]:
         bad = 0
+        try:
+            finish_telegram(dry)
+        except (SystemExit, Exception) as e:     # never stops the day's posts
+            print("Telegram text: ERROR", e)
         for pg in PAGES:
             try:
                 bad += publish_one(pg, dry)

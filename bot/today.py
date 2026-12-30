@@ -108,7 +108,12 @@ def nine(page, t, now):
         print(f"  {st:9} {f:8} {subject(page, p) or '-':8} {p.get('slug')}  ({d})")
     both = [subject(page, x[3]) for x in now] + [subject(page, x[2]) for x in line]
     print("Subjects so far (today + the line):", ", ".join(f"{s} {both.count(s)}" for s in ("service", "law", "season", "news")))
-    print("TO MAKE IN THIS RUN:", "nothing: 6 or more are waiting. Say so and stop." if n >= 6 else "2 Reels and 1 carousel, in this order: Reel, carousel, Reel")
+    from slot import local
+    hour = local(page, datetime.datetime.now(datetime.timezone.utc)).hour
+    short = max(0, sum(hour >= h for h in (7, 9, 11, 12, 14, 16, 18, 19, 21)) - len(now) - n)      # hours of today that passed without a story
+    print("TO MAKE IN THIS RUN:", "nothing: 6 or more are waiting. Say so and stop." if n >= 6 else
+          "2 Reels and 1 carousel, in this order: Reel, carousel, Reel" + (f". Today is {short} short: make ONE MORE Reel (folder d)" if short else "")
+          + ". If a story falls away, take another subject: bot/SPARE_IDEAS.md")
     print("== last 14 days (never repeat a story; an old subject only with something really new)")
     for when, _, f, p in stories(page, t - datetime.timedelta(days=14)):
         print(f"  {when:%m-%d} {f[0]} {p.get('slug')}: {(p.get('title') or '')[:60]}")
