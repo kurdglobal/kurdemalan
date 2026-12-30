@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-30",
+ "brand": "de",
+ "account": "de",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "kuendigungsfristen-arbeitnehmer-arbeitgeber-guide",
+   "category": "jobs",
+   "region": "de",
+   "subject": "law",
+   "photo": {
+    "file": "photos/cover.jpg",
+    "credit": "Photo: tagesschau.de",
+    "source": "https://www.tagesschau.de/thema/arbeitsmarkt",
+    "pos": "50% 40%"
+   },
+   "source_url": "https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Arbeitnehmerrechte/Kuendigungsschutz/kuendigungsfristen.html",
+   "source_name_orig": "Bundesministerium für Arbeit und Soziales",
+   "source_name": "وەزارەتی کار و کاروباری کۆمەڵایەتیی ئاڵمان",
+   "title": "ماوەی ئاگاداری بۆ وازهێنان لە کار لە ئاڵمان 4 هەفتەیە",
+   "highlight": "4 هەفتە",
+   "caption": "💼.\nلە ئاڵمان کارمەند لە ڕۆژێکدا کار بەجێ ناهێڵێت و کارفەرماش لە ڕۆژێکدا کەس دەرناکات. یاسا (§ 622 BGB) ماوەیەکی ئاگاداریی پێشوەخت (Kündigungsfrist) دیاری دەکات.\n\nکارمەند: 4 هەفتە، تا 15ی مانگ یان تا کۆتایی مانگ.\nماوەی تاقیکردنەوە (Probezeit)، کە لە 6 مانگ زیاتر نییە: 2 هەفتە، بۆ هەردوو لا.\nکارفەرما: هەتا کارمەند زیاتر لە کۆمپانیاکە کار بکات، ماوەکە درێژتر دەبێت، هەمیشە تا کۆتایی مانگ: دوای 2 ساڵ 1 مانگ، دوای 5 ساڵ 2 مانگ، دوای 8 ساڵ 3 مانگ، دوای 10 ساڵ 4 مانگ، دوای 12 ساڵ 5 مانگ، دوای 15 ساڵ 6 مانگ و دوای 20 ساڵ 7 مانگ.\n\nگرێبەستی کۆمەڵی (Tarifvertrag) دەتوانێت ماوەی تر دابنێت. گرێبەستی کار دەتوانێت ماوەکە درێژتر بکات، بەڵام ماوەی کارمەند نابێت لە ماوەی کارفەرما درێژتر بێت.\n\nهەڵوەشاندنەوەی گرێبەستی کار دەبێت بە نووسین لەسەر کاغەز بێت (§ 623 BGB)؛ ئیمەیڵ و نامەی مۆبایل بەس نییە. ئەگەر کەسێک دەرکرا و بە ناڕەوای زانی، دەبێت لە ماوەی 3 هەفتەدا سکاڵا لە دادگای کار (Arbeitsgericht) تۆمار بکات.",
+   "kmr": {
+    "title": "Li Alman dema agahdariyê ya îstifayê 4 hefte ye",
+    "highlight": "4 hefte",
+    "source_name": "Wezareta Federal a Kar û Karûbarên Civakî",
+    "caption": "💼.\nLi Alman karmend di rojekê de dev ji kar bernade û kardêr jî di rojekê de kesî ji kar dernaxe. Qanûn (§ 622 BGB) demeke agahdariyê ya pêşwext (Kündigungsfrist) diyar dike.\n\nKarmend: 4 hefte, heta 15ê mehê an heta dawiya mehê.\nDema ceribandinê (Probezeit), ku ji 6 mehan zêdetir nabe: 2 hefte, ji bo her du aliyan.\nKardêr: çiqas karmend zêdetir li şirketê kar bike, dem ewqas dirêjtir dibe, her tim heta dawiya mehê: piştî 2 salan 1 meh, piştî 5 salan 2 meh, piştî 8 salan 3 meh, piştî 10 salan 4 meh, piştî 12 salan 5 meh, piştî 15 salan 6 meh û piştî 20 salan 7 meh.\n\nPeymana kolektîf (Tarifvertrag) dikare demên din diyar bike. Peymana kar dikare demê dirêjtir bike, lê dema karmend nabe ku ji ya kardêr dirêjtir be.\n\nBetalkirina peymana kar divê bi nivîskî li ser kaxezê be (§ 623 BGB); e-name û peyamên mobîlê ne bes in. Heke kesek ji kar hat derxistin û ev neheq dibîne, divê di nava 3 hefteyan de li dadgeha kar (Arbeitsgericht) gilî tomar bike.\n\n#Arbeitsrecht #Kündigung #کار #Kurdî #کوردستان"
+   },
+   "slides": [
+    {
+     "title": "کارمەند: 4 هەفتە",
+     "text": "تا 15ی مانگ یان کۆتایی مانگ",
+     "kmr": {
+      "title": "Karmend: 4 hefte",
+      "text": "Heta 15ê mehê an dawiya mehê"
+     },
+     "photo": {
+      "file": "photos/s1.jpg",
+      "credit": "Photo: tagesschau.de",
+      "source": "https://www.tagesschau.de/thema/arbeitsrecht",
+      "pos": "50% 50%"
+     }
+    },
+    {
+     "title": "تاقیکردنەوە: 2 هەفتە",
+     "text": "بۆ هەردوو لا",
+     "kmr": {
+      "title": "Ceribandin: 2 hefte",
+      "text": "Ji bo her du aliyan"
+     },
+     "photo": {
+      "file": "photos/s2.jpg",
+      "credit": "Photo: tagesschau.de",
+      "source": "https://www.tagesschau.de/thema/arbeitsmarkt",
+      "pos": "50% 50%"
+     }
+    },
+    {
+     "title": "کارفەرما",
+     "text": "2 ساڵ کار: 1 مانگ، 20 ساڵ: 7 مانگ",
+     "kmr": {
+      "title": "Kardêr",
+      "text": "2 sal kar: 1 meh, 20 sal: 7 meh"
+     },
+     "photo": {
+      "file": "photos/s3.jpg",
+      "credit": "Photo: tagesschau.de",
+      "source": "https://www.tagesschau.de/thema/arbeitsmarkt",
+      "pos": "50% 50%"
+     }
+    },
+    {
+     "title": "بە نووسین لەسەر کاغەز",
+     "text": "سکاڵا لە ماوەی 3 هەفتەدا",
+     "kmr": {
+      "title": "Bi nivîskî li ser kaxezê",
+      "text": "Gilî di nava 3 hefteyan de"
+     },
+     "photo": {
+      "file": "photos/s4.jpg",
+      "credit": "Photo: t-online.de",
+      "source": "https://www.t-online.de/finanzen/ratgeber/beruf-karriere/arbeitsrecht/id_92098244/gesetzliche-kuendigungsfrist-fuer-arbeitnehmer-alle-infos.html",
+      "pos": "50% 50%"
+     }
+    }
+   ]
+  }
+ ]
+}
