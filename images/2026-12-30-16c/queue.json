@@ -1,11 +1,14 @@
 {
  "page": "ca",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "icbc-pedestrian-safety-dark-months",
  "added": "2026-12-30T16:23:11+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-ca-3",
- "sha256": "c85aaa4702686abbbc12d96047f91f763eca751298cacce684ad5ec4cb5ff4f1"
+ "sha256": "c85aaa4702686abbbc12d96047f91f763eca751298cacce684ad5ec4cb5ff4f1",
+ "published_at": "2026-12-30T23:11:17+00:00",
+ "permalink": "https://www.instagram.com/reel/DhlzQGYgW4V/",
+ "telegram": "https://t.me/kurdemalan_ca/900"
 }
