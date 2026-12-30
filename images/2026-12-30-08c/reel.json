@@ -1,0 +1,122 @@
+{
+ "video": "01-winter-depression-sad-healthlink-bc.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "frame",
+ "theme": "pacific",
+ "move": "rise",
+ "music": {
+  "mood": "tender",
+  "seed": 3009
+ },
+ "source": "HealthLink BC",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/1-rain.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "*خەمۆکیی وەرزی* هەموو ساڵێک لە هەمان وەرزدا دەگەڕێتەوە",
+   "b": "پێشی دەگوترێت خەمۆکیی زستان",
+   "kmr": {
+    "t": "*Depresyona demsalî* her sal di heman demsalê de vedigere",
+    "b": "Jê re depresyona zivistanê jî tê gotin"
+   }
+  },
+  {
+   "photo": "photos/2-sofa.jpg",
+   "pos": "40% 50%",
+   "credit": "CBC",
+   "t": "*نیشانەکان*",
+   "l": [
+    "خەمباری، تووڕەیی یان دڵەڕاوکێ",
+    "حەزی زۆر بە نان و ماکەرۆنی",
+    "خەوی زیاتر، بەڵام هەر ماندوویی"
+   ],
+   "kmr": {
+    "t": "*Nîşan*",
+    "l": [
+     "Xemgînî, hêrs an fikar",
+     "Daxwaza zêde ya nan û makaroniyê",
+     "Xewa zêdetir, lê dîsa westandin"
+    ]
+   }
+  },
+  {
+   "photo": "photos/3-park.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "کێ *زیاتر* تووشی دەبێت؟",
+   "l": [
+    "ژنان",
+    "گەورەساڵان",
+    "خەڵکی وڵاتانی دوور لە ئیستیوا"
+   ],
+   "kmr": {
+    "t": "Kî *bêtir* tûşî wê dibe?",
+    "l": [
+     "Jin",
+     "Mezin",
+     "Kesên welatên dûrî ekwatorê"
+    ]
+   }
+  },
+  {
+   "photo": "photos/lamp.jpg",
+   "pos": "70% 50%",
+   "credit": "Mysid / Wikimedia Commons",
+   "t": "*ڕووناکی* چارەسەری سەرەکییە",
+   "b": [
+    "بەزۆری ڕۆژانە نزیکەی 30 خولەک لە بەردەم چرایەکی تایبەت",
+    "زۆر کەس لە چەند ڕۆژدا باشتر دەبن"
+   ],
+   "kmr": {
+    "t": "*Ronahî* dermanê sereke ye",
+    "b": [
+     "Bi giranî rojê nêzîkî 30 deqeyan li ber lampeyeke taybet",
+     "Gelek kes di çend rojan de baştir dibin"
+    ]
+   }
+  },
+  {
+   "photo": "photos/5-walk.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "جووڵە لە *ڕووناکیی ڕۆژدا*",
+   "b": "وەرزش لە دەرەوە کاتێک خۆر هەیە، بە تایبەتی بەیانیان، یارمەتی دەدات.",
+   "kmr": {
+    "t": "Tevger di *ronahiya rojê* de",
+    "b": "Werziş li derve dema roj hebe, nemaze sibehê, alîkarî dike."
+   }
+  },
+  {
+   "photo": "photos/6-street.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "یارمەتی لە *8-1-1*",
+   "b": [
+    "دەرمان و ڕاوێژی دەروونیش دەکرێت یارمەتی بدەن",
+    "وەرگێڕان بە زیاتر لە 130 زمان هەیە"
+   ],
+   "kmr": {
+    "t": "Alîkarî li *8-1-1*",
+    "b": [
+     "Derman û şêwirmendî jî dikarin alîkarî bikin",
+     "Wergerandin bi zêdetirî 130 zimanan heye"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/7-sun.jpg",
+   "pos": "50% 50%",
+   "credit": "The Weather Network",
+   "t": "ئێوە لە زستاندا چۆن خۆتان دڵخۆش ڕادەگرن؟",
+   "b": "ئەزموونی خۆتان لە کۆمێنتدا بنووسن",
+   "kmr": {
+    "t": "Hûn di zivistanê de çawa dilê xwe xweş dikin?",
+    "b": "Ezmûna xwe di şîroveyan de binivîsin"
+   }
+  }
+ ]
+}
