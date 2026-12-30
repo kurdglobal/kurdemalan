@@ -1,11 +1,14 @@
 {
  "page": "ca",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "winter-depression-sad-healthlink-bc",
  "added": "2026-12-30T08:27:18+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-ca-2",
- "sha256": "e54e990a833801e9dd92a5df49b99cdb718e4b7126283f5d4ddf77cb98fd44fc"
+ "sha256": "e54e990a833801e9dd92a5df49b99cdb718e4b7126283f5d4ddf77cb98fd44fc",
+ "published_at": "2026-12-30T18:12:01+00:00",
+ "permalink": "https://www.instagram.com/reel/DhlQ_VgBPhh/",
+ "telegram": "https://t.me/kurdemalan_ca/891"
 }
