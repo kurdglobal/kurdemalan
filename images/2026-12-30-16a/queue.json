@@ -1,11 +1,14 @@
 {
  "page": "ca",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "bc-parents-two-weeks-notice-sexual-health-education",
  "added": "2026-12-30T16:22:26+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-ca-1",
- "sha256": "aff6716578f9157ab7600fbd5f5f772146759f1af062ede07343971ad5b05014"
+ "sha256": "aff6716578f9157ab7600fbd5f5f772146759f1af062ede07343971ad5b05014",
+ "published_at": "2026-12-30T19:11:19+00:00",
+ "permalink": "https://www.instagram.com/reel/DhlXyT0PTL8/",
+ "telegram": "https://t.me/kurdemalan_ca/893"
 }
