@@ -1,9 +1,12 @@
 {
  "page": "ca",
  "form": "carousel",
- "state": "publishing",
+ "state": "published",
  "slug": "bc-return-it-10-cent-deposit-milk-express",
  "added": "2026-12-30T16:22:56+00:00",
  "first": false,
- "until": null
+ "until": null,
+ "published_at": "2026-12-30T21:11:34+00:00",
+ "permalink": "https://www.instagram.com/p/DhllliMCf8t/",
+ "telegram": "https://t.me/kurdemalan_ca/895"
 }
