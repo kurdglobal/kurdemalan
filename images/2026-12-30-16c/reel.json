@@ -1,0 +1,108 @@
+{
+ "video": "01-icbc-pedestrian-safety-dark-months.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "full",
+ "theme": "snow",
+ "move": "wipe",
+ "music": {
+  "mood": "tense",
+  "seed": 3017
+ },
+ "source": "ICBC",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/1-rain.jpg",
+   "pos": "40% 50%",
+   "credit": "CBC",
+   "t": "نزیکەی *نیوەی* ڕووداوەکانی لێدانی پیادە لە بی‌سی لە ئۆکتۆبەر تا جانیوەری ڕوو دەدەن",
+   "b": "کاتێک ڕووناکی کەم و کەشوهەوا خراپ دەبێت",
+   "kmr": {
+    "t": "Nêzîkî *nîvê* qezayên peyayan li BCyê ji Oktobir heta Cenyûwerî diqewimin",
+    "b": "Dema ku ronahî kêm û hewa xirab dibe"
+   }
+  },
+  {
+   "photo": "photos/3-crossing.jpg",
+   "pos": "55% 50%",
+   "credit": "CBC",
+   "num": {
+    "v": 79,
+    "pre": "",
+    "suf": "%"
+   },
+   "t": "لە *چوارڕێیان*",
+   "b": "نزیکەی 79%ی ڕووداوەکانی لێدانی پیادە لە چوارڕێیان ڕوو دەدەن",
+   "kmr": {
+    "t": "Li *çarrêyan*",
+    "b": "Nêzîkî 79% ji qezayên peyayan li çarrêyan diqewimin"
+   }
+  },
+  {
+   "photo": "photos/5-splash.jpg",
+   "pos": "70% 50%",
+   "credit": "Daily Hive",
+   "t": "ئۆتۆمبێلی *پێچکەرەوە*",
+   "b": "شۆفێرێک کە پێچ دەکاتەوە، لەوانەیە تەنها سەیری ئۆتۆمبێلەکانی بەرامبەری بکات",
+   "kmr": {
+    "t": "Erebeyên ku *dizivirin*",
+    "b": "Ajokarê ku dizivire, dibe ku tenê li erebeyên hemberî xwe binêre"
+   }
+  },
+  {
+   "photo": "photos/4-windshield.jpg",
+   "pos": "50% 50%",
+   "credit": "CHEK News",
+   "t": "سەیری *چاوی شۆفێر* بکەن",
+   "b": "هەرگیز وا دامەنێن کە شۆفێر ئێوەی بینیوە",
+   "kmr": {
+    "t": "Li *çavên ajokar* binêrin",
+    "b": "Qet nefikirin ku ajokar we dîtiye"
+   }
+  },
+  {
+   "photo": "photos/2-georgia.jpg",
+   "pos": "40% 50%",
+   "credit": "CTV News",
+   "t": "پێش *پەڕینەوە*",
+   "l": [
+    "لە خەتی پەڕینەوەی پیادە بپەڕنەوە",
+    "چاوەڕێ بکەن تا ئۆتۆمبێلەکان بە تەواوی ڕادەوەستن",
+    "هێدفۆن لابەرن و سەیری مۆبایل مەکەن"
+   ],
+   "mark": "ok",
+   "kmr": {
+    "t": "Berî *derbasbûnê*",
+    "l": [
+     "Ji xêza derbasbûna peyayan derbas bibin",
+     "Li bendê bin heta erebe bi tevahî rawestin",
+     "Hedfonan derxin û li mobîlê nenêrin"
+    ]
+   }
+  },
+  {
+   "photo": "photos/6-reflector.jpg",
+   "pos": "50% 50%",
+   "credit": "Global News",
+   "t": "*ڕیفلێکتەر* بەکار بهێنن",
+   "b": "تا شۆفێر لە باران، بەفر، ئێوارە و شەودا ئێوە ببینێت",
+   "kmr": {
+    "t": "*Reflektor* bi kar bînin",
+    "b": "Da ku ajokar we di baran, berf, êvar û şevê de bibîne"
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/7-signal.jpg",
+   "pos": "50% 50%",
+   "credit": "CBC",
+   "t": "ئێوە لە ڕۆژە تاریکەکانی زستاندا چۆن خۆتان لە ڕێگا دەپارێزن؟",
+   "b": "ئەزموونی خۆتان لە کۆمێنتدا بنووسن",
+   "kmr": {
+    "t": "Hûn di rojên tarî yên zivistanê de çawa xwe li ser rê diparêzin?",
+    "b": "Ezmûna xwe di şîroveyan de binivîsin"
+   }
+  }
+ ]
+}
