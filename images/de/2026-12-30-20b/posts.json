@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-30",
+ "brand": "de",
+ "account": "de",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "p-konto-1590-euro-pfaendungsschutz-guide",
+   "category": "money",
+   "region": "de",
+   "subject": "law",
+   "photo": {
+    "file": "photos/cover.jpg",
+    "credit": "Photo: de.finance.yahoo.com",
+    "source": "https://de.finance.yahoo.com/nachrichten/pf%C3%A4ndungsschutzkonto-7-fakten-kennen-sollten-230540646.html",
+    "pos": "12% 50%"
+   },
+   "source_url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/das-pkonto-als-schutz-vor-kontopfaendung-5944",
+   "source_name_orig": "Verbraucherzentrale",
+   "source_name": "ناوەندی پاراستنی بەکاربەر",
+   "title": "مانگانە 1,590 یۆرۆی هەژماری بانکیی قەرزاران دەپارێزرێت",
+   "highlight": "1,590 یۆرۆ",
+   "caption": "💳.\nلە ئاڵمان کەسێک کە قەرزی هەیە، دەکرێت پارەی هەژماری بانکییەکەی بە بڕیاری دادگا یان فەرمانگەیەک دەستی بەسەردا بگیرێت (Kontopfändung). بۆ ئەوەی پارەی کرێ و خواردن و ژیانی ڕۆژانە بمێنێت، یاسا هەژماری پارێزراو (Pfändungsschutzkonto یان P-Konto) دیاری کردووە.\n\nهەر کەسێک هەژماری بانکیی هەبێت، مافی هەیە داوا بکات هەژمارەکەی بکرێتە هەژماری پارێزراو. بۆ ئەمە داواکارییەک بە بانک بەسە. گۆڕینەکە دەبێت بێ پارە بێت و خەرجیی هەژمارەکەش نابێت لە پێشوو زیاتر بێت. ئەگەر پارەکە دەستی بەسەردا گیرابێت، بانک دەبێت لە ماوەی 4 ڕۆژی کاردا هەژمارەکە بگۆڕێت.\n\nلەسەر ئەم هەژمارە مانگانە 1,590 یۆرۆ بە شێوەی خۆکار دەپارێزرێت.\nبۆ خێزان بڕەکە زیاتر دەبێت: بۆ یەکەم کەس کە خەرجیی دەدەیت 597.42 یۆرۆ و بۆ هەر کەسێکی تر 332.83 یۆرۆ. یارمەتیی منداڵ (Kindergeld)یش دەپارێزرێت. بۆ ئەمە بەڵگەنامەیەک (P-Konto-Bescheinigung) پێویستە کە فەرمانگەی یارمەتیی منداڵ (Familienkasse)، فەرمانگە کۆمەڵایەتییەکان، بنکەی ڕاوێژی قەرز (Schuldnerberatung) یان کارفەرما دەیدەن.\n\nهەر کەسێک تەنیا یەک هەژماری پارێزراوی دەبێت. ئەم هەژمارە قەرزی سەر هەژمار (Dispo)ی نییە، بۆیە بۆ کەسێک کە پارەکەی دەستی بەسەردا نەگیراوە پێشنیار ناکرێت.",
+   "kmr": {
+    "title": "Her meh 1,590 euro li hesabê bankê yê deyndaran tê parastin",
+    "highlight": "1,590 euro",
+    "source_name": "Navenda Parastina Xerîdaran",
+    "caption": "💳.\nLi Alman, pereyê li hesabê bankê yê kesekî deyndar dikare bi biryara dadgehê an fermangehekê were desteserkirin (Kontopfändung). Ji bo ku pereyê kirê, xwarin û jiyana rojane bimîne, qanûnê hesabê parastî (Pfändungsschutzkonto an P-Konto) diyar kiriye.\n\nHer kesê ku hesabê wî yê bankê heye, maf heye ku bixwaze hesabê wî bibe hesabê parastî. Ji bo vê daxwazek ji bankê bes e. Guhertin divê bê pere be û lêçûna hesêb jî nabe ji berê zêdetir be. Heke pere hatibe desteserkirin, divê bank di nava 4 rojên kar de hesêb biguherîne.\n\nLi ser vî hesabî her meh 1,590 euro bi xweber tê parastin.\nJi bo malbatê mîqdar zêdetir dibe: ji bo kesê yekem ê ku tu debara wî dikî 597.42 euro û ji bo her kesekî din 332.83 euro. Alîkariya zarokan (Kindergeld) jî tê parastin. Ji bo vê belgeyek (P-Konto-Bescheinigung) pêwîst e, ku Familienkasse, fermangehên civakî, navendên şêwirdariya deynan (Schuldnerberatung) an kardêr didin.\n\nHer kes tenê dikare hesabekî parastî hebe. Li ser vî hesabî deynê ser hesêb (Dispo) tune, loma ji bo kesekî ku pereyê wî nehatiye desteserkirin nayê pêşniyarkirin.\n\n#Schulden #Pfändungsschutz #پارە #KurdênAlman #Kurd"
+   },
+   "slides": [
+    {
+     "title": "هەژماری پارێزراو",
+     "text": "داواکارییەک بە بانک بەسە، بێ پارە",
+     "kmr": {
+      "title": "Hesabê parastî",
+      "text": "Daxwazek ji bankê bes e, bê pere"
+     },
+     "photo": {
+      "file": "photos/s2.jpg",
+      "credit": "Photo: focus.de",
+      "source": "https://www.focus.de/finanzen/7-schritte-so-gehen-sie-bei-einer-kontopfaendung-vor_c26e8c8d-f88a-4636-a8ca-fa3ae5670fa0.html",
+      "pos": "50% 50%"
+     }
+    },
+    {
+     "title": "1,590 یۆرۆ لە مانگێکدا",
+     "text": "بە شێوەی خۆکار دەپارێزرێت",
+     "kmr": {
+      "title": "1,590 euro di mehê de",
+      "text": "Bi xweber tê parastin"
+     },
+     "photo": {
+      "file": "photos/s1.jpg",
+      "credit": "Photo: infranken.de",
+      "source": "https://www.infranken.de/ratgeber/karriere-geld/wenn-die-kontopfaendung-droht-lohnt-sich-ein-p-konto-art-5268862",
+      "pos": "50% 50%"
+     }
+    },
+    {
+     "title": "بۆ خێزان زیاتر",
+     "text": "بە بەڵگەنامە 597.42 یۆرۆی تر",
+     "kmr": {
+      "title": "Ji bo malbatê zêdetir",
+      "text": "Bi belgeyê 597.42 euro zêdetir"
+     },
+     "photo": {
+      "file": "photos/s3.jpg",
+      "credit": "Photo: rp-online.de",
+      "source": "https://rp-online.de/wirtschaft/finanzen/p-konto-diese-fakten-zum-pfaendungsschutzkonto-sollten-sie-kennen_aid-121227867",
+      "pos": "50% 50%"
+     }
+    },
+    {
+     "title": "یەک کەس، یەک هەژمار",
+     "text": "قەرزی سەر هەژمار نامێنێت",
+     "kmr": {
+      "title": "Kesek, hesabek",
+      "text": "Deynê ser hesêb namîne"
+     },
+     "photo": {
+      "file": "photos/s4.jpg",
+      "credit": "Photo: ndr.de",
+      "source": "https://www.ndr.de/nachrichten/niedersachsen/interview-die-meisten-ueberschuldeten-personen-sind-zwischen-25-und-45,verschuldung-104.html",
+      "pos": "50% 50%"
+     }
+    }
+   ]
+  }
+ ]
+}
