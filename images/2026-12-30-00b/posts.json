@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-29",
+ "account": "ckb",
+ "posts": [
+  {
+   "slug": "cra-benefit-payment-dates-2027",
+   "category": "money",
+   "region": "ca",
+   "topic": 2,
+   "subject": "service",
+   "kind": "guide",
+   "source_name": "ئاژانسی داهاتی کەنەدا (CRA)",
+   "source_name_orig": "Canada Revenue Agency",
+   "source_url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+   "photo": {
+    "file": "photos/01-cover.jpg",
+    "pos": "50% 50%",
+    "credit": "Photo: Daily Hive",
+    "source": "https://dailyhive.com/canada/canada-child-benefit-increase-july-20"
+   },
+   "title": "بەروارەکانی پارەی یارمەتییەکانی 2027 دیاری کران",
+   "highlight": "2027",
+   "caption": "📅.\nئاژانسی داهاتی کەنەدا (Canada Revenue Agency) بەروارەکانی پارەدانی چەند یارمەتییەکی فیدراڵی بۆ ساڵی 2027 دیاری کردووە. ئەم بەروارانە بۆ خەڵکی بریتش کۆلۆمبیا (British Columbia)ش هەمان بەروارن.\n\nیارمەتیی منداڵی کەنەدا (Canada child benefit) و ئەو پرۆگرامە هەرێمییانەی لەگەڵیدا دەدرێن، 12 جار لە ساڵدا:\nبەروارەکان: 20ی جانیوەری، 19ی فێبروەری، 19ی مارچ، 20ی ئەیپریڵ، 20ی مەی، 18ی جوون، 20ی جوولای، 20ی ئۆگەست، 20ی سێپتەمبەر، 20ی ئۆکتۆبەر، 19ی نۆڤەمبەر و 13ی دیسەمبەر.\n\nیارمەتیی خواردن و پێداویستییەکان (Canada Groceries and Essentials Benefit)، کە پێشتر ناوی کرێدیتی GST/HST بوو:\nبەروارەکان: 5ی جانیوەری، 5ی ئەیپریڵ، 5ی جوولای و 5ی ئۆکتۆبەر.\n\nپێشینەی یارمەتیی کرێکارانی کەنەدا (Advanced Canada workers benefit):\nبەروارەکان: 12ی جانیوەری، 12ی جوولای و 12ی ئۆکتۆبەر.\n\nئەگەر پارەکە نەگەیشت، بۆ یارمەتیی منداڵ 5 ڕۆژی کار و بۆ ئەوانی تر 10 ڕۆژی کار چاوەڕێ بکەن، پاشان پەیوەندی بە ئاژانسی داهاتەوە بکەن.",
+   "kmr": {
+    "title": "Rojên dayîna alîkariyên 2027an hatin diyarkirin",
+    "highlight": "2027an",
+    "source_name": "Canada Revenue Agency",
+    "caption": "📅\nAjansa Dahatê ya Kanadayê (Canada Revenue Agency) rojên dayîna çend alîkariyên federal ên sala 2027an diyar kirine. Ev roj ji bo xelkê British Columbiayê jî heman roj in.\n\nAlîkariya zarokan a Kanadayê (Canada child benefit) û bernameyên herêmî yên bi wê re tên dayîn, salê 12 caran:\n20ê Cenyûwerî, 19ê Febrûwerî, 19ê Març, 20ê Eypril, 20ê Mey, 18ê Cûn, 20ê Cûlay, 20ê Ogist, 20ê Sêptêmbir, 20ê Oktobir, 19ê Novêmbir û 13ê Dîsêmbir.\n\nAlîkariya xwarin û pêdiviyan (Canada Groceries and Essentials Benefit), ku berê navê wê krediya GST/HST bû:\n5ê Cenyûwerî, 5ê Eypril, 5ê Cûlay û 5ê Oktobir.\n\nPêşînaya alîkariya karkerên Kanadayê (Advanced Canada workers benefit):\n12ê Cenyûwerî, 12ê Cûlay û 12ê Oktobir.\n\nHeke pere negihîşt, ji bo alîkariya zarokan 5 rojên kar û ji bo yên din 10 rojên kar li bendê bimînin, paşê bi ajansa dahatê re têkilî daynin.\n\n#CanadaChildBenefit #CRA #یارمەتی #Alîkarî #Kurdistan"
+   },
+   "slides": [
+    {
+     "title": "یارمەتیی منداڵ",
+     "text": "12 جار لە ساڵدا، یەکەمیان 20ی جانیوەری",
+     "kmr": {
+      "title": "Alîkariya zarokan",
+      "text": "Salê 12 caran, ya yekem 20ê Cenyûwerî"
+     },
+     "photo": {
+      "file": "photos/02-money.jpg",
+      "pos": "50% 50%",
+      "credit": "Photo: Daily Hive",
+      "source": "https://dailyhive.com/canada/child-benefit-payment-increase-2026"
+     }
+    },
+    {
+     "title": "یارمەتیی خواردن و پێداویستی",
+     "text": "5ی جانیوەری، ئەیپریڵ، جوولای و ئۆکتۆبەر",
+     "kmr": {
+      "title": "Alîkariya xwarin û pêdiviyan",
+      "text": "5ê Cenyûwerî, Eypril, Cûlay û Oktobir"
+     },
+     "photo": {
+      "file": "photos/03-groceries.jpg",
+      "pos": "50% 100%",
+      "credit": "Photo: CP24",
+      "source": "https://cp24.com/news/canada/2026/12/09/do-you-receive-federal-child-groceries-or-worker-benefits-heres-how-theyll-look-in-2027"
+     }
+    },
+    {
+     "title": "پێشینەی یارمەتیی کرێکاران",
+     "text": "12ی جانیوەری، جوولای و ئۆکتۆبەر",
+     "kmr": {
+      "title": "Pêşînaya alîkariya karkeran",
+      "text": "12ê Cenyûwerî, Cûlay û Oktobir"
+     },
+     "photo": {
+      "file": "photos/04-workers.jpg",
+      "pos": "50% 50%",
+      "credit": "Photo: Daily Hive",
+      "source": "https://dailyhive.com/calgary/increased-benefit-payments-july-2026"
+     }
+    },
+    {
+     "title": "پارەکە نەگەیشت؟",
+     "text": "5 تا 10 ڕۆژی کار چاوەڕێ بکەن",
+     "kmr": {
+      "title": "Pere negihîşt?",
+      "text": "5 heta 10 rojên kar li bendê bimînin"
+     },
+     "photo": {
+      "file": "photos/05-cra.jpg",
+      "pos": "50% 40%",
+      "credit": "Photo: CP24",
+      "source": "https://cp24.com/news/canada/2026/12/09/do-you-receive-federal-child-groceries-or-worker-benefits-heres-how-theyll-look-in-2027"
+     }
+    }
+   ]
+  }
+ ]
+}
