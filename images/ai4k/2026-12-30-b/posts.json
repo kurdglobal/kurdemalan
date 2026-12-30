@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-30",
+ "account": "ai4k",
+ "brand": "ai4k",
+ "posts": [
+  {
+   "slug": "course-microsoft-ai-for-beginners",
+   "category": "learn",
+   "subject": "course",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Microsoft / GitHub",
+    "source": "https://github.com/microsoft/AI-For-Beginners",
+    "pos": "50% 100%"
+   },
+   "source_url": "https://github.com/microsoft/AI-For-Beginners",
+   "source_name_orig": "Microsoft",
+   "lang": "ckb",
+   "source_name": "مایکرۆسۆفت",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "کۆرسێکی 24 وانەیی مایکرۆسۆفت (Microsoft) بنەماکانی ژیریی دەستکرد فێر دەکات",
+   "points": [
+    "بۆ خوێندنەوەی وانەکان هەژمار پێویست نییە",
+    "بۆ بەشی سەرەکیی کۆرسەکە پارە پێویست نییە",
+    "زانینی سەرەتایی پایتۆن (Python) پێویستە"
+   ],
+   "signup": {
+    "url": "https://github.com/microsoft/AI-For-Beginners",
+    "account": false,
+    "course_url": "https://github.com/microsoft/AI-For-Beginners",
+    "ckb": [
+     "پەڕەی کۆرسەکە بکەرەوە؛ بۆ خوێندنەوە هەژمار پێویست نییە.",
+     "پەڕەی Study Guide بکەرەوە و ڕێگای New to AI هەڵبژێرە.",
+     "لە وانەی 1 (Introduction and History of AI) دەست پێ بکە."
+    ],
+    "kmr": [
+     "Rûpela kursê veke; ji bo xwendinê hesab ne pêwîst e.",
+     "Rûpela Study Guide veke û riya New to AI hilbijêre.",
+     "Ji dersa 1ê (Introduction and History of AI) dest pê bike."
+    ]
+   },
+   "slides": [
+    {
+     "title": "24 وانەکە چی فێر دەکەن؟",
+     "photo": {
+      "file": "photos/02.jpg",
+      "credit": "Photo: Microsoft / GitHub",
+      "source": "https://github.com/microsoft/AI-For-Beginners/tree/main/lessons/3-NeuralNetworks"
+     },
+     "points": [
+      "تۆڕی دەماری و فێربوونی قووڵ ڕوون دەکەنەوە",
+      "پێشان دەدەن کۆمپیوتەر چۆن وێنە و دەق دەناسێت",
+      "باسی ئەخلاقی ژیریی دەستکرد دەکەن"
+     ]
+    },
+    {
+     "title": "پلانی خوێندن",
+     "photo": {
+      "file": "photos/03.jpg",
+      "credit": "Photo: Microsoft / GitHub",
+      "source": "https://github.com/microsoft/AI-For-Beginners/tree/main/lessons/5-NLP"
+     },
+     "points": [
+      "ماوەی کۆرسەکە 12 هەفتەیە، هەفتەی نزیکەی دوو وانە",
+      "هەر وانەیەک دوو تاقیکردنەوەی کورتی هەیە",
+      "وەرگێڕانی فارسی و تورکیی هەیە"
+     ]
+    },
+    {
+     "title": "چۆن دەست پێ دەکەیت؟",
+     "photo": {
+      "file": "photos/04.jpg",
+      "credit": "Photo: Microsoft / GitHub",
+      "source": "https://github.com/microsoft/AI-For-Beginners/tree/main/lessons/1-Intro"
+     },
+     "points": [
+      "پەڕەی کۆرسەکە لە گیتهەب بکەرەوە",
+      "ڕێبەری خوێندن (Study Guide) بخوێنەوە",
+      "لە وانەی یەکەمەوە دەست پێ بکە"
+     ]
+    }
+   ],
+   "caption": "🎓.\nکۆرسی «ژیریی دەستکرد بۆ سەرەتاکاران» (AI for Beginners)ی مایکرۆسۆفت (Microsoft) لە 24 وانەدا پێشان دەدات ژیریی دەستکرد لە ناوەوە چۆن کار دەکات. ئەمە هەنگاوێکی بەرزترە لەو کۆرسانەی پێشتر ناساندمان: لێرەدا خۆت کۆد دەنووسیت و مۆدێلی بچووک ڕادەهێنیت.\n\nچی فێر دەبیت؟\nوانەکان بە مێژووی ژیریی دەستکرد دەست پێ دەکەن، پاشان تۆڕی دەماری و فێربوونی قووڵ ڕوون دەکەنەوە. دواتر پێشان دەدەن کۆمپیوتەر چۆن وێنە دەناسێتەوە و چۆن لە دەق تێدەگات، هەتا دەگەنە ترانسفۆرمەر (Transformer) و مۆدێلە زمانییە گەورەکان. وانەی کۆتایی باسی ئەخلاقی ژیریی دەستکرد و بەکارهێنانی بەرپرسیارانە دەکات. نموونەکان بە پایتۆرچ (PyTorch) و تێنسەرفلۆ (TensorFlow) نووسراون.\n\nبۆ کێیە؟\nڕێبەری کۆرسەکە دەڵێت دەبێت بتوانیت کۆدی کورتی پایتۆن (Python) بخوێنیتەوە و بیرکاریی ئاستی قوتابخانەش بەسە. بیرکاریی قووڵ لە کۆرسەکەدا نییە.\n\nکات و تێچوو:\nکۆرسەکە بۆ 12 هەفتە دانراوە، هەفتەی نزیکەی دوو وانە. هەر وانەیەک دوو تاقیکردنەوەی کورتی هەیە، یەکێک پێش وانەکە و یەکێک دوای. بەشی سەرەکیی کۆرسەکە لەسەر کۆمپیوتەری خۆت هیچ خزمەتێکی بەپارەی ناوێت و بۆ خوێندنەوەی وانەکان هەژمار پێویست نییە. بەشە هەڵبژاردەییەکانی هەوری ئەژەر (Azure) لەوانەیە پارەیان تێ بچێت. کۆرسەکە بە ئینگلیزییە و وەرگێڕانی فارسی و تورکیی هەیە، بەڵام وەرگێڕانی کوردیی نییە؛ دەتوانیت دوگمەی وەرگێڕانی وێبگەڕەکەت بەکار بهێنیت.\n\nچۆن دەست پێ دەکەیت؟ (هەژمار پێویست نییە)\n1. بچۆ github.com/microsoft/AI-For-Beginners.\n2. پەڕەی Study Guide بکەرەوە و ڕێگای New to AI هەڵبژێرە.\n3. لە وانەی 1 (Introduction and History of AI) دەست پێ بکە.\n\nهەنگاوی دواتر: بۆ فێربوونی ماشینی کلاسیک، پەڕەی کۆرسەکە کۆرسی «فێربوونی ماشین بۆ سەرەتاکاران» (ML for Beginners)ی مایکرۆسۆفت پێشنیار دەکات.\n\nتاقی بکەوە: ئەمڕۆ وانەی یەکەم بخوێنەوە و تاقیکردنەوەی پێش وانەکە بکە.\n\n#ژیریی_دەستکرد #هوش_مصنوعی #فێربوونی_قووڵ #یادگیری_عمیق #شبکه_عصبی",
+   "telegram": "🎓.\nکۆرسی «ژیریی دەستکرد بۆ سەرەتاکاران» (AI for Beginners)ی مایکرۆسۆفت (Microsoft) لە 24 وانەدا پێشان دەدات ژیریی دەستکرد لە ناوەوە چۆن کار دەکات. ئەمە هەنگاوێکی بەرزترە لەو کۆرسانەی پێشتر ناساندمان: لێرەدا خۆت کۆد دەنووسیت و مۆدێلی بچووک ڕادەهێنیت.\n\nچی فێر دەبیت؟\nوانەکان بە مێژووی ژیریی دەستکرد دەست پێ دەکەن، پاشان تۆڕی دەماری و فێربوونی قووڵ ڕوون دەکەنەوە. دواتر پێشان دەدەن کۆمپیوتەر چۆن وێنە دەناسێتەوە و چۆن لە دەق تێدەگات، هەتا دەگەنە ترانسفۆرمەر (Transformer) و مۆدێلە زمانییە گەورەکان. وانەی کۆتایی باسی ئەخلاقی ژیریی دەستکرد و بەکارهێنانی بەرپرسیارانە دەکات. نموونەکان بە پایتۆرچ (PyTorch) و تێنسەرفلۆ (TensorFlow) نووسراون.\n\nبۆ کێیە؟\nڕێبەری کۆرسەکە دەڵێت دەبێت بتوانیت کۆدی کورتی پایتۆن (Python) بخوێنیتەوە و بیرکاریی ئاستی قوتابخانەش بەسە. بیرکاریی قووڵ لە کۆرسەکەدا نییە.\n\nکات و تێچوو:\nکۆرسەکە بۆ 12 هەفتە دانراوە، هەفتەی نزیکەی دوو وانە. هەر وانەیەک دوو تاقیکردنەوەی کورتی هەیە، یەکێک پێش وانەکە و یەکێک دوای. بەشی سەرەکیی کۆرسەکە لەسەر کۆمپیوتەری خۆت هیچ خزمەتێکی بەپارەی ناوێت و بۆ خوێندنەوەی وانەکان هەژمار پێویست نییە. بەشە هەڵبژاردەییەکانی هەوری ئەژەر (Azure) لەوانەیە پارەیان تێ بچێت. کۆرسەکە بە ئینگلیزییە و وەرگێڕانی فارسی و تورکیی هەیە، بەڵام وەرگێڕانی کوردیی نییە؛ دەتوانیت دوگمەی وەرگێڕانی وێبگەڕەکەت بەکار بهێنیت.\n\nهەنگاوی دواتر: بۆ فێربوونی ماشینی کلاسیک، پەڕەی کۆرسەکە کۆرسی «فێربوونی ماشین بۆ سەرەتاکاران» (ML for Beginners)ی مایکرۆسۆفت پێشنیار دەکات.\n\nتاقی بکەوە: ئەمڕۆ وانەی یەکەم بخوێنەوە و تاقیکردنەوەی پێش وانەکە بکە.",
+   "layout": "panel",
+   "look": "d"
+  },
+  {
+   "slug": "course-microsoft-ai-for-beginners",
+   "category": "learn",
+   "subject": "course",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Microsoft / GitHub",
+    "source": "https://github.com/microsoft/AI-For-Beginners",
+    "pos": "50% 100%"
+   },
+   "source_url": "https://github.com/microsoft/AI-For-Beginners",
+   "source_name_orig": "Microsoft",
+   "lang": "kmr",
+   "source_name": "Microsoft",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Kursa Microsoftê bi 24 dersan bingehên jîriya çêkirî hîn dike",
+   "points": [
+    "Ji bo xwendina dersan hesab ne pêwîst e",
+    "Ji bo beşa sereke pere ne pêwîst e",
+    "Zanîna destpêkê ya Pythonê pêwîst e"
+   ],
+   "slides": [
+    {
+     "title": "24 ders çi hîn dikin?",
+     "photo": {
+      "file": "photos/02.jpg",
+      "credit": "Photo: Microsoft / GitHub",
+      "source": "https://github.com/microsoft/AI-For-Beginners/tree/main/lessons/3-NeuralNetworks"
+     },
+     "points": [
+      "Torên neuronî û fêrbûna kûr rave dikin",
+      "Nîşan didin ka komputer çawa wêne û nivîsê nas dike",
+      "Behsa exlaqa jîriya çêkirî dikin"
+     ]
+    },
+    {
+     "title": "Plana xwendinê",
+     "photo": {
+      "file": "photos/03.jpg",
+      "credit": "Photo: Microsoft / GitHub",
+      "source": "https://github.com/microsoft/AI-For-Beginners/tree/main/lessons/5-NLP"
+     },
+     "points": [
+      "Dema kursê 12 hefte ye, hefteyê nêzî du dersan",
+      "Her dersê du testên kurt hene",
+      "Wergera wê ya farisî û tirkî heye"
+     ]
+    },
+    {
+     "title": "Tu çawa dest pê dikî?",
+     "photo": {
+      "file": "photos/04.jpg",
+      "credit": "Photo: Microsoft / GitHub",
+      "source": "https://github.com/microsoft/AI-For-Beginners/tree/main/lessons/1-Intro"
+     },
+     "points": [
+      "Rûpela kursê li GitHubê veke",
+      "Rêbera xwendinê (Study Guide) bixwîne",
+      "Ji dersa yekem dest pê bike"
+     ]
+    }
+   ],
+   "caption": "🎓.\nKursa «Jîriya Çêkirî ji bo Destpêkeran» (AI for Beginners) ya Microsoftê di 24 dersan de nîşan dide ka jîriya çêkirî ji hundir ve çawa dixebite. Ev gaveke bilindtir e ji kursên ku me berê dan nasîn: li vir tu bi xwe kod dinivîsî û modelên biçûk perwerde dikî.\n\nTu çi hîn dibî?\nDers bi dîroka jîriya çêkirî dest pê dikin, paşê torên neuronî û fêrbûna kûr rave dikin. Piştre nîşan didin ka komputer çawa wêneyan nas dike û çawa nivîsê fêm dike, heta digihîjin Transformer û modelên mezin ên zimanî. Dersa dawî behsa exlaqa jîriya çêkirî û bikaranîna berpirsiyar dike. Mînak bi PyTorch û TensorFlowê hatine nivîsîn.\n\nJi bo kê ye?\nRêbera kursê dibêje divê tu bikaribî kodên kurt ên Pythonê bixwînî û matematîka asta dibistanê jî bes e. Matematîka kûr di kursê de tune ye.\n\nDem û biha:\nKurs ji bo 12 hefteyan hatiye plankirin, hefteyê nêzî du dersan. Her dersê du testên kurt hene, yek berî dersê û yek piştî wê. Beşa sereke ya kursê li ser komputera te tu xizmeteke bi pere naxwaze û ji bo xwendina dersan hesab ne pêwîst e. Beşên vebijarkî yên ewrê Azure dibe ku bi pere bin. Kurs bi îngilîzî ye û wergera wê ya farisî û tirkî heye, lê wergera kurdî tune ye; tu dikarî bişkoka wergerê ya gerokê xwe bi kar bînî.\n\nTu çawa dest pê dikî? (Hesab ne pêwîst e)\n1. Here github.com/microsoft/AI-For-Beginners.\n2. Rûpela Study Guide veke û riya New to AI hilbijêre.\n3. Ji dersa 1ê (Introduction and History of AI) dest pê bike.\n\nGava piştî vê: ji bo fêrbûna makîneyê ya klasîk, rûpela kursê kursa «ML for Beginners» ya Microsoftê pêşniyar dike.\n\nBiceribîne: Îro dersa yekem bixwîne û testa berî dersê bike.\n\n#JîriyaÇêkirî #FêrbûnaKûr #YapayZeka #DerinÖğrenme #Python",
+   "telegram": "🎓.\nKursa «Jîriya Çêkirî ji bo Destpêkeran» (AI for Beginners) ya Microsoftê di 24 dersan de nîşan dide ka jîriya çêkirî ji hundir ve çawa dixebite. Ev gaveke bilindtir e ji kursên ku me berê dan nasîn: li vir tu bi xwe kod dinivîsî û modelên biçûk perwerde dikî.\n\nTu çi hîn dibî?\nDers bi dîroka jîriya çêkirî dest pê dikin, paşê torên neuronî û fêrbûna kûr rave dikin. Piştre nîşan didin ka komputer çawa wêneyan nas dike û çawa nivîsê fêm dike, heta digihîjin Transformer û modelên mezin ên zimanî. Dersa dawî behsa exlaqa jîriya çêkirî û bikaranîna berpirsiyar dike. Mînak bi PyTorch û TensorFlowê hatine nivîsîn.\n\nJi bo kê ye?\nRêbera kursê dibêje divê tu bikaribî kodên kurt ên Pythonê bixwînî û matematîka asta dibistanê jî bes e. Matematîka kûr di kursê de tune ye.\n\nDem û biha:\nKurs ji bo 12 hefteyan hatiye plankirin, hefteyê nêzî du dersan. Her dersê du testên kurt hene, yek berî dersê û yek piştî wê. Beşa sereke ya kursê li ser komputera te tu xizmeteke bi pere naxwaze û ji bo xwendina dersan hesab ne pêwîst e. Beşên vebijarkî yên ewrê Azure dibe ku bi pere bin. Kurs bi îngilîzî ye û wergera wê ya farisî û tirkî heye, lê wergera kurdî tune ye; tu dikarî bişkoka wergerê ya gerokê xwe bi kar bînî.\n\nGava piştî vê: ji bo fêrbûna makîneyê ya klasîk, rûpela kursê kursa «ML for Beginners» ya Microsoftê pêşniyar dike.\n\nBiceribîne: Îro dersa yekem bixwîne û testa berî dersê bike.",
+   "layout": "panel",
+   "look": "d"
+  }
+ ]
+}
