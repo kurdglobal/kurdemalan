@@ -1,0 +1,97 @@
+{
+ "video": "01-xewna-seveke-havine-muelheim-2027.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "panel",
+ "theme": "steel",
+ "move": "zoom",
+ "music": {
+  "mood": "feast",
+  "seed": 30043
+ },
+ "source": "theateranderruhr.de",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/t_Sommernacht4.jpg",
+   "pos": "50% 55%",
+   "credit": "theateranderruhr.de",
+   "t": "شانۆی شاری ئامەد *شکسپیر* بە کوردی دەهێنێتە ئاڵمان",
+   "b": "9 و 10ی جانیوەری لە مولهایم",
+   "kmr": {
+    "t": "Şanoya Bajêr a Amedê *Shakespeare* bi kurdî tîne Alman",
+    "b": "9 û 10ê Cenyûwerî li Mülheim an der Ruhr"
+   }
+  },
+  {
+   "photo": "photos/t_Afish.jpg",
+   "pos": "50% 45%",
+   "credit": "theateranderruhr.de",
+   "t": "*خەونی شەوێکی هاوین*",
+   "b": [
+    "شانۆنامە ناودارەکەی ویلیام شکسپیر",
+    "کاوە نەمیر لە ئینگلیزییەوە وەریگێڕاوە"
+   ],
+   "kmr": {
+    "t": "*Xewna Şeveke Havînê*",
+    "b": [
+     "Lîstika navdar a William Shakespeare",
+     "Kawa Nemir ji Îngilîzî wergerandiye"
+    ]
+   }
+  },
+  {
+   "photo": "photos/t_Sommernacht1.jpg",
+   "pos": "50% 40%",
+   "credit": "theateranderruhr.de",
+   "t": "بە *کرمانجی*، بە ژێرنووسی ئاڵمانی",
+   "b": "90 خولەک، بێ پشوو",
+   "kmr": {
+    "t": "Bi *Kurmancî*, bi binnivîsa almanî",
+    "b": "90 deqîqe, bê navber"
+   }
+  },
+  {
+   "photo": "photos/t_Sommernacht3.jpg",
+   "pos": "50% 35%",
+   "credit": "theateranderruhr.de",
+   "t": "جادوویەک لە *دارستانێکدا*",
+   "b": "پاشای پەریان شاژنەکەی جادوو دەکات و دڵداران ڕێگا وون دەکەن",
+   "kmr": {
+    "t": "Sêrbaziyek di *daristanekê* de",
+    "b": "Padîşahê periyan sêrê li şahbanûyê dike û evîndar rê winda dikin"
+   }
+  },
+  {
+   "photo": "photos/t_Sommernacht2.jpg",
+   "pos": "30% 35%",
+   "credit": "theateranderruhr.de",
+   "t": "*کەی و لە کوێ*؟",
+   "l": [
+    "شەممە 9ی جانیوەری، کاتژمێر 7:30ی ئێوارە",
+    "یەکشەممە 10ی جانیوەری، کاتژمێر 6ی ئێوارە"
+   ],
+   "p": "بلیت لە 9 یۆرۆوە",
+   "kmr": {
+    "t": "*Kengê û li ku*?",
+    "l": [
+     "Şemî 9ê Cenyûwerî, saet 19:30",
+     "Yekşem 10ê Cenyûwerî, saet 18:00"
+    ],
+    "p": "Bilêt ji 9 euroyan"
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/t_Sommernacht5.jpg",
+   "pos": "50% 40%",
+   "credit": "theateranderruhr.de",
+   "t": "دوایین جار کەی شانۆیەکی کوردیتان بینی؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "We cara dawî kengî şanoyeke kurdî dît?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
