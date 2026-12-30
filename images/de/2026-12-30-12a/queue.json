@@ -1,0 +1,11 @@
+{
+ "page": "de",
+ "form": "reel",
+ "state": "waiting",
+ "slug": "schulbeginn-nach-weihnachtsferien-januar-2027-reel",
+ "added": "2026-12-30T12:48:28+00:00",
+ "first": false,
+ "until": null,
+ "branch": "claude/reel-media-q-de-1",
+ "sha256": "b15379746d19fcceb9b65dda3b2822c081aad4e93d9dc68f071f7c750e5e948c"
+}
