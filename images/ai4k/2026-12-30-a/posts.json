@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-30",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "china-draft-ai-law",
+   "subject": "news",
+   "category": "ai-news",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: thenextweb.com",
+    "source": "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai"
+   },
+   "source_url": "https://global.chinadaily.com.cn/a/202612/28/WS6b327c70e4b03ebf851a4d8f.html",
+   "source_name_orig": "China Daily",
+   "lang": "ckb",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "پڕۆژەیاسای ژیریی دەستکردی چین بە 81 ماددە گەیشتە پەرلەمان",
+   "points": [
+    "ژیریی دەستکرد بە پێی ئاست و جۆر ڕێک دەخات",
+    "بنەمای ئاکار و ئاسایش بۆ ژیریی دەستکرد دادەنێت",
+    "بۆ کاری مەترسیدار بەرپرسیارێتیی یاسایی دیاری دەکات"
+   ],
+   "source_name": "چاینا دەیلی",
+   "caption": "⚖️.\nپڕۆژەیاسایەکی بنەڕەتی بۆ ژیریی دەستکرد لە 28ی دیسەمبەردا خرایە بەردەم لیژنەی هەمیشەییی پەرلەمانی چین، بۆ یەکەم خوێندنەوە. پڕۆژەیاساکە 81 ماددە و شەش بەشی هەیە و پەرەپێدان، بەڕێوەبردن و هاوکاریی نێودەوڵەتی لە بواری ژیریی دەستکرددا دەگرێتەوە.\n\nچی تێدایە؟\n• ژیریی دەستکرد بە پێی ئاست و جۆر ڕێک دەخات، و ڕێساکانیش لەگەڵ گۆڕانی تەکنەلۆجیادا دەگۆڕێن.\n• سیستەمێکی نیشتمانی بۆ هەماهەنگیی ئەم بوارە دادەمەزرێنێت.\n• بنەماکانی ئاکار و ئاسایشی ژیریی دەستکرد دیاری دەکات و داوا دەکات کاریگەرییەکانی لەسەر کۆمەڵگا هەڵبسەنگێنرێن.\n• بۆ ئەو کارانەی مەترسی دروست دەکەن یان زیانی گەورە دەگەیەنن، بەرپرسیارێتیی یاسایی دادەنێت.\n\nئەمە تەنها یەکەم خوێندنەوەیە و یاساکە هێشتا پەسەند نەکراوە.\n\nبۆچی گرنگە؟\nتا ئێستا لە چین چەند یاسایەکی جیاواز هەبوون کە هەندێک ماددەیان دەربارەی ژیریی دەستکرد بوو، وەک یاسای پاراستنی زانیاریی کەسی و یاسای ئاسایشی داتا. ژێنگ نینگ (Zheng Ning)، مامۆستا لە زانکۆی ڕاگەیاندنی چین، دەڵێت ئەم هەنگاوە بەڕێوەبردنی ژیریی دەستکرد لە سیاسەتی پەرش و بڵاوەوە دەگوازێتەوە بۆ سیستەمێکی ڕێکخراو.\n\nبۆ ئێمە چی دەگەیەنێت؟\nوڵاتە گەورەکان یەک لە دوای یەک یاسا بۆ ژیریی دەستکرد دادەنێن. ئەو یاسایانە دیاری دەکەن ئەو ئامرازانە چۆن دروست دەکرێن و چ سنوورێکیان هەیە کە ڕۆژانە بەکاریان دەهێنین.\n\n#ژیریی_دەستکرد #هوش_مصنوعی #یاسا #قانون_هوش_مصنوعی #چین",
+   "layout": "panel",
+   "look": "d"
+  },
+  {
+   "slug": "china-draft-ai-law",
+   "subject": "news",
+   "category": "ai-news",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: thenextweb.com",
+    "source": "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai"
+   },
+   "source_url": "https://global.chinadaily.com.cn/a/202612/28/WS6b327c70e4b03ebf851a4d8f.html",
+   "source_name_orig": "China Daily",
+   "lang": "kmr",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "Pêşnûmeqanûna jîriya çêkirî ya Çînê bi 81 xalan gihîşt parlamentoyê",
+   "points": [
+    "Jîriya çêkirî li gorî ast û cureyan rêk dixe",
+    "Ji bo jîriya çêkirî bingehên exlaq û ewlehiyê datîne",
+    "Ji bo karên xeternak berpirsiyariya qanûnî diyar dike"
+   ],
+   "source_name": "China Daily",
+   "caption": "⚖️.\nDi 28ê Dîsêmbir de pêşnûmeqanûneke bingehîn a jîriya çêkirî ji bo xwendina yekem hat pêşkêşî Komîteya Daîmî ya parlamentoya Çînê. Pêşnûme ji 81 xalan û şeş beşan pêk tê û pêşxistin, birêvebirin û hevkariya navneteweyî ya di warê jîriya çêkirî de digire nav xwe.\n\nTê de çi heye?\n• Jîriya çêkirî li gorî ast û cureyan rêk dixe, û rêgez jî li gorî guhertina teknolojiyê diguherin.\n• Ji bo hevrêziya vî warî pergaleke neteweyî ava dike.\n• Bingehên exlaq û ewlehiya jîriya çêkirî diyar dike û dixwaze ku bandora wê ya li ser civakê were nirxandin.\n• Ji bo karên ku xetereyê çêdikin an zirareke mezin didin, berpirsiyariya qanûnî datîne.\n\nEv tenê xwendina yekem e û qanûn hê nehatiye pejirandin.\n\nÇima girîng e?\nHeta niha li Çînê çend qanûnên cuda hebûn ku hin xalên wan li ser jîriya çêkirî bûn, wek qanûna parastina agahiyên kesane û qanûna ewlehiya daneyan. Zheng Ning, mamosteya li Zanîngeha Ragihandinê ya Çînê, dibêje ev gav birêvebirina jîriya çêkirî ji siyasetên belawela digihîne pergaleke birêkûpêk.\n\nEv ji bo me tê çi wateyê?\nWelatên mezin yek li dû yekê ji bo jîriya çêkirî qanûnan datînin. Ev qanûn diyar dikin ka ew amûrên ku em her roj bi kar tînin çawa têne çêkirin û sînorên wan çi ne.\n\n#JîriyaÇêkirî #Qanûn #YapayZeka #YapayZekaYasası #Çîn",
+   "layout": "panel",
+   "look": "d"
+  }
+ ]
+}
