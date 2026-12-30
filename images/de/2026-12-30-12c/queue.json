@@ -1,11 +1,13 @@
 {
  "page": "de",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "fuehrungszeugnis-pdf-bundid-stunden-reel",
  "added": "2026-12-30T12:49:24+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-de-2",
- "sha256": "db873445fbf8af8dede144ceb77878bc050edabbffe0bff18d27f4e92b2d6ee2"
+ "sha256": "db873445fbf8af8dede144ceb77878bc050edabbffe0bff18d27f4e92b2d6ee2",
+ "published_at": "2026-12-30T18:13:43+00:00",
+ "permalink": "https://www.instagram.com/reel/DhlRNwrBLF5/"
 }
