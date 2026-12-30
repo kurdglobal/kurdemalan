@@ -1,0 +1,95 @@
+{
+ "video": "01-bundesstiftung-mutter-und-kind-schwangere.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "frame",
+ "theme": "brick",
+ "move": "rise",
+ "music": {
+  "mood": "hope",
+  "seed": 30041
+ },
+ "source": "bundesstiftung-mutter-und-kind.de",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/m1.jpg",
+   "pos": "50% 50%",
+   "credit": "bundesstiftung-mutter-und-kind.de",
+   "t": "ژنانی دووگیانی کەمداهات لە ئاڵمان دەتوانن *یارمەتیی تایبەت* وەربگرن",
+   "b": "لە دامەزراوەی فیدراڵیی دایک و منداڵ",
+   "kmr": {
+    "t": "Jinên ducanî yên kêmdahat li Alman dikarin *alîkariyeke taybet* bistînin",
+    "b": "Ji Bundesstiftung Mutter und Kind"
+   }
+  },
+  {
+   "photo": "photos/m7.jpg",
+   "pos": "50% 50%",
+   "credit": "test.de",
+   "t": "پارە بۆ *ئەم شتانە* دەدرێت",
+   "l": [
+    "کەلوپەلی منداڵ و جلی دووگیانی",
+    "ماڵ و کەلوپەلی ماڵ",
+    "چاودێریی منداڵی بچووک"
+   ],
+   "mark": "ok",
+   "kmr": {
+    "t": "Pere ji bo *van tiştan* tê dayîn",
+    "l": [
+     "Pêdiviyên zarokê û cilên ducaniyê",
+     "Mal û kelûpelên malê",
+     "Lênêrîna zarokê biçûk"
+    ]
+   }
+  },
+  {
+   "photo": "photos/c2.jpg",
+   "pos": "50% 50%",
+   "credit": "caritas.de",
+   "t": "تەنیا *لە کاتی دووگیانیدا*",
+   "b": [
+    "داواکاری لە بنکەیەکی ڕاوێژی دووگیانی دەدرێت",
+    "دوای لەدایکبوون داواکاری وەرناگیرێت"
+   ],
+   "p": "familienplanung.de",
+   "kmr": {
+    "t": "Tenê *di dema ducaniyê de*",
+    "b": [
+     "Serlêdan li navendeke şêwirdariya ducaniyê tê kirin",
+     "Piştî zayînê serlêdan nayê qebûlkirin"
+    ],
+    "p": "familienplanung.de"
+   }
+  },
+  {
+   "photo": "photos/m9.jpg",
+   "pos": "50% 50%",
+   "credit": "Wikimedia Commons",
+   "t": "وەک *داهات* ناژمێردرێت",
+   "b": [
+    "لە یارمەتییە کۆمەڵایەتییەکان کەم ناکرێتەوە",
+    "بڕەکەی بەپێی بارودۆخی هەر ژنێکە"
+   ],
+   "kmr": {
+    "t": "Wekî *dahat* nayê hesibandin",
+    "b": [
+     "Ji alîkariyên civakî nayê kêmkirin",
+     "Mîqdar li gorî rewşa her jinekê ye"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/m5.jpg",
+   "pos": "50% 50%",
+   "credit": "euronews.com",
+   "t": "ئێوە چۆن خۆتان بۆ هاتنی منداڵەکەتان ئامادە کرد؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "We çawa xwe ji bo hatina zaroka xwe amade kir?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
