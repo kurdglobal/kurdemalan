@@ -1,9 +1,11 @@
 {
  "page": "de",
  "form": "carousel",
- "state": "publishing",
+ "state": "published",
  "slug": "kuendigungsfristen-arbeitnehmer-arbeitgeber-guide",
  "added": "2026-12-30T12:48:52+00:00",
  "first": false,
- "until": null
+ "until": null,
+ "published_at": "2026-12-30T17:11:36+00:00",
+ "permalink": "https://www.instagram.com/p/DhlKIEdDvyQ/"
 }
