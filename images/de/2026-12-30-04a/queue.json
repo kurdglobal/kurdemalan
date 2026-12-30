@@ -1,11 +1,13 @@
 {
  "page": "de",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "bundesstiftung-mutter-und-kind-schwangere-reel",
  "added": "2026-12-30T04:54:54+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-de-1",
- "sha256": "5f18446ff607559387842277772665a90312387b57a6f995b956fef2453831c3"
+ "sha256": "5f18446ff607559387842277772665a90312387b57a6f995b956fef2453831c3",
+ "published_at": "2026-12-30T10:12:25+00:00",
+ "permalink": "https://www.instagram.com/reel/DhkaBfJlZLC/"
 }
