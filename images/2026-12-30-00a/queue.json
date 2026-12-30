@@ -1,11 +1,14 @@
 {
  "page": "ca",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "ecomm-911-unusual-calls-2026",
  "added": "2026-12-30T00:23:06+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-ca-1",
- "sha256": "60f5ad72be3fdfe17e3bcec235aafa18be6a67e83af5c86cdcfd80abc7c334d0"
+ "sha256": "60f5ad72be3fdfe17e3bcec235aafa18be6a67e83af5c86cdcfd80abc7c334d0",
+ "published_at": "2026-12-30T01:11:01+00:00",
+ "permalink": "https://www.instagram.com/reel/DhjcLkLOGgM/",
+ "telegram": "https://t.me/kurdemalan_ca/875"
 }
