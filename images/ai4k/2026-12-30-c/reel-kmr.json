@@ -1,0 +1,89 @@
+{
+ "video": "02-whatsapp-voice-deepfake-dubai-kmr.mp4",
+ "lang": "kmr",
+ "source": "The National",
+ "brand": "ai4k",
+ "look": "panel",
+ "theme": "sun",
+ "move": "slide",
+ "music": {
+  "mood": "urgent",
+  "seed": 563
+ },
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/s1_whatsapp.jpg",
+   "pos": "62% 50%",
+   "credit": "GB News",
+   "t": "Deng dengê hevalê wê bû, lê *ne ew bû*",
+   "b": "Jinek li Dubaiyê bawer dike ku deng bi *jîriya çêkirî* hatibû çêkirin"
+  },
+  {
+   "photo": "photos/s2_phone.jpg",
+   "pos": "50% 50%",
+   "credit": "Getty Images / The National",
+   "num": {
+    "v": 2000,
+    "pre": "$",
+    "suf": ""
+   },
+   "t": "Ji WhatsAppa hevalê wê *deyn* hat xwestin",
+   "b": "Hat gotin ku hesabê bankê yê hevalê wê hatiye girtin."
+  },
+  {
+   "photo": "photos/s3_usdt.jpg",
+   "pos": "50% 50%",
+   "credit": "The Record",
+   "t": "Paşê *pereyê dîjîtal* hat xwestin",
+   "b": "Dîsa û dîsa dixwest ku pere bi USDT bê şandin.",
+   "p": "Hevalê wê tu peyam neşandibûn"
+  },
+  {
+   "photo": "photos/s4_hacker.jpg",
+   "pos": "50% 40%",
+   "credit": "TechRadar",
+   "t": "Hesab bi *peyameke sexte* hat dizîn",
+   "b": "Hevalê wê bawerî bi peyameke sexte ya piştrastkirinê anî û hesabê wî bi amûreke din ve hat girêdan."
+  },
+  {
+   "photo": "photos/s5_kaspersky.jpg",
+   "pos": "35% 30%",
+   "credit": "Kaspersky / The National",
+   "t": "«Daxwazê kontrol bike, *ne tenê kesî*»",
+   "b": "Pisporekî Kaspersky dibêje ev nîşanên herî mezin in:",
+   "mark": "no",
+   "l": [
+    "Daxwazeke ne asayî",
+    "Lezandin û zext"
+   ]
+  },
+  {
+   "photo": "photos/s6_call.jpg",
+   "pos": "50% 40%",
+   "credit": "Bitdefender",
+   "t": "Berî şandina pereyan *çi bê kirin*?",
+   "mark": "ok",
+   "l": [
+    "Axaftinê rawestîne.",
+    "Bi hejmara wî ya naskirî telefon bike.",
+    "Koda piştrastkirinê nede tu kesî."
+   ]
+  },
+  {
+   "photo": "photos/s7_linked.jpg",
+   "pos": "50% 50%",
+   "credit": "Beebom",
+   "t": "*Amûrên girêdayî* kontrol bike",
+   "b": "Di mîhengên WhatsAppê de here Linked Devices û amûrên nenas derxe."
+  },
+  {
+   "k": "end",
+   "photo": "photos/s8_chat.jpg",
+   "pos": "50% 50%",
+   "credit": "ESET",
+   "t": "Peyameke bi vî rengî ji nasekî te gihîştiye te?",
+   "b": "Ezmûna xwe di şîroveyan de binivîse"
+  }
+ ]
+}
