@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-30",
+ "brand": "de",
+ "account": "de",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "arbeitsagentur-video-termin-erreichbarkeit-2027",
+   "category": "jobs",
+   "region": "de",
+   "subject": "law",
+   "photo": {
+    "file": "photos/t3.jpg",
+    "credit": "Photo: tagesschau.de",
+    "source": "https://www.tagesschau.de/thema/bundesagentur_f%C3%BCr_arbeit",
+    "pos": "50% 50%"
+   },
+   "source_url": "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-arbeitsvermittlung-digital-2446664",
+   "source_name_orig": "Die Bundesregierung",
+   "source_name": "حکوومەتی فیدراڵی ئاڵمان",
+   "title": "ئاژانسی کار لە 1ی ئەپریلەوە دیداری ڤیدیۆیی دەکات",
+   "highlight": "دیداری ڤیدیۆیی",
+   "caption": "💼.\nیاسایەکی نوێ کاری ئاژانسی کار (Agentur für Arbeit) دیجیتاڵی و ئاسانتر دەکات. ئەنجومەنی ویلایەتەکان (Bundesrat) پەسەندی کرد و گۆڕانکارییەکان لە 1ی جانیوەری 2027ەوە هەنگاو بە هەنگاو دەست پێ دەکەن.\n\nداواکارییەکان بەپێی بنەمای «سەرەتا دیجیتاڵ» (digital first) زیاتر ئۆنلاین دەنێردرێن. خۆتۆمارکردن وەک بێکار (Arbeitslosmeldung)یش زیاتر ئۆنلاین دەبێت.\n\nلە 1ی مارچەوە: ئەو کارمەندانەی کۆمپانیاکەیان لە قەیراندایە، دەتوانن تا 6 هەفتە لای کارفەرمایەکی نوێ کار تاقی بکەنەوە (Beschäftigungserprobung)، بێ ئەوەی بێکار ببن.\n\nلە 1ی ئەپریلەوە: یەکەم دیدار پێش بێکاربوون و دیدارەکانی ڕاوێژ دەکرێت بە ڤیدیۆ بن، ئەگەر پێویست بە دیداری ڕووبەڕوو نەبێت.\n\nلە 1ی جوولایەوە: ئیتر پێویست نییە هەموو ڕۆژێکی کار سندووقی نامە بپشکنرێت. بەڵام کەسی بێکار دەبێت لە ئاڵمان یان نزیک سنوور بێت و لە ڕۆژانی کاردا نامە و پێشنیارەکانی ئاژانسی کار بخوێنێتەوە. ئەرکەکانی تری وەک خۆیان دەمێننەوە.",
+   "kmr": {
+    "title": "Agentur für Arbeit ji 1ê Eypril ve hevdîtina vîdyoyî dike",
+    "highlight": "hevdîtina vîdyoyî",
+    "source_name": "Hikûmeta Federal a Alman",
+    "caption": "💼.\nQanûneke nû karê Agentur für Arbeit dîjîtal û hêsantir dike. Bundesrat ew pejirand û guhertin ji 1ê Cenyûwerî 2027an ve gav bi gav dest pê dikin.\n\nLi gorî prensîba «pêşî dîjîtal» (digital first), serlêdan bêtir bi rêya înternetê têne şandin. Xwe wek bêkar qeydkirin (Arbeitslosmeldung) jî bêtir dibe online.\n\nJi 1ê Març ve: karmendên ku şirketa wan di qeyranê de ye, dikarin heta 6 hefteyan li cem kardêrekî nû kar biceribînin (Beschäftigungserprobung), bêyî ku bêkar bibin.\n\nJi 1ê Eypril ve: hevdîtina pêşîn berî bêkariyê û hevdîtinên şêwirdariyê dikarin bi vîdyoyê bin, heke hevdîtina rû bi rû ne pêwîst be.\n\nJi 1ê Cûlay ve: êdî ne pêwîst e ku her roja kar qutiya nameyan were kontrolkirin. Lê kesê bêkar divê li Alman an nêzîkî sînor be û di rojên kar de name û pêşniyarên Agentur für Arbeit bixwîne. Erkên din wek xwe dimînin.\n\n#Arbeitsagentur #Arbeitslosengeld #هەواڵی_ئاڵمان #KurdênAlman #Kurd"
+   },
+   "slides": [
+    {
+     "title": "1ی مارچ: تاقیکردنەوەی کار",
+     "text": "تا 6 هەفتە لای کارفەرمای نوێ",
+     "kmr": {
+      "title": "1ê Març: ceribandina kar",
+      "text": "Heta 6 hefte li kardêrekî nû"
+     },
+     "photo": {
+      "file": "photos/t7.jpg",
+      "credit": "Photo: tagesschau.de",
+      "source": "https://www.tagesschau.de/thema/bundesagentur_f%C3%BCr_arbeit",
+      "pos": "50% 50%"
+     }
+    },
+    {
+     "title": "1ی ئەپریل: دیدار بە ڤیدیۆ",
+     "text": "یەکەم دیدار و ڕاوێژ",
+     "kmr": {
+      "title": "1ê Eypril: hevdîtin bi vîdyoyê",
+      "text": "Hevdîtina pêşîn û şêwirdarî"
+     },
+     "photo": {
+      "file": "photos/a5.jpg",
+      "credit": "Photo: aktiencheck.de",
+      "source": "https://aktiencheck.de/artikel/arbeitslosmeldung-videogespraeche-bei-der-agentur-fuer-arbeit-ab-april-2027",
+      "pos": "50% 50%"
+     }
+    },
+    {
+     "title": "1ی جوولای: سندووقی نامە",
+     "text": "پشکنینی ڕۆژانە پێویست نابێت",
+     "kmr": {
+      "title": "1ê Cûlay: qutiya nameyan",
+      "text": "Kontrolkirina rojane ne pêwîst e"
+     },
+     "photo": {
+      "file": "photos/t4.jpg",
+      "credit": "Photo: tagesschau.de",
+      "source": "https://www.tagesschau.de/thema/bundesagentur_f%C3%BCr_arbeit",
+      "pos": "50% 50%"
+     }
+    },
+    {
+     "title": "داواکاری سەرەتا ئۆنلاین",
+     "text": "arbeitsagentur.de",
+     "kmr": {
+      "title": "Serlêdan pêşî online",
+      "text": "arbeitsagentur.de"
+     },
+     "photo": {
+      "file": "photos/t6.jpg",
+      "credit": "Photo: tagesschau.de",
+      "source": "https://www.tagesschau.de/thema/bundesagentur_f%C3%BCr_arbeit",
+      "pos": "50% 50%"
+     }
+    }
+   ]
+  }
+ ]
+}
