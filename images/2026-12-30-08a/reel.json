@@ -1,0 +1,102 @@
+{
+ "video": "01-vancouver-surrey-fireworks-ban-new-years-eve.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "full",
+ "theme": "maple",
+ "move": "wipe",
+ "music": {
+  "mood": "pulse",
+  "seed": 3008
+ },
+ "source": "City of Vancouver / City of Surrey",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/c1.jpg",
+   "pos": "50% 35%",
+   "credit": "GoToVan / Wikimedia Commons",
+   "t": "ئاگربازی لە *ڤانکووڤەر و سەری* بەبێ مۆڵەت قەدەغەیە",
+   "b": "سزاکەی لە سەری دەگاتە 50 هەزار دۆلار",
+   "kmr": {
+    "t": "Agirbazî li *Vancouver û Surreyê* bê destûr qedexe ye",
+    "b": "Li Surreyê ceza digihîje 50 hezar dolarî"
+   }
+  },
+  {
+   "photo": "photos/2-street.jpg",
+   "pos": "50% 50%",
+   "credit": "CTV News",
+   "t": "ڤانکووڤەر: *1,000 دۆلار*",
+   "b": "ئاگربازی لە ڤانکووڤەر قەدەغەیە. سزاکەی دەگاتە 1,000 دۆلار.",
+   "kmr": {
+    "t": "Vancouver: *1,000 dolar*",
+    "b": "Agirbazî li Vancouverê qedexe ye. Ceza digihîje 1,000 dolarî."
+   }
+  },
+  {
+   "photo": "photos/c3.jpg",
+   "pos": "50% 40%",
+   "credit": "Reg Natarajan / Wikimedia Commons",
+   "t": "سەری: *فرۆشتن و کڕینیش*",
+   "b": "بەبێ بڕوانامەی فیدراڵ و مۆڵەتی ئاگرکوژێنەوەی سەری، فرۆشتن، کڕین و تەقاندن قەدەغەیە.",
+   "kmr": {
+    "t": "Surrey: *firotin û kirîn jî*",
+    "b": "Bê sertîfîkaya federal û destûra agirkujiya Surreyê, firotin, kirîn û teqandin qedexe ye."
+   }
+  },
+  {
+   "photo": "photos/4-shop.jpg",
+   "pos": "50% 50%",
+   "credit": "CBC",
+   "t": "سەری: *400 تا 50,000 دۆلار*",
+   "b": "هەر ڕۆژێکی سەرپێچی وەک سەرپێچییەکی جیا حساب دەکرێت.",
+   "kmr": {
+    "t": "Surrey: *400 heta 50,000 dolar*",
+    "b": "Her rojeke binpêkirinê wekî binpêkirineke cuda tê hesibandin."
+   }
+  },
+  {
+   "photo": "photos/5-spent.jpg",
+   "pos": "45% 50%",
+   "credit": "Daily Hive",
+   "t": "ژێر 18 ساڵ *قەدەغەیە*",
+   "b": "لە سەری هەڵگرتنی ئاگربازی بۆ کەسانی ژێر 18 ساڵ قەدەغەیە.",
+   "kmr": {
+    "t": "Bin 18 salî *qedexe ye*",
+    "b": "Li Surreyê hilgirtina agirbaziyê ji bo kesên bin 18 salî qedexe ye."
+   }
+  },
+  {
+   "photo": "photos/c2.jpg",
+   "pos": "35% 50%",
+   "credit": "GoToVan / Wikimedia Commons",
+   "t": "بۆ *ڕاپۆرتکردن*",
+   "l": [
+    "ڤانکووڤەر: 3-1-1 یان ئەپی {Van311}",
+    "سەری: 604-591-4370",
+    "ئاگر و برینداری: 9-1-1"
+   ],
+   "kmr": {
+    "t": "Ji bo *ragihandinê*",
+    "l": [
+     "Vancouver: 3-1-1 an sepana Van311",
+     "Surrey: 604-591-4370",
+     "Agir û birîndarî: 9-1-1"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/7-sky.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "ئێوە شەوی سەری ساڵ چۆن پێشوازی لە ساڵی نوێ دەکەن؟",
+   "b": "ئەزموونی خۆتان لە کۆمێنتدا بنووسن",
+   "kmr": {
+    "t": "Hûn şeva serê salê çawa pêşwaziya sala nû dikin?",
+    "b": "Ezmûna xwe di şîroveyan de binivîsin"
+   }
+  }
+ ]
+}
