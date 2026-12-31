@@ -1,0 +1,11 @@
+{
+ "page": "de",
+ "form": "reel",
+ "state": "waiting",
+ "slug": "dwd-wetterbilanz-2026-reel",
+ "added": "2026-12-31T04:53:09+00:00",
+ "first": false,
+ "until": null,
+ "branch": "claude/reel-media-q-de-1",
+ "sha256": "9b5067edea39231fd348be581fc8b8da074d19c851767763ed462394b208797c"
+}
