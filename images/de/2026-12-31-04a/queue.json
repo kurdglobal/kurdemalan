@@ -1,11 +1,13 @@
 {
  "page": "de",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "dwd-wetterbilanz-2026-reel",
  "added": "2026-12-31T04:53:09+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-de-1",
- "sha256": "9b5067edea39231fd348be581fc8b8da074d19c851767763ed462394b208797c"
+ "sha256": "9b5067edea39231fd348be581fc8b8da074d19c851767763ed462394b208797c",
+ "published_at": "2026-12-31T11:11:43+00:00",
+ "permalink": "https://www.instagram.com/reel/DhnFsO_hVaE/"
 }
