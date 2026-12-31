@@ -1,9 +1,11 @@
 {
  "page": "de",
  "form": "carousel",
- "state": "publishing",
+ "state": "published",
  "slug": "u-untersuchungen-u1-u9-kinder-guide",
  "added": "2026-12-31T04:53:33+00:00",
  "first": false,
- "until": null
+ "until": null,
+ "published_at": "2026-12-31T13:11:40+00:00",
+ "permalink": "https://www.instagram.com/p/DhnTddND-Vo/"
 }
