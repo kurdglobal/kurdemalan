@@ -1,0 +1,138 @@
+{
+ "video": "01-bc-carbon-monoxide-winter-alarm.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "panel",
+ "theme": "snow",
+ "move": "wipe",
+ "music": {
+  "mood": "tense",
+  "seed": 3108
+ },
+ "source": "Government of B.C.",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/1-alarm.jpg",
+   "pos": "50% 50%",
+   "credit": "CBC",
+   "t": "گازی *کاربۆن مۆنۆکساید* نە دەبینرێت و نە بۆنی دێت",
+   "b": "تەنها ئامێری هۆشداری هەستی پێ دەکات",
+   "kmr": {
+    "t": "Gaza *karbon monoksîdê* nayê dîtin û bêhna wê jî tune ye",
+    "b": "Tenê amûra hişyariyê wê hîs dike"
+   }
+  },
+  {
+   "photo": "photos/2-stove.jpg",
+   "pos": "50% 60%",
+   "credit": "Losch / Wikimedia Commons",
+   "t": "لە *کوێوە* دێت؟",
+   "l": [
+    "ئامێری گەرمکردنەوە و ئاوگەرمکەر",
+    "تەباخی گاز و ئاگردان",
+    "ئۆتۆمبێلی داگیرساو لە گاراجدا"
+   ],
+   "kmr": {
+    "t": "Ji *ku* tê?",
+    "l": [
+     "Amûrên germkirinê û germkerê avê",
+     "Ocaxa gazê û agirdan",
+     "Otomobîla vêketî di garajê de"
+    ]
+   }
+  },
+  {
+   "photo": "photos/3-ambulance.jpg",
+   "pos": "50% 50%",
+   "credit": "CBC",
+   "t": "نیشانەکانی لە *ئەنفلۆنزا* دەچن",
+   "l": [
+    "سەرئێشە و سەرگێژخواردن",
+    "دڵتێکەڵهاتن و ڕشانەوە",
+    "خەواڵوویی و سەرلێشێوان"
+   ],
+   "p": "بەڵام بەبێ تا",
+   "kmr": {
+    "t": "Nîşan dişibin *grîpê*",
+    "l": [
+     "Serêşî û gêjbûn",
+     "Dilxelandin û vereşîn",
+     "Xewlêhatin û tevlihevbûn"
+    ],
+    "p": "Lê bê ta"
+   }
+  },
+  {
+   "photo": "photos/4-kidde.jpg",
+   "pos": "50% 50%",
+   "credit": "CBC",
+   "t": "ئامێرەکە *زەنگی لێدا*؟",
+   "l": [
+    "هەموو کەس دەستبەجێ دەچێتە دەرەوە",
+    "کەس بەدوای سەرچاوەکەیدا ناگەڕێت"
+   ],
+   "p": "لە دەرەوە پەیوەندی بە 911ەوە بکەن",
+   "kmr": {
+    "t": "Alarm *deng da*?",
+    "l": [
+     "Herkes yekser derdikeve derve",
+     "Kes li çavkaniyê nagere"
+    ],
+    "p": "Ji derve telefonî 911ê bikin"
+   }
+  },
+  {
+   "photo": "photos/5-boiler.jpg",
+   "pos": "50% 50%",
+   "credit": "CTV News / Technical Safety BC",
+   "t": "ئەمانە *مەترسیدارن*",
+   "l": [
+    "باربیکیو و مۆلیدە لە ژوورەوە",
+    "ئۆتۆمبێلی داگیرساو لە گاراجی داخراودا",
+    "گەرمکردنەوەی ماڵ بە فڕن یان تەباخی گاز"
+   ],
+   "mark": "no",
+   "kmr": {
+    "t": "Ev *xeternak* in",
+    "l": [
+     "Barbekû û jenerator li hundir",
+     "Otomobîla vêketî di garaja girtî de",
+     "Germkirina malê bi firn an ocaxa gazê"
+    ]
+   }
+  },
+  {
+   "photo": "photos/6-install.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive / Technical Safety BC",
+   "t": "ئامێری هۆشداری *لە هەر نهۆمێک*",
+   "l": [
+    "لە نزیک ژوورەکانی نوستن",
+    "مانگانە بە دوگمەکەی تاقی دەکرێتەوە",
+    "ئامێرەکانی گاز ساڵانە دەپشکنرێن"
+   ],
+   "mark": "ok",
+   "kmr": {
+    "t": "Alarm *li her qatê*",
+    "l": [
+     "Nêzîkî odeyên razanê",
+     "Her meh bi bişkokê tê ceribandin",
+     "Amûrên gazê her sal têne kontrolkirin"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/7-plugin.jpg",
+   "pos": "50% 50%",
+   "credit": "FASTILY / Wikimedia Commons",
+   "t": "ماڵەکەتان ئامێری هۆشداریی کاربۆن مۆنۆکسایدی هەیە؟",
+   "b": "ئەزموونی خۆتان لە کۆمێنتدا بنووسن",
+   "kmr": {
+    "t": "Li mala we amûra hişyariyê ya karbon monoksîdê heye?",
+    "b": "Ezmûna xwe di şîroveyan de binivîsin"
+   }
+  }
+ ]
+}
