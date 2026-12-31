@@ -1,0 +1,113 @@
+{
+ "video": "01-winterdienst-koeln-gehweg.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "frame",
+ "theme": "steel",
+ "move": "wipe",
+ "music": {
+  "mood": "pulse",
+  "seed": 31203
+ },
+ "source": "stadt-koeln.de",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/s1.jpg",
+   "pos": "50% 50%",
+   "credit": "koeln.mitvergnuegen.com",
+   "t": "لە کۆلن شۆستە دەبێت تا *کاتژمێر 7ی بەیانی* پاک بکرێتەوە",
+   "b": "لە ڕۆژانی کاردا، کاتێک بەفر یان سەهۆڵ هەیە",
+   "kmr": {
+    "t": "Li Kölnê divê peyarê heta *saet 7ê sibehê* were paqijkirin",
+    "b": "Di rojên kar de, dema berf an qeşa hebe"
+   }
+  },
+  {
+   "photo": "photos/s2.jpg",
+   "pos": "60% 50%",
+   "credit": "sparkasse.de",
+   "t": "*کێ* دەبێت پاکی بکاتەوە؟",
+   "l": [
+    "خاوەنی خانووەکە",
+    "دەتوانێت کرێچی یان کۆمپانیایەک ڕابسپێرێت",
+    "بەڵام خۆی هەر بەرپرسیار دەمێنێتەوە"
+   ],
+   "mark": "num",
+   "kmr": {
+    "t": "*Kî* divê paqij bike?",
+    "l": [
+     "Xwediyê xaniyê",
+     "Ew dikare kirêdar an şirketekê wezîfedar bike",
+     "Lê berpirsiyarî dîsa ya wî ye"
+    ]
+   }
+  },
+  {
+   "photo": "photos/s3.jpg",
+   "pos": "40% 50%",
+   "credit": "test.de",
+   "t": "*تا کاتژمێر چەند*؟",
+   "l": [
+    "ڕۆژانی کار: تا 7ی بەیانی",
+    "یەکشەممە و پشووەکان: تا 9",
+    "بەفری دوای 8ی ئێوارە: بەیانی"
+   ],
+   "mark": "ok",
+   "kmr": {
+    "t": "*Heta kengê*?",
+    "l": [
+     "Rojên kar: heta 7ê sibehê",
+     "Yekşem û betlane: heta 9an",
+     "Berfa piştî 20:00: sibehê"
+    ]
+   }
+  },
+  {
+   "photo": "photos/s4.jpg",
+   "pos": "45% 50%",
+   "credit": "infranken.de",
+   "t": "پانیی *1.5 میتر*",
+   "b": [
+    "شۆستە بە پانیی 1.5 میتر پاک دەکرێتەوە",
+    "بەفر ناخرێتە سەر ڕێگای بایسیکڵ"
+   ],
+   "kmr": {
+    "t": "Firehiya *1.5 metre*",
+    "b": [
+     "Peyarê bi firehiya 1.5 metre tê paqijkirin",
+     "Berf nayê avêtin ser rêya bisîkletan"
+    ]
+   }
+  },
+  {
+   "photo": "photos/s5.jpg",
+   "pos": "50% 50%",
+   "credit": "utopia.de",
+   "t": "*خوێ* لەسەر شۆستە قەدەغەیە",
+   "b": [
+    "لم یان خیز بەکار دەهێنرێت",
+    "خوێ تەنیا بۆ بارانی بەستوو و لەسەر پەیژە و لێژایی"
+   ],
+   "kmr": {
+    "t": "*Xwê* li ser peyarê qedexe ye",
+    "b": [
+     "Qûm an xîz tê bikaranîn",
+     "Xwê tenê ji bo barana qeşagirtî û li ser derence û berwaran"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/s6.jpg",
+   "pos": "50% 50%",
+   "credit": "immowelt.de",
+   "t": "لە شارەکەی ئێوە کێ بەفری بەردەم ماڵ پاک دەکاتەوە؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Li bajarê we kî berfa ber malê paqij dike?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
