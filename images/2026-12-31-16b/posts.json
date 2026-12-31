@@ -3,72 +3,48 @@
  "account": "ckb",
  "posts": [
   {
-   "slug": "bc-newborn-birth-registration-30-days",
-   "category": "family",
+   "slug": "bc-civil-resolution-tribunal-small-claims-5000",
+   "category": "money",
    "region": "bc",
-   "topic": 9,
+   "topic": 14,
    "subject": "service",
    "kind": "guide",
-   "source_name": "حکوومەتی بی‌سی (Government of British Columbia)",
-   "source_name_orig": "Government of British Columbia",
-   "source_url": "https://www2.gov.bc.ca/gov/content/life-events/births/birth-registration",
+   "source_name": "دادگای ئۆنلاینی بی‌سی (Civil Resolution Tribunal)",
+   "source_name_orig": "Civil Resolution Tribunal",
+   "source_url": "https://civilresolutionbc.ca/resources/fees/",
    "photo": {
     "file": "photos/01.jpg",
     "pos": "50% 50%",
-    "credit": "Photo: Getty Images / LiveNOW from FOX",
-    "source": "https://www.ktvu.com/news/most-popular-baby-names-2026-babycenter"
+    "credit": "Photo: Daily Hive",
+    "source": "https://dailyhive.com/vancouver/bc-e-bike-used-battery-repair"
    },
-   "title": "منداڵی تازە لەدایکبوو لە ماوەی 30 ڕۆژدا تۆمار دەکرێت",
-   "highlight": "30 ڕۆژدا",
-   "caption": "👶.\nلە بریتش کۆلۆمبیا (British Columbia) لەدایکبوونی منداڵ دەبێت لە ماوەی 30 ڕۆژدا لای ئاژانسی ئامارە ژیانییەکان (Vital Statistics Agency) تۆمار بکرێت. تۆمارکردن پارەی لێ وەرناگیرێت، بەڵام دوای 30 ڕۆژ لەوانەیە 27 دۆلار وەک پارەی دواکەوتن وەربگیرێت.\n\nچۆن تۆمار دەکرێت؟\nئەگەر منداڵەکە لە بی‌سی لەدایک بووبێت و تەمەنی لە ساڵێک کەمتر بێت، دایک و باوک پێکەوە و لەسەر هەمان ئامێر بە ئینتەرنێت تۆماری دەکەن. تۆمارکردنەکە دەبێت لە یەک دانیشتندا تەواو بکرێت. منداڵی سەرووی یەک ساڵ و چەند حاڵەتێکی تر بە فۆرمی کاغەز و بە پۆستە تۆمار دەکرێن.\n\nلە هەمان کاتدا:\nدەتوانن داوای بیمەی تەندروستیی MSP، ژمارەی بیمەی کۆمەڵایەتی (SIN) و یارمەتیی منداڵی کەنەدا (CCB) بکەن. منداڵی تازە لە 3 مانگی یەکەمدا لەژێر بیمەی MSPی دایکیدایە. داواکاری CCB دەبێت دایکی منداڵەکە بێت و هاووڵاتی یان خاوەن ئیقامەی هەمیشەیی بێت. یەکەم پارەی CCB لەوانەیە تا 8 هەفتە بخایەنێت.\n\nبڕوانامەی لەدایکبوون:\nلە کاتی تۆمارکردندا بە 27 دۆلار داوا دەکرێت. کارەکە تا 6 هەفتە دەخایەنێت و بڕوانامەکە لە ڤیکتۆریاوە بە پۆستە دەنێردرێت.\n\nمنداڵێک کە لە دەرەوەی بی‌سی لەدایک بووە، لەو شوێنە تۆمار دەکرێت کە لێی لەدایک بووە.\nبۆ پرسیار، ژمارەی تەلەفۆن لە ناو بی‌سی: 1-888-876-1633",
+   "title": "ناکۆکیی تا 5,000 دۆلار لە بی‌سی بە ئینتەرنێت یەکلایی دەکرێتەوە",
+   "highlight": "5,000 دۆلار",
+   "caption": "⚖️.\nلە بریتش کۆلۆمبیا (British Columbia) ناکۆکیی بچووک تا 5,000 دۆلار پێویستی بە دادگا نییە. دادگای ئۆنلاینی بی‌سی (Civil Resolution Tribunal) یەکەم دادگای ئۆنلاینی کەنەدایە و بەبێ پارێزەر و بەبێ چوونە هۆڵی دادگا کار دەکات.\n\nچ ناکۆکییەک؟\nکڕین و فرۆشتن، قەرز، کەلوپەلی کەسی، گرێبەست، هاوخانوو و ئاژەڵی ماڵی.\n\nچۆن کار دەکات؟\nسەرەتا لایەنی بەرامبەر وەڵام دەداتەوە. دواتر هەردوو لا هەوڵ دەدەن ڕێک بکەون، و بەڕێوەبەرێکی دۆسیە یارمەتییان دەدات. ئەگەر ڕێک نەکەوتن، ئەندامێکی دادگاکە بڕیار دەدات.\n\nتێچوو (بە ئینتەرنێت):\nناکۆکیی تا 3,000 دۆلار: 75 دۆلار\nناکۆکیی سەرووی 3,000 دۆلار: 125 دۆلار\nبڕیاری کۆتایی: 50 دۆلاری تر\nبە ئیمەیڵ یان پۆستە 25 دۆلار زیاترە. ئەگەر لایەنەکان بە دانوستان ڕێک بکەون، پارەی داواکارییەکە دەگەڕێتەوە. کەسانی کەمداهات دەتوانن داوای لابردنی پارەکە بکەن. لەوانەیە دادگاکە لایەنی دۆڕاو ناچار بکات پارەی دادگای لایەنی براوە بدات.\n\nپێش داواکاری، بەشی «Solution Explorer» زانیاریی یاسایی بەبێ پارە دەدات.\nتەلەفۆن: 1-844-322-2292",
    "kmr": {
-    "title": "Zarokê nû di nav 30 rojan de tê tomarkirin",
-    "highlight": "30 rojan",
-    "source_name": "Government of British Columbia",
-    "caption": "👶\nLi British Columbiayê divê jidayikbûna zarokan di nav 30 rojan de li Vital Statistics Agency were tomarkirin. Ji tomarkirinê pere nayê standin, lê piştî 30 rojan dibe ku 27 dolar wek cezaya derengbûnê were standin.\n\nÇawa tê tomarkirin?\nEger zarok li British Columbiayê ji dayik bûbe û ji salekê biçûktir be, dê û bav bi hev re li ser heman amûrê bi înternetê wî tomar dikin. Divê tomarkirin di yek rûniştinê de biqede. Zarokên ji salekê mezintir û çend rewşên din bi forma kaxezê û bi postê têne tomarkirin.\n\nDi heman demê de:\nHûn dikarin serlêdana sîgorteya tenduristiyê MSP, hejmara sîgorteya civakî (SIN) û alîkariya zarokan a Kanadayê (CCB) bikin. Zarokê nû di 3 mehên pêşîn de di bin MSPya diya xwe de ye. Serlêderê CCByê divê diya zarokê be û hemwelatî an xwediyê rûniştina daîmî be. Dibe ku pereyê yekem ê CCByê heta 8 hefteyan bidome.\n\nBelgeya jidayikbûnê:\nDi dema tomarkirinê de bi 27 dolaran tê xwestin. Kar heta 6 hefteyan didome û belge ji Victoriayê bi postê tê şandin.\n\nZarokê li derveyî British Columbiayê ji dayik bûye, li wê derê tê tomarkirin ku lê ji dayik bûye.\nJi bo pirsan, hejmara telefonê li British Columbiayê: 1-888-876-1633\n\n#Vancouver #NewbornBaby #دایک_و_باوک #Malbat #Kurd"
+    "title": "Nakokiyên heta 5,000 dolarî bi înternetê têne çareserkirin",
+    "highlight": "5,000 dolarî",
+    "source_name": "Civil Resolution Tribunal",
+    "caption": "⚖️\nLi British Columbiayê ji bo nakokiyên piçûk ên heta 5,000 dolarî dadgeh ne pêwîst e. Civil Resolution Tribunal dadgeha yekem a online ya Kanadayê ye û bê parêzer û bê çûna salona dadgehê dixebite.\n\nKîjan nakokî?\nKirîn û firotin, deyn, tiştên kesane, peyman, hevmal û heywanên malê.\n\nÇawa dixebite?\nPêşî aliyê din bersiv dide. Paşê her du alî hewl didin li hev bikin û rêvebirekî dosyayê alîkariya wan dike. Eger li hev nekin, endamekî dadgehê biryar dide.\n\nLêçûn (bi înternetê):\nNakokiyên heta 3,000 dolarî: 75 dolar\nNakokiyên ji 3,000 dolarî zêdetir: 125 dolar\nBiryara dawî: 50 dolarên din\nBi e-mail an postê 25 dolar zêdetir e. Eger alî bi danûstandinê li hev bikin, pereyê serlêdanê tê vegerandin. Kesên kêmdahat dikarin daxwaz bikin ku pere ji wan neyê standin. Dibe ku dadgeh aliyê winda ferz bike ku lêçûnên dadgehê yên aliyê serketî bide.\n\nBeriya serlêdanê, beşa «Solution Explorer» agahiyên qanûnî bê pere dide.\nTelefon: 1-844-322-2292\n\n#BritishColumbia #SmallClaims #ماف #Maf #Kurdistan"
    },
    "slides": [
     {
-     "title": "لە ماوەی 30 ڕۆژدا",
-     "text": "تۆمارکردن پارەی لێ وەرناگیرێت",
-     "kmr": {
-      "title": "Di nav 30 rojan de",
-      "text": "Ji tomarkirinê pere nayê standin"
-     },
-     "photo": {
-      "file": "photos/02.jpg",
-      "pos": "50% 50%",
-      "credit": "Photo: Daily Hive",
-      "source": "https://dailyhive.com/vancouver/bc-baby-name-2025"
-     }
+     "title": "چ ناکۆکییەک؟",
+     "text": "کڕین و فرۆشتن، قەرز، گرێبەست و هاوخانوو",
+     "kmr": {"title": "Kîjan nakokî?", "text": "Kirîn û firotin, deyn, peyman û hevmal"},
+     "photo": {"file": "photos/02.jpg", "pos": "30% 50%", "credit": "Photo: CTV News", "source": "https://www.ctvnews.ca/vancouver/article/bc-man-who-sold-counterfeit-cellphone-with-no-value-must-refund-buyer-tribunal/"}
     },
     {
-     "title": "بە ئینتەرنێت",
-     "text": "دایک و باوک پێکەوە تۆماری دەکەن",
-     "kmr": {
-      "title": "Bi înternetê",
-      "text": "Dê û bav bi hev re tomar dikin"
-     },
-     "photo": {
-      "file": "photos/03.jpg",
-      "pos": "50% 50%",
-      "credit": "Photo: WelcomeAide",
-      "source": "https://welcomeaide.com/blog/canada-child-benefit-newcomers-complete-guide-2026"
-     }
+     "title": "بەبێ پارێزەر",
+     "text": "هەموو کارەکە بە ئینتەرنێت دەکرێت",
+     "kmr": {"title": "Bê parêzer", "text": "Hemû kar bi înternetê tê kirin"},
+     "photo": {"file": "photos/03.jpg", "pos": "60% 50%", "credit": "Photo: CTV News", "source": "https://www.ctvnews.ca/vancouver/article/company-ordered-to-refund-bc-telus-customer-who-accidentally-sent-it-payments/"}
     },
     {
-     "title": "هاوکات داوا دەکرێن",
-     "text": "بیمەی تەندروستی و یارمەتیی منداڵ",
-     "kmr": {
-      "title": "Di heman demê de",
-      "text": "Sîgorteya tenduristiyê û alîkariya zarokan"
-     },
-     "photo": {
-      "file": "photos/04.jpg",
-      "pos": "50% 50%",
-      "credit": "Photo: Daily Hive",
-      "source": "https://dailyhive.com/vancouver/minimum-wage-increase-bc-2026"
-     }
+     "title": "تێچوو",
+     "text": "لە 75 دۆلارەوە دەست پێ دەکات",
+     "kmr": {"title": "Lêçûn", "text": "Ji 75 dolaran dest pê dike"},
+     "photo": {"file": "photos/04.jpg", "pos": "50% 50%", "credit": "Photo: Daily Hive", "source": "https://dailyhive.com/vancouver/bc-minimum-living-wage-2026"}
     }
    ]
   }
