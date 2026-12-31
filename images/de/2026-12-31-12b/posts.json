@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-31",
+ "brand": "de",
+ "account": "de",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "mietkaution-drei-raten-bgb-551-guide",
+   "category": "housing",
+   "region": "de",
+   "subject": "law",
+   "photo": {"file": "photos/cover.jpg", "credit": "Photo: leinetal24.de", "source": "https://www.leinetal24.de/verbraucher/mietkaution-hoehe-ratenzahlung-und-frist-zur-rueckzahlung-zr-94637007.html", "pos": "50% 50%"},
+   "source_url": "https://dejure.org/gesetze/BGB/551.html",
+   "source_name_orig": "§ 551 BGB (dejure.org)",
+   "source_name": "یاسای مەدەنیی ئاڵمان (BGB)، بەندی 551",
+   "title": "بارمتەی خانووی کرێ دەکرێت لە 3 بەشدا بدرێت",
+   "highlight": "لە 3 بەشدا",
+   "caption": "🏠.\nکرێچی لە ئاڵمان کاتێک خانوویەک بە کرێ دەگرێت، زۆرجار دەبێت پارەی بارمتە (Kaution) بدات. یاسای مەدەنیی ئاڵمان (BGB، بەندی 551) سنووری ئەم پارەیە و ڕێگای دانی دیاری دەکات.\n\nبارمتە لانیزۆر 3 هێندەی کرێی مانگانەیە. ئەو خەرجییانەی بە پێشەکی دەدرێن (Nebenkosten) ناچنە ناو ئەم حسابەوە.\n\nئەگەر بارمتەکە بە پارە بدرێت، کرێچی دەتوانێت لە 3 بەشی یەکسانی مانگانەدا بیدات. بەشی یەکەم لە سەرەتای کرێدا دەدرێت و دوو بەشەکەی تر لەگەڵ کرێی مانگەکانی دواتر.\n\nخاوەن ماڵ دەبێت پارەکە لە بانکێکدا دابنێت، جیا لە پارەی خۆی. سوودی بانکەکە بۆ کرێچییە و دەچێتە سەر بارمتەکە. لە خانووی قوتابیان و گەنجاندا خاوەن ماڵ ناچار نییە سوود بدات.\n\nهەر مەرجێک لە گرێبەستدا کە لەم یاسایە خراپتر بێت بۆ کرێچی، بەتاڵە. بۆیە ئەگەر لە گرێبەستدا نووسرابێت هەموو بارمتەکە بە یەکجار بدرێت، کرێچی هێشتا مافی 3 بەشی هەیە.",
+   "kmr": {
+    "title": "Pereyê emanetê yê xaniyê kirê dikare di 3 beşan de were dayîn",
+    "highlight": "di 3 beşan de",
+    "source_name": "Qanûna Medenî ya Alman (BGB), xala 551",
+    "caption": "🏠.\nLi Alman dema kirêdar xaniyekî bi kirê digire, gelek caran divê pereyê emanetê (Kaution) bide. Qanûna Medenî ya Alman (BGB, xala 551) sînorê vî pereyî û awayê dayîna wî diyar dike.\n\nPereyê emanetê herî zêde 3 qatê kirêya mehane ye. Lêçûnên ku pêşwext têne dayîn (Nebenkosten) nakevin nav vê hesabê.\n\nHeke emanet bi pereyan were dayîn, kirêdar dikare wî di 3 beşên wekhev ên mehane de bide. Beşa yekem di destpêka kirêyê de tê dayîn, du beşên din jî bi kirêya mehên paşê re.\n\nXwedîyê malê divê pere li bankekê deyne, cuda ji pereyê xwe. Faîza bankê ya kirêdar e û li ser emanetê zêde dibe. Li xaniyên xwendekar û ciwanan xwedîyê malê ne mecbûr e faîzê bide.\n\nHer şerteke peymanê ya ku ji vê qanûnê xerabtir be ji bo kirêdar, betal e. Loma heke di peymanê de hatibe nivîsandin ku hemû emanet bi carekê were dayîn jî, mafê kirêdar ê 3 beşan dîsa heye.\n\n#Mietrecht #Deutschland #کوردانی_ئاڵمان #KurdênAlman #Kurdistan"
+   },
+   "slides": [
+    {"title": "لانیزۆر 3 مانگ کرێ", "text": "بێ خەرجییە پێشەکییەکان (Nebenkosten)",
+     "kmr": {"title": "Herî zêde 3 meh kirê", "text": "Bê lêçûnên pêşwext (Nebenkosten)"},
+     "photo": {"file": "photos/s1.jpg", "credit": "Photo: immowelt.de", "source": "https://www.immowelt.de/ratgeber/vermieten/mietkaution", "pos": "50% 50%"}},
+    {"title": "لە 3 بەشی مانگانەدا", "text": "بەشی یەکەم لە سەرەتای کرێدا",
+     "kmr": {"title": "Di 3 beşên mehane de", "text": "Beşa yekem di destpêka kirêyê de"},
+     "photo": {"file": "photos/s2.jpg", "credit": "Photo: ruv.de", "source": "https://www.ruv.de/mietkaution/mietkaution-hoehe", "pos": "55% 50%"}},
+    {"title": "لە هەژمارێکی جیادا", "text": "سوودی بانکەکە بۆ کرێچییە",
+     "kmr": {"title": "Di hesabekî cuda de", "text": "Faîza bankê ya kirêdar e"},
+     "photo": {"file": "photos/s3.jpg", "credit": "Photo: pbriesch / Wikimedia Commons / CC BY 3.0", "source": "https://commons.wikimedia.org/wiki/File:Mehring,_Filiale_der_Sparkasse_Trier_2012.jpg", "pos": "35% 50%"}},
+    {"title": "مەرجی دژی کرێچی بەتاڵە", "text": "تەنانەت ئەگەر لە گرێبەستدا نووسرابێت",
+     "kmr": {"title": "Şerta li dijî kirêdar betal e", "text": "Di peymanê de be jî"},
+     "photo": {"file": "photos/s4.jpg", "credit": "Photo: ruv.de", "source": "https://www.ruv.de/mietkaution/mietkaution-rueckzahlung", "pos": "50% 50%"}}
+   ]
+  }
+ ]
+}
