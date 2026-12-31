@@ -1,0 +1,133 @@
+{
+ "video": "01-bc-housing-rap-rent-help-families.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "frame",
+ "theme": "cedar",
+ "move": "rise",
+ "music": {
+  "mood": "hope",
+  "seed": 3101
+ },
+ "source": "BC Housing",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/1-rental.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "بی‌سی هاوسینگ مانگانە *یارمەتیی کرێ* دەدات بە خێزانی کەمداهات",
+   "b": "بۆ خێزانی منداڵدار کە داهاتی ساڵانەی تا 60,000 دۆلارە",
+   "kmr": {
+    "t": "BC Housing her meh ji malbatên kêmdahat re *alîkariya kirêyê* dide",
+    "b": "Ji bo malbatên bi zarok ên ku dahata wan a salane heta 60,000 dolar e"
+   }
+  },
+  {
+   "photo": "photos/2-towers.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "*مەرجەکان* چین؟",
+   "l": [
+    "لانی کەم منداڵێک بەخێو دەکەن",
+    "زیاتر لە 30%ی داهاتیان دەچێتە کرێ",
+    "12 مانگ لە بی‌سی ژیاون"
+   ],
+   "mark": "ok",
+   "kmr": {
+    "t": "*Merc* çi ne?",
+    "l": [
+     "Herî kêm zarokekî xwedî dikin",
+     "Ji 30%ê dahata wan zêdetir diçe kirêyê",
+     "12 meh li BCyê jiyane"
+    ]
+   }
+  },
+  {
+   "photo": "photos/3-forrent.jpg",
+   "pos": "50% 50%",
+   "credit": "CTV News / Shutterstock",
+   "t": "کێ *ناتوانێت* داوای بکات؟",
+   "l": [
+    "ئەوانەی یارمەتیی داهات وەردەگرن",
+    "ئەوانەی لە ژێر سپۆنسەریدان",
+    "ئەوانەی زیاتر لە 100,000 دۆلار سامانیان هەیە"
+   ],
+   "mark": "no",
+   "kmr": {
+    "t": "Kî *nikare* serlêdanê bike?",
+    "l": [
+     "Yên ku alîkariya dahatê distînin",
+     "Yên ku di bin sponsoriyê de ne",
+     "Yên ku ji 100,000 dolarî zêdetir samanê wan heye"
+    ]
+   }
+  },
+  {
+   "photo": "photos/4-westend.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "*سنووری کرێ*",
+   "b": "بەپێی ژمارەی ئەندامانی خێزان",
+   "bars": [
+    [
+     "3 کەس یان کەمتر",
+     "1,950$",
+     0.89
+    ],
+    [
+     "4 کەس و زیاتر",
+     "2,200$",
+     1.0
+    ]
+   ],
+   "kmr": {
+    "t": "*Sînorê kirêyê*",
+    "b": "Li gorî hejmara endamên malbatê",
+    "bars": [
+     [
+      "3 kes an kêmtir",
+      "1,950$",
+      0.89
+     ],
+     [
+      "4 kes û zêdetir",
+      "2,200$",
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "photo": "photos/5-tower.jpg",
+   "pos": "50% 30%",
+   "credit": "Daily Hive",
+   "t": "داواکاری *چۆن* دەنێردرێت؟",
+   "l": [
+    "فۆرمەکە لە ماڵپەڕی بی‌سی هاوسینگە",
+    "ئۆنلاین، بە پۆست یان فاکس دەنێردرێت"
+   ],
+   "p": "یارمەتی لە مانگی داواکارییەوە دەست پێ دەکات",
+   "kmr": {
+    "t": "Serlêdan *çawa* tê şandin?",
+    "l": [
+     "Form li malpera BC Housing e",
+     "Online, bi postê an faksê tê şandin"
+    ],
+    "p": "Alîkarî ji meha serlêdanê dest pê dike"
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/6-home.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "کرێی خانوو چەندی داهاتی ماڵەکەتان دەبات؟",
+   "b": "ئەزموونی خۆتان لە کۆمێنتدا بنووسن",
+   "kmr": {
+    "t": "Kirê çiqas ji dahata malbata we dibe?",
+    "b": "Ezmûna xwe di şîroveyan de binivîsin"
+   }
+  }
+ ]
+}
