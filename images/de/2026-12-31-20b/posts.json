@@ -1,0 +1,90 @@
+{
+ "date": "2027-01-01",
+ "brand": "de",
+ "account": "de",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "resturlaub-2026-verfall-31-maerz-bag-guide",
+   "category": "jobs",
+   "region": "de",
+   "subject": "law",
+   "photo": {
+    "file": "photos/cover.jpg",
+    "credit": "Photo: berliner-kurier.de",
+    "source": "https://www.berliner-kurier.de/article/resturlaub-urlaubstage-verfallen-neues-jahr-10706995",
+    "pos": "50% 50%"
+   },
+   "source_url": "https://www.bundesarbeitsgericht.de/presse/verfall-von-urlaubsanspruechen-obliegenheiten-des-arbeitgebers/",
+   "source_name_orig": "Bundesarbeitsgericht",
+   "source_name": "دادگای کاری فیدراڵی ئاڵمان",
+   "title": "ئەگەر خاوەنکار ئاگادار نەکاتەوە، مۆڵەتی ساڵانەی ماوە بەسەر ناچێت",
+   "highlight": "بەسەر ناچێت",
+   "caption": "🗓️.\nلە ئاڵمان یاسای مۆڵەتی ساڵانە (Bundesurlaubsgesetz) کەمترین مۆڵەتی هەموو کارمەندان دیاری دەکات: ساڵانە 24 ڕۆژی کار (Werktage)، کە دەکاتە 4 هەفتە. بۆ کەسێک کە هەفتانە 5 ڕۆژ کار دەکات، ئەمە 20 ڕۆژە.\n\nمۆڵەت دەبێت لە هەمان ساڵدا وەربگیرێت. تەنیا ئەگەر هۆیەکی گرنگی کار یان هۆیەکی کەسی هەبێت، مۆڵەتی ماوە دەچێتە ساڵی دواتر. ئەو کاتە دەبێت لە 3 مانگی یەکەمی ساڵدا وەربگیرێت، واتە مۆڵەتی 2026 تا 31ی مارچی 2027.\n\nدادگای کاری فیدراڵ (Bundesarbeitsgericht) بڕیاری داوە کە مۆڵەت خۆبەخۆ بەسەر ناچێت. خاوەنکار دەبێت پێشتر بە ڕوونی بە کارمەند بڵێت چەند ڕۆژ مۆڵەتی ماوە، داوای لێ بکات وەریبگرێت و پێی بڵێت کەی بەسەر دەچێت. ئەگەر ئەمەی نەکردبێت، مۆڵەتەکە بە زۆری نافەوتێت.\n\nئەگەر کارمەند لە ناو مۆڵەتدا نەخۆش بکەوێت، ئەو ڕۆژانەی بە نووسراوی پزیشک دەسەلمێنرێن لە مۆڵەتەکەی حساب ناکرێن.\n\nباشترە لە سەرەتای ساڵدا ژمارەی ڕۆژە ماوەکان لە خاوەنکار بپرسن.",
+   "kmr": {
+    "title": "Betlaneya salane ya mayî bê agahdariya kardêr winda nabe",
+    "highlight": "winda nabe",
+    "source_name": "Dadgeha Kar a Federal a Alman",
+    "caption": "🗓️.\nLi Alman qanûna betlaneya salane (Bundesurlaubsgesetz) betlaneya herî kêm a hemû karmendan diyar dike: salê 24 rojên kar (Werktage), ango 4 hefte. Ji bo kesê ku hefteyê 5 rojan dixebite, ev dike 20 roj.\n\nDivê betlane di heman salê de were bikaranîn. Tenê heke sedemeke giring a kar an sedemeke kesane hebe, betlaneya mayî derbasî sala din dibe. Wê demê divê di 3 mehên pêşî yên salê de were bikaranîn, ango betlaneya 2026an heta 31ê Març 2027.\n\nDadgeha Kar a Federal (Bundesarbeitsgericht) biryar daye ku betlane bi xwe winda nabe. Divê kardêr berê bi zelalî ji karmend re bêje çend rojên wî yên betlaneyê mane, jê bixwaze ku wan bi kar bîne û bêje ka kengê winda dibin. Heke kardêr ev nekiribe, betlane bi gelemperî winda nabe.\n\nHeke karmend di dema betlaneyê de nexweş bikeve, ew rojên ku bi nivîsara bijîşk têne îspatkirin ji betlaneyê nayên jimartin.\n\nBaş e ku hûn di destpêka salê de ji kardêr bipirsin ka çend rojên we mane.\n\n#Urlaub #Arbeitsrecht #کوردانی_ئاڵمان #KurdênAlman #Kurd"
+   },
+   "slides": [
+    {
+     "title": "لانیکەم 4 هەفتە مۆڵەت",
+     "text": "هەفتەی 5 ڕۆژ کار: 20 ڕۆژ",
+     "kmr": {
+      "title": "Herî kêm 4 hefte betlane",
+      "text": "Hefteya 5 rojan: 20 roj"
+     },
+     "photo": {
+      "file": "photos/s1.jpg",
+      "credit": "Photo: grantthornton.de",
+      "source": "https://www.grantthornton.de/themen/2026/resturlaub-und-verfall-von-urlaubsanspruechen/",
+      "pos": "30% 50%"
+     }
+    },
+    {
+     "title": "مۆڵەتی ماوە تا 31ی مارچ",
+     "text": "تەنیا بە هۆیەکی گرنگ",
+     "kmr": {
+      "title": "Betlaneya mayî heta 31ê Març",
+      "text": "Tenê bi sedemeke giring"
+     },
+     "photo": {
+      "file": "photos/s2.jpg",
+      "credit": "Photo: apotheke-adhoc.de",
+      "source": "https://www.apotheke-adhoc.de/nachrichten/detail/pta-live/resturlaub-hinweispflicht-fuer-arbeitgeber/",
+      "pos": "50% 50%"
+     }
+    },
+    {
+     "title": "خاوەنکار دەبێت پێشتر ئاگادار بکاتەوە",
+     "text": "ئەگەر نا، بە زۆری نافەوتێت",
+     "kmr": {
+      "title": "Divê kardêr agahdar bike",
+      "text": "Wekî din bi gelemperî winda nabe"
+     },
+     "photo": {
+      "file": "photos/s3.jpg",
+      "credit": "Photo: ihre-vorsorge.de",
+      "source": "https://www.ihre-vorsorge.de/soziales/nachrichten/wann-resturlaub-verfaellt-und-wann-nicht",
+      "pos": "50% 50%"
+     }
+    },
+    {
+     "title": "نەخۆشی لە ناو مۆڵەتدا",
+     "text": "بە نووسراوی پزیشک حساب ناکرێت",
+     "kmr": {
+      "title": "Nexweşî di betlaneyê de",
+      "text": "Bi nivîsara bijîşk nayê jimartin"
+     },
+     "photo": {
+      "file": "photos/s4.jpg",
+      "credit": "Photo: zdfheute.de",
+      "source": "https://www.zdfheute.de/ratgeber/krank-urlaub-urlaubsanspruch-krankschreibung-100.html",
+      "pos": "50% 50%"
+     }
+    }
+   ]
+  }
+ ]
+}
