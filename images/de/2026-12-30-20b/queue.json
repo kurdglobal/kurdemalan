@@ -1,9 +1,11 @@
 {
  "page": "de",
  "form": "carousel",
- "state": "publishing",
+ "state": "published",
  "slug": "p-konto-1590-euro-pfaendungsschutz-guide",
  "added": "2026-12-30T20:48:50+00:00",
  "first": false,
- "until": null
+ "until": null,
+ "published_at": "2026-12-31T10:11:34+00:00",
+ "permalink": "https://www.instagram.com/p/Dhm-2erDwx0/"
 }
