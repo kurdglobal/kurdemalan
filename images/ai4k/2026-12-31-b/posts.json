@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-31",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "qwen-image-35-100-edits",
+   "subject": "news",
+   "category": "ai-news",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: qwen.ai",
+    "source": "https://qwen.ai/blog?id=qwen-image-3.5"
+   },
+   "source_url": "https://qwen.ai/blog?id=qwen-image-3.5",
+   "source_name_orig": "Qwen Team (Alibaba)",
+   "layout": "panel",
+   "look": "e",
+   "lang": "ckb",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "مۆدێلێکی ئالیبابا (Alibaba) لە 100 جار دەستکاریدا وێنە تێک نادات",
+   "points": [
+    "تەنها ئەو بەشە دەگۆڕێت کە داوای دەکەیت",
+    "تا 10 وێنە تێکەڵ دەکات و دەیکات بە یەک وێنە",
+    "بە دەیان زمان نووسین لەسەر وێنە دەنووسێت"
+   ],
+   "source_name": "تیمی کوێن (Qwen)",
+   "caption": "🖼️.\nئالیبابا (Alibaba) لە 30ی دیسەمبەردا مۆدێلی کوێن ئیمێج 3.5 (Qwen-Image-3.5)ی بڵاو کردەوە. ئەم مۆدێلە هەم وێنە دروست دەکات، هەم دەستکاریی وێنە دەکات.\n\nچی نوێیە؟\n• تەنها ئەو بەشەی وێنە دەگۆڕێت کە داوای دەکەیت. تیمی کوێن دەڵێت باقیی وێنەکە بۆ زیاتر لە 100 جار دەستکاری وەک خۆی دەمێنێتەوە. لە یەکێک لە نموونەکانیاندا جلی مۆنالیزا 500 جار گۆڕدراوە.\n• تا 10 وێنە پێکەوە وەردەگرێت، بۆ نموونە کەسێک، جلێک و شوێنێک، و هەموویان دەکات بە یەک وێنە.\n• وێنەی بێ باکگراوند دروست دەکات، کە ڕاستەوخۆ دەخرێتە سەر پۆستەر، ماڵپەڕ یان یاری.\n• بە دەیان زمان نووسین لەسەر وێنە دەنووسێت، لەوانە عەرەبی، ئینگلیزی و چینی. کوردی لەو زمانانەدا نییە کە ناویان هێنراوە.\n\nبۆچی گرنگە؟\nتیمی کوێن دەڵێت پێشتر سێ بۆ پێنج جار دەستکاری بەس بوو بۆ ئەوەی ڕوخسارێک بگۆڕێت یان نووسینێک لێڵ ببێت. ئەگەر ئەم بەڵێنە ڕاست بێت، کاری دیزاینەر، دووکاندار و ئەوانەی ڕیکلام بۆ کاڵاکانیان دروست دەکەن ئاسانتر دەبێت.\n\nلە کوێ بەردەستە؟\nئێستا لە ڕێگەی کوێن کلاود (QwenCloud) و مۆدێل ستۆدیۆی (Model Studio) ئالیبابا کلاود بەردەستە. ئەو نموونانەی باس کران هی خودی تیمی کوێنن. وێنەکەی ئەم پۆستەش بەم مۆدێلە دروست کراوە: پێنج سەگ و پێنج کڵاوی ئاهەنگ لە 10 وێنەی جیاوازەوە تێکەڵ کراون.\n\n#ژیریی_دەستکرد #هوش_مصنوعی #دیزاین #ویرایش_عکس #ساخت_تصویر"
+  },
+  {
+   "slug": "qwen-image-35-100-edits",
+   "subject": "news",
+   "category": "ai-news",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: qwen.ai",
+    "source": "https://qwen.ai/blog?id=qwen-image-3.5"
+   },
+   "source_url": "https://qwen.ai/blog?id=qwen-image-3.5",
+   "source_name_orig": "Qwen Team (Alibaba)",
+   "layout": "panel",
+   "look": "e",
+   "lang": "kmr",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "Modela Alibaba di 100 guhertinan de wêneyê xera nake",
+   "points": [
+    "Tenê ew beşê ku tu dixwazî diguherîne",
+    "Heta 10 wêneyan dike yek wêne",
+    "Bi dehan zimanan li ser wêneyan dinivîse"
+   ],
+   "source_name": "Qwen",
+   "caption": "🖼️.\nAlibaba di 30ê Dîsêmbir de modela Qwen-Image-3.5 belav kir. Ev model hem wêneyan çêdike, hem jî wêneyan sererast dike.\n\nÇi nû ye?\n• Tenê ew beşê wêneyê diguherîne ku tu dixwazî. Tîma Qwen dibêje di zêdetirî 100 guhertinan de jî yên mayî wek xwe dimînin. Di yek ji mînakên wan de cilên Mona Lisa 500 caran hatine guhertin.\n• Heta 10 wêneyan bi hev re werdigire, wek kesek, cilek û cihek, û hemûyan dike yek wêneyek.\n• Wêneyên bê paşperde çêdike, ku rasterast li ser poster, malper an lîstikan têne danîn.\n• Bi dehan zimanan li ser wêneyan dinivîse, di nav wan de erebî, îngilîzî û çînî. Kurdî ne di nav wan zimanan de ye ku navên wan hatine dayîn.\n\nÇima girîng e?\nTîma Qwen dibêje berê sê heta pênc guhertin bes bûn ku rûyek biguhere an nivîsek şêlû bibe. Eger ev soz rast be, karê dîzaynkar, dikandar û kesên ku ji bo kelûpelên xwe reklaman çêdikin dê hêsantir bibe.\n\nLi ku heye?\nNiha bi rêya QwenCloud û Model Studio ya Alibaba Cloud tê bikaranîn. Ew mînakên ku me behs kirin, yên tîma Qwen bi xwe ne. Wêneyê vê postê jî bi vê modelê hatiye çêkirin: pênc kûçik û pênc kumên şahiyê ji 10 wêneyên cuda bi hev re hatine danîn.\n\n#JîriyaÇêkirî #Wêne #YapayZeka #GörselDüzenleme #Qwen"
+  }
+ ]
+}
