@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-31",
+ "account": "ai4k",
+ "brand": "ai4k",
+ "posts": [
+  {
+   "slug": "course-google-genai-for-educators",
+   "category": "learn",
+   "subject": "course",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Google / blog.google",
+    "source": "https://blog.google/products-and-platforms/products/education/classroom-ai-features/"
+   },
+   "source_url": "https://grow.google/ai-for-educators/",
+   "source_name_orig": "Grow with Google",
+   "look": "d",
+   "lang": "ckb",
+   "source_name": "گووگڵ",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "کۆرسێکی گووگڵ (Google) بەکارهێنانی جێمینای (Gemini) فێری مامۆستایان دەکات",
+   "points": [
+    "هیچ ئەزموونێکی تەکنیکی پێویست نییە",
+    "پارەی لێ وەرناگیرێت",
+    "بە ئینگلیزییە و شەش بەشی هەیە"
+   ],
+   "signup": {
+    "url": "https://grow.google/ai-for-educators/",
+    "account": true,
+    "course_url": "https://edu.exceedlms.com/student/path/1787126",
+    "ckb": [
+     "بچۆ grow.google/ai-for-educators و دوگمەی Get started دابگرە.",
+     "لە پەڕەی کۆرسەکەدا Log In دابگرە و بە هەژماری گووگڵەکەت بچۆ ژوورەوە.",
+     "Get Started دابگرە و لە Course overview دەست پێ بکە."
+    ],
+    "kmr": [
+     "Here grow.google/ai-for-educators û bişkoka Get started bitikîne.",
+     "Li rûpela kursê Log In bitikîne û bi hesabê xwe yê Googleê têkeve.",
+     "Get Started bitikîne û ji Course overview dest pê bike."
+    ]
+   },
+   "slides": [
+    {
+     "title": "مامۆستا چی فێر دەبێت؟",
+     "photo": {
+      "file": "photos/02.jpg",
+      "credit": "Photo: Google / blog.google",
+      "source": "https://blog.google/products-and-platforms/products/education/iste-2026-educator-updates/"
+     },
+     "points": [
+      "ئیمەیڵ و نامە بە کاتی کەمتر دەنووسێت",
+      "وانە بەپێی ئاستی قوتابیان ئامادە دەکات",
+      "تاقیکردنەوەی بیرکردنەوە بۆ قوتابیان دروست دەکات"
+     ]
+    },
+    {
+     "title": "بەشەکانی کۆرسەکە",
+     "photo": {
+      "file": "photos/03.jpg",
+      "credit": "Photo: Google / blog.google",
+      "source": "https://blog.google/products-and-platforms/products/education/bett-2026-gemini-classroom-updates/"
+     },
+     "points": [
+      "جێمینای نۆتبووک (Gemini Notebook) دەناسێنێت",
+      "پشکنینی هەڵەکانی ژیریی دەستکرد فێر دەکات",
+      "دوای تاقیکردنەوەی کۆتایی بڕوانامە دەدات"
+     ]
+    },
+    {
+     "title": "چۆن دەست پێ دەکەیت؟",
+     "photo": {
+      "file": "photos/04.jpg",
+      "credit": "Photo: Google / blog.google",
+      "source": "https://blog.google/products-and-platforms/products/education/classroom-ai-features/"
+     },
+     "points": [
+      "پەڕەی grow.google/ai-for-educators بکەرەوە",
+      "Get started دابگرە و بە هەژماری گووگڵ بچۆ ژوورەوە",
+      "لە بەشی Course overview دەست پێ بکە"
+     ]
+    }
+   ],
+   "caption": "🎓.\nگووگڵ (Google) کۆرسێکی تایبەت بە مامۆستایانی داناوە بە ناوی «ژیریی دەستکردی بەرهەمهێن بۆ مامۆستایان لەگەڵ جێمینای» (Generative AI for Educators with Gemini). کۆرسەکە پێشان دەدات مامۆستا چۆن جێمینای (Gemini) و جێمینای نۆتبووک (Gemini Notebook) وەک یارمەتیدەر لە کاری ڕۆژانەدا بەکار دەهێنێت. سەرەتاش ڕوون دەکاتەوە ژیریی دەستکرد چییە، چی دەتوانێت و سنوورەکانی چین.\n\nچی فێر دەبیت؟\n• ئیمەیڵ و نامە بۆ دایک و باوکی قوتابیان بە کاتێکی کەمتر دەنووسیت.\n• وانە و دەقەکان بەپێی ئاستی جیاوازی قوتابیان ئامادە دەکەیت.\n• تاقیکردنەوە دروست دەکەیت کە بیرکردنەوەی قوتابی دەپشکنێت، نەک تەنها لەبەرکردن.\n• وەڵامی ژیریی دەستکرد دەپشکنیت و زانیاریی قوتابیان دەپارێزیت.\n\nبۆ کێیە؟\nبۆ مامۆستایانی قوتابخانەی ناوەندی و ئامادەییە، لە هەموو بابەتێک. هیچ ئەزموونێکی تەکنیکی پێویست نییە.\n\nکات و تێچوو:\nکۆرسەکە شەش بەشە و هەر کەس بە خێرایی خۆی دەیخوێنێت. پارەی لێ وەرناگیرێت. لە کۆتاییدا تاقیکردنەوەیەکی هەڵبژاردەیی هەیە و ئەوەی تەواوی بکات بڕوانامەی تەواوکردنی پێ دەدرێت. کۆرسەکە تەنها بە ئینگلیزییە؛ دەتوانیت دوگمەی وەرگێڕانی وێبگەڕەکەت بەکار بهێنیت.\n\nچۆن دەست پێ دەکەیت؟ (بە هەژماری گووگڵ)\n1. بچۆ grow.google/ai-for-educators و دوگمەی Get started دابگرە.\n2. لە پەڕەی کۆرسەکەدا Log In دابگرە و بە هەژماری گووگڵەکەت بچۆ ژوورەوە.\n3. Get Started دابگرە و لە Course overview دەست پێ بکە.\n\nهەنگاوی دواتر: بۆ فێرکردنی قوتابیانی ناوەندی، پەڕەی کۆرسەکە پرۆگرامی Experience AI پێشنیار دەکات، کە گووگڵ دیپمایند (Google DeepMind) و دامەزراوەی ڕاسبێری پای (Raspberry Pi) دروستیان کردووە.\n\nتاقی بکەوە: دەقی وانەیەکی خۆت بدە بە جێمینای و داوای لێ بکە دوو وەشانی بۆ دوو ئاستی جیاوازی قوتابیان بنووسێت.\n\n#ژیریی_دەستکرد #هوش_مصنوعی #مامۆستا #آموزش_معلمان #جمینای",
+   "telegram": "🎓.\nگووگڵ (Google) کۆرسێکی تایبەت بە مامۆستایانی داناوە بە ناوی «ژیریی دەستکردی بەرهەمهێن بۆ مامۆستایان لەگەڵ جێمینای» (Generative AI for Educators with Gemini). کۆرسەکە پێشان دەدات مامۆستا چۆن جێمینای (Gemini) و جێمینای نۆتبووک (Gemini Notebook) وەک یارمەتیدەر لە کاری ڕۆژانەدا بەکار دەهێنێت. سەرەتاش ڕوون دەکاتەوە ژیریی دەستکرد چییە، چی دەتوانێت و سنوورەکانی چین.\n\nچی فێر دەبیت؟\n• ئیمەیڵ و نامە بۆ دایک و باوکی قوتابیان بە کاتێکی کەمتر دەنووسیت.\n• وانە و دەقەکان بەپێی ئاستی جیاوازی قوتابیان ئامادە دەکەیت.\n• تاقیکردنەوە دروست دەکەیت کە بیرکردنەوەی قوتابی دەپشکنێت، نەک تەنها لەبەرکردن.\n• وەڵامی ژیریی دەستکرد دەپشکنیت و زانیاریی قوتابیان دەپارێزیت.\n\nبۆ کێیە؟\nبۆ مامۆستایانی قوتابخانەی ناوەندی و ئامادەییە، لە هەموو بابەتێک. هیچ ئەزموونێکی تەکنیکی پێویست نییە.\n\nکات و تێچوو:\nکۆرسەکە شەش بەشە و هەر کەس بە خێرایی خۆی دەیخوێنێت. پارەی لێ وەرناگیرێت. لە کۆتاییدا تاقیکردنەوەیەکی هەڵبژاردەیی هەیە و ئەوەی تەواوی بکات بڕوانامەی تەواوکردنی پێ دەدرێت. کۆرسەکە تەنها بە ئینگلیزییە؛ دەتوانیت دوگمەی وەرگێڕانی وێبگەڕەکەت بەکار بهێنیت.\n\nچۆن دەست پێ دەکەیت؟ (بە هەژماری گووگڵ)\n1. بچۆ grow.google/ai-for-educators و دوگمەی Get started دابگرە.\n2. لە پەڕەی کۆرسەکەدا Log In دابگرە و بە هەژماری گووگڵەکەت بچۆ ژوورەوە.\n3. Get Started دابگرە و لە Course overview دەست پێ بکە.\n\nهەنگاوی دواتر: بۆ فێرکردنی قوتابیانی ناوەندی، پەڕەی کۆرسەکە پرۆگرامی Experience AI پێشنیار دەکات، کە گووگڵ دیپمایند (Google DeepMind) و دامەزراوەی ڕاسبێری پای (Raspberry Pi) دروستیان کردووە.\n\nتاقی بکەوە: دەقی وانەیەکی خۆت بدە بە جێمینای و داوای لێ بکە دوو وەشانی بۆ دوو ئاستی جیاوازی قوتابیان بنووسێت.",
+   "layout": "panel"
+  },
+  {
+   "slug": "course-google-genai-for-educators",
+   "category": "learn",
+   "subject": "course",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Google / blog.google",
+    "source": "https://blog.google/products-and-platforms/products/education/classroom-ai-features/"
+   },
+   "source_url": "https://grow.google/ai-for-educators/",
+   "source_name_orig": "Grow with Google",
+   "look": "d",
+   "lang": "kmr",
+   "source_name": "Google",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Kursa Googleê bikaranîna Geminiyê fêrî mamosteyan dike",
+   "points": [
+    "Ti ezmûna teknîkî ne pêwîst e",
+    "Pere jê nayê standin",
+    "Bi îngilîzî ye û şeş beşên wê hene"
+   ],
+   "slides": [
+    {
+     "title": "Mamoste çi hîn dibe?",
+     "photo": {
+      "file": "photos/02.jpg",
+      "credit": "Photo: Google / blog.google",
+      "source": "https://blog.google/products-and-platforms/products/education/iste-2026-educator-updates/"
+     },
+     "points": [
+      "E-name û nameyan di demeke kurttir de dinivîse",
+      "Dersan li gorî asta xwendekaran amade dike",
+      "Testan ji bo ramana xwendekaran çêdike"
+     ]
+    },
+    {
+     "title": "Beşên kursê",
+     "photo": {
+      "file": "photos/03.jpg",
+      "credit": "Photo: Google / blog.google",
+      "source": "https://blog.google/products-and-platforms/products/education/bett-2026-gemini-classroom-updates/"
+     },
+     "points": [
+      "Gemini Notebookê dide nasîn",
+      "Kontrolkirina şaşiyên jîriya çêkirî hîn dike",
+      "Piştî testa dawî belgeyê dide"
+     ]
+    },
+    {
+     "title": "Tu çawa dest pê dikî?",
+     "photo": {
+      "file": "photos/04.jpg",
+      "credit": "Photo: Google / blog.google",
+      "source": "https://blog.google/products-and-platforms/products/education/classroom-ai-features/"
+     },
+     "points": [
+      "Rûpela grow.google/ai-for-educators veke",
+      "Get started bitikîne û bi hesabê Googleê têkeve",
+      "Ji beşa Course overview dest pê bike"
+     ]
+    }
+   ],
+   "caption": "🎓.\nGoogleê kursek taybet ji bo mamosteyan amade kiriye: «Generative AI for Educators with Gemini». Kurs nîşan dide ka mamoste çawa dikare Gemini û Gemini Notebookê wek alîkar di karê xwe yê rojane de bi kar bîne. Di destpêkê de jî rave dike ka jîriya çêkirî çi ye, çi dikare bike û sînorên wê çi ne.\n\nTu çi hîn dibî?\n• E-name û nameyên ji bo dê û bavên xwendekaran di demeke kurttir de dinivîsî.\n• Ders û nivîsan li gorî asta cuda ya xwendekaran amade dikî.\n• Testên ku ramana xwendekar dipîvin çêdikî, ne tenê jiberkirinê.\n• Bersivên jîriya çêkirî kontrol dikî û agahiyên xwendekaran diparêzî.\n\nJi bo kê ye?\nJi bo mamosteyên dibistanên navîn û amadeyî ye, di her mijarê de. Ti ezmûna teknîkî ne pêwîst e.\n\nDem û biha:\nKurs ji şeş beşan pêk tê û her kes bi leza xwe dixwîne. Pere jê nayê standin. Di dawiyê de testeke vebijarkî heye û yê ku wê biqedîne belgeya qedandinê distîne. Kurs tenê bi îngilîzî ye; tu dikarî bişkoka wergerê ya gerokê xwe bi kar bînî.\n\nTu çawa dest pê dikî? (Bi hesabê Googleê)\n1. Here grow.google/ai-for-educators û bişkoka Get started bitikîne.\n2. Li rûpela kursê Log In bitikîne û bi hesabê xwe yê Googleê têkeve.\n3. Get Started bitikîne û ji Course overview dest pê bike.\n\nGava piştî vê: ji bo hînkirina xwendekarên dibistana navîn, rûpela kursê bernameya Experience AI pêşniyar dike, ku Google DeepMind û Weqfa Raspberry Pi çêkirine.\n\nBiceribîne: Nivîsa dersekê bide Gemini û jê bixwaze ku du guhertoyan ji bo du astên cuda yên xwendekaran binivîse.\n\n#JîriyaÇêkirî #Fêrbûn #Mamoste #YapayZeka #Öğretmen",
+   "telegram": "🎓.\nGoogleê kursek taybet ji bo mamosteyan amade kiriye: «Generative AI for Educators with Gemini». Kurs nîşan dide ka mamoste çawa dikare Gemini û Gemini Notebookê wek alîkar di karê xwe yê rojane de bi kar bîne. Di destpêkê de jî rave dike ka jîriya çêkirî çi ye, çi dikare bike û sînorên wê çi ne.\n\nTu çi hîn dibî?\n• E-name û nameyên ji bo dê û bavên xwendekaran di demeke kurttir de dinivîsî.\n• Ders û nivîsan li gorî asta cuda ya xwendekaran amade dikî.\n• Testên ku ramana xwendekar dipîvin çêdikî, ne tenê jiberkirinê.\n• Bersivên jîriya çêkirî kontrol dikî û agahiyên xwendekaran diparêzî.\n\nJi bo kê ye?\nJi bo mamosteyên dibistanên navîn û amadeyî ye, di her mijarê de. Ti ezmûna teknîkî ne pêwîst e.\n\nDem û biha:\nKurs ji şeş beşan pêk tê û her kes bi leza xwe dixwîne. Pere jê nayê standin. Di dawiyê de testeke vebijarkî heye û yê ku wê biqedîne belgeya qedandinê distîne. Kurs tenê bi îngilîzî ye; tu dikarî bişkoka wergerê ya gerokê xwe bi kar bînî.\n\nTu çawa dest pê dikî? (Bi hesabê Googleê)\n1. Here grow.google/ai-for-educators û bişkoka Get started bitikîne.\n2. Li rûpela kursê Log In bitikîne û bi hesabê xwe yê Googleê têkeve.\n3. Get Started bitikîne û ji Course overview dest pê bike.\n\nGava piştî vê: ji bo hînkirina xwendekarên dibistana navîn, rûpela kursê bernameya Experience AI pêşniyar dike, ku Google DeepMind û Weqfa Raspberry Pi çêkirine.\n\nBiceribîne: Nivîsa dersekê bide Gemini û jê bixwaze ku du guhertoyan ji bo du astên cuda yên xwendekaran binivîse.",
+   "layout": "panel"
+  }
+ ]
+}
