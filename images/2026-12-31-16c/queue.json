@@ -1,11 +1,14 @@
 {
  "page": "ca",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "bc-statutory-holidays-2027",
  "added": "2026-12-31T16:22:37+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-ca-3",
- "sha256": "de554b73522bd0a97a2e26bccb73708cc8556b288246a1f08468806fb2a69137"
+ "sha256": "de554b73522bd0a97a2e26bccb73708cc8556b288246a1f08468806fb2a69137",
+ "published_at": "2026-12-31T21:11:27+00:00",
+ "permalink": "https://www.instagram.com/reel/DhoKUJahETs/",
+ "telegram": "https://t.me/kurdemalan_ca/924"
 }
