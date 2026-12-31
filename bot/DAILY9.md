@@ -1,5 +1,9 @@
 # Nine a day on @kurdemalan.ca and @kurdemalan.de (the owner, 2026-12-28). For these two pages this file wins over every older line, also over DAILY3.md §1
 
+**MAKER RUN, FIRST COMMAND (2026-12-31; it replaces «read DAILY3.md, then PROMPT.md / DE_PROMPT.md» in the task's prompt):** `python bot/brief.py ca` or
+`python bot/brief.py de`. It prints the parts of those files that this run needs, and today.py. Do NOT open DAILY3.md, PROMPT.md or DE_PROMPT.md
+yourself: the rest is old and costs a lot. If brief.py says «PAUSED», stop at once and say so. (The publisher run does not need it.)
+
 The owner's words: «هەواڵ و زانیاریەکانی بی‌سی و کەنەدا و هەروەها پەیجی ئەڵمانیا زیاتر بکە هەریەکەیان 9 پۆست بەڵام با هەر بەشێوەی ڕیڵز و
 کارەسۆڵ بن، زیاتر ڕیڵز. لە مووزیکی جیاواز بەپێی هەیەجانی هەواڵەکە کەڵک وەربگرە. لە هەشتەگی گونجاویش کەڵک وەربگرە. بەڵام با هەواڵ و زانیاریی
 بەسوود بن. سەردێڕەکانیش با فەرمی بن و بەشێوەی ئەمری و تاکەکەسی نەبن.»
@@ -17,6 +21,15 @@ The owner's words: «هەواڵ و زانیاریەکانی بی‌سی و کە�
 - When today.py says the day is short, make one Reel more (folder `d`).
 - **Useful, never filler.** A story must change something in the reader's life or teach something they can use. An everyday right or service explained
   well is better than a weak news item.
+
+## 1b. Use little of the plan (the owner, 2026-12-31: «دەستی پێوە بگرە»)
+All pages share one small weekly limit, and every tool call re-reads the whole conversation. **The number of calls is the cost. Aim at 45 calls for three stories, never above 60.**
+- Several things in one Bash call, several tool calls in one message. Never one call per word, per photo or per check.
+- Ideas: at most 4 searches. An official page you know is better than a search. An idea already posted: take the next one, do not search on.
+- Photos: collect the links first, then ONE `python bot/pics.py a1=<page or picture link> a2=... ` for all stories, and look at ONE sheet. A second round only for what is missing.
+- Words: all the words to look up in one loop. Write all the files of the run in one or two calls, then run all the checks in one call.
+- Look once at each finished picture sheet; repair everything together; look again only at what changed. A long command: wait for it in one call.
+- Never save on: opening the official source, reading both dialects word by word, looking at the finished pictures. Report: at most 12 lines.
 
 ## 2. The start of a maker run
 ```bash

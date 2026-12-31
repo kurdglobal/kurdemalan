@@ -49,6 +49,15 @@ The owner's words: «لەمەبەدوا لە هەریەکەیان ڕۆژانە �
 - Both dialects are always in the same post, on the card, on every slide and in every scene of the Reel.
 - In posts.json write `"subject": "service" | "law" | "season" | "news"`.
 
+## 2b. Use little of the plan (the owner, 2026-12-31: «دەستی پێوە بگرە»)
+All pages share one small weekly limit, and every tool call re-reads the whole conversation. **The number of calls is the cost. Aim at 30 calls for one story with its twin.**
+- Several things in one Bash call, several tool calls in one message. Never one call per word, per photo or per check.
+- Ideas: at most 4 searches. An official page you know is better than a search. An idea already posted: take the next one, do not search on.
+- Photos: collect the links first, then ONE `python bot/pics.py a1=<page or picture link> a2=... ` for all stories, and look at ONE sheet. A second round only for what is missing.
+- Words: all the words to look up in one loop. Write all the files of the run in one or two calls, then run all the checks in one call.
+- Look once at each finished picture sheet; repair everything together; look again only at what changed. A long command: wait for it in one call.
+- Never save on: opening the official source, reading both dialects word by word, looking at the finished pictures. Report: at most 12 lines.
+
 ## 3. The Kurdish (the owner reads every word)
 Fluent, clear, simple, natural: «ڕەوان، ڕوون، سادە، نەچراڵ».
 - Write each dialect as if the story had happened in that dialect. Think of how one would tell it to a neighbour, then write that.
