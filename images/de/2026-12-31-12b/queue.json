@@ -1,9 +1,11 @@
 {
  "page": "de",
  "form": "carousel",
- "state": "publishing",
+ "state": "published",
  "slug": "mietkaution-drei-raten-bgb-551-guide",
  "added": "2026-12-31T12:50:22+00:00",
  "first": false,
- "until": null
+ "until": null,
+ "published_at": "2026-12-31T17:11:29+00:00",
+ "permalink": "https://www.instagram.com/p/Dhnu6MKIVlt/"
 }
