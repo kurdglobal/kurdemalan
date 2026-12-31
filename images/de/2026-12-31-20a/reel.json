@@ -1,0 +1,118 @@
+{
+ "video": "01-berufsberatung-im-erwerbsleben.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "panel",
+ "theme": "forest",
+ "move": "slide",
+ "music": {
+  "mood": "hope",
+  "seed": 31201
+ },
+ "source": "arbeitsagentur.de",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/s1.jpg",
+   "pos": "25% 50%",
+   "credit": "infranken.de",
+   "t": "ئاژانسی کار *تەنیا بۆ بێکاران نییە*",
+   "b": "ڕاوێژی پیشەیی بۆ کارمەندانیش پێشکەش دەکات",
+   "kmr": {
+    "t": "Ajansa Kar *ne tenê ji bo bêkaran e*",
+    "b": "Ji karmendan re jî şêwirmendiya pîşeyî pêşkêş dike"
+   }
+  },
+  {
+   "photo": "photos/s2.jpg",
+   "pos": "100% 35%",
+   "credit": "arbeitsagentur.de",
+   "t": "ئەم ڕاوێژە *بۆ کێیە*؟",
+   "l": [
+    "ئەوانەی کار دەکەن و دەیانەوێت پێش بکەون",
+    "ئەوانەی دەیانەوێت پیشەکەیان بگۆڕن",
+    "ئەوانەی دوای دابڕانێک دەگەڕێنەوە سەر کار"
+   ],
+   "mark": "ok",
+   "kmr": {
+    "t": "Ev şêwirmendî *ji bo kê ye*?",
+    "l": [
+     "Yên ku dixebitin û dixwazin pêş bikevin",
+     "Yên ku dixwazin pîşeya xwe biguherînin",
+     "Yên ku piştî navberekê vedigerin ser kar"
+    ]
+   }
+  },
+  {
+   "photo": "photos/s3.jpg",
+   "pos": "75% 40%",
+   "credit": "arbeitsagentur.de",
+   "t": "ڕاوێژ لەسەر *3 بابەت*",
+   "l": [
+    "خوێندن و فێربوونی پیشەیی زیاتر",
+    "گۆڕینی پیشە یان چوونە بوارێکی نوێ",
+    "گەڕانەوە بۆ کار، بە نیوەدەوامیش"
+   ],
+   "mark": "num",
+   "kmr": {
+    "t": "Şêwirmendî li ser *3 mijaran*",
+    "l": [
+     "Perwerdeya pîşeyî ya zêdetir",
+     "Guhertina pîşeyê an derbasbûna qadeke nû",
+     "Vegera ser kar, bi nîvdemî jî"
+    ]
+   }
+  },
+  {
+   "photo": "photos/s4.jpg",
+   "pos": "80% 40%",
+   "credit": "arbeitsagentur.de",
+   "t": "پارەی خوێندن *لە کوێوە*؟",
+   "b": [
+    "ڕاوێژکار ڕوون دەکاتەوە پارەی فێربوون چۆن دابین دەکرێت",
+    "و چ یارمەتییەکی دارایی هەیە"
+   ],
+   "kmr": {
+    "t": "Pereyê perwerdeyê *ji ku tê*?",
+    "b": [
+     "Şêwirmend diyar dike ku pereyê perwerdeyê çawa tê dabînkirin",
+     "û kîjan alîkariyên darayî hene"
+    ]
+   }
+  },
+  {
+   "photo": "photos/s5.jpg",
+   "pos": "60% 45%",
+   "credit": "arbeitsagentur.de",
+   "t": "دیداری ڕاوێژ *چۆن دیاری دەکرێت*؟",
+   "l": [
+    "بە ئۆنلاین لە ماڵپەڕی ئاژانسی کار",
+    "بە تەلەفۆنی {0800 4 555500}",
+    "ڕاوێژ لە نووسینگە یان بە ڤیدیۆ"
+   ],
+   "mark": "ok",
+   "p": "دووشەممە تا پێنجشەممە 8–18، هەینی 8–14",
+   "kmr": {
+    "t": "Randevûya şêwirmendiyê *çawa tê girtin*?",
+    "l": [
+     "Online li ser malpera Ajansa Kar",
+     "Bi telefona 0800 4 555500",
+     "Şêwirmendî li nivîsgehê an bi vîdyoyê"
+    ],
+    "p": "Duşem heta Pêncşem 8–18, În 8–14"
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/s6.jpg",
+   "pos": "35% 40%",
+   "credit": "arbeitsagentur.de",
+   "t": "هەرگیز بیرت لە گۆڕینی پیشەکەت کردووەتەوە؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Te qet li ser guhertina pîşeya xwe fikirîye?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
