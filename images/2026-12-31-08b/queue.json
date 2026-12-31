@@ -1,9 +1,12 @@
 {
  "page": "ca",
  "form": "carousel",
- "state": "publishing",
+ "state": "published",
  "slug": "bc-child-car-seat-booster-rules",
  "added": "2026-12-31T08:23:07+00:00",
  "first": false,
- "until": null
+ "until": null,
+ "published_at": "2026-12-31T16:11:35+00:00",
+ "permalink": "https://www.instagram.com/p/DhnoDTDpTq1/",
+ "telegram": "https://t.me/kurdemalan_ca/914"
 }
