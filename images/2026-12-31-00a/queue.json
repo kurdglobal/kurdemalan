@@ -1,11 +1,14 @@
 {
  "page": "ca",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "bc-baby-names-2026-olivia-oliver-theodore",
  "added": "2026-12-31T00:20:01+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-ca-1",
- "sha256": "9f8208ccb02f31bea74e5ef991fcbe274757b6cc69368a19a6d13a99e475eb46"
+ "sha256": "9f8208ccb02f31bea74e5ef991fcbe274757b6cc69368a19a6d13a99e475eb46",
+ "published_at": "2026-12-31T01:11:23+00:00",
+ "permalink": "https://www.instagram.com/reel/DhmA_7HyO2u/",
+ "telegram": "https://t.me/kurdemalan_ca/902"
 }
