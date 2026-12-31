@@ -1,11 +1,13 @@
 {
  "page": "de",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "altglas-nach-silvester-fuenf-tipps-2027-reel",
  "added": "2026-12-30T20:48:05+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-de-2",
- "sha256": "e98729549a2f4d3fca5c33605439b1f65e7ccfe8265cf0e8d6e381b45fff34bf"
+ "sha256": "e98729549a2f4d3fca5c33605439b1f65e7ccfe8265cf0e8d6e381b45fff34bf",
+ "published_at": "2026-12-31T06:12:14+00:00",
+ "permalink": "https://www.instagram.com/reel/DhmjbM7Olzs/"
 }
