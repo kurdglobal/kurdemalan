@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-31",
+ "account": "ckb",
+ "posts": [
+  {
+   "slug": "bc-child-car-seat-booster-rules",
+   "category": "family",
+   "region": "bc",
+   "topic": 9,
+   "subject": "law",
+   "kind": "guide",
+   "source_name": "ئای‌سی‌بی‌سی (ICBC)",
+   "source_name_orig": "ICBC",
+   "source_url": "https://www.icbc.com/road-safety/safer-drivers/Child-car-seats",
+   "photo": {
+    "file": "photos/01.jpg",
+    "pos": "50% 50%",
+    "credit": "Photo: Getty Images / Global News",
+    "source": "https://globalnews.ca/news/12091173/car-seat-law-nova-scotia/"
+   },
+   "title": "کورسیی منداڵ لە ئۆتۆمبێلدا بەپێی تەمەن و کێش دەگۆڕێت",
+   "highlight": "تەمەن و کێش",
+   "caption": "🚗.\nلە بریتش کۆلۆمبیا (British Columbia) هەموو منداڵێکی خوار 16 ساڵ دەبێت لە ئۆتۆمبێلدا بە کورسیی منداڵ، کورسیی بووستەر (booster seat) یان پشتێنی سەلامەتیی گونجاو ببەسترێت.\n\nڕوو لە دواوە:\nمنداڵ لانی کەم تا تەمەنی 1 ساڵی و کێشی 9 کیلۆ لە کورسیی ڕوو لە دواوەدا دادەنرێت.\n\nڕوو لە پێشەوە:\nمنداڵی سەرووی 1 ساڵ کە کێشی لە نێوان 9 و 18 کیلۆدایە، دەتوانێت بگوازرێتەوە بۆ کورسیی ڕوو لە پێشەوە. ئەم کورسییە بە پشتێنی تایبەت (tether strap) جێگیر دەکرێت.\n\nکورسیی بووستەر:\nمنداڵی سەرووی 18 کیلۆ لەسەر بووستەر و بە پشتێنی سەلامەتیی شان و کەمەر دادەنیشێت. بووستەر تا تەمەنی 9 ساڵی یان باڵای 145 سانتیمیتر پێویستە، هەرکامیان زووتر بێت.\n\nکورسیی پشتەوە:\nمنداڵی 12 ساڵ و خوارتر کە بۆ بووستەر گەورە بووە، لە کورسیی پشتەوە و بە پشتێنی سەلامەتی دادەنیشێت.\n\nکڕینی کورسی:\nکورسییەکە دەبێت نیشانەی سەلامەتیی کەنەدا (National Safety Mark)ی پێوە بێت و بەسەرنەچووبێت. کورسیی کڕاو لە دەرەوەی کەنەدا، لەگەڵ یاساکانی سەلامەتیی کەنەدا ناگونجێت. هێڵی تەلەفۆنی BCAA بۆ پرسیار: 1-877-247-5551",
+   "kmr": {
+    "title": "Kursiya zarokan li gorî temen û giraniyê diguhere",
+    "highlight": "temen û giraniyê",
+    "source_name": "ICBC",
+    "caption": "🚗\nLi British Columbiayê, divê hemû zarokên di bin 16 salî de di otomobîlê de bi kursiya zarokan, kursiya booster (booster seat) an kembera ewlehiyê ya guncav werin girêdan.\n\nRû bi paş ve:\nZarok herî kêm heta 1 salî û 9 kîloyan di kursiya rû bi paş ve de tê danîn.\n\nRû bi pêş ve:\nZaroka ji 1 salî mezintir ku giraniya wê di navbera 9 û 18 kîloyan de ye, dikare derbasî kursiya rû bi pêş ve bibe. Ev kursî bi kembereke taybet (tether strap) tê sabitkirin.\n\nKursiya booster:\nZaroka ji 18 kîloyan girantir li ser booster û bi kembera ewlehiyê ya mil û navtengê rûdine. Booster heta 9 salî an bejna 145 santîmetreyî pêwîst e, kîjan zûtir be.\n\nKursiya paşîn:\nZaroka 12 salî û piçûktir ku ji booster mezin bûye, li kursiya paşîn û bi kembera ewlehiyê rûdine.\n\nKirîna kursiyê:\nDivê nîşana ewlehiyê ya Kanadayê (National Safety Mark) li ser kursiyê hebe û dema wê derbas nebûbe. Kursiya ku li derveyî Kanadayê hatiye kirîn, li gorî qanûnên ewlehiyê yên Kanadayê nîne. Xeta telefonê ya BCAA ji bo pirsan: 1-877-247-5551\n\n#BritishColumbia #ICBC #منداڵ #Zarok #Kurd"
+   },
+   "slides": [
+    {
+     "title": "ڕوو لە دواوە",
+     "text": "تا 1 ساڵی و 9 کیلۆ",
+     "kmr": {
+      "title": "Rû bi paş ve",
+      "text": "Heta 1 salî û 9 kîlo"
+     },
+     "photo": {
+      "file": "photos/02.jpg",
+      "pos": "50% 85%",
+      "credit": "Photo: Global News",
+      "source": "https://globalnews.ca/news/11450316/car-seat-safety-nova-scotia/"
+     }
+    },
+    {
+     "title": "ڕوو لە پێشەوە",
+     "text": "لە 9 تا 18 کیلۆ",
+     "kmr": {
+      "title": "Rû bi pêş ve",
+      "text": "Ji 9 heta 18 kîlo"
+     },
+     "photo": {
+      "file": "photos/03.jpg",
+      "pos": "50% 50%",
+      "credit": "Photo: Cschirp / Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Child_car_seat.JPG"
+     }
+    },
+    {
+     "title": "کورسیی بووستەر",
+     "text": "تا 9 ساڵی یان 145 سانتیمیتر",
+     "kmr": {
+      "title": "Kursiya booster",
+      "text": "Heta 9 salî an 145 cm"
+     },
+     "photo": {
+      "file": "photos/04.jpg",
+      "pos": "50% 50%",
+      "credit": "Photo: CBC",
+      "source": "https://www.cbc.ca/news/canada/nova-scotia/car-seats-incorrect-iwk-1.7641567"
+     }
+    },
+    {
+     "title": "نیشانەی کەنەدا",
+     "text": "کورسیی کڕاو لە دەرەوەی کەنەدا ناگونجێت",
+     "kmr": {
+      "title": "Nîşana Kanadayê",
+      "text": "Kursiya ji derveyî Kanadayê nayê qebûlkirin"
+     },
+     "photo": {
+      "file": "photos/05.jpg",
+      "pos": "50% 50%",
+      "credit": "Photo: Niklitov / Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Inglesina_Marco_Polo_car_seat.jpg"
+     }
+    }
+   ]
+  }
+ ]
+}
