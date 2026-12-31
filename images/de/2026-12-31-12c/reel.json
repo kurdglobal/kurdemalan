@@ -1,0 +1,114 @@
+{
+ "video": "01-gaxan-dersim-hamburg-mikail-aslan.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "frame",
+ "theme": "gold",
+ "move": "zoom",
+ "music": {
+  "mood": "feast",
+  "seed": 31127
+ },
+ "source": "Rûdaw / kurdevents.com",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/s_cv.jpg",
+   "pos": "40% 50%",
+   "credit": "dha.com.tr",
+   "t": "کوردانی دەرسیم بە جەژنی *گاخان* پێشوازی لە ساڵی نوێ دەکەن",
+   "b": "نەریتێکی چەند سەد ساڵەی دەرسیم",
+   "kmr": {
+    "t": "Kurdên Dêrsimê bi cejna *Gaxanê* pêşwaziya sala nû dikin",
+    "b": "Kevneşopiyeke çend sed salî ya Dêrsimê"
+   }
+  },
+  {
+   "photo": "photos/s_dance.jpg",
+   "pos": "30% 50%",
+   "credit": "dha.com.tr",
+   "t": "*ماڵئاوایی* لە ساڵی کۆن",
+   "b": [
+    "کۆتایی دیسەمبەر و سەرەتای جانیوەری",
+    "بە دەهۆڵ و زوڕنا و هەڵپەڕکێ"
+   ],
+   "kmr": {
+    "t": "*Xatirxwestin* ji sala kevn",
+    "b": [
+     "Dawiya Dîsêmbir û destpêka Cenyûwerî",
+     "Bi def û zirne û govendê"
+    ]
+   }
+  },
+  {
+   "photo": "photos/s_mum.jpg",
+   "pos": "60% 50%",
+   "credit": "dha.com.tr",
+   "t": "مۆم و *دوعا بۆ ئاشتی*",
+   "b": "مۆم هەڵدەکرێت و دوعا بۆ ئاشتی دەکرێت",
+   "kmr": {
+    "t": "Mûm û *dia ji bo aştiyê*",
+    "b": "Mûm têne vêxistin û ji bo aştiyê dia têne kirin"
+   }
+  },
+  {
+   "photo": "photos/s_end.jpg",
+   "pos": "50% 50%",
+   "credit": "dha.com.tr",
+   "t": "*لوقمە* بۆ هەمووان",
+   "b": [
+    "خواردن لە نێوان خەڵکدا بەش دەکرێت",
+    "جاران لوقمە کۆ دەکرایەوە و دەدرا بە هەژاران"
+   ],
+   "kmr": {
+    "t": "*Loqme* ji bo hemûyan",
+    "b": [
+     "Xwarin di nav xelkê de tê parvekirin",
+     "Berê loqme dihat berhevkirin û didan feqîran"
+    ]
+   }
+  },
+  {
+   "photo": "photos/s_cem.jpg",
+   "pos": "50% 50%",
+   "credit": "dha.com.tr",
+   "t": "سەرەتای *3 مانگ* پەرستش",
+   "b": "بەپێی باوەڕی ئەلەوییەکان",
+   "kmr": {
+    "t": "Destpêka *3 mehan* îbadetê",
+    "b": "Li gorî baweriya Elewiyan"
+   }
+  },
+  {
+   "photo": "photos/s_mikail.jpg",
+   "pos": "50% 30%",
+   "credit": "kurdevents.com",
+   "t": "*گاخان* لە هامبورگ",
+   "p": "شەممە 2ی جانیوەری، کاتژمێر 5ی ئێوارە",
+   "b": [
+    "میکائیل ئەسلان لە هۆڵی {Phönix} گۆرانی دەڵێت",
+    "بلیت لە 20 یۆرۆوە"
+   ],
+   "kmr": {
+    "t": "*Gaxan* li Hamburgê",
+    "p": "Şemî 2ê Cenyûwerî, saet 17:00",
+    "b": [
+     "Mikail Aslan li salona Phönix distirê",
+     "Bilêt ji 20 euroyan dest pê dike"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/s_loqme.jpg",
+   "pos": "50% 50%",
+   "credit": "Rûdaw",
+   "t": "لە ناوچەکەی ئێوە پێشوازی لە ساڵی نوێ چۆن دەکرێت؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Li herêma we pêşwaziya sala nû çawa tê kirin?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
