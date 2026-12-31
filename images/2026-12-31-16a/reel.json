@@ -1,0 +1,125 @@
+{
+ "video": "01-bc-paid-sick-days-2027-reset.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "full",
+ "theme": "cedar",
+ "move": "rise",
+ "music": {
+  "mood": "pulse",
+  "seed": 3116
+ },
+ "source": "Government of B.C.",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/1-sick.jpg",
+   "pos": "68% 50%",
+   "credit": "Getty Images / Global News",
+   "t": "*5 ڕۆژ مۆڵەتی نەخۆشیی بە مووچە* لە 1ی جانیوەری نوێ دەبێتەوە",
+   "b": "بۆ کرێکارانی بی‌سی لە ساڵی 2027دا",
+   "kmr": {
+    "t": "*5 rojên îzna nexweşiyê ya bi mûçe* di 1ê Cenyûwerî de nû dibin",
+    "b": "Ji bo karkerên British Columbiayê di sala 2027an de"
+   }
+  },
+  {
+   "photo": "photos/2-worker.jpg",
+   "pos": "50% 50%",
+   "credit": "CBC",
+   "t": "*کێ* مافی هەیە؟",
+   "l": [
+    "دوای 90 ڕۆژ کار لای هەمان خاوەنکار",
+    "کرێکاری نیوەکاتیش",
+    "5 ڕۆژی بە مووچە و 3 ڕۆژی بێ مووچە"
+   ],
+   "kmr": {
+    "t": "*Kî* maf heye?",
+    "l": [
+     "Piştî 90 rojan kar li cem heman kardêrî",
+     "Karkerên nîvdemî jî",
+     "5 roj bi mûçe û 3 roj bê mûçe"
+    ]
+   }
+  },
+  {
+   "photo": "photos/3-pay.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "*چەند* دەدرێت؟",
+   "b": "تێکڕای مووچەی ڕۆژێکی کار",
+   "p": "کاتژمێرەکانی ئەو ڕۆژە کاری تێ ناکەن",
+   "kmr": {
+    "t": "*Çiqas* tê dayîn?",
+    "b": "Mûçeya navînî ya rojeke kar",
+    "p": "Demjimêrên wê rojê bandor nakin"
+   }
+  },
+  {
+   "photo": "photos/4-doctor.jpg",
+   "pos": "50% 50%",
+   "credit": "CTV News",
+   "t": "نامەی *دکتۆر* پێویست نییە",
+   "l": [
+    "ئەگەر مۆڵەتەکە 5 ڕۆژ یان کەمتر بێت",
+    "بۆ یەکەم و دووەم جاری ساڵ"
+   ],
+   "mark": "ok",
+   "kmr": {
+    "t": "Nameya *doktor* ne pêwîst e",
+    "l": [
+     "Eger îzin 5 roj an kêmtir be",
+     "Ji bo cara yekem û duyem a salê"
+    ]
+   }
+  },
+  {
+   "photo": "photos/5-note.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "خاوەنکار دەتوانێت *بەڵگە* بخوازێت",
+   "l": [
+    "پسوولەی دەرمانخانە",
+    "بازنەی دەستی نەخۆشخانە",
+    "نامەیەکی واژووکراو لە خودی کرێکارەکە"
+   ],
+   "kmr": {
+    "t": "Kardêr dikare *belge* bixwaze",
+    "l": [
+     "Fîşa dermanxaneyê",
+     "Bazinê destê nexweşxaneyê",
+     "Nameyeke îmzekirî ji karker bi xwe"
+    ]
+   }
+  },
+  {
+   "photo": "photos/6-cashier.jpg",
+   "pos": "50% 50%",
+   "credit": "CTV News",
+   "t": "*دوو کار*، دوو جار مافەکە",
+   "l": [
+    "هەر کارێک 5 ڕۆژی بە مووچەی خۆی هەیە",
+    "ڕۆژی بەکارنەهاتوو بۆ ساڵی داهاتوو نامێنێتەوە"
+   ],
+   "kmr": {
+    "t": "*Du kar*, du caran maf",
+    "l": [
+     "Her kar 5 rojên xwe yên bi mûçe hene",
+     "Rojên nehatine bikaranîn ji sala bê re namînin"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/7-city.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "لە کارەکەتاندا مۆڵەتی نەخۆشیی بە مووچەتان وەرگرتووە؟",
+   "b": "ئەزموونی خۆتان لە کۆمێنتدا بنووسن",
+   "kmr": {
+    "t": "We li karê xwe îzna nexweşiyê ya bi mûçe standiye?",
+    "b": "Ezmûna xwe di şîroveyan de binivîsin"
+   }
+  }
+ ]
+}
