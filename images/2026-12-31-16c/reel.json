@@ -1,0 +1,135 @@
+{
+ "video": "01-bc-statutory-holidays-2027.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "panel",
+ "theme": "maple",
+ "move": "zoom",
+ "music": {
+  "mood": "bright",
+  "seed": 3117
+ },
+ "source": "Government of B.C.",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/1-calendar.jpg",
+   "pos": "50% 50%",
+   "credit": "Shutterstock / Daily Hive",
+   "t": "بریتش کۆلۆمبیا *11 ڕۆژی پشووی فەرمی* لە ساڵی 2027دا هەیە",
+   "b": "ناوی هەر ڕۆژێک و بەروارەکەی",
+   "kmr": {
+    "t": "British Columbia di 2027an de *11 rojên betlaneya fermî* hene",
+    "b": "Navê her rojê û dîroka wê"
+   }
+  },
+  {
+   "photo": "photos/2-fireworks.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "*جانیوەری تا مارچ*",
+   "l": [
+    "1ی جانیوەری: ساڵی نوێ",
+    "15ی فێبروەری: ڕۆژی خێزان",
+    "26ی مارچ: هەینیی پیرۆز"
+   ],
+   "kmr": {
+    "t": "*Cenyûwerî heta Març*",
+    "l": [
+     "1ê Cenyûwerî: Sala Nû",
+     "15ê Febrûwerî: Family Day",
+     "26ê Març: Good Friday"
+    ]
+   }
+  },
+  {
+   "photo": "photos/3-flag.jpg",
+   "pos": "50% 40%",
+   "credit": "Daily Hive",
+   "t": "*مەی تا ئۆگەست*",
+   "l": [
+    "24ی مەی: ڕۆژی ڤیکتۆریا",
+    "1ی جوولای: ڕۆژی کەنەدا",
+    "2ی ئۆگەست: ڕۆژی بی‌سی"
+   ],
+   "kmr": {
+    "t": "*Mey heta Ogist*",
+    "l": [
+     "24ê Mey: Victoria Day",
+     "1ê Cûlay: Canada Day",
+     "2yê Ogist: B.C. Day"
+    ]
+   }
+  },
+  {
+   "photo": "photos/4-orange.jpg",
+   "pos": "50% 40%",
+   "credit": "CTV News",
+   "t": "*سێپتەمبەر و ئۆکتۆبەر*",
+   "l": [
+    "6ی سێپتەمبەر: ڕۆژی کرێکاران",
+    "30ی سێپتەمبەر: ڕۆژی ڕاستی و ئاشتەوایی",
+    "11ی ئۆکتۆبەر: ڕۆژی سوپاسگوزاری"
+   ],
+   "kmr": {
+    "t": "*Sêptêmbir û Oktobir*",
+    "l": [
+     "6ê Sêptêmbir: Labour Day",
+     "30ê Sêptêmbir: Truth and Reconciliation",
+     "11ê Oktobir: Thanksgiving"
+    ]
+   }
+  },
+  {
+   "photo": "photos/5-remembrance.jpg",
+   "pos": "50% 35%",
+   "credit": "CTV News",
+   "t": "*نۆڤەمبەر و دیسەمبەر*",
+   "l": [
+    "11ی نۆڤەمبەر: ڕۆژی یادکردنەوە",
+    "25ی دیسەمبەر: کریسمس"
+   ],
+   "p": "کریسمسی 2027 دەکەوێتە ڕۆژی شەممە",
+   "kmr": {
+    "t": "*Novêmbir û Dîsêmbir*",
+    "l": [
+     "11ê Novêmbir: Remembrance Day",
+     "25ê Dîsêmbir: Krîsmis"
+    ],
+    "p": "Krîsmisa 2027an dikeve roja şemiyê"
+   }
+  },
+  {
+   "photo": "photos/6-boxing.jpg",
+   "pos": "70% 50%",
+   "credit": "Global News",
+   "t": "ئەمانە پشووی *فەرمی نین*",
+   "l": [
+    "یەکشەممەی جەژنی پاک (ئیستەر)",
+    "دووشەممەی جەژنی پاک",
+    "بۆکسینگ دەی"
+   ],
+   "mark": "no",
+   "kmr": {
+    "t": "Ev ne betlaneyên *fermî* ne",
+    "l": [
+     "Easter Sunday",
+     "Easter Monday",
+     "Boxing Day"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/7-dinner.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "خێزانەکەتان کام پشووی فەرمیی لە هەمووی زیاتر پێ خۆشە؟",
+   "b": "بۆچوونی خۆتان لە کۆمێنتدا بنووسن",
+   "kmr": {
+    "t": "Malbata we kîjan betlaneya fermî ji hemûyan zêdetir hez dike?",
+    "b": "Nêrîna xwe di şîroveyan de binivîsin"
+   }
+  }
+ ]
+}
