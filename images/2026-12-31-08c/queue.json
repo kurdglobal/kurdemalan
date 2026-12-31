@@ -1,11 +1,14 @@
 {
  "page": "ca",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "legal-aid-bc-lawyer-low-income",
  "added": "2026-12-31T08:23:11+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-ca-2",
- "sha256": "46be7dcb93260c6eb6b727f7b7f5f5a44c3322439130f16d7f9ec780a309173e"
+ "sha256": "46be7dcb93260c6eb6b727f7b7f5f5a44c3322439130f16d7f9ec780a309173e",
+ "published_at": "2026-12-31T18:11:53+00:00",
+ "permalink": "https://www.instagram.com/reel/Dhn1vuCBsvC/",
+ "telegram": "https://t.me/kurdemalan_ca/920"
 }
