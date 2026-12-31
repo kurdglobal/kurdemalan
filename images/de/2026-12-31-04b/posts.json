@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-31",
+ "brand": "de",
+ "account": "de",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "u-untersuchungen-u1-u9-kinder-guide",
+   "category": "health",
+   "region": "de",
+   "subject": "service",
+   "photo": {
+    "file": "photos/cover.jpg",
+    "credit": "Photo: aerzteblatt.de",
+    "source": "https://www.aerzteblatt.de/themen/praxismanagement/unentschuldigt-nicht-wahrgenommene-termine-grosse-belastung-fur-kinderarztpraxen-ad4922fe-ff97-453c-8e2b-6a4c8ee300d9",
+    "pos": "60% 50%"
+   },
+   "source_url": "https://www.kindergesundheit-info.de/themen/frueherkennung-u1-u9-und-j1/untersuchungen-u1-bis-u9/",
+   "source_name_orig": "kindergesundheit-info.de (BIÖG)",
+   "source_name": "پەیمانگای فیدراڵیی تەندروستیی گشتی (BIÖG)",
+   "title": "بیمەی تەندروستی پارەی 10 پشکنینی منداڵ تا تەمەنی 5 ساڵی دەدات",
+   "highlight": "10 پشکنینی منداڵ",
+   "caption": "🩺.\nلە ئاڵمان هەر منداڵێک لە لەدایکبوونەوە تا تەمەنی 5 ساڵی 10 پشکنینی پزیشکیی هەیە، بە ناوی U1 تا U9 (U-Untersuchungen). پزیشک لەم پشکنینانەدا گەشەی منداڵەکە دەپشکنێت، تا ئەگەر نەخۆشی یان دواکەوتنێک هەبێت زوو بدۆزرێتەوە.\n\nبیمەی تەندروستیی گشتی (Krankenkasse) پارەی ئەم پشکنینانە دەدات، بە مەرجێک هەر پشکنینێک لە کاتی دیاریکراوی خۆیدا بکرێت. ئەگەر ناتوانن لەو کاتەدا بچن، زوو قسە لەگەڵ بیمەکەتان بکەن.\n\nکاتەکان بە پێی تەمەنی منداڵ:\nیەکەم پشکنین (U1) دوای لەدایکبوون، U2 ڕۆژی 3 تا 10، U3 هەفتەی 4 تا 5، U4 مانگی 3 تا 4، U5 مانگی 6 تا 7، U6 مانگی 10 تا 12، U7 مانگی 21 تا 24، U7a مانگی 34 تا 36، U8 مانگی 46 تا 48 و U9 مانگی 60 تا 64.\n\nئەنجامەکان لە «دەفتەری زەرد» (Gelbes Heft)دا دەنووسرێن، کە دوای لەدایکبوون لە نەخۆشخانە دەدرێت بە دایک و باوک. کارتی بەشداریی ناو دەفتەرەکە دەکرێت بۆ باخچەی ساوایان (Kita) پیشان بدرێت.\nلە تەمەنی 12 تا 14 ساڵیشدا پشکنینێکی تر بە ناوی J1 بۆ هەرزەکاران هەیە.",
+   "kmr": {
+    "title": "Sîgorteya tenduristiyê heqê 10 kontrolên zarokan heta 5 salî dide",
+    "highlight": "10 kontrolên zarokan",
+    "source_name": "Enstîtuya Federal a Tenduristiya Giştî (BIÖG)",
+    "caption": "🩺.\nLi Alman ji bo her zarokekî ji dayikbûnê heta 5 salî 10 kontrolên bijîşkî hene, bi navê U1 heta U9 (U-Untersuchungen). Di van kontrolan de bijîşk mezinbûna zarok kontrol dike, da ku heke nexweşî an paşmayînek hebe zû were dîtin.\n\nSîgorteya tenduristiyê ya giştî (Krankenkasse) heqê van kontrolan dide, bi şertê ku her kontrol di dema xwe ya diyarkirî de were kirin. Heke hûn nikarin di wê demê de biçin, zû bi sîgorteya xwe re biaxivin.\n\nDem li gorî temenê zarok:\nKontrola yekem (U1) piştî ji dayikbûnê, U2 roja 3 heta 10, U3 hefteya 4 heta 5, U4 meha 3 heta 4, U5 meha 6 heta 7, U6 meha 10 heta 12, U7 meha 21 heta 24, U7a meha 34 heta 36, U8 meha 46 heta 48 û U9 meha 60 heta 64.\n\nEncam di «deftera zer» (Gelbes Heft) de têne nivîsandin, ku piştî ji dayikbûnê li nexweşxaneyê didin dê û bavan. Karta beşdariyê ya di defterê de dikare li baxçeyê zarokan (Kita) were nîşandan.\nDi temenê 12 heta 14 salî de jî ji bo ciwanan kontroleke din bi navê J1 heye.\n\n#Kindergesundheit #Deutschland #تەندروستی #KurdênAlman #Kurd"
+   },
+   "slides": [
+    {
+     "title": "10 پشکنین تا 5 ساڵی",
+     "text": "لە U1ەوە تا U9",
+     "kmr": {
+      "title": "10 kontrol heta 5 salî",
+      "text": "Ji U1ê heta U9ê"
+     },
+     "photo": {
+      "file": "photos/s1.jpg",
+      "credit": "Photo: kkh.de",
+      "source": "https://www.kkh.de/blog/familie/u-untersuchungen",
+      "pos": "0% 50%"
+     }
+    },
+    {
+     "title": "کاتی هەر پشکنینێک دیارە",
+     "text": "لەو کاتەدا بیمە پارەکەی دەدات",
+     "kmr": {
+      "title": "Dema her kontrolê diyar e",
+      "text": "Wê demê sîgorte heq dide"
+     },
+     "photo": {
+      "file": "photos/s2.jpg",
+      "credit": "Photo: gesund.bund.de",
+      "source": "https://gesund.bund.de/gesundheitsuntersuchungen-kinder-jugendliche",
+      "pos": "60% 50%"
+     }
+    },
+    {
+     "title": "دەفتەری زەرد",
+     "text": "کارتی بەشداری بۆ باخچەی ساوایان پیشان دەدرێت",
+     "kmr": {
+      "title": "Deftera zer",
+      "text": "Karta beşdariyê li baxçeyê zarokan tê nîşandan"
+     },
+     "photo": {
+      "file": "photos/s3.jpg",
+      "credit": "Photo: stadt-muenster.de",
+      "source": "https://www.stadt-muenster.de/aktuelles/newsdetail/kita-anmeldungen-bis-ende-januar-moeglich",
+      "pos": "60% 50%"
+     }
+    }
+   ]
+  }
+ ]
+}
