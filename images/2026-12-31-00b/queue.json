@@ -1,9 +1,12 @@
 {
  "page": "ca",
  "form": "carousel",
- "state": "publishing",
+ "state": "published",
  "slug": "bc-fitness-contract-cancel-10-days",
  "added": "2026-12-31T00:21:00+00:00",
  "first": false,
- "until": null
+ "until": null,
+ "published_at": "2026-12-31T02:11:23+00:00",
+ "permalink": "https://www.instagram.com/p/DhmH5o5DQx2/",
+ "telegram": "https://t.me/kurdemalan_ca/904"
 }
