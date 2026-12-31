@@ -1,0 +1,143 @@
+{
+ "video": "01-legal-aid-bc-lawyer-low-income.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "frame",
+ "theme": "pacific",
+ "move": "slide",
+ "music": {
+  "mood": "hope",
+  "seed": 3109
+ },
+ "source": "Legal Aid BC",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/1-lawcourts.jpg",
+   "pos": "50% 50%",
+   "credit": "Joe Mabel / Wikimedia Commons",
+   "t": "یارمەتیی یاسایی بی‌سی *پارەی پارێزەر* بۆ کەسانی کەمداهات دەدات",
+   "b": "لە کێشەی خێزانی، تاوان و کۆچ و پەنابەریدا",
+   "kmr": {
+    "t": "Legal Aid BC ji bo kesên kêmdahat *heqê parêzer* dide",
+    "b": "Di dozên malbatî, cezayî, koç û penaberiyê de"
+   }
+  },
+  {
+   "photo": "photos/2-justice.jpg",
+   "pos": "50% 40%",
+   "credit": "CBC",
+   "t": "کام *کێشانە*؟",
+   "l": [
+    "تۆمەتی تاوان",
+    "کێشەی گەورەی خێزانی و پاراستنی منداڵ",
+    "کۆچ و پەنابەری"
+   ],
+   "kmr": {
+    "t": "Kîjan *doz*?",
+    "l": [
+     "Dozên cezayî",
+     "Pirsgirêkên malbatî û parastina zarokan",
+     "Koç û penaberî"
+    ]
+   }
+  },
+  {
+   "photo": "photos/3-hall.jpg",
+   "pos": "50% 50%",
+   "credit": "Wpcpey / Wikimedia Commons",
+   "t": "*مەرجەکان*",
+   "l": [
+    "کێشەکە لە چوارچێوەی یاساکانی یارمەتیی یاساییدا بێت",
+    "داهات و سامان لە سنووردا بن",
+    "ڕێگایەکی تری یارمەتیی یاسایی نەبێت"
+   ],
+   "mark": "ok",
+   "kmr": {
+    "t": "*Merc*",
+    "l": [
+     "Doz di nav qaîdeyên Legal Aid de be",
+     "Dahat û saman di nav sînor de bin",
+     "Rêyeke din a alîkariya qanûnî tune be"
+    ]
+   }
+  },
+  {
+   "photo": "photos/4-roof.jpg",
+   "pos": "50% 50%",
+   "credit": "Joe Mabel / Wikimedia Commons",
+   "t": "سنووری *داهاتی مانگانە*",
+   "b": "داهاتی پاکی ماڵ، بۆ تاوان و کۆچ",
+   "bars": [
+    [
+     "1 کەس",
+     "2,320$",
+     0.5
+    ],
+    [
+     "4 کەس",
+     "4,640$",
+     1.0
+    ]
+   ],
+   "kmr": {
+    "t": "Sînorê *dahata mehane*",
+    "b": "Dahata net a malê, ji bo doza cezayî û koçê",
+    "bars": [
+     [
+      "1 kes",
+      "2,320$",
+      0.5
+     ],
+     [
+      "4 kes",
+      "4,640$",
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "photo": "photos/5-meeting.jpg",
+   "pos": "50% 50%",
+   "credit": "CBC",
+   "t": "وەرگێڕ بە *زیاتر لە 100* زمان",
+   "b": "لە کاتی پەیوەندیدا داوای وەرگێڕ بکەن، کارمەندەکە ئامادەی دەکات",
+   "kmr": {
+    "t": "Wergêr bi *zêdetirî 100* zimanan",
+    "b": "Di dema telefonê de wergêr bixwazin, karmend wî amade dike"
+   }
+  },
+  {
+   "photo": "photos/6-green.jpg",
+   "pos": "50% 50%",
+   "credit": "Roy Luck / Wikimedia Commons",
+   "t": "داواکاری *چۆن* دەکرێت؟",
+   "l": [
+    "ڤانکووڤەری گەورە: 604-408-2172",
+    "شوێنەکانی تری بی‌سی: 1-866-577-2525"
+   ],
+   "p": "یان ئۆنلاین لە ماڵپەڕی {Legal Aid BC}",
+   "kmr": {
+    "t": "Serlêdan *çawa* tê kirin?",
+    "l": [
+     "Greater Vancouver: 604-408-2172",
+     "Cihên din ên BC: 1-866-577-2525"
+    ],
+    "p": "An online li malpera Legal Aid BC"
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/7-scales.jpg",
+   "pos": "50% 50%",
+   "credit": "CBC",
+   "t": "پێشتر پێویستیتان بە پارێزەر بووە؟",
+   "b": "ئەزموونی خۆتان لە کۆمێنتدا بنووسن",
+   "kmr": {
+    "t": "Berê hewcedariya we bi parêzer hebûye?",
+    "b": "Ezmûna xwe di şîroveyan de binivîsin"
+   }
+  }
+ ]
+}
