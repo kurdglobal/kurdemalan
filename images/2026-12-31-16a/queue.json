@@ -1,11 +1,14 @@
 {
  "page": "ca",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "bc-paid-sick-days-2027-reset",
  "added": "2026-12-31T16:19:53+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-ca-1",
- "sha256": "43da0d39c9a9a2234398649f045afc8425681cd2993b817606833d611516e671"
+ "sha256": "43da0d39c9a9a2234398649f045afc8425681cd2993b817606833d611516e671",
+ "published_at": "2026-12-31T19:12:01+00:00",
+ "permalink": "https://www.instagram.com/reel/Dhn8p5Ch8Lq/",
+ "telegram": "https://t.me/kurdemalan_ca/922"
 }
