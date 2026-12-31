@@ -1,11 +1,13 @@
 {
  "page": "de",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "energieberatung-verbraucherzentrale-50-euro-reel",
  "added": "2026-12-30T20:48:12+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-de-3",
- "sha256": "249bdd0094d9665abc7dcfdeb627288222de9f0391d229d87c94d1986f1600f3"
+ "sha256": "249bdd0094d9665abc7dcfdeb627288222de9f0391d229d87c94d1986f1600f3",
+ "published_at": "2026-12-31T08:11:31+00:00",
+ "permalink": "https://www.instagram.com/reel/DhmxDs7wolb/"
 }
