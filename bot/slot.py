@@ -143,8 +143,13 @@ def fetch_video(d, q):
         raise SystemExit("the video is not the one that was checked (sha256)")
 
 
+HOLD = {"de": "2027-01-02T09:00:00+00:00"}      # the owner, 2026-12-31: Germany stops until the weekly limit resets; the line waits
+
+
 def publish_one(page, dry, now=None):
     now = now or dt.datetime.now(UTC); lt = local(page, now)
+    if page in HOLD and now < dt.datetime.fromisoformat(HOLD[page]):
+        print(f"{page}: ON HOLD until {HOLD[page]} (the owner): nothing is posted"); return 0
     due = sum(lt.hour >= h for h in HOURS); live = len(live_today(page, now)); last = last_time(page)
     wait = [(d, q) for d, q in items(page) if q["state"] == "waiting"]
     head = f"{page}: {lt:%Y-%m-%d %H:%M} local, {live} live today, {due} due by now, {len(wait)} waiting"
