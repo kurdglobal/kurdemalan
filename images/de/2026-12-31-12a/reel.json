@@ -1,0 +1,117 @@
+{
+ "video": "01-hebammenhilfe-krankenkasse-wochenbett.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "full",
+ "theme": "forest",
+ "move": "rise",
+ "music": {
+  "mood": "warm",
+  "seed": 31121
+ },
+ "source": "gesund.bund.de",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/s1.jpg",
+   "pos": "66% 50%",
+   "credit": "barmer.de",
+   "t": "بیمەی تەندروستی پارەی *20 سەردانی مامان* لە ماڵەوە دەدات",
+   "b": "لە 10 ڕۆژی یەکەمی دوای منداڵبوون",
+   "kmr": {
+    "t": "Sîgorteya tenduristiyê heqê *20 serdanên pîrikê* li malê dide",
+    "b": "Di 10 rojên pêşî yên piştî zayînê de"
+   }
+  },
+  {
+   "photo": "photos/s2.jpg",
+   "pos": "50% 50%",
+   "credit": "taz.de",
+   "t": "*هەموو ژنێک* مافی مامانی هەیە",
+   "l": [
+    "لە ماوەی دووگیانیدا",
+    "لە کاتی منداڵبووندا",
+    "دوای منداڵبوون و لە کاتی شیرداندا"
+   ],
+   "mark": "ok",
+   "kmr": {
+    "t": "Mafê *her jinekê* yê pîrikê heye",
+    "l": [
+     "Di dema ducanîbûnê de",
+     "Di dema zayînê de",
+     "Piştî zayînê û di dema şîrdanê de"
+    ]
+   }
+  },
+  {
+   "photo": "photos/s3.jpg",
+   "pos": "12% 50%",
+   "credit": "taz.de",
+   "num": {
+    "v": 20,
+    "pre": "",
+    "suf": ""
+   },
+   "t": "سەردان لە *10 ڕۆژی یەکەمدا*",
+   "b": "لە ڕۆژانی سەرەتادا مامان ڕۆژانە دێتە ماڵەوە",
+   "kmr": {
+    "t": "Serdan di *10 rojên pêşî* de",
+    "b": "Di rojên destpêkê de pîrik her roj tê malê"
+   }
+  },
+  {
+   "photo": "photos/s4.jpg",
+   "pos": "38% 50%",
+   "credit": "gesund.bund.de",
+   "num": {
+    "v": 16,
+    "pre": "",
+    "suf": ""
+   },
+   "t": "سەردان یان تەلەفۆنی *زیاتر*",
+   "b": [
+    "تا 12 هەفتە دوای لەدایکبوونی منداڵ",
+    "بۆ گرفتی شیردان تا کۆتایی شیردان"
+   ],
+   "kmr": {
+    "t": "Serdan an telefonên *din*",
+    "b": [
+     "Heta 12 hefteyan piştî zayîna zarok",
+     "Ji bo zehmetiyên şîrdanê heta dawiya şîrdanê"
+    ]
+   }
+  },
+  {
+   "photo": "photos/s5.jpg",
+   "pos": "50% 50%",
+   "credit": "barmer.de",
+   "t": "*زوو* بە دوای مامان بگەڕێن",
+   "l": [
+    "هەر لە ماوەی دووگیانیدا",
+    "ماڵپەڕی {ammely.de}",
+    "پزیشکی ژنان و نەخۆشخانەی منداڵبوون"
+   ],
+   "mark": "num",
+   "kmr": {
+    "t": "*Zû* li pîrikê bigerin",
+    "l": [
+     "Hê di dema ducanîbûnê de",
+     "Malpera ammely.de",
+     "Bijîşkên jinan û nexweşxaneyên zayînê"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/s6.jpg",
+   "pos": "50% 50%",
+   "credit": "aok.de",
+   "t": "ئەزموونی ئێوە لەگەڵ مامان چۆن بوو؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Ezmûna we bi pîrikê re çawa bû?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
