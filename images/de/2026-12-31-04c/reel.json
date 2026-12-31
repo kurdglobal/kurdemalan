@@ -1,0 +1,128 @@
+{
+ "video": "01-kohlenmonoxid-winter-heizen.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "frame",
+ "theme": "brick",
+ "move": "wipe",
+ "music": {
+  "mood": "tense",
+  "seed": 31043
+ },
+ "source": "CO macht K.O.",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/s1.jpg",
+   "pos": "30% 50%",
+   "credit": "co-macht-ko.de",
+   "t": "گازی ژەهراویی *کاربۆن مۆنۆکساید* بێ ڕەنگ و بێ بۆنە",
+   "b": "لە زستاندا گەرمکەرەوەکان دەتوانن دروستی بکەن",
+   "kmr": {
+    "t": "Gaza jehrî *karbon monoksît* bê reng û bê bêhn e",
+    "b": "Di zivistanê de germker dikarin wê çêbikin"
+   }
+  },
+  {
+   "photo": "photos/s2.jpg",
+   "pos": "60% 50%",
+   "credit": "aponet.de",
+   "t": "لە کوێوە *دێت؟*",
+   "l": [
+    "گەرمکەرەوەی ئاوی گازی (Gastherme)",
+    "گەرمکەرەوەی نەوت یان گاز",
+    "ئاگردان و سۆبای دار"
+   ],
+   "mark": "num",
+   "kmr": {
+    "t": "Ji ku *tê?*",
+    "l": [
+     "Germkera avê ya bi gazê (Gastherme)",
+     "Germkera bi neft an gazê",
+     "Ocax û sobeya êzingan"
+    ]
+   }
+  },
+  {
+   "photo": "photos/s3.jpg",
+   "pos": "50% 50%",
+   "credit": "utopia.de",
+   "t": "لە ناو ماڵ و گاراجدا *هەرگیز*",
+   "l": [
+    "منقەڵی خەڵوز",
+    "گەرمکەرەوەی دەرەوە (Heizpilz)"
+   ],
+   "mark": "no",
+   "kmr": {
+    "t": "Di mal û garajê de *qet*",
+    "l": [
+     "Mangala komirê",
+     "Germkera derve (Heizpilz)"
+    ]
+   }
+  },
+  {
+   "photo": "photos/s4.jpg",
+   "pos": "50% 50%",
+   "credit": "stuttgarter-zeitung.de",
+   "t": "لە *دیوارەکانیشەوە* تێدەپەڕێت",
+   "b": "گەرمکەرەوەیەکی تێکچوو دەتوانێت هەموو باڵەخانەکە بخاتە مەترسییەوە",
+   "kmr": {
+    "t": "Di *dîwaran* re jî derbas dibe",
+    "b": "Germkereke xerabe dikare tevahiya avahiyê bixe xeterê"
+   }
+  },
+  {
+   "photo": "photos/s5.jpg",
+   "pos": "50% 50%",
+   "credit": "Donald Trung Quoc Don / Wikimedia Commons",
+   "t": "*3 ڕێگەی* پاراستن",
+   "l": [
+    "پشکنینی بەردەوامی گەرمکەرەوەکان",
+    "پشکنینی دووکەڵکێش لەلایەن پسپۆڕ",
+    "ئامێری ئاگادارکەرەوەی {CO-Melder}"
+   ],
+   "mark": "ok",
+   "kmr": {
+    "t": "*3 rêyên* parastinê",
+    "l": [
+     "Kontrola birêkûpêk a germkeran",
+     "Kontrola dûkêşê ji aliyê pispor ve",
+     "Alarma CO (CO-Melder)"
+    ]
+   }
+  },
+  {
+   "photo": "photos/s6.jpg",
+   "pos": "40% 50%",
+   "credit": "stuttgarter-zeitung.de",
+   "t": "ئەگەر *ئاگادارکەرەوەکە* زەنگی لێدا",
+   "l": [
+    "هەمووان لە باڵەخانەکە بچنە دەرەوە",
+    "پەیوەندی بە 112وە بکەن",
+    "مەگەڕێنەوە ژوورەوە"
+   ],
+   "mark": "num",
+   "kmr": {
+    "t": "Heke *alarm* lê da",
+    "l": [
+     "Hemû ji avahiyê derkevin",
+     "Telefonî 112 bikin",
+     "Venegerin hundir"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/s7.jpg",
+   "pos": "50% 50%",
+   "credit": "wissenschaft.de",
+   "t": "ماڵەکەتان بە چی گەرم دەکەنەوە؟",
+   "b": "ئەزموونی خۆت لە کۆمێنتدا بنووسە",
+   "kmr": {
+    "t": "Hûn mala xwe bi çi germ dikin?",
+    "b": "Ezmûna xwe di şîroveyan de binivîse"
+   }
+  }
+ ]
+}
