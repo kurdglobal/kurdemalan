@@ -1,0 +1,117 @@
+{
+ "date": "2027-01-01",
+ "account": "ai4k",
+ "brand": "ai4k",
+ "posts": [
+  {
+   "slug": "fbi-ai-scams-893-million",
+   "lang": "ckb",
+   "subject": "safety",
+   "category": "safety",
+   "title": "لە ساڵی 2025دا 893 ملیۆن دۆلار بە فێڵی ژیریی دەستکرد لەدەست چوو",
+   "source_url": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+   "source_name": "ئێف‌بی‌ئای",
+   "source_name_orig": "FBI",
+   "caption": "🛡️\n.\nئێف‌بی‌ئای (FBI) لە ڕاپۆرتی ساڵانەی تاوانەکانی ئینتەرنێتدا دەڵێت ساڵی 2025 زیاتر لە 22 هەزار سکاڵا (22,364) باسی ژیریی دەستکردیان تێدا بووە. ئەو پارەیەی لەم سکاڵایانەدا لەدەست چووە لە 893 ملیۆن دۆلار زیاترە. ئەمە تەنها ئەوەیە کە خەڵک سکاڵایان لەسەری کردووە.\n\nفێڵەکان چین؟\n• وەبەرهێنانی ساختە: زیاتر لە 632 ملیۆن دۆلار. فێڵبازان ڤیدیۆ و دەنگی ساختەی کەسانی ناودار و بەڕێوەبەرانی کۆمپانیاکان بۆ ڕیکلامی وەبەرهێنانی درۆ بەکار دەهێنن.\n• ئیمەیڵی ساختە بە ناوی بەڕێوەبەری کۆمپانیا: زیاتر لە 30 ملیۆن دۆلار.\n• پەیوەندیی سۆزداریی ساختە: زیاتر لە 19 ملیۆن دۆلار. لەوانە فێڵی «کەسێکی نزیک لە کێشەدایە»، کە دەنگی ئەندامێکی خێزان دروست دەکرێت: زیاتر لە 5 ملیۆن دۆلار.\n• چاوپێکەوتنی کاری ساختە: نزیکەی 13 ملیۆن دۆلار. لە هەندێک چاوپێکەوتنی ڤیدیۆییدا جووڵەی لێو لەگەڵ دەنگەکە ڕێک نایەت.\n659 ملیۆن دۆلاری ئەم پارەیەش بە دراوی دیجیتاڵییەوە پەیوەست بوو.\n\nبۆچی گرنگە؟\nئێف‌بی‌ئای دەڵێت ناوەڕۆکی ساختەی ژیریی دەستکرد ڕۆژ بە ڕۆژ ئاسانتر دروست دەکرێت و قورستر دەناسرێتەوە. ئەم فێڵانە تەنها لە ئەمریکا نین؛ ڕیکلامی وەبەرهێنانی ساختە لە تۆڕە کۆمەڵایەتییەکانی کوردستانیشدا دەبینرێن.\n\nئامۆژگارییەکانی ئێف‌بی‌ئای:\n1. لەگەڵ خێزانەکەت وشە یان ڕستەیەکی نهێنی دابنێ بۆ ناسینەوەی یەکتر.\n2. ئەگەر کەسێک بە ناوی دامەزراوەیەکەوە پەیوەندیی کرد، تەلەفۆنەکە دابخە و خۆت ڕاستەوخۆ پەیوەندی بە دامەزراوەکەوە بکە.\n3. پارە، کارتی دیاری یان دراوی دیجیتاڵی بۆ کەسێک مەنێرە کە نایناسیت.\n4. زانیاریی هەستیار بە کەسێک مەدە کە تەنها لە ئینتەرنێت یان تەلەفۆنەوە دەیناسیت.\n\nڕیکلامی وەبەرهێنانت بە ڤیدیۆی کەسێکی ناودار بینیوە؟ ئەزموونی خۆت لە کۆمێنتدا بنووسە.\n\n#ژیریی_دەستکرد #هوش_مصنوعی #وەبەرهێنان #کلاهبرداری_سرمایه_گذاری #ارز_دیجیتال",
+   "photo": {
+    "file": "photos/s1_fbi.jpg",
+    "pos": "60% 40%",
+    "credit": "Photo: The Register",
+    "source": "https://www.theregister.com/2026/04/07/cybercrime_losses_reach_alltime_high/"
+   },
+   "tag": "ئاسایش و ژیریی دەستکرد",
+   "points": [
+    "ئێف‌بی‌ئای (FBI) 22,364 سکاڵای لەسەر فێڵی ژیریی دەستکرد وەرگرت",
+    "وەبەرهێنانی ساختە زیاتر لە 632 ملیۆن دۆلاری برد",
+    "659 ملیۆن دۆلاری ئەم پارەیە پەیوەندیی بە دراوی دیجیتاڵییەوە هەبوو"
+   ],
+   "slides": [
+    {
+     "title": "ڤیدیۆ و دەنگی ساختە بۆ فێڵ بەکار دەهێنرێن",
+     "photo": {
+      "file": "photos/s2_ads.jpg",
+      "pos": "50% 45%",
+      "credit": "Photo: Which?",
+      "source": "https://www.which.co.uk/news/article/which-exposed-a-global-ai-scam-quantum-ai-a6E3T4Y5WHVc"
+     },
+     "points": [
+      "ڤیدیۆی ساختەی کەسانی ناودار ڕیکلامی وەبەرهێنانی درۆ دەکات",
+      "دەنگی ساختەی ئەندامێکی خێزان داوای پارە دەکات",
+      "لە چاوپێکەوتنی کاری ساختەدا جووڵەی لێو لەگەڵ دەنگ ڕێک نایەت"
+     ]
+    },
+    {
+     "title": "ئامۆژگارییەکانی ئێف‌بی‌ئای",
+     "photo": {
+      "file": "photos/s7_phone.jpg",
+      "pos": "50% 45%",
+      "credit": "Photo: Norton",
+      "source": "https://us.norton.com/blog/emerging-threats/threat-report-q1-2025"
+     },
+     "points": [
+      "لەگەڵ خێزانەکەت وشەیەکی نهێنی دابنێ",
+      "تەلەفۆنەکە دابخە و خۆت ڕاستەوخۆ پەیوەندی بکە",
+      "پارە یان دراوی دیجیتاڵی بۆ کەسی نەناسراو مەنێرە"
+     ]
+    }
+   ],
+   "layout": "panel",
+   "look": "d"
+  },
+  {
+   "slug": "fbi-ai-scams-893-million",
+   "lang": "kmr",
+   "subject": "safety",
+   "category": "safety",
+   "title": "Di 2025an de 893 milyon dolar bi xapandina jîriya çêkirî çûn",
+   "source_url": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+   "source_name": "FBI",
+   "source_name_orig": "FBI",
+   "caption": "🛡️\n.\nFBI di rapora xwe ya salane ya sûcên înternetê de dibêje ku di 2025an de zêdetirî 22 hezar gilî (22,364) behsa jîriya çêkirî kirine. Pereyê ku di van giliyan de winda bûye ji 893 milyon dolarî zêdetir e. Ev tenê ew pere ye ku mirovan gilî jê kirine.\n\nXapandin çi ne?\n• Veberhênana sexte: zêdetirî 632 milyon dolar. Xapînok vîdyo û dengên sexte yên kesên navdar û rêveberên şirketan ji bo reklamên veberhênanên derewîn bi kar tînin.\n• E-maila sexte bi navê rêveberê şirketê: zêdetirî 30 milyon dolar.\n• Têkiliya evînî ya sexte: zêdetirî 19 milyon dolar. Di nav de xapandina «kesekî nêzîk di tengasiyê de ye» jî heye, ku dengê endamekî malbatê tê çêkirin: zêdetirî 5 milyon dolar.\n• Hevpeyvîna karê sexte: nêzîkî 13 milyon dolar. Di hin hevpeyvînên vîdyoyî de tevgera lêvan bi dengî re li hev nayê.\n659 milyon dolarê vî pereyî jî bi pereyê dîjîtal ve girêdayî bû.\n\nÇima girîng e?\nFBI dibêje naveroka sexte ya jîriya çêkirî her ku diçe hêsantir tê çêkirin û dijwartir tê naskirin. Ev xapandin ne tenê li Amerîkayê ne; reklamên veberhênanên sexte li ser torên civakî yên Kurdistanê jî tên dîtin.\n\nŞîretên FBIê:\n1. Bi malbata xwe re peyv an hevokeke veşartî diyar bikin, da ku hûn hev nas bikin.\n2. Heke kesek bi navê saziyekê telefon kir, telefonê qut bike û bi xwe rasterast li saziyê bigere.\n3. Pere, karta diyariyê an pereyê dîjîtal ji kesekî ku tu nas nakî re neşîne.\n4. Agahiyên hesas nede kesekî ku tenê ji înternetê an telefonê nas dikî.\n\nTe reklama veberhênanê bi vîdyoya kesekî navdar dîtiye? Ezmûna xwe di şîroveyan de binivîse.\n\n#JîriyaÇêkirî #Xapandin #Veberhênan #YapayZeka #KriptoPara",
+   "photo": {
+    "file": "photos/s1_fbi.jpg",
+    "pos": "60% 40%",
+    "credit": "Photo: The Register",
+    "source": "https://www.theregister.com/2026/04/07/cybercrime_losses_reach_alltime_high/"
+   },
+   "tag": "Ewlehî û Jîriya Çêkirî",
+   "points": [
+    "FBIê 22,364 gilî li ser xapandina jîriya çêkirî wergirtin",
+    "Veberhênanên sexte zêdetirî 632 milyon dolar birin",
+    "659 milyon dolarê vî pereyî bi pereyê dîjîtal ve girêdayî bû"
+   ],
+   "slides": [
+    {
+     "title": "Vîdyo û dengên sexte ji bo xapandinê tên bikaranîn",
+     "photo": {
+      "file": "photos/s2_ads.jpg",
+      "pos": "50% 45%",
+      "credit": "Photo: Which?",
+      "source": "https://www.which.co.uk/news/article/which-exposed-a-global-ai-scam-quantum-ai-a6E3T4Y5WHVc"
+     },
+     "points": [
+      "Vîdyoyên sexte yên navdaran reklama veberhênanên derewîn dikin",
+      "Dengê sexte yê endamekî malbatê pere dixwaze",
+      "Di hevpeyvînên karê sexte de tevgera lêvan bi dengî re li hev nayê"
+     ]
+    },
+    {
+     "title": "Şîretên FBIê",
+     "photo": {
+      "file": "photos/s7_phone.jpg",
+      "pos": "50% 45%",
+      "credit": "Photo: Norton",
+      "source": "https://us.norton.com/blog/emerging-threats/threat-report-q1-2025"
+     },
+     "points": [
+      "Bi malbata xwe re peyveke veşartî diyar bike",
+      "Telefonê qut bike û bi xwe rasterast li saziyê bigere",
+      "Pere an pereyê dîjîtal ji kesên nenas re neşîne"
+     ]
+    }
+   ],
+   "layout": "panel",
+   "look": "d"
+  }
+ ]
+}
