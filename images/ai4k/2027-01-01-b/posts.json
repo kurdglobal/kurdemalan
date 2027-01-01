@@ -1,0 +1,156 @@
+{
+ "date": "2027-01-01",
+ "account": "ai4k",
+ "brand": "ai4k",
+ "posts": [
+  {
+   "slug": "course-microsoft-ml-for-beginners",
+   "category": "learn",
+   "subject": "course",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Microsoft / GitHub",
+    "source": "https://github.com/microsoft/ML-For-Beginners/tree/main/1-Introduction",
+    "pos": "50% 50%"
+   },
+   "source_url": "https://github.com/microsoft/ML-For-Beginners",
+   "source_name_orig": "Microsoft",
+   "lang": "ckb",
+   "source_name": "مایکرۆسۆفت",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "مایکرۆسۆفت (Microsoft) لە کۆرسێکی 26 وانەییدا فێربوونی ماشین فێر دەکات",
+   "points": [
+    "پێشبینی، پۆلێنکردن و گرووپکردنی داتا ڕوون دەکاتەوە",
+    "هەر وانەیەک بە تاقیکردنەوەیەکی کورت دەست پێ دەکات",
+    "خوێندنی وانەکان هیچ هەژمارێکی ناوێت"
+   ],
+   "signup": {
+    "url": "https://github.com/microsoft/ML-For-Beginners",
+    "account": false,
+    "course_url": "https://github.com/microsoft/ML-For-Beginners",
+    "ckb": [
+     "پەڕەی کۆرسەکە بکەرەوە؛ بۆ خوێندنەوە هەژمار پێویست نییە.",
+     "لە خشتەی وانەکاندا وانەی 01 (Introduction to machine learning) بکەرەوە.",
+     "بۆ نووسینی کۆدەکان، بە هەژماری گیتهەب دوگمەی Fork دابگرە."
+    ],
+    "kmr": [
+     "Rûpela kursê veke; ji bo xwendinê hesab ne pêwîst e.",
+     "Di tabloya dersan de dersa 01ê (Introduction to machine learning) veke.",
+     "Ji bo nivîsîna kodan, bi hesabê GitHubê bişkoka Fork bitikîne."
+    ]
+   },
+   "slides": [
+    {
+     "title": "لە وانەکاندا چی دەکەیت؟",
+     "photo": {
+      "file": "photos/02.jpg",
+      "credit": "Photo: Microsoft / GitHub",
+      "source": "https://github.com/microsoft/ML-For-Beginners/tree/main/5-Clustering"
+     },
+     "points": [
+      "نرخی کولەکە لە ئەمریکای باکوور پێشبینی دەکەیت",
+      "خواردنی ئاسیایی و هیندی پۆلێن دەکەیت",
+      "گۆرانییەکانی نەیجیریا دەکەیتە چەند گرووپێک"
+     ]
+    },
+    {
+     "title": "پلانی خوێندن",
+     "photo": {
+      "file": "photos/03.jpg",
+      "credit": "Photo: Microsoft / GitHub",
+      "source": "https://github.com/microsoft/ML-For-Beginners/tree/main/7-TimeSeries"
+     },
+     "points": [
+      "ماوەی کۆرسەکە 12 هەفتەیە",
+      "52 تاقیکردنەوەی سێ پرسیاریی تێدایە",
+      "وەرگێڕانی فارسی، عەرەبی و تورکیی هەیە"
+     ]
+    },
+    {
+     "title": "چۆن دەست پێ دەکەیت؟",
+     "photo": {
+      "file": "photos/04.jpg",
+      "credit": "Photo: Microsoft / GitHub",
+      "source": "https://github.com/microsoft/ML-For-Beginners/tree/main/6-NLP"
+     },
+     "points": [
+      "پەڕەی کۆرسەکە لە گیتهەب بکەرەوە",
+      "لە وانەی یەکەمەوە دەست پێ بکە",
+      "پێش هەر وانەیەک تاقیکردنەوە کورتەکە بکە"
+     ]
+    }
+   ],
+   "caption": "🎓.\nمایکرۆسۆفت (Microsoft) کۆرسێکی 26 وانەیی بە ناوی «فێربوونی ماشین بۆ سەرەتاکاران» (ML for Beginners) لە گیتهەب (GitHub) داناوە. ئەمە ئەو هەنگاوەیە کە دوای کۆرسی «ژیریی دەستکرد بۆ سەرەتاکاران» باسمان کرد: لێرەدا فێربوونی ماشینی کلاسیک بە پایتۆن (Python) و کتێبخانەی سایکیت لێرن (Scikit-learn) فێر دەبیت. فێربوونی قووڵ لەم کۆرسەدا نییە.\n\nچی فێر دەبیت؟\nوانەکان بە بنەما و مێژووی فێربوونی ماشین و دادپەروەری لە مۆدێلەکاندا دەست پێ دەکەن. پاشان لەسەر داتای ڕاستەقینەی وڵاتە جیاوازەکان کار دەکەیت: نرخی کولەکە لە ئەمریکای باکوور پێشبینی دەکەیت، خواردنی ئاسیایی و هیندی پۆلێن دەکەیت و گۆرانییەکانی نەیجیریا دەکەیتە چەند گرووپێک. دواتر دەگەیتە تێگەیشتنی کۆمپیوتەر لە زمانی مرۆڤ (NLP)، پێشبینیی بەکارهێنانی کارەبا و فێربوون بە خەڵات و سزا (Reinforcement learning). لە وانەی 9دا مۆدێلەکەت دەخەیتە ناو ئەپێکی وێبەوە.\n\nکات و شێواز:\nکۆرسەکە بۆ 12 هەفتە دانراوە. هەر وانەیەک تاقیکردنەوەیەکی پێش وانە و یەکێکی دوای وانەی هەیە؛ سەرجەم 52 تاقیکردنەوەن و هەریەکەیان سێ پرسیارە. وانەکان ڕوونکردنەوەی نووسراو، چارەسەر و ئەرکیان تێدایە و هەندێکیان ڤیدیۆی کورتیشیان هەیە. زۆرێک لە وانەکان بە زمانی ئاڕ (R)یش هەن. هەموو کۆرسەکەش وەک پی‌دی‌ئێف دادەبەزێت. خوێندنی وانەکان نە پارەی دەوێت و نە هەژمار. کۆرسەکە بە ئینگلیزییە و وەرگێڕانی فارسی، عەرەبی و تورکیی هەیە، بەڵام وەرگێڕانی کوردیی نییە؛ دەتوانیت دوگمەی وەرگێڕانی وێبگەڕەکەت بەکار بهێنیت.\n\nچۆن دەست پێ دەکەیت؟ (هەژمار پێویست نییە)\n1. بچۆ github.com/microsoft/ML-For-Beginners.\n2. لە خشتەی وانەکاندا وانەی 01 (Introduction to machine learning) بکەرەوە.\n3. بۆ ئەوەی خۆت کۆدەکان بنووسیت، بە هەژماری گیتهەب دوگمەی Fork دابگرە.\n\nهەنگاوی دواتر: مایکرۆسۆفت پێشنیار دەکات ئەم کۆرسە لەگەڵ کۆرسی «زانستی داتا بۆ سەرەتاکاران» (Data Science for Beginners) بخوێنیت.\n\nتاقی بکەوە: ئەمڕۆ تاقیکردنەوەی پێش وانەی یەکەم بکە و بزانە وەڵامی چەند پرسیار دەزانیت.\n\n#فێربوونی_ماشین #ژیریی_دەستکرد #یادگیری_ماشین #پایتون #هوش_مصنوعی",
+   "telegram": "🎓.\nمایکرۆسۆفت (Microsoft) کۆرسێکی 26 وانەیی بە ناوی «فێربوونی ماشین بۆ سەرەتاکاران» (ML for Beginners) لە گیتهەب (GitHub) داناوە. ئەمە ئەو هەنگاوەیە کە دوای کۆرسی «ژیریی دەستکرد بۆ سەرەتاکاران» باسمان کرد: لێرەدا فێربوونی ماشینی کلاسیک بە پایتۆن (Python) و کتێبخانەی سایکیت لێرن (Scikit-learn) فێر دەبیت. فێربوونی قووڵ لەم کۆرسەدا نییە.\n\nچی فێر دەبیت؟\nوانەکان بە بنەما و مێژووی فێربوونی ماشین و دادپەروەری لە مۆدێلەکاندا دەست پێ دەکەن. پاشان لەسەر داتای ڕاستەقینەی وڵاتە جیاوازەکان کار دەکەیت: نرخی کولەکە لە ئەمریکای باکوور پێشبینی دەکەیت، خواردنی ئاسیایی و هیندی پۆلێن دەکەیت و گۆرانییەکانی نەیجیریا دەکەیتە چەند گرووپێک. دواتر دەگەیتە تێگەیشتنی کۆمپیوتەر لە زمانی مرۆڤ (NLP)، پێشبینیی بەکارهێنانی کارەبا و فێربوون بە خەڵات و سزا (Reinforcement learning). لە وانەی 9دا مۆدێلەکەت دەخەیتە ناو ئەپێکی وێبەوە.\n\nکات و شێواز:\nکۆرسەکە بۆ 12 هەفتە دانراوە. هەر وانەیەک تاقیکردنەوەیەکی پێش وانە و یەکێکی دوای وانەی هەیە؛ سەرجەم 52 تاقیکردنەوەن و هەریەکەیان سێ پرسیارە. وانەکان ڕوونکردنەوەی نووسراو، چارەسەر و ئەرکیان تێدایە و هەندێکیان ڤیدیۆی کورتیشیان هەیە. زۆرێک لە وانەکان بە زمانی ئاڕ (R)یش هەن. هەموو کۆرسەکەش وەک پی‌دی‌ئێف دادەبەزێت. خوێندنی وانەکان نە پارەی دەوێت و نە هەژمار. کۆرسەکە بە ئینگلیزییە و وەرگێڕانی فارسی، عەرەبی و تورکیی هەیە، بەڵام وەرگێڕانی کوردیی نییە؛ دەتوانیت دوگمەی وەرگێڕانی وێبگەڕەکەت بەکار بهێنیت.\n\nهەنگاوی دواتر: مایکرۆسۆفت پێشنیار دەکات ئەم کۆرسە لەگەڵ کۆرسی «زانستی داتا بۆ سەرەتاکاران» (Data Science for Beginners) بخوێنیت.\n\nتاقی بکەوە: ئەمڕۆ تاقیکردنەوەی پێش وانەی یەکەم بکە و بزانە وەڵامی چەند پرسیار دەزانیت.",
+   "layout": "panel",
+   "look": "d"
+  },
+  {
+   "slug": "course-microsoft-ml-for-beginners",
+   "category": "learn",
+   "subject": "course",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: Microsoft / GitHub",
+    "source": "https://github.com/microsoft/ML-For-Beginners/tree/main/1-Introduction",
+    "pos": "50% 50%"
+   },
+   "source_url": "https://github.com/microsoft/ML-For-Beginners",
+   "source_name_orig": "Microsoft",
+   "lang": "kmr",
+   "source_name": "Microsoft",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Microsoft di kurseke 26 dersî de fêrbûna makîneyê hîn dike",
+   "points": [
+    "Pêşbînî, dabeşkirin û komkirina daneyan rave dike",
+    "Her ders bi testeke kurt dest pê dike",
+    "Xwendina dersan tu hesabî naxwaze"
+   ],
+   "slides": [
+    {
+     "title": "Di dersan de tu çi dikî?",
+     "photo": {
+      "file": "photos/02.jpg",
+      "credit": "Photo: Microsoft / GitHub",
+      "source": "https://github.com/microsoft/ML-For-Beginners/tree/main/5-Clustering"
+     },
+     "points": [
+      "Li Amerîkaya Bakur bihayê kundiran pêşbînî dikî",
+      "Xwarinên asyayî û hindî li gorî cureyan dabeş dikî",
+      "Stranên Nîjeryayê dikî çend kom"
+     ]
+    },
+    {
+     "title": "Plana xwendinê",
+     "photo": {
+      "file": "photos/03.jpg",
+      "credit": "Photo: Microsoft / GitHub",
+      "source": "https://github.com/microsoft/ML-For-Beginners/tree/main/7-TimeSeries"
+     },
+     "points": [
+      "Dema kursê 12 hefte ye",
+      "52 testên sê pirsî tê de hene",
+      "Wergera wê ya farisî, erebî û tirkî heye"
+     ]
+    },
+    {
+     "title": "Tu çawa dest pê dikî?",
+     "photo": {
+      "file": "photos/04.jpg",
+      "credit": "Photo: Microsoft / GitHub",
+      "source": "https://github.com/microsoft/ML-For-Beginners/tree/main/6-NLP"
+     },
+     "points": [
+      "Rûpela kursê li GitHubê veke",
+      "Ji dersa yekem dest pê bike",
+      "Berî her dersê testa kurt bike"
+     ]
+    }
+   ],
+   "caption": "🎓.\nMicrosoft li ser GitHubê kurseke bi 26 dersan bi navê «ML for Beginners» (Fêrbûna Makîneyê ji bo Destpêkeran) daniye. Ev ew gav e ku me piştî kursa «AI for Beginners» behs kiribû: li vir tu bi Python û pirtûkxaneya Scikit-learn fêrbûna makîneyê ya klasîk hîn dibî. Fêrbûna kûr di vê kursê de tune ye.\n\nTu çi hîn dibî?\nDers bi bingeh û dîroka fêrbûna makîneyê û dadperweriya modelan dest pê dikin. Paşê tu bi daneyên rastîn ên welatên cuda dixebitî: li Amerîkaya Bakur bihayê kundiran pêşbînî dikî, xwarinên asyayî û hindî li gorî cureyan dabeş dikî û stranên Nîjeryayê dikî çend kom. Piştre tu digihîjî têgihîştina komputerê ya zimanê mirovan (NLP), pêşbîniya bikaranîna elektrîkê û fêrbûna bi xelat û cezayê (Reinforcement learning). Di dersa 9an de tu modela xwe dixî nav sepaneke malperê.\n\nDem û awa:\nKurs ji bo 12 hefteyan hatiye plankirin. Her dersê testek berî dersê û yek piştî dersê heye; bi tevahî 52 test in û her yek sê pirs e. Di dersan de ravekirina nivîskî, çareserî û erk hene û hin ders vîdyoyên kurt jî hene. Gelek ders bi zimanê R jî hene. Tevahiya kursê wekî PDF jî tê daxistin. Ji bo xwendina dersan ne pere lazim e, ne jî hesab. Kurs bi îngilîzî ye û wergera wê ya farisî, erebî û tirkî heye, lê wergera kurdî tune ye; tu dikarî bişkoka wergerê ya geroka xwe bi kar bînî.\n\nTu çawa dest pê dikî? (Hesab ne pêwîst e)\n1. Here github.com/microsoft/ML-For-Beginners.\n2. Di tabloya dersan de dersa 01ê (Introduction to machine learning) veke.\n3. Ji bo ku tu bi xwe kodan binivîsî, bi hesabê GitHubê bişkoka Fork bitikîne.\n\nGava piştî vê: Microsoft pêşniyar dike ku tu vê kursê bi kursa «Data Science for Beginners» re bixwînî.\n\nBiceribîne: Îro testa berî dersa yekem bike û binêre tu bersiva çend pirsan dizanî.\n\n#JîriyaÇêkirî #FêrbûnaMakîneyê #YapayZeka #MakineÖğrenmesi #Python",
+   "telegram": "🎓.\nMicrosoft li ser GitHubê kurseke bi 26 dersan bi navê «ML for Beginners» (Fêrbûna Makîneyê ji bo Destpêkeran) daniye. Ev ew gav e ku me piştî kursa «AI for Beginners» behs kiribû: li vir tu bi Python û pirtûkxaneya Scikit-learn fêrbûna makîneyê ya klasîk hîn dibî. Fêrbûna kûr di vê kursê de tune ye.\n\nTu çi hîn dibî?\nDers bi bingeh û dîroka fêrbûna makîneyê û dadperweriya modelan dest pê dikin. Paşê tu bi daneyên rastîn ên welatên cuda dixebitî: li Amerîkaya Bakur bihayê kundiran pêşbînî dikî, xwarinên asyayî û hindî li gorî cureyan dabeş dikî û stranên Nîjeryayê dikî çend kom. Piştre tu digihîjî têgihîştina komputerê ya zimanê mirovan (NLP), pêşbîniya bikaranîna elektrîkê û fêrbûna bi xelat û cezayê (Reinforcement learning). Di dersa 9an de tu modela xwe dixî nav sepaneke malperê.\n\nDem û awa:\nKurs ji bo 12 hefteyan hatiye plankirin. Her dersê testek berî dersê û yek piştî dersê heye; bi tevahî 52 test in û her yek sê pirs e. Di dersan de ravekirina nivîskî, çareserî û erk hene û hin ders vîdyoyên kurt jî hene. Gelek ders bi zimanê R jî hene. Tevahiya kursê wekî PDF jî tê daxistin. Ji bo xwendina dersan ne pere lazim e, ne jî hesab. Kurs bi îngilîzî ye û wergera wê ya farisî, erebî û tirkî heye, lê wergera kurdî tune ye; tu dikarî bişkoka wergerê ya geroka xwe bi kar bînî.\n\nGava piştî vê: Microsoft pêşniyar dike ku tu vê kursê bi kursa «Data Science for Beginners» re bixwînî.\n\nBiceribîne: Îro testa berî dersa yekem bike û binêre tu bersiva çend pirsan dizanî.",
+   "layout": "panel",
+   "look": "d"
+  }
+ ]
+}
