@@ -1,0 +1,56 @@
+{
+ "date": "2027-01-01",
+ "brand": "ai4k",
+ "account": "ai4k",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "1x-neo-home-robot-deliveries",
+   "subject": "news",
+   "category": "ai-news",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: 1x.tech",
+    "source": "https://www.1x.tech/discover/1x-2026-update"
+   },
+   "source_url": "https://www.1x.tech/discover/1x-delivery-update",
+   "source_name_orig": "1X Technologies",
+   "layout": "panel",
+   "look": "d",
+   "lang": "ckb",
+   "tag": "هەواڵی ژیریی دەستکرد",
+   "title": "یەکەم ڕۆبۆتە ماڵییەکانی نیۆ (NEO) گەیشتنە دەستی کڕیاران",
+   "points": [
+    "نیۆ شوێنەکە دەناسێت، فەرمان وەردەگرێت و کارەکە دەکات",
+    "ئیتر هیچ مرۆڤێک لە دوورەوە کۆنترۆڵی ناکات",
+    "پەرەپێدەران لە 2027دا و خەڵکی تر دواتر وەریدەگرن"
+   ],
+   "source_name": "وان ئێکس (1X)",
+   "caption": "🤖.\nکۆمپانیای ئەمریکیی وان ئێکس (1X) لە 29ی دیسەمبەردا ڕایگەیاند کە گەیاندنی ڕۆبۆتی ماڵیی نیۆ (NEO) دەستی پێ کردووە. یەکەم ڕۆبۆتەکان لەم مانگەدا لە ناوچەی سان فرانسیسکۆ گەیشتنە دەستی هاوڕێ و کەسوکاری کارمەندانی کۆمپانیاکە، کە پێشتر داوایان کردبوو. ژمارەی ڕۆبۆتەکان ئاشکرا نەکراوە.\n\nچی نوێیە؟\n• نیۆ ڕۆبۆتێکی مرۆڤئاسایە، واتە وەک مرۆڤ سەر و دەست و قاچی هەیە.\n• کۆمپانیاکە دەڵێت ئێستا بە تەواوی خۆی کار دەکات: دەچێتە شوێنێکی نوێ، نەخشەی ئەو شوێنە دروست دەکات، مرۆڤ و شتەکان دەناسێت، قسە دەکات، فەرمان وەردەگرێت و هەوڵی ئەنجامدانی کارەکە دەدات.\n• کۆنترۆڵکردنی لە دوورەوە لەلایەن مرۆڤەوە لە بەرهەمەکە لابرا. ژیریی دەستکردەکەی لەناو خودی ڕۆبۆتەکەدا کار دەکات، نەک لە ئینتەرنێتەوە.\n• دەستەکانی هەست بە پەستان و خلیسکانی شتەکان دەکەن.\n\nدواتر چی؟\nلە 2027دا پەرەپێدەرانی نەرمامراز وەریدەگرن، سەرەتا لە ناوچەی سان فرانسیسکۆ و پاشان لە لۆس ئەنجلس. کاتی گەیاندنی بۆ هەموو خەڵک هێشتا دیاری نەکراوە. لە ماڵپەڕی کۆمپانیاکەدا بەشداریی مانگانەی 499 دۆلارە و 200 دۆلار پێشەکی وەردەگیرێت، کە دەگەڕێتەوە.\n\nبۆچی گرنگە؟\nئەمە نیشانی دەدات کە ژیریی دەستکرد خەریکە لە ناو شاشەوە دێتە ناو ماڵ و کاری ڕۆژانە. بەڵام کۆمپانیاکە خۆی دەڵێت سەرکەوتنی ڕۆبۆتەکە هێشتا بە پێی قورسیی کارەکە و شوێنەکە دەگۆڕێت. ئەمە تەنها یەکەم هەنگاوە و ڕۆبۆتەکە ئێستا تەنها لە کالیفۆرنیا دەگەیەنرێت.\n\n#ژیریی_دەستکرد #هوش_مصنوعی #ڕۆبۆتی_ماڵ #ربات_خانگی #ربات_انسان_نما"
+  },
+  {
+   "slug": "1x-neo-home-robot-deliveries",
+   "subject": "news",
+   "category": "ai-news",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: 1x.tech",
+    "source": "https://www.1x.tech/discover/1x-2026-update"
+   },
+   "source_url": "https://www.1x.tech/discover/1x-delivery-update",
+   "source_name_orig": "1X Technologies",
+   "layout": "panel",
+   "look": "d",
+   "lang": "kmr",
+   "tag": "Nûçeyên Jîriya Çêkirî",
+   "title": "Yekem robotên malê yên NEO gihîştin destê kiryaran",
+   "points": [
+    "NEO cih nas dike, fermanan digire û karan dike",
+    "Êdî tu mirov ji dûr ve wî kontrol nake",
+    "Pêşdebir di 2027an de û yên din paşê werdigirin"
+   ],
+   "source_name": "1X",
+   "caption": "🤖.\nŞirketa Amerîkî 1X di 29ê Dîsêmbir de ragihand ku radestkirina robotê malê NEO dest pê kiriye. Yekem robot vê mehê li derdora San Franciscoyê gihîştin destê heval û malbatên karmendên şirketê, ku berê ew siparîş kiribûn. Hejmara robotan nehatiye eşkerekirin.\n\nÇi nû ye?\n• NEO robotek bi şiklê mirov e: wek mirovan serê wî, destên wî û lingên wî hene.\n• Şirket dibêje niha bi tevahî bi serê xwe dixebite: dikeve cihekî nû, nexşeya wî cihî çêdike, mirov û tiştan nas dike, diaxive, fermanan digire û hewl dide karê xwestî bike.\n• Kontrolkirina ji dûr ve ya bi destê mirovan ji berhemê hat rakirin. Jîriya çêkirî di nav robotê bi xwe de dixebite, ne li ser înternetê.\n• Destên wî hest bi zext û şemitîna tiştan dikin.\n\nPaşê çi heye?\nDi 2027an de pêşdebirên nivîsbariyê wî werdigirin, pêşî li derdora San Franciscoyê û paşê li Los Angelesê. Dema radestkirinê ji bo hemû xelkê hê nehatiye diyarkirin. Li ser malpera şirketê abonetiya mehane 499 dolar e û 200 dolar pêşwext tên girtin, ku paşde tên dayîn.\n\nÇima girîng e?\nEv nîşan dide ku jîriya çêkirî ji nav ekranan derdikeve û dikeve nav mal û karên rojane. Lê şirket bi xwe dibêje serkeftina robotê hê li gorî zehmetiya kar û cihî diguhere. Ev tenê gava yekem e û robot niha tenê li Kalîforniyayê tê radestkirin.\n\n#JîriyaÇêkirî #RobotênMalê #YapayZeka #EvRobotu #İnsansıRobot"
+  }
+ ]
+}
