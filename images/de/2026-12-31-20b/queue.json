@@ -1,9 +1,11 @@
 {
  "page": "de",
  "form": "carousel",
- "state": "publishing",
+ "state": "published",
  "slug": "resturlaub-2026-verfall-31-maerz-bag-guide",
  "added": "2026-12-31T20:49:45+00:00",
  "first": false,
- "until": null
+ "until": null,
+ "published_at": "2027-01-02T10:11:35+00:00",
+ "permalink": "https://www.instagram.com/p/DhsIcVzDbGK/"
 }
