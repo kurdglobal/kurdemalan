@@ -1,0 +1,94 @@
+{
+ "video": "01-bargeld-obergrenze-10000-euro.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "frame",
+ "theme": "brick",
+ "move": "wipe",
+ "music": {
+  "mood": "tense",
+  "seed": 10213
+ },
+ "source": "dihk.de",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/s1.jpg",
+   "pos": "40% 50%",
+   "credit": "inside-digital.de",
+   "t": "لە جوولای 2027ەوە *10,000 یۆرۆ* سنوورە",
+   "b": "بۆ پارەدانی نەختینە بە دووکان و کۆمپانیاکان",
+   "kmr": {
+    "t": "Ji Cûlaya 2027an ve *10,000 euro* sînor e",
+    "b": "Ji bo dayîna pereyê nexd bi dikan û şirketan"
+   }
+  },
+  {
+   "photo": "photos/s2.jpg",
+   "pos": "50% 50%",
+   "credit": "netzwelt.de",
+   "t": "سنوورەکە *کێ دەگرێتەوە*؟",
+   "l": [
+    "ئەوانەی کاڵا دەفرۆشن",
+    "ئەوانەی خزمەت پێشکەش دەکەن"
+   ],
+   "mark": "ok",
+   "p": "لە 10ی جوولای 2027ەوە",
+   "kmr": {
+    "t": "Sînor *kê digire*?",
+    "l": [
+     "Kesên ku kelûpelan difiroşin",
+     "Kesên ku xizmetê pêşkêş dikin"
+    ],
+    "p": "Ji 10ê Cûlay 2027an ve"
+   }
+  },
+  {
+   "photo": "photos/s3.jpg",
+   "pos": "50% 50%",
+   "credit": "vol.at",
+   "t": "لە *نێوان خەڵکدا* ئازادە",
+   "b": "پارەدانی تایبەتیی نێوان دوو کەس ناگرێتەوە",
+   "kmr": {
+    "t": "*Di navbera xelkê de* azad e",
+    "b": "Dayîna taybet a navbera du kesan nagire"
+   }
+  },
+  {
+   "photo": "photos/s4.jpg",
+   "pos": "50% 50%",
+   "credit": "stuttgarter-zeitung.de",
+   "t": "دابەشکردنی پارە *سوودی نییە*",
+   "b": "پارەدانە پەیوەندیدارەکان پێکەوە حساب دەکرێن",
+   "p": "نموونە: دوو جار 6,000 یۆرۆ بۆ یەک کڕین",
+   "kmr": {
+    "t": "Parvekirina pereyan *kêr nayê*",
+    "b": "Dayînên girêdayî hev bi hev re têne hesabkirin",
+    "p": "Mînak: du caran 6,000 euro ji bo yek kirînê"
+   }
+  },
+  {
+   "photo": "photos/s5.jpg",
+   "pos": "50% 50%",
+   "credit": "teltarif.de",
+   "t": "وڵاتان دەتوانن *سنووری نزمتر* دابنێن",
+   "b": "یاسای دژە سپیکردنەوەی پارەی ئەورووپا ڕێگەی پێ دەدات",
+   "kmr": {
+    "t": "Welat dikarin *sînorê nizmtir* deynin",
+    "b": "Qanûna Ewropayê ya li dijî spîkirina pereyan rê dide"
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/s6.jpg",
+   "pos": "50% 50%",
+   "credit": "berliner-kurier.de",
+   "t": "ئێوە کڕینی گەورە بە نەختینە دەکەن یان بە بانک؟",
+   "b": "ئەزموونی خۆتان لە کۆمێنتدا بنووسن",
+   "kmr": {
+    "t": "Hûn kirînên mezin bi pereyê nexd dikin an bi bankê?",
+    "b": "Ezmûna xwe di şîroveyan de binivîsin"
+   }
+  }
+ ]
+}

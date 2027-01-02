@@ -1,0 +1,11 @@
+{
+ "page": "de",
+ "form": "reel",
+ "state": "waiting",
+ "slug": "bargeld-obergrenze-10000-euro-juli-2027-reel",
+ "added": "2027-01-02T12:47:40+00:00",
+ "first": false,
+ "until": null,
+ "branch": "claude/reel-media-q-de-2",
+ "sha256": "ae4e107c16ff58c7039862eea1a23f804d298911fef56861c87cd1a69bb3eb70"
+}
