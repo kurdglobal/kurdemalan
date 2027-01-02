@@ -1,0 +1,81 @@
+{
+ "video": "01-akku-austauschbar-februar-2027.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "panel",
+ "theme": "gold",
+ "move": "slide",
+ "music": {
+  "mood": "lift",
+  "seed": 10214
+ },
+ "source": "test.de",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/s1.jpg",
+   "pos": "55% 50%",
+   "credit": "inside-digital.de",
+   "t": "پاتریی ئامێر *بە دەستی بەکارهێنەر* دەگۆڕدرێت",
+   "b": "بۆ ئامێرە نوێیەکان لە فێبروەری 2027ەوە",
+   "kmr": {
+    "t": "Bataryaya amûran *bi destê bikarhêner* tê guhertin",
+    "b": "Ji bo amûrên nû ji Febrûwerî 2027an ve"
+   }
+  },
+  {
+   "photo": "photos/s2.jpg",
+   "pos": "40% 60%",
+   "credit": "borncity.com",
+   "t": "*کام ئامێرانە*؟",
+   "l": [
+    "گوێگر (هێدفۆن)",
+    "لاپتۆپ",
+    "دەسکی یاری (کۆنترۆڵەر)"
+   ],
+   "mark": "ok",
+   "kmr": {
+    "t": "*Kîjan amûr*?",
+    "l": [
+     "Guhlêk (headphone)",
+     "Laptop",
+     "Destika lîstikê (controller)"
+    ]
+   }
+  },
+  {
+   "photo": "photos/s3.jpg",
+   "pos": "55% 50%",
+   "credit": "infranken.de",
+   "t": "*ئامرازی ئاسایی* بەسە",
+   "b": "ئەگەر ئامرازی تایبەت پێویست بێت، کۆمپانیا دەبێت بێ پارە لەگەڵ ئامێرەکە بیدات",
+   "kmr": {
+    "t": "*Amûrên asayî* bes in",
+    "b": "Heke amûreke taybet hewce be, divê şirket wê bêpere bi amûrê re bide"
+   }
+  },
+  {
+   "photo": "photos/s4.jpg",
+   "pos": "50% 50%",
+   "credit": "borncity.com",
+   "t": "مۆبایل و تابلێت *جیاوازن*",
+   "b": "ئەگەر بەکارهێنەر نەتوانێت، دەبێت وەستای شارەزا پاترییەکە بگۆڕێت",
+   "kmr": {
+    "t": "Mobîl û tablet *cuda ne*",
+    "b": "Heke bikarhêner nikaribe, divê hosteyekî pispor bataryayê biguherîne"
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/s6.jpg",
+   "pos": "50% 50%",
+   "credit": "oekotest.de",
+   "t": "ئێوە تا ئێستا پاتریی مۆبایلی خۆتان گۆڕیوە؟",
+   "b": "ئەزموونی خۆتان لە کۆمێنتدا بنووسن",
+   "kmr": {
+    "t": "We heta niha bataryaya mobîla xwe guhertiye?",
+    "b": "Ezmûna xwe di şîroveyan de binivîsin"
+   }
+  }
+ ]
+}
