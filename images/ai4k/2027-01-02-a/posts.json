@@ -1,0 +1,156 @@
+{
+ "date": "2027-01-02",
+ "account": "ai4k",
+ "brand": "ai4k",
+ "posts": [
+  {
+   "slug": "course-anthropic-ai-fluency-students",
+   "category": "learn",
+   "subject": "course",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: ucc.ie",
+    "source": "https://www.ucc.ie/en/",
+    "pos": "50% 60%"
+   },
+   "source_url": "https://academy.claude.com/courses/ai-fluency-for-students",
+   "source_name_orig": "Claude Academy (Anthropic)",
+   "lang": "ckb",
+   "source_name": "ئەکادیمیای کلۆد",
+   "tag": "فێربوونی ژیریی دەستکرد",
+   "title": "کۆرسێکی خۆڕایی ئەنترۆپیک (Anthropic) بەکارهێنانی ژیریی دەستکرد لە خوێندندا فێری خوێندکاران دەکات",
+   "points": [
+    "لە 5 وانەدا ژیریی دەستکرد دەکاتە هاوڕێی خوێندن",
+    "بۆ سیڤی و چاوپێکەوتنی کاریش ڕێنمایی دەکات",
+    "نزیکەی 3 کاتژمێر دەخایەنێت و پارەی ناوێت"
+   ],
+   "signup": {
+    "url": "https://academy.claude.com/courses/ai-fluency-for-students",
+    "account": false,
+    "course_url": "https://academy.claude.com/courses/ai-fluency-for-students",
+    "ckb": [
+     "پەڕەی کۆرسەکە لە academy.claude.com بکەرەوە؛ هەژمار پێویست نییە.",
+     "دوگمەی Start course دابگرە.",
+     "بۆ پاشەکەوتکردنی پێشکەوتنەکەت، Sign in بکە."
+    ],
+    "kmr": [
+     "Rûpela kursê li academy.claude.com veke; hesab ne pêwîst e.",
+     "Bişkoka Start course bitikîne.",
+     "Ji bo ku pêşketina te were tomarkirin, Sign in bike."
+    ]
+   },
+   "slides": [
+    {
+     "title": "لە کۆرسەکەدا چی دەکەیت؟",
+     "photo": {
+      "file": "photos/02.jpg",
+      "credit": "Photo: academy.claude.com",
+      "source": "https://academy.claude.com/courses/ai-fluency-for-students"
+     },
+     "points": [
+      "داوا لە ژیریی دەستکرد دەکەیت پرسیارت لێ بکات",
+      "پێشکەوتنی خوێندنەکەت لە دەفتەرێکدا تۆمار دەکەیت",
+      "یاسای خۆت بۆ بەکارهێنانی ژیریی دەستکرد دادەنێیت"
+     ]
+    },
+    {
+     "title": "ئەوەی پێویستە بیزانیت",
+     "photo": {
+      "file": "photos/03.jpg",
+      "credit": "Photo: academy.claude.com",
+      "source": "https://academy.claude.com/courses/ai-fluency-for-students"
+     },
+     "points": [
+      "کۆرسەکە بە ئینگلیزییە",
+      "نموونەکان بە کلۆدن، بەڵام هەر چەتبۆتێک دەبێت",
+      "لە کۆتاییدا نیشانەی تەواوکردن هەیە"
+     ]
+    },
+    {
+     "title": "چۆن دەست پێ دەکەیت؟",
+     "photo": {
+      "file": "photos/04.jpg",
+      "credit": "Photo: academy.claude.com",
+      "source": "https://academy.claude.com/courses/ai-fluency-for-students"
+     },
+     "points": [
+      "بچۆ academy.claude.com",
+      "لە پەڕەی کۆرسەکەدا Start course دابگرە",
+      "بۆ پاشەکەوتکردنی پێشکەوتنەکەت Sign in بکە"
+     ]
+    }
+   ],
+   "caption": "🎓.\nئەنترۆپیک (Anthropic)، کۆمپانیای دروستکەری کلۆد (Claude)، کۆرسێکی خۆڕایی بە ناوی «AI Fluency for students» بۆ خوێندکاران داناوە. کۆرسەکە لەگەڵ دوو مامۆستای زانکۆ ئامادە کراوە: جۆزێف فێلەر (Joseph Feller) لە زانکۆی کۆلێجی کۆرک (University College Cork) لە ئیرلەندا و ڕیک داکان (Rick Dakan) لە کۆلێجی ڕینگلینگ (Ringling College) لە ئەمریکا. ئامانجی کۆرسەکە ئەوەیە خوێندکار ژیریی دەستکرد بۆ فێربوون بەکار بهێنێت، نەک بۆ ئەوەی ئەرکەکانی لە جیاتی ئەو بکات.\n\nچی فێر دەبیت؟\n- چوار بنەمای کارکردن لەگەڵ ژیریی دەستکرد (4D): سپاردنی کار (Delegation)، ڕوونکردنەوەی داواکە (Description)، هەڵسەنگاندنی وەڵامەکە (Discernment) و بەرپرسیارێتی (Diligence).\n- ژیریی دەستکرد دەکەیتە هاوڕێی خوێندن: وانەت بۆ ڕوون دەکاتەوە و پرسیارت لێ دەکات، تۆش پێشکەوتنی خۆت لە دەفتەرێکدا تۆمار دەکەیت.\n- بۆ کار: لێکۆڵینەوە لە پیشەکان، باشترکردنی سیڤی و ڕاهێنان لەسەر چاوپێکەوتنی کار.\n- لە کۆتاییدا یاسای خۆت دادەنێیت: کەی ژیریی دەستکرد بەکار دەهێنیت، چۆن ئەوە ئاشکرا دەکەیت و کام تواناییانەی خۆت بە زیندوویی دەهێڵیتەوە.\n\nکات و نرخ:\nکۆرسەکە 5 وانەیە و نزیکەی 3 کاتژمێر دەخایەنێت. خۆڕاییە و لە کۆتاییدا تاقیکردنەوەیەکی کورت و نیشانەی تەواوکردنی هەیە. نموونەکان بە کلۆدن، بەڵام هەر چەتبۆتێکی تریش بەکار بهێنیت دەبێت. کۆرسەکە بە ئینگلیزییە؛ دەتوانیت دوگمەی وەرگێڕانی وێبگەڕەکەت بەکار بهێنیت.\n\nچۆن دەست پێ دەکەیت؟ (هەژمار پێویست نییە)\n1. بچۆ academy.claude.com و کۆرسی AI Fluency for students بکەرەوە.\n2. دوگمەی Start course دابگرە.\n3. بۆ پاشەکەوتکردنی پێشکەوتنەکەت، Sign in بکە.\n\nپێش ئەم کۆرسە: ئەنترۆپیک پێشنیار دەکات کۆرسی «AI Fluency: Framework & Foundations» بخوێنیت، کە لە 10ی دیسەمبەردا لێرە باسمان کرد.\n\nتاقی بکەوە: ئەمڕۆ داوا لە چەتبۆتێک بکە لەسەر یەکێک لە وانەکانت سێ پرسیارت لێ بکات، نەک وەڵامەکەت بداتێ.\n\n#ژیریی_دەستکرد #خوێندکاران #فێربوون #هوش_مصنوعی #آموزش_هوش_مصنوعی",
+   "telegram": "🎓.\nئەنترۆپیک (Anthropic)، کۆمپانیای دروستکەری کلۆد (Claude)، کۆرسێکی خۆڕایی بە ناوی «AI Fluency for students» بۆ خوێندکاران داناوە. کۆرسەکە لەگەڵ دوو مامۆستای زانکۆ ئامادە کراوە: جۆزێف فێلەر (Joseph Feller) لە زانکۆی کۆلێجی کۆرک (University College Cork) لە ئیرلەندا و ڕیک داکان (Rick Dakan) لە کۆلێجی ڕینگلینگ (Ringling College) لە ئەمریکا. ئامانجی کۆرسەکە ئەوەیە خوێندکار ژیریی دەستکرد بۆ فێربوون بەکار بهێنێت، نەک بۆ ئەوەی ئەرکەکانی لە جیاتی ئەو بکات.\n\nچی فێر دەبیت؟\n- چوار بنەمای کارکردن لەگەڵ ژیریی دەستکرد (4D): سپاردنی کار (Delegation)، ڕوونکردنەوەی داواکە (Description)، هەڵسەنگاندنی وەڵامەکە (Discernment) و بەرپرسیارێتی (Diligence).\n- ژیریی دەستکرد دەکەیتە هاوڕێی خوێندن: وانەت بۆ ڕوون دەکاتەوە و پرسیارت لێ دەکات، تۆش پێشکەوتنی خۆت لە دەفتەرێکدا تۆمار دەکەیت.\n- بۆ کار: لێکۆڵینەوە لە پیشەکان، باشترکردنی سیڤی و ڕاهێنان لەسەر چاوپێکەوتنی کار.\n- لە کۆتاییدا یاسای خۆت دادەنێیت: کەی ژیریی دەستکرد بەکار دەهێنیت، چۆن ئەوە ئاشکرا دەکەیت و کام تواناییانەی خۆت بە زیندوویی دەهێڵیتەوە.\n\nکات و نرخ:\nکۆرسەکە 5 وانەیە و نزیکەی 3 کاتژمێر دەخایەنێت. خۆڕاییە و لە کۆتاییدا تاقیکردنەوەیەکی کورت و نیشانەی تەواوکردنی هەیە. نموونەکان بە کلۆدن، بەڵام هەر چەتبۆتێکی تریش بەکار بهێنیت دەبێت. کۆرسەکە بە ئینگلیزییە؛ دەتوانیت دوگمەی وەرگێڕانی وێبگەڕەکەت بەکار بهێنیت.\n\nپێش ئەم کۆرسە: ئەنترۆپیک پێشنیار دەکات کۆرسی «AI Fluency: Framework & Foundations» بخوێنیت، کە لە 10ی دیسەمبەردا لێرە باسمان کرد.\n\nتاقی بکەوە: ئەمڕۆ داوا لە چەتبۆتێک بکە لەسەر یەکێک لە وانەکانت سێ پرسیارت لێ بکات، نەک وەڵامەکەت بداتێ.",
+   "layout": "panel",
+   "look": "d"
+  },
+  {
+   "slug": "course-anthropic-ai-fluency-students",
+   "category": "learn",
+   "subject": "course",
+   "photo": {
+    "file": "photos/01.jpg",
+    "credit": "Photo: ucc.ie",
+    "source": "https://www.ucc.ie/en/",
+    "pos": "50% 60%"
+   },
+   "source_url": "https://academy.claude.com/courses/ai-fluency-for-students",
+   "source_name_orig": "Claude Academy (Anthropic)",
+   "lang": "kmr",
+   "source_name": "Claude Academy",
+   "tag": "Fêrbûna Jîriya Çêkirî",
+   "title": "Kurseke belaş a Anthropicê bikaranîna Jîriya Çêkirî di xwendinê de hînî xwendekaran dike",
+   "points": [
+    "Di 5 dersan de jîriya çêkirî dike hevalê xwendinê",
+    "Ji bo CV û hevpeyvîna kar jî rê nîşan dide",
+    "Nêzî 3 saetan dikişîne û pere naxwaze"
+   ],
+   "slides": [
+    {
+     "title": "Di kursê de tu çi dikî?",
+     "photo": {
+      "file": "photos/02.jpg",
+      "credit": "Photo: academy.claude.com",
+      "source": "https://academy.claude.com/courses/ai-fluency-for-students"
+     },
+     "points": [
+      "Ji jîriya çêkirî dixwazî ku pirsan ji te bike",
+      "Pêşketina xwendina xwe di defterekê de tomar dikî",
+      "Qaîdeyên xwe yên bikaranîna jîriya çêkirî datînî"
+     ]
+    },
+    {
+     "title": "Tiştên ku divê tu bizanî",
+     "photo": {
+      "file": "photos/03.jpg",
+      "credit": "Photo: academy.claude.com",
+      "source": "https://academy.claude.com/courses/ai-fluency-for-students"
+     },
+     "points": [
+      "Kurs bi îngilîzî ye",
+      "Mînak bi Claude in, lê her chatbotek dibe",
+      "Di dawiyê de nîşana temamkirinê heye"
+     ]
+    },
+    {
+     "title": "Tu çawa dest pê dikî?",
+     "photo": {
+      "file": "photos/04.jpg",
+      "credit": "Photo: academy.claude.com",
+      "source": "https://academy.claude.com/courses/ai-fluency-for-students"
+     },
+     "points": [
+      "Here academy.claude.com",
+      "Di rûpela kursê de Start course bitikîne",
+      "Ji bo tomarkirina pêşketinê Sign in bike"
+     ]
+    }
+   ],
+   "caption": "🎓.\nAnthropic, şirketa ku Claude çêkiriye, ji bo xwendekaran kurseke belaş bi navê «AI Fluency for students» amade kiriye. Kurs bi du mamosteyên zanîngehê re hatiye amadekirin: Joseph Feller ji University College Corkê li Îrlandayê û Rick Dakan ji Ringling Collegeê li Amerîkayê. Armanca kursê ew e ku xwendekar jîriya çêkirî ji bo fêrbûnê bi kar bîne, ne ku ew karên wî li şûna wî bike.\n\nTu çi hîn dibî?\n- Çar bingehên xebata bi jîriya çêkirî re (4D): spartina kar (Delegation), ravekirina daxwazê (Description), nirxandina bersivê (Discernment) û berpirsiyarî (Diligence).\n- Tu jîriya çêkirî dikî hevalê xwendinê: dersan ji te re rave dike û pirsan ji te dike, tu jî pêşketina xwe di defterekê de tomar dikî.\n- Ji bo kar: lêkolîna li ser pîşeyan, baştirkirina CVyê û amadebûna ji bo hevpeyvîna kar.\n- Di dawiyê de tu qaîdeyên xwe datînî: tu kengî jîriya çêkirî bi kar tînî, tu vê çawa eşkere dikî û kîjan jêhatîbûnên xwe zindî dihêlî.\n\nDem û biha:\nKurs 5 ders e û nêzî 3 saetan dikişîne. Belaş e û di dawiyê de testeke kurt û nîşana temamkirinê heye. Mînak bi Claude in, lê bi her chatbotekî din jî dibe. Kurs bi îngilîzî ye; tu dikarî bişkoka wergerê ya geroka xwe bi kar bînî.\n\nTu çawa dest pê dikî? (Hesab ne pêwîst e)\n1. Here academy.claude.com û kursa AI Fluency for students veke.\n2. Bişkoka Start course bitikîne.\n3. Ji bo ku pêşketina te were tomarkirin, Sign in bike.\n\nBerî vê kursê: Anthropic pêşniyar dike ku tu kursa «AI Fluency: Framework & Foundations» bixwînî; me di 10ê Dîsêmbir de li vir behsa wê kiribû.\n\nBiceribîne: Îro ji chatbotekê bixwaze ku li ser yek ji dersên te sê pirsan ji te bike, ne ku bersivê bide te.\n\n#JîriyaÇêkirî #Xwendekar #Fêrbûn #YapayZeka #Eğitim",
+   "telegram": "🎓.\nAnthropic, şirketa ku Claude çêkiriye, ji bo xwendekaran kurseke belaş bi navê «AI Fluency for students» amade kiriye. Kurs bi du mamosteyên zanîngehê re hatiye amadekirin: Joseph Feller ji University College Corkê li Îrlandayê û Rick Dakan ji Ringling Collegeê li Amerîkayê. Armanca kursê ew e ku xwendekar jîriya çêkirî ji bo fêrbûnê bi kar bîne, ne ku ew karên wî li şûna wî bike.\n\nTu çi hîn dibî?\n- Çar bingehên xebata bi jîriya çêkirî re (4D): spartina kar (Delegation), ravekirina daxwazê (Description), nirxandina bersivê (Discernment) û berpirsiyarî (Diligence).\n- Tu jîriya çêkirî dikî hevalê xwendinê: dersan ji te re rave dike û pirsan ji te dike, tu jî pêşketina xwe di defterekê de tomar dikî.\n- Ji bo kar: lêkolîna li ser pîşeyan, baştirkirina CVyê û amadebûna ji bo hevpeyvîna kar.\n- Di dawiyê de tu qaîdeyên xwe datînî: tu kengî jîriya çêkirî bi kar tînî, tu vê çawa eşkere dikî û kîjan jêhatîbûnên xwe zindî dihêlî.\n\nDem û biha:\nKurs 5 ders e û nêzî 3 saetan dikişîne. Belaş e û di dawiyê de testeke kurt û nîşana temamkirinê heye. Mînak bi Claude in, lê bi her chatbotekî din jî dibe. Kurs bi îngilîzî ye; tu dikarî bişkoka wergerê ya geroka xwe bi kar bînî.\n\nBerî vê kursê: Anthropic pêşniyar dike ku tu kursa «AI Fluency: Framework & Foundations» bixwînî; me di 10ê Dîsêmbir de li vir behsa wê kiribû.\n\nBiceribîne: Îro ji chatbotekê bixwaze ku li ser yek ji dersên te sê pirsan ji te bike, ne ku bersivê bide te.",
+   "layout": "panel",
+   "look": "d"
+  }
+ ]
+}
