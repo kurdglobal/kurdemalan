@@ -1,0 +1,120 @@
+{
+ "video": "01-bc-tenant-deposit-return-15-days.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "panel",
+ "theme": "pacific",
+ "move": "slide",
+ "music": {
+  "mood": "hope",
+  "seed": 3217
+ },
+ "source": "Government of B.C.",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/1.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "خاوەن ماڵ لە بی‌سی دەبێت لە *15 ڕۆژدا* بارمتەی کرێچی بگەڕێنێتەوە",
+   "b": "ئەگەر هیچ کێشەیەک نەبێت",
+   "kmr": {
+    "t": "Li British Columbiayê xwediyê xanî divê depozîtoyê di *15 rojan* de vegerîne",
+    "b": "Eger tu pirsgirêk tune be"
+   }
+  },
+  {
+   "photo": "photos/2.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "بارمتە *چەندە*؟",
+   "l": [
+    "لانی زۆر نیوەی کرێی مانگێک",
+    "بارمتەی ئاژەڵی ماڵیش هەمان سنووری هەیە"
+   ],
+   "kmr": {
+    "t": "Depozîto *çiqas* e?",
+    "l": [
+     "Herî zêde nîvê kirêya mehekê",
+     "Ji bo depozîtoya heywanên malê jî heman sînor e"
+    ]
+   }
+  },
+  {
+   "photo": "photos/3.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "*ناونیشانی نوێ* بە نووسین",
+   "b": "کرێچی ناونیشانی نوێی خۆی بە نووسراوی دەداتە خاوەن ماڵ",
+   "p": "تا ساڵێک دوای کۆتایی کرێ",
+   "kmr": {
+    "t": "*Navnîşana nû* bi nivîskî",
+    "b": "Kirêdar navnîşana xwe ya nû bi nivîskî dide xwediyê xanî",
+    "p": "Heta salekê piştî dawiya kirêyê"
+   }
+  },
+  {
+   "photo": "photos/4.jpg",
+   "pos": "50% 50%",
+   "credit": "CTV News",
+   "t": "پشکنینی *کۆتایی* خانووەکە",
+   "l": [
+    "خاوەن ماڵ دوو کات پێشنیار دەکات",
+    "ئەگەر کرێچی ئامادە نەبێت، لەوانەیە مافی بارمتەی لەدەست بدات"
+   ],
+   "kmr": {
+    "t": "Kontrola *dawî* ya xaniyê",
+    "l": [
+     "Xwediyê xanî du deman pêşniyar dike",
+     "Eger kirêdar beşdar nebe, dibe ku mafê depozîtoyê winda bike"
+    ]
+   }
+  },
+  {
+   "photo": "photos/5.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "*بڕینی* پارە لە بارمتە",
+   "l": [
+    "تەنها بە ڕەزامەندیی نووسراوی کرێچی",
+    "یان خاوەن ماڵ داوای یەکلاکردنەوەی ناکۆکی دەکات"
+   ],
+   "kmr": {
+    "t": "*Birîna* pereyan ji depozîtoyê",
+    "l": [
+     "Tenê bi razîbûna nivîskî ya kirêdar",
+     "An xwediyê xanî serî li çareserkirina nakokiyê dide"
+    ]
+   }
+  },
+  {
+   "photo": "photos/6.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "ئەگەر نەگەڕێندرایەوە: *دوو هێندە*",
+   "l": [
+    "کرێچی 20 ڕۆژ دوای کۆتایی کرێ دەتوانێت داوای ڕاستەوخۆ بکات",
+    "لەوانەیە خاوەن ماڵ ناچار بکرێت دوو هێندەی بارمتەکە بدات"
+   ],
+   "kmr": {
+    "t": "Eger neyê vegerandin: *du qat*",
+    "l": [
+     "Kirêdar 20 roj piştî dawiya kirêyê dikare daxwaza rasterast bike",
+     "Dibe ku xwediyê xanî mecbûr bibe du qatê depozîtoyê bide"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/7.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "کاتی چوونە دەرەوە، بارمتەکەتان بە تەواوی وەرگرتووەتەوە؟",
+   "b": "ئەزموونی خۆتان لە کۆمێنتدا بنووسن",
+   "kmr": {
+    "t": "Dema derketinê, we depozîtoya xwe bi temamî paş standiye?",
+    "b": "Ezmûna xwe di şîroveyan de binivîsin"
+   }
+  }
+ ]
+}
