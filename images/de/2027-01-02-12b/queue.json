@@ -1,9 +1,11 @@
 {
  "page": "de",
  "form": "carousel",
- "state": "publishing",
+ "state": "published",
  "slug": "steuererklaerung-erstattung-1240-euro-frist-2027-guide",
  "added": "2027-01-02T12:47:37+00:00",
  "first": false,
- "until": null
+ "until": null,
+ "published_at": "2027-01-02T14:11:45+00:00",
+ "permalink": "https://www.instagram.com/p/Dhsj7b9GiLJ/"
 }
