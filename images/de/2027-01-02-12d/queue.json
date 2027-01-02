@@ -1,11 +1,13 @@
 {
  "page": "de",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "akku-austauschbar-februar-2027-warentest-reel",
  "added": "2027-01-02T12:47:47+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-de-3",
- "sha256": "5813ed304096749ae1d8052f7ac131321c2903774b548c8afd877a968eae587b"
+ "sha256": "5813ed304096749ae1d8052f7ac131321c2903774b548c8afd877a968eae587b",
+ "published_at": "2027-01-02T17:12:35+00:00",
+ "permalink": "https://www.instagram.com/reel/Dhs4kPloQOz/"
 }
