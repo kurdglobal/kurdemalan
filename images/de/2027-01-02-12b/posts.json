@@ -1,0 +1,91 @@
+{
+ "date": "2027-01-02",
+ "account": "de",
+ "brand": "de",
+ "lang": "ckb",
+ "posts": [
+  {
+   "slug": "steuererklaerung-erstattung-1240-euro-frist-2027-guide",
+   "category": "money",
+   "region": "de",
+   "subject": "service",
+   "photo": {
+    "file": "photos/cover.jpg",
+    "credit": "Photo: deutsche-handwerks-zeitung.de",
+    "source": "https://www.deutsche-handwerks-zeitung.de/frist-zur-abgabe-der-steuererklaerung-verpasst-das-koennen-sie-tun-381940/",
+    "pos": "30% 50%"
+   },
+   "source_url": "https://www.destatis.de/DE/Themen/Staat/Steuern/Lohnsteuer-Einkommensteuer/im-fokus-steuererklaerung.html",
+   "source_name_orig": "Statistisches Bundesamt",
+   "source_name": "ئۆفیسی ئاماری فیدراڵی ئاڵمان",
+   "title": "گەڕاندنەوەی باج بۆ کارمەندان بە تێکڕایی گەیشتە 1,240 یۆرۆ",
+   "highlight": "1,240 یۆرۆ",
+   "caption": "💶.\nئۆفیسی ئاماری فیدراڵ (Destatis) دەڵێت بۆ باجی ساڵی 2022، 15.2 ملیۆن کارمەند لە ئاڵمان فۆرمی باجیان (Steuererklärung) پێشکەش کرد. پارەی 13.2 ملیۆنیان گەڕێنرایەوە و تێکڕای پارەی گەڕاوە 1,240 یۆرۆ بوو.\n\nزیاتر لە نیوەی ئەو گەڕاندنەوانە (53%) لە نێوان 100 و 1,000 یۆرۆدا بوون. 1.8 ملیۆن کەسیش دەبوو پارەی زیاتر بدەن.\n\nئەوانەی ناچارن فۆرمی باجی 2026 پێشکەش بکەن، دەبێت تا 31ی جوولای 2027 بینێرن. ئەگەر ڕاوێژکاری باج یان کۆمەڵەی یارمەتیی باج (Lohnsteuerhilfeverein) فۆرمەکە پڕ بکاتەوە، ماوەکە تا 28ی فێبروەری 2028ە.\n\nزۆر کارمەند ناچار نین فۆرمەکە پێشکەش بکەن، بەڵام دەتوانن بە ویستی خۆیان بینێرن و پارەکەیان وەربگرنەوە. بۆ ساڵی 2026 ئەمە تا 31ی دیسەمبەری 2030 دەکرێت.\n\nفۆرمەکە بە ئۆنلاین لە ماڵپەڕی ELSTERی فەرمانگەی باج دەنێردرێت و پارەی لێ وەرناگیرێت.",
+   "kmr": {
+    "title": "Ji baca karmendan bi navînî 1,240 euro vegeriya",
+    "highlight": "1,240 euro",
+    "source_name": "Ofîsa Statîstîkê ya Federal a Alman",
+    "caption": "💶.\nOfîsa Statîstîkê ya Federal (Destatis) dibêje ku ji bo baca sala 2022an, 15.2 milyon karmendan li Alman forma bacê (Steuererklärung) şandin. Pereyê 13.2 milyonan ji wan hate vegerandin û navînî 1,240 euro bû.\n\nZêdetirî nîvê van vegerandinan (53%) di navbera 100 û 1,000 euroyî de bûn. 1.8 milyon kesan jî diviyabû pereyê zêdetir bidin.\n\nKesên ku neçar in forma baca 2026an bişînin, divê heta 31ê Cûlay 2027 bişînin. Heke şêwirmendê bacê an komeleya alîkariya bacê (Lohnsteuerhilfeverein) formê tije bike, dem heta 28ê Febrûwerî 2028 e.\n\nGelek karmend ne neçar in formê bişînin, lê dikarin bi dilê xwe bişînin û pereyê xwe paşde bistînin. Ji bo sala 2026an ev heta 31ê Dîsêmbir 2030 dibe.\n\nForm bi online li ser malpera ELSTER a nivîsgeha bacê tê şandin û pere jê nayê standin.\n\n#Steuererklärung #Finanzamt #کوردانی_ئاڵمان #KurdênAlman #کوردستان"
+   },
+   "slides": [
+    {
+     "title": "13.2 ملیۆن کەس پارەیان گەڕایەوە",
+     "text": "لە 15.2 ملیۆن کارمەند",
+     "kmr": {
+      "title": "Pereyê 13.2 milyon kesan vegeriya",
+      "text": "Ji 15.2 milyon karmendan"
+     },
+     "photo": {
+      "file": "photos/s1.jpg",
+      "credit": "Photo: vlh.de",
+      "source": "https://www.vlh.de/wissen-service/steuer-nachrichten/durchschnittliche-steuererstattung-steigt-stetig-an.html",
+      "pos": "50% 50%"
+     }
+    },
+    {
+     "title": "ناچار: تا 31ی جوولای 2027",
+     "text": "فۆرمی باجی 2026",
+     "kmr": {
+      "title": "Yên neçar: heta 31ê Cûlay 2027",
+      "text": "Forma baca 2026an"
+     },
+     "photo": {
+      "file": "photos/s2.jpg",
+      "credit": "Photo: destatis.de",
+      "source": "https://www.destatis.de/DE/Themen/Staat/Steuern/Lohnsteuer-Einkommensteuer/im-fokus-steuererklaerung.html",
+      "pos": "50% 50%"
+     }
+    },
+    {
+     "title": "بە ویستی خۆت: تا کۆتایی 2030",
+     "text": "باجی ساڵی 2026",
+     "kmr": {
+      "title": "Bi dilê xwe: heta dawiya 2030an",
+      "text": "Baca sala 2026an"
+     },
+     "photo": {
+      "file": "photos/s3.jpg",
+      "credit": "Photo: t-online.de",
+      "source": "https://www.t-online.de/finanzen/ratgeber/steuern-recht/steuererklaerung/id_100247690/steuererklaerung-frist-verpasst-diese-strafe-droht.html",
+      "pos": "50% 50%"
+     }
+    },
+    {
+     "title": "بە ئۆنلاین لە ELSTER",
+     "text": "پارەی لێ وەرناگیرێت",
+     "kmr": {
+      "title": "Bi online li ser ELSTER",
+      "text": "Pere jê nayê standin"
+     },
+     "photo": {
+      "file": "photos/s4.jpg",
+      "credit": "Photo: t-online.de",
+      "source": "https://www.t-online.de/finanzen/geld-vorsorge/steuern/id_89918562/steuererklaerung-frist-bis-wann-muss-ich-abgeben-ueberblick.html",
+      "pos": "40% 50%"
+     }
+    }
+   ],
+   "text_pos": "split"
+  }
+ ]
+}
