@@ -1,0 +1,75 @@
+{
+ "date": "2027-01-02",
+ "account": "ckb",
+ "posts": [
+  {
+   "slug": "bc-pharmacare-prescription-contraceptives",
+   "category": "health",
+   "region": "bc",
+   "subject": "service",
+   "kind": "guide",
+   "source_name": "حکوومەتی بی‌سی (Government of British Columbia)",
+   "source_name_orig": "Government of British Columbia",
+   "source_url": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/pharmacare-for-bc-residents/what-we-cover/prescription-contraceptives",
+   "photo": {
+    "file": "photos/01.jpg",
+    "pos": "50% 50%",
+    "credit": "Photo: Daily Hive",
+    "source": "https://dailyhive.com/vancouver/free-birth-control-bc"
+   },
+   "title": "فارماکێر تێچووی زۆربەی ڕێگاکانی ڕێگرتن لە دووگیانی دەدات",
+   "highlight": "زۆربەی ڕێگاکانی",
+   "caption": "💊.\nلە بریتش کۆلۆمبیا (British Columbia) فارماکێر (PharmaCare) تێچووی زۆربەی ڕێگاکانی ڕێگرتن لە دووگیانی بە تەواوی دەدات. ئەمە بۆ هەموو دانیشتوویەکی بی‌سی هەیە کە لە بیمەی تەندروستیی MSP تۆمار کرابێت. لە 1ی مارچی 2026ەوە پارەی ئەم پرۆگرامە لە بودجەی فارماکێری نیشتمانی کەنەداوە دێت.\n\nچی دەگرێتەوە؟\nزۆربەی حەبەکانی ڕێگرتن لە دووگیانی، IUD (هۆرمۆنی و مس)، ئیمپلانتی هۆرمۆنی، ئەڵقەی مەهبەڵ، دەرزی، و حەبی فریاکەوتن کە ڕەچەتەی ناوێت.\nهەندێک حەب، NuvaRing و Plan B تەنها بەشێکی تێچوویان دەدرێت؛ دەرمانساز دەتوانێت جۆرێکی ژێنەریکی پێشنیار بکات کە پارەی لێ وەرناگیرێت.\nکاندۆم، دیافراگم، چەسپ (patch)، ئیسفەنج و کڵاوی ملی منداڵدان ناگرێتەوە.\n\nڕەچەتە:\nدکتۆر، پەرستاری پسپۆڕ (nurse practitioner)، مامان یان دەرمانساز دەتوانن ڕەچەتە بنووسن. دەرمانساز لە 1ی جوونی 2023ەوە ئەم مافەی هەیە.\n\nلە دەرمانخانە:\nڕەچەتە و ژمارەی تەندروستیی خۆتان (PHN) نیشان بدەن. ئەم ژمارەیە لە پشتی مۆڵەتی شۆفێری یان کارتی BC Services نووسراوە. دەرمانساز بۆ هیچ کارێکی ئەم ڕەچەتەیە پارە وەرناگرێت. بۆ IUD و ئیمپلانت چاوپێکەوتنێکی جیا پێویستە؛ دەرزییەکە دەرمانساز لێی دەدات.\nئەگەر بیمەی MSP هێشتا چالاک نەبێت، دەرمانساز یارمەتی دەدات بۆ وەرگرتنی بیمەی ئاوارتە.",
+   "kmr": {
+    "title": "PharmaCare ya British Columbiayê lêçûna piraniya rêyên rêgirtina ji ducaniyê dide",
+    "highlight": "piraniya rêyên",
+    "source_name": "Government of British Columbia",
+    "caption": "💊\nLi British Columbiayê PharmaCare lêçûna piraniya rêyên rêgirtina ji ducaniyê bi temamî dide. Ev ji bo her niştecihê British Columbiayê ye ku di sîgorteya tenduristiyê MSP de tomarkirî be. Ji 1ê Març 2026an ve pereyê vê bernameyê ji budceya pharmacare ya neteweyî ya Kanadayê tê.\n\nÇi tê de ye?\nPiraniya hebên rêgirtina ji ducaniyê, IUD (hormonî û sifir), împlanta hormonî, xeleka vajînayê, derzî, û heba acîl ku reçete naxwaze.\nJi bo hin heban, NuvaRing û Plan B tenê beşek ji lêçûnê tê dayîn; dermansaz dikare cureyeke jenerîk pêşniyar bike ku pere jê nayê standin.\nKondom, diyafram, patch, sponge û kumê malzarokê ne tê de ne.\n\nReçete:\nDoktor, nurse practitioner, pîrik an dermansaz dikarin reçeteyê binivîsin. Dermansaz ji 1ê Cûn 2023an ve xwedî vî mafî ye.\n\nLi dermanxaneyê:\nReçete û hejmara xwe ya tenduristiyê (PHN) nîşan bidin. Ev hejmar li pişta ehliyetê an karta BC Services nivîsandî ye. Dermansaz ji bo tu karê vê reçeteyê pere nastîne. Ji bo IUD û împlantê randevûyeke cuda pêwîst e; derziyê dermansaz lê dide.\nEger sîgorteya MSP hê ne çalak be, dermansaz alîkariyê dide ji bo sîgorteya awarte.\n\n#BritishColumbia #PharmaCare #تەندروستی #Tenduristî #Kurd"
+   },
+   "slides": [
+    {
+     "title": "چی دەگرێتەوە؟",
+     "text": "حەب، IUD، ئیمپلانت، دەرزی و ئەڵقە",
+     "kmr": {
+      "title": "Çi tê de ye?",
+      "text": "Heb, IUD, împlant, derzî û xelek"
+     },
+     "photo": {
+      "file": "photos/02.jpg",
+      "pos": "50% 50%",
+      "credit": "Photo: Daily Hive",
+      "source": "https://dailyhive.com/vancouver/bc-free-prescription-contraception-program"
+     }
+    },
+    {
+     "title": "ڕەچەتە لای دەرمانساز",
+     "text": "دەرمانسازیش دەتوانێت ڕەچەتە بنووسێت",
+     "kmr": {
+      "title": "Reçete ji dermansaz",
+      "text": "Dermansaz jî dikare reçeteyê binivîse"
+     },
+     "photo": {
+      "file": "photos/03.jpg",
+      "pos": "60% 40%",
+      "credit": "Photo: CTV News",
+      "source": "https://www.ctvnews.ca/vancouver/article/bc-pharmacists-set-to-treat-minor-ailments-prescribe-contraception/"
+     }
+    },
+    {
+     "title": "لە دەرمانخانە",
+     "text": "ڕەچەتە و ژمارەی تەندروستی (PHN) نیشان بدەن",
+     "kmr": {
+      "title": "Li dermanxaneyê",
+      "text": "Reçete û hejmara tenduristiyê (PHN) nîşan bidin"
+     },
+     "photo": {
+      "file": "photos/04.jpg",
+      "pos": "50% 50%",
+      "credit": "Photo: Daily Hive",
+      "source": "https://dailyhive.com/vancouver/pharmacists-prescribe-meds-minor-ailments"
+     }
+    }
+   ]
+  }
+ ]
+}
