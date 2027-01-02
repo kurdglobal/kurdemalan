@@ -1,0 +1,114 @@
+{
+ "video": "01-grippeimpfung-waehrend-grippewelle.mp4",
+ "brand": "de",
+ "lang": "duo",
+ "look": "panel",
+ "theme": "steel",
+ "move": "zoom",
+ "music": {
+  "mood": "calm",
+  "seed": 10212
+ },
+ "source": "bundesgesundheitsministerium.de",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/s1.jpg",
+   "pos": "30% 50%",
+   "credit": "zdfheute.de",
+   "t": "ڤاکسینی ئەنفلۆنزا *هێشتا درەنگ نییە*",
+   "b": "لە کاتی شەپۆلی نەخۆشییەکەشدا سوودی هەیە",
+   "kmr": {
+    "t": "Ji bo vaksîna grîpê *hê ne dereng e*",
+    "b": "Di dema pêla nexweşiyê de jî kêrhatî ye"
+   }
+  },
+  {
+   "photo": "photos/s2.jpg",
+   "pos": "35% 45%",
+   "credit": "t-online.de",
+   "t": "نیشانەکانی *ئەنفلۆنزا*",
+   "l": [
+    "تای بەرز",
+    "سەرئێشە و لەشئێشەی توند",
+    "کۆکەی وشک"
+   ],
+   "mark": "num",
+   "p": "زۆر جار لەناکاو دەست پێ دەکات",
+   "kmr": {
+    "t": "Nîşanên *grîpê*",
+    "l": [
+     "Taya bilind",
+     "Serêş û êşa laş a giran",
+     "Kuxika hişk"
+    ],
+    "p": "Pir caran ji nişka ve dest pê dike"
+   }
+  },
+  {
+   "photo": "photos/s3.jpg",
+   "pos": "60% 10%",
+   "credit": "krankenkasseninfo.de",
+   "t": "ڤاکسین *بۆ کێ* پێشنیار دەکرێت؟",
+   "l": [
+    "هەموو کەسێک لە 60 ساڵ بەرەوژوور",
+    "ژنانی دووگیان",
+    "نەخۆشانی درێژخایەن، لە 6 مانگییەوە"
+   ],
+   "mark": "ok",
+   "kmr": {
+    "t": "Vaksîn *ji bo kê* tê pêşniyarkirin?",
+    "l": [
+     "Her kes ji 60 salî û pê ve",
+     "Jinên ducanî",
+     "Nexweşên kronîk, ji 6 mehiyê ve"
+    ]
+   }
+  },
+  {
+   "photo": "photos/s4.jpg",
+   "pos": "50% 40%",
+   "credit": "volksstimme.de",
+   "t": "پاراستن *دوای 10 تا 14 ڕۆژ*",
+   "b": "لەش لەو ماوەیەدا بەرگری دروست دەکات",
+   "p": "بۆ سەرووی 60 ساڵ ڤاکسینی دۆزی بەرز",
+   "kmr": {
+    "t": "Parastin *piştî 10 heta 14 rojan*",
+    "b": "Laş di vê demê de berxwedanê ava dike",
+    "p": "Ji bo ser 60 salî vaksîna bi doza bilind"
+   }
+  },
+  {
+   "photo": "photos/s6.jpg",
+   "pos": "50% 40%",
+   "credit": "oekotest.de",
+   "t": "نەخۆشی *چۆن دەگوازرێتەوە*؟",
+   "l": [
+    "بە پژمین، کۆکە و قسەکردن",
+    "بە تەوقەکردن و دەسکی دەرگا"
+   ],
+   "mark": "no",
+   "p": "دەست باش بشۆن و ژوور هەوا بدەن",
+   "kmr": {
+    "t": "Nexweşî *çawa belav dibe*?",
+    "l": [
+     "Bi bêhnijîn, kuxik û axaftinê",
+     "Bi destdanê û destikên deriyan"
+    ],
+    "p": "Destan baş bişon û odeyan hewa bidin"
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/s5.jpg",
+   "pos": "40% 50%",
+   "credit": "volksstimme.de",
+   "t": "ئێوە لە زستاندا چۆن خۆتان لە ئەنفلۆنزا دەپارێزن؟",
+   "b": "ئەزموونی خۆتان لە کۆمێنتدا بنووسن",
+   "kmr": {
+    "t": "Hûn di zivistanê de xwe çawa ji grîpê diparêzin?",
+    "b": "Ezmûna xwe di şîroveyan de binivîsin"
+   }
+  }
+ ]
+}
