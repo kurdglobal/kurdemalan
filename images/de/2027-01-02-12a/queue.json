@@ -1,11 +1,13 @@
 {
  "page": "de",
  "form": "reel",
- "state": "publishing",
+ "state": "published",
  "slug": "grippeimpfung-waehrend-grippewelle-bmg-reel",
  "added": "2027-01-02T12:47:08+00:00",
  "first": false,
  "until": null,
  "branch": "claude/reel-media-q-de-1",
- "sha256": "7d697925423428804408fd7ee9a5bf292dea6529ae4b5803c25d2f581ee6e0fd"
+ "sha256": "7d697925423428804408fd7ee9a5bf292dea6529ae4b5803c25d2f581ee6e0fd",
+ "published_at": "2027-01-02T13:11:14+00:00",
+ "permalink": "https://www.instagram.com/reel/Dhsc90jHpCL/"
 }
