@@ -1,0 +1,114 @@
+{
+ "video": "01-bc-winter-tires-rules-april-30-2027.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "full",
+ "theme": "snow",
+ "move": "wipe",
+ "music": {
+  "mood": "tense",
+  "seed": 3216
+ },
+ "source": "Government of B.C.",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/1.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "*تایەی زستانە* لە زۆربەی ڕێگا دیاریکراوەکانی بی‌سی تا 30ی ئەیپریڵ پێویستە",
+   "b": "ئەو ڕێگایانە بە تابلۆ دیاری کراون",
+   "kmr": {
+    "t": "Li piraniya rêyên diyarkirî yên British Columbiayê *tekerên zivistanê* heta 30ê Eypril pêwîst in",
+    "b": "Ev rê bi tabelayan hatine nîşankirin"
+   }
+  },
+  {
+   "photo": "photos/6.jpg",
+   "pos": "50% 60%",
+   "credit": "Wikimedia Commons",
+   "t": "تایەی زستانەی *یاسایی*",
+   "l": [
+    "نیشانەی M+S یان نیشانەی چیا و بەفری لەسەرە",
+    "قووڵایی ڕووەکەی لانی کەم 3.5 میلیمیترە",
+    "نیشانەی چیا و بەفر لەسەر سەهۆڵ باشتر دەگرێت"
+   ],
+   "kmr": {
+    "t": "Tekera zivistanê ya *qanûnî*",
+    "l": [
+     "Nîşana M+S an nîşana çiya û berfê li ser e",
+     "Kûrahiya rûyê wê herî kêm 3.5 mm e",
+     "Nîşana çiya û berfê li ser qeşayê baştir digire"
+    ]
+   }
+  },
+  {
+   "photo": "photos/3.jpg",
+   "pos": "60% 50%",
+   "credit": "Daily Hive",
+   "t": "لانی کەم *دوو تایە*",
+   "l": [
+    "دوو تایەی وەک یەک لەسەر ئەو تەوەرەیەی ئۆتۆمبێلەکە دەبزوێنێت",
+    "ئۆتۆمبێلی 4x4یش هەروایە",
+    "باشتر وایە هەر چوار تایەکە زستانە بن"
+   ],
+   "kmr": {
+    "t": "Herî kêm *du teker*",
+    "l": [
+     "Du tekerên wek hev li ser aksa ku otomobîlê dimeşîne",
+     "Otomobîlên 4x4 jî wisa ne",
+     "Baştir e her çar teker yên zivistanê bin"
+    ]
+   }
+  },
+  {
+   "photo": "photos/5.jpg",
+   "pos": "55% 50%",
+   "credit": "Daily Hive",
+   "t": "تایەی *بزماردار*",
+   "l": [
+    "لە 1ی ئۆکتۆبەر تا 30ی ئەیپریڵ ڕێگە پێدراوە",
+    "بزمارەکان لە 2 میلیمیتر زیاتر دەرناچن",
+    "ئەگەر لە پێشەوە بن، لە دواوەش پێویستن"
+   ],
+   "kmr": {
+    "t": "Tekerên *bi mêx*",
+    "l": [
+     "Ji 1ê Oktobir heta 30ê Eypril destûr heye",
+     "Mêx ji 2 mm zêdetir dernakevin",
+     "Eger li pêş hebin, li paş jî pêwîst in"
+    ]
+   }
+  },
+  {
+   "photo": "photos/7.jpg",
+   "pos": "50% 50%",
+   "credit": "Wikimedia Commons",
+   "t": "زنجیر لەسەر *تایەی هاوینە* قبووڵ ناکرێت",
+   "mark": "no",
+   "l": [
+    "تایەی هاوینە لە مانگەکانی زستاندا ڕێگە پێ نەدراوە",
+    "شۆفێر لەوانەیە بگەڕێنرێتەوە و غەرامە بکرێت"
+   ],
+   "kmr": {
+    "t": "Zincîr li ser *tekerên havînê* nayê qebûlkirin",
+    "l": [
+     "Tekerên havînê di mehên zivistanê de qedexe ne",
+     "Dibe ku ajokar were vegerandin û ceza bibe"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/2.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "لە زستاندا چ جۆرە تایەیەک بەکار دەهێنن؟",
+   "b": "ئەزموونی خۆتان لە کۆمێنتدا بنووسن",
+   "kmr": {
+    "t": "Hûn di zivistanê de kîjan cure tekeran bi kar tînin?",
+    "b": "Ezmûna xwe di şîroveyan de binivîsin"
+   }
+  }
+ ]
+}
