@@ -1,0 +1,73 @@
+{
+ "video": "02-google-ai-scams-video-call-kmr.mp4",
+ "lang": "kmr",
+ "source": "Google",
+ "brand": "ai4k",
+ "look": "frame",
+ "theme": "forest",
+ "move": "rise",
+ "music": {
+  "mood": "pulse",
+  "seed": 731
+ },
+ "scenes": [
+  {
+   "k": "cv",
+   "t": "Rûyê di banga vîdyoyî de *dibe ku sexte be*",
+   "b": "Google: xapînok bi jîriya çêkirî rû û deng diguherînin",
+   "photo": "photos/s1_faceswap.jpg",
+   "credit": "aol.com",
+   "pos": "28% 50%"
+  },
+  {
+   "t": "*Jîriya çêkirî* peyaman dinivîse",
+   "b": "Xapînok agahiyên qurbanê didin jîriya çêkirî û bi hefteyan peyamên taybet pê dinivîsin.",
+   "photo": "photos/s2_typing.jpg",
+   "credit": "bitdefender.com",
+   "pos": "45% 50%"
+  },
+  {
+   "t": "Peyama sexte bi navê *bankê*",
+   "b": "Koda QR a di peyamê de nermalaveke veşartî saz dike.",
+   "p": "Bank tu carî bi peyamê nabêje QR skan bike",
+   "photo": "photos/s3_qr.jpg",
+   "credit": "nbcnews.com",
+   "pos": "70% 50%"
+  },
+  {
+   "t": "Hejmarên *alîkariyê yên sexte*",
+   "b": "Hejmarên sexte yên bank û şirketên balafiran li ser înternetê belav dibin.",
+   "p": "Alîkarî tenê ji malpera fermî",
+   "photo": "photos/s4_parcel.jpg",
+   "credit": "ibm.com",
+   "pos": "55% 50%"
+  },
+  {
+   "t": "Kodeke biçûk, *karteke dizî*",
+   "b": "Bi koda piştrastkirinê karta te li telefona xwe zêde dikin û li dikanan pê dikirin.",
+   "photo": "photos/s5_tap.jpg",
+   "credit": "abc7news.com",
+   "pos": "55% 50%"
+  },
+  {
+   "t": "Google çi *şîret* dike?",
+   "mark": "ok",
+   "l": [
+    "Heke pere ji te hat xwestin, axaftinê biqedîne.",
+    "Koda yekcarî nede tu kesî.",
+    "Ji bo hesabê xwe Passkey çalak bike."
+   ],
+   "photo": "photos/s6_google.jpg",
+   "credit": "androidcentral.com",
+   "pos": "50% 50%"
+  },
+  {
+   "k": "end",
+   "t": "Bangeke bi guman ji te re hatiye?",
+   "b": "Ezmûna xwe di şîroveyan de binivîse",
+   "photo": "photos/s7_shop.jpg",
+   "credit": "experian.com",
+   "pos": "60% 40%"
+  }
+ ]
+}
