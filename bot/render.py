@@ -60,6 +60,9 @@ def kurdish_date(iso, lang="ckb"):
 
 
 def fu(n):
+    # Without this the browser quietly draws the card in any other font (2027-01-01/02: the font files were missing in the repo, 8 AI4K posts went out like that).
+    if not (FONTS / n).is_file():
+        raise SystemExit(f"STOP: the font file bot/fonts/{n} is missing. Never publish cards without it: git log -- bot/fonts/{n}, restore it, render again.")
     return (FONTS / n).as_uri()
 
 
