@@ -143,7 +143,7 @@ def fetch_video(d, q):
         raise SystemExit("the video is not the one that was checked (sha256)")
 
 
-HOLD = {}      # page -> UTC time until which the owner stops it, e.g. {"de": "2027-01-02T09:00:00+00:00"}; the line waits
+HOLD = {"de": "2027-01-02T08:45:00+00:00"}      # page -> UTC time until which the owner stops it, e.g. {"de": "2027-01-02T09:00:00+00:00"}; the line waits
 
 
 def publish_one(page, dry, now=None):
