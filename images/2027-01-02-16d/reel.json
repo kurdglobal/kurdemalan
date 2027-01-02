@@ -1,0 +1,101 @@
+{
+ "video": "01-fortisbc-gas-rates-jan-2027-7-percent.mp4",
+ "brand": "ca",
+ "lang": "duo",
+ "look": "frame",
+ "theme": "maple",
+ "move": "rise",
+ "music": {
+  "mood": "pulse",
+  "seed": 3218
+ },
+ "source": "FortisBC",
+ "scenes": [
+  {
+   "k": "cv",
+   "photo": "photos/1.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "پسوولەی گازی *فۆرتیس بی‌سی* لە 2027دا نزیکەی 7% زیاد دەکات",
+   "b": "نرخە نوێیەکان لە 1ی جانیوەرییەوە جێبەجێ کراون",
+   "kmr": {
+    "t": "Fatûreya gazê ya *FortisBC* di 2027an de nêzî 7% zêde dibe",
+    "b": "Bihayên nû ji 1ê Cenyûwerî ve derbasdar in"
+   }
+  },
+  {
+   "photo": "photos/2.jpg",
+   "pos": "50% 50%",
+   "credit": "Wikimedia Commons",
+   "t": "مانگانە نزیکەی *7.49 دۆلار* زیاتر",
+   "b": "بۆ ماڵێک کە مانگانە نزیکەی 7.5 گیگاژوول گاز بەکار دەهێنێت",
+   "p": "پسوولەی هەر ماڵێک جیاوازە",
+   "kmr": {
+    "t": "Mehane nêzî *7.49 dolar* zêdetir",
+    "b": "Ji bo malekê ku mehane nêzî 7.5 GJ gazê bi kar tîne",
+    "p": "Fatûreya her malê cuda ye"
+   }
+  },
+  {
+   "photo": "photos/3.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "لە *فۆرت نێلسن* زیاتر",
+   "b": "نزیکەی 7.7%، واتە مانگانە نزیکەی 9.51 دۆلار",
+   "kmr": {
+    "t": "Li *Fort Nelson* zêdetir",
+    "b": "Nêzî 7.7%, yanî mehane nêzî 9.51 dolar"
+   }
+  },
+  {
+   "photo": "photos/4.jpg",
+   "pos": "50% 50%",
+   "credit": "Wikimedia Commons",
+   "t": "*بۆچی* گران دەبێت؟",
+   "l": [
+    "نوێکردنەوەی تۆڕی گاز",
+    "تێچووی زیاتری هەڵگرتن و گواستنەوەی گاز"
+   ],
+   "p": "نرخی گاز هەموو 3 مانگ جارێک پێداچوونەوەی بۆ دەکرێت",
+   "kmr": {
+    "t": "*Çima* biha dibe?",
+    "l": [
+     "Nûkirina tora gazê",
+     "Lêçûna zêdetir a hilanîn û veguhastina gazê"
+    ],
+    "p": "Bihayê gazê her 3 mehan carekê tê nirxandin"
+   }
+  },
+  {
+   "photo": "photos/6.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "*یارمەتی* بۆ پسوولە",
+   "l": [
+    "پلانی تایبەتی پارەدان",
+    "ڕێنمایی بۆ کەمکردنەوەی بەکارهێنانی وزە",
+    "تەلەفۆن: 1-888-224-2710"
+   ],
+   "kmr": {
+    "t": "*Alîkarî* ji bo fatûreyê",
+    "l": [
+     "Plana taybet a dayînê",
+     "Şîret ji bo kêmkirina karanîna enerjiyê",
+     "Telefon: 1-888-224-2710"
+    ]
+   }
+  },
+  {
+   "k": "end",
+   "photo": "photos/7.jpg",
+   "pos": "50% 50%",
+   "credit": "Daily Hive",
+   "t": "پسوولەی گازی ماڵەکەتان لە زستاندا چەندە؟",
+   "b": "ئەزموونی خۆتان لە کۆمێنتدا بنووسن",
+   "kmr": {
+    "t": "Fatûreya gaza mala we di zivistanê de çiqas e?",
+    "b": "Ezmûna xwe di şîroveyan de binivîsin"
+   }
+  }
+ ]
+}

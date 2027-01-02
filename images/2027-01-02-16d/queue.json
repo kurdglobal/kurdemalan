@@ -1,0 +1,11 @@
+{
+ "page": "ca",
+ "form": "reel",
+ "state": "waiting",
+ "slug": "fortisbc-gas-rates-jan-2027-7-percent",
+ "added": "2027-01-02T16:23:41+00:00",
+ "first": false,
+ "until": null,
+ "branch": "claude/reel-media-q-ca-2",
+ "sha256": "773f5d82672c090eaad9640c008328e17bfc08cd353c38881fcb9f3952a1c92a"
+}
