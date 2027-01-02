@@ -986,6 +986,7 @@ def launch_chromium(pw):
 
 def main():
     from playwright.sync_api import sync_playwright
+    import fontcheck; fontcheck.check()
     posts_file = pathlib.Path(sys.argv[1]).resolve()
     data = json.loads(posts_file.read_text(encoding="utf-8"))
     global HI_STYLE

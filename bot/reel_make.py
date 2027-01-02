@@ -141,6 +141,7 @@ def mark():
 def page(d):
     th, (nm, sub, handle) = THEMES[d["brand"]][d["theme"]], NAMES[d["brand"], d["lang"]]
     v = lambda t: ";".join(f"--{k}:{x}" for k, x in t.items() if k != "alt")
+    import fontcheck; fontcheck.check()
     html = (HERE / "reel_page.tpl").read_text(encoding="utf-8")
     cfg = {"scenes": d["scenes"], "look": d["look"], "move": d["move"], "lang": d["lang"], "T": d["total"], "name": nm, "sub": sub,
            "handle": handle, "source": f"{SRC[d['lang']]}: ", "src": d.get("source", ""), "mark": mark() if d["brand"] == "ai4k" else ""}
